@@ -1,6 +1,9 @@
 module
 
+public import QatlibQuantumInformation.Concepts.OperatorFrame.SymmetryOrbits
 public import QatlibQuantumInformation.Concepts.POVM.JointMeasurability
 public import QatlibQuantumInformation.Concepts.ShannonEntropy.ConditionalEntropy
 public import QatlibQuantumInformation.Papers.JointMeasEUR15.EntropicSteering
 public import QatlibQuantumInformation.Papers.JointMeasEUR15.QubitUnsharpExample
+public import QatlibQuantumInformation.Papers.WignerPermSym16.OrbitCommutant
+public import QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint
