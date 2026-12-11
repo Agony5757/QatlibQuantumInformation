@@ -19,6 +19,27 @@
     "title": "Optimal cloning of qubits given by arbitrary axisymmetric distribution on Bloch sphere",
     "year": "2010"
   },
+  "DiscordUpper12": {
+    "arxiv_id": "1111.3837",
+    "authors": [
+      "Zhengjun Xi",
+      "Xiao-Ming Lu",
+      "Xiaoguang Wang",
+      "Yongming Li"
+    ],
+    "cited_by": [],
+    "claims": 5,
+    "doi": "10.1103/PhysRevA.85.032109",
+    "file": "metadata/papers/DiscordUpper12.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.DiscordUpper12.QuantumDiscord",
+      "QatlibQuantumInformation.Papers.DiscordUpper12.UpperBoundSaturation"
+    ],
+    "supplemental_results": 2,
+    "theorems": 28,
+    "title": "Necessary and sufficient condition for saturating the upper bound of quantum discord",
+    "year": "2012"
+  },
   "JointMeasEUR15": {
     "arxiv_id": "1410.1148",
     "authors": [

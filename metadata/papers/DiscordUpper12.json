@@ -1,0 +1,417 @@
+{
+  "id": "DiscordUpper12",
+  "cite_key": "DiscordUpper12",
+  "title": "Necessary and sufficient condition for saturating the upper bound of quantum discord",
+  "authors": [
+    "Zhengjun Xi",
+    "Xiao-Ming Lu",
+    "Xiaoguang Wang",
+    "Yongming Li"
+  ],
+  "year": "2012",
+  "arxiv_id": "1111.3837",
+  "doi": "10.1103/PhysRevA.85.032109",
+  "venue": "Phys. Rev. A 85, 032109",
+  "summary": "Revisits the general upper bound D(A|B) <= S(B) on one-way quantum discord via the Koashi-Winter monogamy relation. Proves unconditionally the Holevo representation of classical correlation (using properly normalized post-measurement states), nonnegativity, local-unitary invariance, pure-state equality, Koashi-Winter relations Eqs. (5a)-(5b), the tripartite pure-state trade-off D(A|B) + J(E|B) = S(B) (Eqs. (6)-(8)), classical-correlation data processing (Eq. (9)), the mixed-state monogamy inequality D(A|B) + J(C|B) <= S(B) (Eq. (10)), the general upper bound D(A|B) <= S(B) (Eq. (11)), Lemma 2 pairwise equivalences (Eqs. (13)-(14)), sufficiency of trapped pure-state decompositions for Theorem 1 and Theorem 3 (Eqs. (12), (16), (18)-(21)), environment-correlation exclusion under saturation, the explicit 2x4 example (Eqs. (22)-(24)), the repaired strict two-qubit bound for mixed marginals, and two confirmed source errata (missing 1/p_i normalization after Eq. (2) and unguarded mixed two-qubit claim Eq. (25)); the external Zhang-Wu (2011) / HJPW (2004) Araki-Lieb equality structure theorem is factored explicitly as an interface predicate for the necessity half of Theorem 1 and Theorem 3.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/1111.3837v4",
+    "version": "v4",
+    "sha256": "3511e9053a66e192b3cd8a4ced875e099e54e3d9a8a33c0d09e3bbc09da7f64b"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. II, Eqs. (1)–(4), pp. 1–2",
+      "statement": "Classical correlation J(A|B) (Eq. (2), using normalized post-measurement states rho_i^A = Tr_B(E_i^B rho^{AB}) / p_i) equals the supremum of the quantum-classical mutual information I(A:X) = S(A) - sum_i p_i S(rho_i^A); quantum discord D(A|B) = I(A:B) - J(A|B) (Eq. (3)) is nonnegative, locally unitary invariant, and satisfies D(A|B) = D(B|A) = J(A|B) = S(A) = S(B) for every bipartite pure state (Eq. (4)).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. III.A, Eqs. (5a)–(10) and Eq. (11), p. 2",
+      "statement": "For any tripartite pure state |Psi>^{AEB}, the Koashi-Winter relations E_F(A:E) + J(A|B) = S(A) and E_F(E:A) + J(E|B) = S(E) (Eqs. (5a)–(5b)) imply J(A|B) - J(E|B) = S(A) - S(E) (Eq. (6)) and the monogamy trade-off D(A|B) + J(E|B) = S(B) (Eq. (7)) with classical correlative capacity J_tilde(B/A) := S(B) - D(A|B) = J(E|B) (Eq. (8)); by data processing J(C|B) <= J(CE|B) (Eq. (9)), every tripartite mixed state rho^{ACB} obeys D(A|B) + J(C|B) <= S(B) (Eq. (10)), yielding the general upper bound D(A|B) <= S(B) (Eq. (11)).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. III.B, Theorem 1, Lemma 2, Eqs. (11)–(16), pp. 2–3",
+      "statement": "For any bipartite state rho^{AB}, the three saturation conditions D(A|B) = S(B), S(A) - S(B) = S(AB), and E_F(A:B) = S(B) are pairwise equivalent (Lemma 2, Eqs. (13)–(14)); saturating D(A|B) = S(B) precludes any correlation between the measured subsystem B and an external system C (J(C|B) = 0 and rho^{CB} = rho^C tensor rho^B); and under the Araki-Lieb equality structure theorem (Zhang-Wu 2011 / HJPW 2004), D(A|B) = S(B) holds if and only if H_A decomposes as H_{A^L} tensor H_{A^R} with rho^{AB} = rho^{A^L} tensor |phi><phi|^{A^R B} (Theorem 1, Eqs. (12) and (16)).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Sec. III.B, Theorem 3, Eqs. (18)–(24), pp. 3–4",
+      "statement": "Whenever S(B) - S(A) = S(AB) — equivalently (under Araki-Lieb equality structure) H_B decomposes as H_{B^L} tensor H_{B^R} with rho^{AB} = |psi><psi|^{A B^L} tensor rho^{B^R} (Eq. (19)) — all correlation quantities coincide: D(A|B) = D(B|A) = E_F(A:B) = S(A) (Theorem 3, Eqs. (18), (20)–(21)); explicitly illustrated by the 2x4 state Eq. (22) with reduced states I_2/2 and I_4/4, bit entropies S(AB) = 1, S(A) = 1, S(B) = 2 (Eq. (23)), and D(A|B) = D(B|A) = E_F(A:B) = 1 (Eq. (24)).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Sec. III.C, Eq. (25), p. 4",
+      "statement": "For any mixed two-qubit state rho^{AB} (S(AB) > 0), the strict Araki-Lieb inequality S(A) - S(B) < S(AB) and strict discord upper bound D(A|B) < S(B) hold unconditionally whenever the measured marginal rho^B is mixed (S(B) > 0), and both D(A|B) < S(B) and D(B|A) < S(A) hold when both marginals are mixed; without the non-pure marginal hypothesis, literal Eq. (25) admits counterexamples such as (I_2/2) tensor |0><0|.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.qMutualInfo_qcState_eq_povmHolevo",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves Eq. (2) equivalence between the quantum-classical post-measurement mutual information I(A:X) and the Holevo quantity S(A) - sum_x p_x S(rho_x^A)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.Sᵥₙ_concave",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves concavity of von Neumann entropy for finite ensembles, establishing nonnegativity of the Holevo quantity."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.qMutualInfo_eq_zero_iff_prod",
+      "claims": [
+        "c001",
+        "c003"
+      ],
+      "note": "Proves Eq. (14): quantum mutual information vanishes (equivalently S(AB) = S(A) + S(B)) if and only if rho^{AB} = rho^A tensor rho^B."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves Sec. II fundamental inequalities 0 <= J(A|B) <= min(I(A:B), S(A)) and D(A|B) >= 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorr_eq_zero_iff_prod",
+      "claims": [
+        "c001",
+        "c003"
+      ],
+      "note": "Proves Eq. (13): classical correlation J(A|B) = 0 if and only if rho^{AB} = rho^A tensor rho^B."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorr_relabel",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves invariance of classical correlation and quantum discord under subsystem relabeling equivalences."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord_localUnitary",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves invariance of reduced states, von Neumann entropy, classical correlation, and quantum discord under local unitaries U_A tensor U_B."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord_pure",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves Eq. (4): for any bipartite pure state |psi>^{AB}, J(A|B) = D(A|B) = D(B|A) = S(A) = S(B)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.EoF_symm",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves symmetry of entanglement of formation E_F(A:B) = E_F(B:A) used to combine Eqs. (5a) and (5b)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.koashi_winter",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves unconditionally the Koashi-Winter monogamy relations Eqs. (5a) and (5b) for every finite-dimensional tripartite pure state via Hughston-Jozsa-Wootters purification-POVM duality."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorr_diff_tripartite_pure",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves Eq. (6): J(A|B) - J(E|B) = S(A) - S(E) for every tripartite pure state."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.discord_classicalCorr_tradeoff_pure",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves Eqs. (7) and (8): D(A|B) + J(E|B) = S(B) and J_tilde(B/A) = J(E|B) for every tripartite pure state."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorr_data_processing_left",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves Eq. (9): classical correlation is non-increasing when discarding part of the unmeasured subsystem, J(C|B) <= J(CE|B)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.discord_classicalCorr_tradeoff_mixed",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves Eq. (10): D(A|B) + J(C|B) <= S(B) for every tripartite mixed state rho^{ACB}."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord_le_entropy_measured",
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "note": "Proves Eq. (11): the general upper bound D(A|B) <= S(B) for every bipartite quantum state."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.lemma2_saturation_equiv",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves Lemma 2 unconditionally: D(A|B) = S(B) iff S(A) - S(B) = S(AB) iff E_F(A:B) = S(B)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.theorem1_sufficiency",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves the sufficiency direction of Theorem 1 unconditionally: any trapped pure-state decomposition rho^{A^L} tensor |phi><phi|^{A^R B} saturates D(A|B) = S(B), S(A) - S(B) = S(AB), and E_F(A:B) = S(B)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.theorem1_iff_of_araki_lieb_structure",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves the full biconditional Theorem 1 (Eqs. (11), (12), (16)) parameterized explicitly by the external Araki-Lieb equality structure predicate (Zhang-Wu 2011 / HJPW 2004)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.saturation_precludes_env_correlation",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves unconditionally the Sec. III.B corollary that D(A|B) = S(B) implies J(C|B) = 0 and rho^{CB} = rho^C tensor rho^B for any tripartite extension rho^{ACB}."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.theorem3_all_equals_of_trapped",
+      "claims": [
+        "c004"
+      ],
+      "note": "Proves unconditionally for any trapped-left state |psi><psi|^{A B^L} tensor rho^{B^R} (Eq. (19)) that D(A|B) = D(B|A) = E_F(A:B) = S(A) and S(B) - S(A) = S(AB) (Theorem 3, Eqs. (18), (20)–(21))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.theorem3_of_araki_lieb_structure",
+      "claims": [
+        "c004"
+      ],
+      "note": "Proves Theorem 3 & Eq. (21) from S(B) - S(A) = S(AB) under the explicit external Araki-Lieb equality structure predicate."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.example2x4_entries_eq22",
+      "claims": [
+        "c004"
+      ],
+      "note": "Verifies entrywise that |Phi^+><Phi^+|^{A B^L} tensor (I_2/2)^{B^R} equals the explicit 8x8 density matrix in Eq. (22)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.example2x4_reduced_states",
+      "claims": [
+        "c004"
+      ],
+      "note": "Proves that the Eq. (22) 2x4 state has reduced states rho^A = I_2/2 and rho^B = I_4/4."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.example2x4_entropies_and_correlations",
+      "claims": [
+        "c004"
+      ],
+      "note": "Proves Eqs. (23)–(24) in bits: S(AB) = 1, S(A) = 1, S(B) = 2, and D(A|B) = D(B|A) = E_F(A:B) = 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.two_qubit_mixed_strict_discord_bound",
+      "claims": [
+        "c005"
+      ],
+      "note": "Proves unconditionally (without Araki-Lieb structure assumption) the repaired Sec. III.C Eq. (25) single-sided strict bound: for any two-qubit state with S(AB) > 0 and S(B) > 0, S(A) - S(B) < S(AB) and D(A|B) < S(B)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.two_qubit_both_marginals_mixed_strict",
+      "claims": [
+        "c005"
+      ],
+      "note": "Proves unconditionally the repaired Sec. III.C Eq. (25) two-sided strict bound: when S(AB) > 0, S(A) > 0, and S(B) > 0, both D(A|B) < S(B) and D(B|A) < S(A)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.erratum_eq2_unnormalized_post_state",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Explicit witness showing that the printed formula rho_i^A = Tr_B(E_i^B rho^{AB}) after Eq. (2) omits the 1/p_i normalization factor and yields trace 1/2 != 1 on MState.uniform with E_0 = |0><0|."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.erratum_eq25_mixed_two_qubit_counterexample",
+      "claims": [],
+      "supplemental": "s002",
+      "note": "Explicit counterexample rho = (I_2/2) tensor |0><0| disproving the unguarded Sec. III.C Eq. (25) assertion that every mixed two-qubit state satisfies |S(A) - S(B)| < S(AB) and D(A|B) < S(B)."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "Machine-checked witness for the missing 1/p_i normalization factor in the post-measurement state formula after Eq. (2): for rho = I_4/4 and E_0 = |0><0|, Tr_B(E_0 rho) has trace 1/2 != 1.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "s002",
+      "statement": "Machine-checked counterexample to the unguarded Sec. III.C Eq. (25) claim for arbitrary mixed two-qubit states: rho = (I_2/2) tensor |0><0| is mixed (S(AB) = log 2 > 0, non-pure) yet saturates both |S(A) - S(B)| = S(AB) and D(A|B) = 0 = S(B).",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c001"
+      ],
+      "classification": "typo",
+      "summary": "In the prose immediately following Eq. (2), the post-measurement state is written as rho_i^A = Tr_B(E_i^B rho^{AB}) without dividing by the outcome probability p_i = Tr(E_i^B rho^{AB}), so the printed expression generally does not have unit trace.",
+      "source": {
+        "locator": "Sec. II, after Eq. (2), line 149 of arXiv:1111.3837v4 LaTeX source (snqd_revised_V3.tex)",
+        "evidence_urls": [
+          "https://arxiv.org/abs/1111.3837v4"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Direct inspection of arXiv:1111.3837v4 LaTeX source line 149 and Lean witness erratum_eq2_unnormalized_post_state: for rho = I_4/4 and E_0 = |0><0|, Tr_B(E_0 rho) has trace 1/2 != 1. Formalized postState divides by p_i when p_i > 0, matching the Holevo identity Eq. (2)."
+      },
+      "repair": {
+        "status": "unrepaired"
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.erratum_eq2_unnormalized_post_state",
+          "file": "QatlibQuantumInformation/Papers/DiscordUpper12/QuantumDiscord.lean"
+        }
+      ]
+    },
+    {
+      "id": "e002",
+      "claims": [
+        "c005"
+      ],
+      "classification": "counterexample",
+      "summary": "Sec. III.C (Eq. (25)) asserts that for any mixed two-qubit state, |S(A) - S(B)| < S(AB) and D(A|B) < S(B), D(B|A) < S(A), omitting the requirement that the measured reduced state is also mixed (non-pure). Mixed product states with a pure marginal such as (I_2/2) tensor |0><0| saturate |S(A) - S(B)| = S(AB) and D(A|B) = 0 = S(B).",
+      "source": {
+        "locator": "Sec. III.C, Eq. (25), lines 432–439 of arXiv:1111.3837v4 LaTeX source (snqd_revised_V3.tex)",
+        "evidence_urls": [
+          "https://arxiv.org/abs/1111.3837v4"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Direct inspection of arXiv:1111.3837v4 LaTeX source lines 432–439 and Lean counterexample erratum_eq25_mixed_two_qubit_counterexample: rho = (I_2/2) tensor |0><0| satisfies S(AB) = log 2 > 0 (not pure), |S(A) - S(B)| = S(AB), and D(A|B) = 0 = S(B). The repaired strict inequalities under S(B) > 0 (and S(A) > 0) are proved unconditionally in two_qubit_mixed_strict_discord_bound and two_qubit_both_marginals_mixed_strict."
+      },
+      "repair": {
+        "status": "unrepaired"
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.erratum_eq25_mixed_two_qubit_counterexample",
+          "file": "QatlibQuantumInformation/Papers/DiscordUpper12/UpperBoundSaturation.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "B",
+      "target": "Classical correlation, quantum discord, Koashi-Winter monogamy trade-off, general upper bound D(A|B) <= S(B), Lemma 2 saturation equivalences, Theorems 1 and 3 trapped pure-state characterizations, explicit 2x4 example Eqs. (22)-(24), and strict two-qubit bound Eq. (25).",
+      "boundary": "Proves unconditionally Eqs. (1)–(11) (including the full finite-dimensional Koashi-Winter relation Eqs. (5a)–(5b), classical correlation data processing Eq. (9), mixed-state monogamy Eq. (10), and D(A|B) <= S(B) Eq. (11)), Lemma 2 pairwise equivalences Eqs. (13)–(14), sufficiency of trapped pure-state decompositions for Theorem 1 and Theorem 3 (Eqs. (12), (16), (18)–(21)), the Sec. III.B environment-correlation exclusion corollary, the complete 2x4 example (Eqs. (22)–(24)), the repaired strict two-qubit bounds when marginals are mixed, and machine-checked witnesses for both confirmed errata (missing 1/p_i normalization after Eq. (2) and unguarded mixed two-qubit claim Eq. (25)). The converse Araki-Lieb equality structure theorem cited externally from Zhang-Wu (2011) and Hayden-Jozsa-Petz-Winter (2004) is factored explicitly through the interface predicate ArakiLiebEqualityStructure for the necessity half of Theorem 1 and Theorem 3 rather than proved from scratch.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.koashi_winter",
+          "coverage": "full",
+          "note": "Proves unconditionally the Koashi-Winter monogamy relations Eqs. (5a)–(5b)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.discord_classicalCorr_tradeoff_pure",
+          "coverage": "full",
+          "note": "Proves unconditionally Eqs. (7)–(8) relating quantum discord, classical correlation, and classical correlative capacity."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.discord_classicalCorr_tradeoff_mixed",
+          "coverage": "full",
+          "note": "Proves unconditionally the tripartite mixed-state monogamy inequality Eq. (10)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord_le_entropy_measured",
+          "coverage": "full",
+          "note": "Proves unconditionally the general upper bound D(A|B) <= S(B) (Eq. (11))."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.lemma2_saturation_equiv",
+          "coverage": "full",
+          "note": "Proves unconditionally Lemma 2 pairwise equivalences (Eqs. (13)–(14))."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.theorem1_sufficiency",
+          "coverage": "full",
+          "note": "Proves unconditionally the sufficiency half of Theorem 1 (Eqs. (12), (16))."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.theorem1_iff_of_araki_lieb_structure",
+          "coverage": "partial_support",
+          "note": "Proves the full biconditional Theorem 1 modulo the external ArakiLiebEqualityStructure (Zhang-Wu 2011 / HJPW 2004) predicate."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.theorem3_all_equals_of_trapped",
+          "coverage": "full",
+          "note": "Proves unconditionally Theorem 3 and Eq. (21) for any trapped-left state Eq. (19)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.theorem3_of_araki_lieb_structure",
+          "coverage": "partial_support",
+          "note": "Proves Theorem 3 from S(B) - S(A) = S(AB) modulo the external ArakiLiebEqualityStructure predicate."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.example2x4_entropies_and_correlations",
+          "coverage": "full",
+          "note": "Proves unconditionally Eqs. (22)–(24) for the explicit 2x4 state."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.two_qubit_both_marginals_mixed_strict",
+          "coverage": "full",
+          "note": "Proves unconditionally the repaired Sec. III.C Eq. (25) strict upper bounds for mixed two-qubit states with mixed marginals."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper proves exact finite-dimensional entropic identities and saturation conditions without asymptotic scaling theorems."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper is a theoretical quantum-information study of quantum discord and entropic monogamy with no quantum circuit construction."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The paper makes no algorithmic gate-count, depth, or fault-tolerant resource claims."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "d251925e2751b3cf3c13364e4a72e259a5b7d99f",
+    "note": "Formalizes Sec. II-III of Xi-Lu-Wang-Li (2012, arXiv:1111.3837v4): Eqs. (1)-(11) including unconditional finite-dimensional Koashi-Winter relation and mixed-state monogamy, Lemma 2 saturation equivalences, unconditional sufficiency for Theorems 1 and 3, Sec. III.B environment-correlation exclusion, explicit 2x4 example Eqs. (22)-(24), unconditional repaired strict two-qubit bounds under mixed marginals, and machine-checked witnesses for confirmed errata e001 (missing 1/p_i after Eq. (2)) and e002 (unguarded mixed two-qubit claim Eq. (25)); the external Zhang-Wu (2011) / HJPW (2004) Araki-Lieb equality structure theorem is factored explicitly via ArakiLiebEqualityStructure."
+  }
+}

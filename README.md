@@ -6,7 +6,7 @@ This domain library covers four fields from the Qatlib 10,000-paper intake plan 
 
 - **D08** (`JointMeasEUR15`, arXiv:1410.1148v2): Joint measurability, steering, and entropic uncertainty.
 - **D09** (`DiscordUpper12`, arXiv:1111.3837v4): Necessary and sufficient condition for saturating the upper bound of quantum discord.
-- **D13** (`AxisymmetricClone10`, arXiv:1007.0780v3): Optimal cloning of qubits given by arbitrary axisymmetric distribution on the Bloch sphere.
+- **D13** (`AxisymClone10`, arXiv:1007.0780v3): Optimal cloning of qubits given by arbitrary axisymmetric distribution on the Bloch sphere.
 - **D15** (`WignerPermSym16`, arXiv:1504.03773v2): Permutation symmetry determines the discrete Wigner function.
 
 The candidate roster and per-paper source reviews live under `workflow/`.

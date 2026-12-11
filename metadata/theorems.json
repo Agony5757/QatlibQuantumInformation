@@ -1062,6 +1062,455 @@
     "statement": "theorem universal_cloner_optimal_fidelity : (∀ (αp αm : ℝ), QatlibQuantumInformation.Papers.AxisymClone10.avgFidelity 0 0 αp αm ≤ 5 / 6) ∧\n  QatlibQuantumInformation.Papers.AxisymClone10.avgFidelity 0 0\n      (QatlibQuantumInformation.Papers.AxisymClone10.optimalAlphaPlus 0 0)\n      (QatlibQuantumInformation.Papers.AxisymClone10.optimalAlphaMinus 0 0) =\n    5 / 6",
     "statement_sha256": "d575c87d9fff6c48d1feb9ea57ab605689d003cbed171a274ab1002379bf7d59"
   },
+  "QatlibQuantumInformation.Papers.DiscordUpper12.EoF_symm": {
+    "file": "QatlibQuantumInformation/Papers/DiscordUpper12/QuantumDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.DiscordUpper12.QuantumDiscord",
+    "note": "Entanglement of formation is symmetric under swapping the two subsystems:\n`E_F(ρ^{BA}) = E_F(ρ^{AB})`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "DiscordUpper12"
+      }
+    ],
+    "statement": "theorem EoF_symm : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  [inst_4 : Nonempty dA] [inst_5 : Nonempty dB] (ρ : MState (dA × dB)), EoF ρ.SWAP = EoF ρ",
+    "statement_sha256": "63dc29c396ce68ccf518331ae1274eb72f9fff8cd2bd2990ccc891d592dfac84"
+  },
+  "QatlibQuantumInformation.Papers.DiscordUpper12.Sᵥₙ_concave": {
+    "file": "QatlibQuantumInformation/Papers/DiscordUpper12/QuantumDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.DiscordUpper12.QuantumDiscord",
+    "note": "Concavity of von Neumann entropy: `∑_x p_x S(σ_x) ≤ S(∑_x p_x σ_x)` for any finite\nmixed-state ensemble.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DiscordUpper12"
+      }
+    ],
+    "statement": "theorem Sᵥₙ_concave : ∀ {dA X : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype X] [DecidableEq X] (e : MEnsemble dA X),\n  ∑ x, ↑(e.distr x) * Sᵥₙ (e.states x) ≤ Sᵥₙ (Ensemble.mix e)",
+    "statement_sha256": "2eb75f28815f253554c615c626b817c20cdfb42ccaf8f3c99355752337323e6b"
+  },
+  "QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorr_data_processing_left": {
+    "file": "QatlibQuantumInformation/Papers/DiscordUpper12/QuantumDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.DiscordUpper12.QuantumDiscord",
+    "note": "Eq. (9) of Xi–Lu–Wang–Li (2012): discarding part of the unmeasured subsystem cannot increase\nclassical correlation, i.e., `J(C|B) ≤ J(CE|B)` for any tripartite state `ρ^{CEB}`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "DiscordUpper12"
+      }
+    ],
+    "statement": "theorem classicalCorr_data_processing_left : ∀ {dB dC dE : Type} [inst : Fintype dB] [inst_1 : DecidableEq dB] [inst_2 : Fintype dC] [inst_3 : DecidableEq dC]\n  [inst_4 : Fintype dE] [inst_5 : DecidableEq dE] (ρ : MState ((dC × dE) × dB)),\n  have ρCB := (ρ.relabel (QatlibQuantumInformation.Papers.DiscordUpper12.swapRightAssoc dC dE dB)).traceRight;\n  QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorr ρCB ≤\n    QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorr ρ",
+    "statement_sha256": "1c1a1b8f875e6053731d575f1fe948c43ae2e3ab6339081105349670aab5c6d8"
+  },
+  "QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorr_diff_tripartite_pure": {
+    "file": "QatlibQuantumInformation/Papers/DiscordUpper12/QuantumDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.DiscordUpper12.QuantumDiscord",
+    "note": "Eq. (6) of Xi–Lu–Wang–Li (2012): for any tripartite pure state `|ψ⟩^{AEB}`,\n`J(A|B) - J(E|B) = S(A) - S(E)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "DiscordUpper12"
+      }
+    ],
+    "statement": "theorem classicalCorr_diff_tripartite_pure : ∀ {dA dB dE : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  [inst_4 : Fintype dE] [inst_5 : DecidableEq dE] [Nonempty dA] [Nonempty dE] [Nonempty dB] (ψ : Ket (dA × dE × dB)),\n  have ρ := MState.pure ψ;\n  have ρAB := (ρ.relabel (QatlibQuantumInformation.Papers.DiscordUpper12.swapMidRight dA dE dB)).traceRight;\n  have ρEB := ρ.traceLeft;\n  QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorr ρAB -\n      QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorr ρEB =\n    Sᵥₙ ρ.traceRight - Sᵥₙ ρEB.traceRight",
+    "statement_sha256": "1c5e7b794119d488ad5762356ce7e644bdf0078b431cce36f66d292c5e1e60e3"
+  },
+  "QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorr_eq_zero_iff_prod": {
+    "file": "QatlibQuantumInformation/Papers/DiscordUpper12/QuantumDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.DiscordUpper12.QuantumDiscord",
+    "note": "Eq. (13) of Xi–Lu–Wang–Li (2012): classical correlation `J(A|B)` vanishes if and only if\n`ρ^{AB}` is a product state `ρ^A ⊗ ρ^B`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c003"
+        ],
+        "paper_id": "DiscordUpper12"
+      }
+    ],
+    "statement": "theorem classicalCorr_eq_zero_iff_prod : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  (ρ : MState (dA × dB)),\n  QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorr ρ = 0 ↔ ρ = ρ.traceRight ⊗ᴹ ρ.traceLeft",
+    "statement_sha256": "8face2c294fb6100ebb22926bd29179e27e0f4d874fd88b651641aa33624a6d2"
+  },
+  "QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorr_relabel": {
+    "file": "QatlibQuantumInformation/Papers/DiscordUpper12/QuantumDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.DiscordUpper12.QuantumDiscord",
+    "note": "Local basis relabeling preserves classical correlation and quantum discord.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DiscordUpper12"
+      }
+    ],
+    "statement": "theorem classicalCorr_relabel : ∀ {dA dB dA' dB' : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  [inst_4 : Fintype dA'] [inst_5 : DecidableEq dA'] [inst_6 : Fintype dB'] [inst_7 : DecidableEq dB']\n  (ρ : MState (dA × dB)) (eA : dA' ≃ dA) (eB : dB' ≃ dB),\n  QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorr (ρ.relabel (eA.prodCongr eB)) =\n      QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorr ρ ∧\n    QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord (ρ.relabel (eA.prodCongr eB)) =\n      QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord ρ",
+    "statement_sha256": "8935af06966de6c03103c63410444c99d19da660aee58ab1f298755fc662726a"
+  },
+  "QatlibQuantumInformation.Papers.DiscordUpper12.discord_classicalCorr_tradeoff_mixed": {
+    "file": "QatlibQuantumInformation/Papers/DiscordUpper12/QuantumDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.DiscordUpper12.QuantumDiscord",
+    "note": "Eq. (10) of Xi–Lu–Wang–Li (2012): for any tripartite mixed state `ρ^{ACB}`,\n`D(A|B) + J(C|B) ≤ S(B)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "DiscordUpper12"
+      }
+    ],
+    "statement": "theorem discord_classicalCorr_tradeoff_mixed : ∀ {dA dB dC : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  [inst_4 : Fintype dC] [inst_5 : DecidableEq dC] [Nonempty dA] [Nonempty dC] [Nonempty dB] (ρ : MState (dA × dC × dB)),\n  have ρAB := (ρ.relabel (QatlibQuantumInformation.Papers.DiscordUpper12.swapMidRight dA dC dB)).traceRight;\n  have ρCB := ρ.traceLeft;\n  QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord ρAB +\n      QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorr ρCB ≤\n    Sᵥₙ ρAB.traceLeft",
+    "statement_sha256": "c987d4e4e820d180215971372694f4e907740efea1c561ffd72b9d6f7e6bf198"
+  },
+  "QatlibQuantumInformation.Papers.DiscordUpper12.discord_classicalCorr_tradeoff_pure": {
+    "file": "QatlibQuantumInformation/Papers/DiscordUpper12/QuantumDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.DiscordUpper12.QuantumDiscord",
+    "note": "Eqs. (7)–(8) of Xi–Lu–Wang–Li (2012): for any tripartite pure state `|ψ⟩^{AEB}`,\nthe quantum discord `D(A|B)` and complementary classical correlation `J(E|B)` obey the exact\ntrade-off `D(A|B) + J(E|B) = S(B)`, equivalently `J(E|B) = J̃(B/A)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "DiscordUpper12"
+      }
+    ],
+    "statement": "theorem discord_classicalCorr_tradeoff_pure : ∀ {dA dB dE : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  [inst_4 : Fintype dE] [inst_5 : DecidableEq dE] [Nonempty dA] [Nonempty dE] [Nonempty dB] (ψ : Ket (dA × dE × dB)),\n  have ρ := MState.pure ψ;\n  have ρAB := (ρ.relabel (QatlibQuantumInformation.Papers.DiscordUpper12.swapMidRight dA dE dB)).traceRight;\n  have ρEB := ρ.traceLeft;\n  QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord ρAB +\n        QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorr ρEB =\n      Sᵥₙ ρAB.traceLeft ∧\n    QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorr ρEB =\n      QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorrCapacity ρAB",
+    "statement_sha256": "3f52dfcc68a78cce041562d82e12d8901a9a997456fe3194f593f669e9d34e6d"
+  },
+  "QatlibQuantumInformation.Papers.DiscordUpper12.erratum_eq25_mixed_two_qubit_counterexample": {
+    "file": "QatlibQuantumInformation/Papers/DiscordUpper12/UpperBoundSaturation.lean",
+    "module": "QatlibQuantumInformation.Papers.DiscordUpper12.UpperBoundSaturation",
+    "note": "Confirmed erratum `e002` (Sec. III.C Eq. (25) of arXiv:1111.3837v4): Xi–Lu–Wang–Li assert\nthat for every mixed two-qubit state, `|S(A) - S(B)| < S(AB)` and `D(A|B) < S(B)`. However,\n`ρ = (I_2 / 2) ⊗ |0⟩⟨0|` is a mixed two-qubit state (`S(AB) = log 2 > 0`, not pure) that\nsaturates both `|S(A) - S(B)| = S(AB)` and `D(A|B) = 0 = S(B)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "DiscordUpper12",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem erratum_eq25_mixed_two_qubit_counterexample : 0 < Sᵥₙ QatlibQuantumInformation.Papers.DiscordUpper12.twoQubitCounterexample ∧\n  (∀ (ψ : Ket (Fin 2 × Fin 2)), QatlibQuantumInformation.Papers.DiscordUpper12.twoQubitCounterexample ≠ MState.pure ψ) ∧\n    |Sᵥₙ QatlibQuantumInformation.Papers.DiscordUpper12.twoQubitCounterexample.traceRight -\n            Sᵥₙ QatlibQuantumInformation.Papers.DiscordUpper12.twoQubitCounterexample.traceLeft| =\n        Sᵥₙ QatlibQuantumInformation.Papers.DiscordUpper12.twoQubitCounterexample ∧\n      QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord\n          QatlibQuantumInformation.Papers.DiscordUpper12.twoQubitCounterexample =\n        Sᵥₙ QatlibQuantumInformation.Papers.DiscordUpper12.twoQubitCounterexample.traceLeft",
+    "statement_sha256": "e54a4c30ee48c7e9b84312edfa8e77247155218d7d1eb6941e7cd02c3e1eefde"
+  },
+  "QatlibQuantumInformation.Papers.DiscordUpper12.erratum_eq2_unnormalized_post_state": {
+    "file": "QatlibQuantumInformation/Papers/DiscordUpper12/QuantumDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.DiscordUpper12.QuantumDiscord",
+    "note": "Confirmed erratum `e001` (Sec. II, discussion after Eq. (2)): Xi–Lu–Wang–Li write\n`ρ_i = Tr_B(E_i^B ρ^{AB})` without dividing by `p_i = Tr(E_i^B ρ^{AB})`. For the two-qubit\nmaximally mixed state and projective effect `E_0 = |0⟩⟨0|`, the unnormalized matrix has trace\n`1 / 2 ≠ 1` and is therefore not a normalized density matrix.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "DiscordUpper12",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem erratum_eq2_unnormalized_post_state : have ρ := MState.uniform;\nhave E0 :=\n  ⟨Matrix.single 0 0 1, QatlibQuantumInformation.Papers.DiscordUpper12.erratum_eq2_unnormalized_post_state._proof_1⟩;\n(QatlibQuantumInformation.Papers.DiscordUpper12.unnormPostMat ρ E0).trace = 1 / 2 ∧\n  (QatlibQuantumInformation.Papers.DiscordUpper12.unnormPostMat ρ E0).trace ≠ 1",
+    "statement_sha256": "40a38506c86d5d6e192a653ea441698e1116467b8ff4bc1d015aae8d4ada1e02"
+  },
+  "QatlibQuantumInformation.Papers.DiscordUpper12.example2x4_entries_eq22": {
+    "file": "QatlibQuantumInformation/Papers/DiscordUpper12/UpperBoundSaturation.lean",
+    "module": "QatlibQuantumInformation.Papers.DiscordUpper12.UpperBoundSaturation",
+    "note": "Eq. (22) verification: every matrix entry of `example2x4State` matches the explicit `8 × 8`\ndensity matrix in Eq. (22) of Xi–Lu–Wang–Li (2012) (arXiv:1111.3837v4).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "DiscordUpper12"
+      }
+    ],
+    "statement": "theorem example2x4_entries_eq22 : ∀ (p q : Fin 2 × Fin 4),\n  QatlibQuantumInformation.Papers.DiscordUpper12.example2x4State.m p q =\n    QatlibQuantumInformation.Papers.DiscordUpper12.example2x4Entry p q",
+    "statement_sha256": "844209b04ce115de8502f837da5d92a1754aee5bdd902fa2930701e2662ca72c"
+  },
+  "QatlibQuantumInformation.Papers.DiscordUpper12.example2x4_entropies_and_correlations": {
+    "file": "QatlibQuantumInformation/Papers/DiscordUpper12/UpperBoundSaturation.lean",
+    "module": "QatlibQuantumInformation.Papers.DiscordUpper12.UpperBoundSaturation",
+    "note": "Eqs. (23)–(24) of Xi–Lu–Wang–Li (2012) (arXiv:1111.3837v4, in bits, `log₂`):\n`S(AB) = 1`, `S(A) = 1`, `S(B) = 2`, and `D(A|B) = D(B|A) = E_F(A:B) = 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "DiscordUpper12"
+      }
+    ],
+    "statement": "theorem example2x4_entropies_and_correlations : QatlibQuantumInformation.Papers.DiscordUpper12.S_bit QatlibQuantumInformation.Papers.DiscordUpper12.example2x4State =\n    1 ∧\n  QatlibQuantumInformation.Papers.DiscordUpper12.S_bit\n        QatlibQuantumInformation.Papers.DiscordUpper12.example2x4State.traceRight =\n      1 ∧\n    QatlibQuantumInformation.Papers.DiscordUpper12.S_bit\n          QatlibQuantumInformation.Papers.DiscordUpper12.example2x4State.traceLeft =\n        2 ∧\n      QatlibQuantumInformation.Papers.DiscordUpper12.D_bit\n            QatlibQuantumInformation.Papers.DiscordUpper12.example2x4State =\n          1 ∧\n        QatlibQuantumInformation.Papers.DiscordUpper12.D_bit\n              QatlibQuantumInformation.Papers.DiscordUpper12.example2x4State.SWAP =\n            1 ∧\n          QatlibQuantumInformation.Papers.DiscordUpper12.EoF_bit\n              QatlibQuantumInformation.Papers.DiscordUpper12.example2x4State =\n            1",
+    "statement_sha256": "f2144e72e27639c40d6ed648da3d3bdabed2b4dc01ad1554e021af92d3378337"
+  },
+  "QatlibQuantumInformation.Papers.DiscordUpper12.example2x4_reduced_states": {
+    "file": "QatlibQuantumInformation/Papers/DiscordUpper12/UpperBoundSaturation.lean",
+    "module": "QatlibQuantumInformation.Papers.DiscordUpper12.UpperBoundSaturation",
+    "note": "Sec. III.B reduced states of Eq. (22): `ρ^A = I_2 / 2` and `ρ^B = I_4 / 4`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "DiscordUpper12"
+      }
+    ],
+    "statement": "theorem example2x4_reduced_states : QatlibQuantumInformation.Papers.DiscordUpper12.example2x4State.traceRight = MState.uniform ∧\n  QatlibQuantumInformation.Papers.DiscordUpper12.example2x4State.traceLeft = MState.uniform",
+    "statement_sha256": "97e110587a2dc0c255777f3109edf3543a4f8c59cb7856699b11fbe55eac78ef"
+  },
+  "QatlibQuantumInformation.Papers.DiscordUpper12.koashi_winter": {
+    "file": "QatlibQuantumInformation/Papers/DiscordUpper12/QuantumDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.DiscordUpper12.QuantumDiscord",
+    "note": "Eqs. (5a)–(5b) of Xi–Lu–Wang–Li (2012) (Koashi–Winter monogamy relation, proved\nunconditionally): for any tripartite pure state `|ψ⟩^{AEB}`,\n`E_F(A:E) + J(A|B) = S(A)` and `E_F(E:A) + J(E|B) = S(E)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "DiscordUpper12"
+      }
+    ],
+    "statement": "theorem koashi_winter : ∀ {dA dB dE : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  [inst_4 : Fintype dE] [inst_5 : DecidableEq dE] [inst_6 : Nonempty dA] [inst_7 : Nonempty dE] [Nonempty dB]\n  (ψ : Ket (dA × dE × dB)),\n  have ρ := MState.pure ψ;\n  have ρAE := ρ.assoc'.traceRight;\n  have ρAB := (ρ.relabel (QatlibQuantumInformation.Papers.DiscordUpper12.swapMidRight dA dE dB)).traceRight;\n  have ρEB := ρ.traceLeft;\n  ↑(EoF ρAE) + QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorr ρAB = Sᵥₙ ρ.traceRight ∧\n    ↑(EoF ρAE) + QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorr ρEB = Sᵥₙ ρEB.traceRight",
+    "statement_sha256": "2cc3e2176480635d8f40fe2f2fbd6ac163a1fda6577eff86d0db7c525e7371e8"
+  },
+  "QatlibQuantumInformation.Papers.DiscordUpper12.lemma2_saturation_equiv": {
+    "file": "QatlibQuantumInformation/Papers/DiscordUpper12/UpperBoundSaturation.lean",
+    "module": "QatlibQuantumInformation.Papers.DiscordUpper12.UpperBoundSaturation",
+    "note": "Lemma 2 of Xi–Lu–Wang–Li (2012) (arXiv:1111.3837v4, proved unconditionally): for any bipartite\nquantum state `ρ^{AB}`, the three saturation conditions\n1. `D(A|B) = S(B)`,\n2. `S(A) - S(B) = S(AB)`, and\n3. `E_F(A:B) = S(B)`\nare pairwise equivalent.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "DiscordUpper12"
+      }
+    ],
+    "statement": "theorem lemma2_saturation_equiv : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  [inst_4 : Nonempty dA] [inst_5 : Nonempty dB] (ρ : MState (dA × dB)),\n  (QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord ρ = Sᵥₙ ρ.traceLeft ↔\n      Sᵥₙ ρ.traceRight - Sᵥₙ ρ.traceLeft = Sᵥₙ ρ) ∧\n    (QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord ρ = Sᵥₙ ρ.traceLeft ↔ ↑(EoF ρ) = Sᵥₙ ρ.traceLeft)",
+    "statement_sha256": "24b4e1d31b78efe85d1e8185938d26b26d6d3bf24c160fe2330d5eba0e520e06"
+  },
+  "QatlibQuantumInformation.Papers.DiscordUpper12.qMutualInfo_eq_zero_iff_prod": {
+    "file": "QatlibQuantumInformation/Papers/DiscordUpper12/QuantumDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.DiscordUpper12.QuantumDiscord",
+    "note": "Quantum mutual information is nonnegative and vanishes iff the state is a product state;\nequivalently, Eq. (14) of Xi–Lu–Wang–Li (2012): `S(AB) = S(A) + S(B) ↔ ρ^{AB} = ρ^A ⊗ ρ^B`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c003"
+        ],
+        "paper_id": "DiscordUpper12"
+      }
+    ],
+    "statement": "theorem qMutualInfo_eq_zero_iff_prod : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  (ρ : MState (dA × dB)),\n  0 ≤ qMutualInfo ρ ∧\n    (qMutualInfo ρ = 0 ↔ ρ = ρ.traceRight ⊗ᴹ ρ.traceLeft) ∧\n      (Sᵥₙ ρ = Sᵥₙ ρ.traceRight + Sᵥₙ ρ.traceLeft ↔ ρ = ρ.traceRight ⊗ᴹ ρ.traceLeft)",
+    "statement_sha256": "5e869681e23f7d5f799bc97fc2c283983d02fdfcdb62aa58b2f10390fe0effee"
+  },
+  "QatlibQuantumInformation.Papers.DiscordUpper12.qMutualInfo_qcState_eq_povmHolevo": {
+    "file": "QatlibQuantumInformation/Papers/DiscordUpper12/QuantumDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.DiscordUpper12.QuantumDiscord",
+    "note": "Eq. (2) Holevo identity: for every bipartite state `ρ^{AB}` and finite POVM `Λ` on `B`,\nthe quantum mutual information of the classical-quantum state `qcState ρ Λ` equals\n`S(A) - ∑_x p_x S(ρ_x^A)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DiscordUpper12"
+      }
+    ],
+    "statement": "theorem qMutualInfo_qcState_eq_povmHolevo : ∀ {dA dB X : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  [inst_4 : Fintype X] [inst_5 : DecidableEq X] (ρ : MState (dA × dB)) (Λ : POVM X dB),\n  qMutualInfo (QatlibQuantumInformation.Papers.DiscordUpper12.qcState ρ Λ) =\n    QatlibQuantumInformation.Papers.DiscordUpper12.povmHolevo ρ Λ",
+    "statement_sha256": "5a3f7f07ea0c4490ed035d4495ce5c02e7ecd41402287e91b6806164d96bb805"
+  },
+  "QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord_le_entropy_measured": {
+    "file": "QatlibQuantumInformation/Papers/DiscordUpper12/QuantumDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.DiscordUpper12.QuantumDiscord",
+    "note": "Eq. (11) of Xi–Lu–Wang–Li (2012): quantum discord is always upper-bounded by the von Neumann\nentropy of the measured subsystem, `D(A|B) ≤ S(B)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002",
+          "c003"
+        ],
+        "paper_id": "DiscordUpper12"
+      }
+    ],
+    "statement": "theorem quantumDiscord_le_entropy_measured : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  [Nonempty dA] [Nonempty dB] (ρ : MState (dA × dB)),\n  QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord ρ ≤ Sᵥₙ ρ.traceLeft",
+    "statement_sha256": "0c1b18e0ff97ae1dc3844bb7f3fb5ae8ba32126c823e5a483561ea63bb189734"
+  },
+  "QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord_localUnitary": {
+    "file": "QatlibQuantumInformation/Papers/DiscordUpper12/QuantumDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.DiscordUpper12.QuantumDiscord",
+    "note": "Local unitary conjugation `(U_A ⊗ U_B) ρ (U_A ⊗ U_B)†` preserves marginals up to local\nunitaries, mutual information, classical correlation, and quantum discord.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DiscordUpper12"
+      }
+    ],
+    "statement": "theorem quantumDiscord_localUnitary : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  (ρ : MState (dA × dB)) (UA : ↥𝐔[dA]) (UB : ↥𝐔[dB]),\n  have σ := ρ.uConj (QatlibQuantumInformation.Papers.DiscordUpper12.kronUnitary UA UB);\n  σ.traceRight = ρ.traceRight.uConj UA ∧\n    σ.traceLeft = ρ.traceLeft.uConj UB ∧\n      Sᵥₙ σ = Sᵥₙ ρ ∧\n        QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorr σ =\n            QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorr ρ ∧\n          QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord σ =\n            QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord ρ",
+    "statement_sha256": "42e49d2d2817d2cb9f43b78367f236605021107922754a3357b5ae42304cc0c9"
+  },
+  "QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/DiscordUpper12/QuantumDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.DiscordUpper12.QuantumDiscord",
+    "note": "Sec. II fundamental inequalities: classical correlation is bounded between `0` and\n`min(I(A:B), S(A))`, and quantum discord `D(A|B) = I(A:B) - J(A|B)` is always nonnegative.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DiscordUpper12"
+      }
+    ],
+    "statement": "theorem quantumDiscord_nonneg : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  (ρ : MState (dA × dB)),\n  0 ≤ QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorr ρ ∧\n    QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorr ρ ≤ qMutualInfo ρ ∧\n      QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorr ρ ≤ Sᵥₙ ρ.traceRight ∧\n        0 ≤ QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord ρ",
+    "statement_sha256": "448dc88e9703f6fcbf900906ee0493dec443e68858aa10a7d935d2c1dff43bb8"
+  },
+  "QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord_pure": {
+    "file": "QatlibQuantumInformation/Papers/DiscordUpper12/QuantumDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.DiscordUpper12.QuantumDiscord",
+    "note": "Eq. (4) of Xi–Lu–Wang–Li (2012): for any bipartite pure state `|ψ⟩^{AB}`, both classical\ncorrelations and both quantum discords equal the entanglement entropy `S(A) = S(B)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DiscordUpper12"
+      }
+    ],
+    "statement": "theorem quantumDiscord_pure : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  [Nonempty dA] [Nonempty dB] (ψ : Ket (dA × dB)),\n  have ρ := MState.pure ψ;\n  QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorr ρ = Sᵥₙ ρ.traceRight ∧\n    QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord ρ = Sᵥₙ ρ.traceRight ∧\n      QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord ρ = Sᵥₙ ρ.traceLeft ∧\n        QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord ρ =\n          QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord ρ.SWAP",
+    "statement_sha256": "82e8fb4b1166768bfe5b06877db1f1d996926b89a0b28c8d9f565f5426aeced6"
+  },
+  "QatlibQuantumInformation.Papers.DiscordUpper12.saturation_precludes_env_correlation": {
+    "file": "QatlibQuantumInformation/Papers/DiscordUpper12/UpperBoundSaturation.lean",
+    "module": "QatlibQuantumInformation.Papers.DiscordUpper12.UpperBoundSaturation",
+    "note": "Sec. III.B corollary (proved unconditionally): if a tripartite state `ρ^{ACB}` saturates\n`D(A|B) = S(B)`, then the measured subsystem `B` cannot correlate with `C`, i.e., `J(C|B) = 0`\nand `ρ^{CB} = ρ^C ⊗ ρ^B`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "DiscordUpper12"
+      }
+    ],
+    "statement": "theorem saturation_precludes_env_correlation : ∀ {dA dB dC : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  [inst_4 : Fintype dC] [inst_5 : DecidableEq dC] [Nonempty dA] [Nonempty dC] [Nonempty dB] (ρ : MState (dA × dC × dB)),\n  have ρAB := (ρ.relabel (QatlibQuantumInformation.Papers.DiscordUpper12.swapMidRight dA dC dB)).traceRight;\n  have ρCB := ρ.traceLeft;\n  QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord ρAB = Sᵥₙ ρAB.traceLeft →\n    QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorr ρCB = 0 ∧ ρCB = ρCB.traceRight ⊗ᴹ ρCB.traceLeft",
+    "statement_sha256": "10742bbbe67bd654c32256d9b80cfd7de40415a6580bd7d019325cada6933db6"
+  },
+  "QatlibQuantumInformation.Papers.DiscordUpper12.theorem1_iff_of_araki_lieb_structure": {
+    "file": "QatlibQuantumInformation/Papers/DiscordUpper12/UpperBoundSaturation.lean",
+    "module": "QatlibQuantumInformation.Papers.DiscordUpper12.UpperBoundSaturation",
+    "note": "Theorem 1 of Xi–Lu–Wang–Li (2012): assuming the Araki–Lieb equality structure theorem\n(Zhang–Wu 2011 / Hayden–Jozsa–Petz–Winter 2004), `D(A|B) ≤ S(B)` holds with equality if and only\nif `ρ^{AB}` admits a trapped pure-state decomposition `ρ^{A^L} ⊗ |φ⟩⟨φ|^{A^R B}`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "DiscordUpper12"
+      }
+    ],
+    "statement": "theorem theorem1_iff_of_araki_lieb_structure : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  [Nonempty dA] [Nonempty dB],\n  QatlibQuantumInformation.Papers.DiscordUpper12.ArakiLiebEqualityStructure dA dB →\n    ∀ (ρ : MState (dA × dB)),\n      QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord ρ ≤ Sᵥₙ ρ.traceLeft ∧\n        (QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord ρ = Sᵥₙ ρ.traceLeft ↔\n          QatlibQuantumInformation.Papers.DiscordUpper12.IsTrappedPureRight ρ)",
+    "statement_sha256": "5053f4e38b8fb6f8571fe76faeed07b57ee5ba9ef5eefc17fd80351bab3b92e2"
+  },
+  "QatlibQuantumInformation.Papers.DiscordUpper12.theorem1_sufficiency": {
+    "file": "QatlibQuantumInformation/Papers/DiscordUpper12/UpperBoundSaturation.lean",
+    "module": "QatlibQuantumInformation.Papers.DiscordUpper12.UpperBoundSaturation",
+    "note": "Sufficiency half of Theorem 1 of Xi–Lu–Wang–Li (2012) (proved unconditionally): any bipartite\nstate admitting a trapped pure-state decomposition `ρ^{AB} ≅ ρ^{A^L} ⊗ |φ⟩⟨φ|^{A^R B}`\nsaturates the upper bound `D(A|B) = S(B)`, Araki–Lieb equality `S(A) - S(B) = S(AB)`, and\n`E_F(A:B) = S(B)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "DiscordUpper12"
+      }
+    ],
+    "statement": "theorem theorem1_sufficiency : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  [inst_4 : Nonempty dA] [inst_5 : Nonempty dB] (ρ : MState (dA × dB)),\n  QatlibQuantumInformation.Papers.DiscordUpper12.IsTrappedPureRight ρ →\n    QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord ρ = Sᵥₙ ρ.traceLeft ∧\n      Sᵥₙ ρ.traceRight - Sᵥₙ ρ.traceLeft = Sᵥₙ ρ ∧ ↑(EoF ρ) = Sᵥₙ ρ.traceLeft",
+    "statement_sha256": "c19cf8c186e15db175ec7285c14fc95e3e763f8f392b9ed62a687664883f77d0"
+  },
+  "QatlibQuantumInformation.Papers.DiscordUpper12.theorem3_all_equals_of_trapped": {
+    "file": "QatlibQuantumInformation/Papers/DiscordUpper12/UpperBoundSaturation.lean",
+    "module": "QatlibQuantumInformation.Papers.DiscordUpper12.UpperBoundSaturation",
+    "note": "Theorem 3 & Eqs. (18)–(21) of Xi–Lu–Wang–Li (2012) (arXiv:1111.3837v4, proved unconditionally\nfor any trapped-left state): if `ρ^{AB} ≅ |ψ⟩⟨ψ|^{A B^L} ⊗ ρ^{B^R}`, then\n`D(A|B) = D(B|A) = E_F(A:B) = S(A)` and `S(B) - S(A) = S(AB)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "DiscordUpper12"
+      }
+    ],
+    "statement": "theorem theorem3_all_equals_of_trapped : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  [inst_4 : Nonempty dA] [inst_5 : Nonempty dB] (ρ : MState (dA × dB)),\n  QatlibQuantumInformation.Papers.DiscordUpper12.IsTrappedPureLeft ρ →\n    QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord ρ = Sᵥₙ ρ.traceRight ∧\n      QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord ρ.SWAP = Sᵥₙ ρ.traceRight ∧\n        ↑(EoF ρ) = Sᵥₙ ρ.traceRight ∧ Sᵥₙ ρ.traceLeft - Sᵥₙ ρ.traceRight = Sᵥₙ ρ",
+    "statement_sha256": "7647f11c22bd49be873e32e99dad68132ed7341898f6c54bdfe680df211ca606"
+  },
+  "QatlibQuantumInformation.Papers.DiscordUpper12.theorem3_of_araki_lieb_structure": {
+    "file": "QatlibQuantumInformation/Papers/DiscordUpper12/UpperBoundSaturation.lean",
+    "module": "QatlibQuantumInformation.Papers.DiscordUpper12.UpperBoundSaturation",
+    "note": "Theorem 3 & Eq. (21) of Xi–Lu–Wang–Li (2012) (arXiv:1111.3837v4): assuming\n`ArakiLiebEqualityStructure dB dA`, `S(B) - S(A) = S(AB)` implies\n`D(A|B) = D(B|A) = E_F(A:B) = S(A)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "DiscordUpper12"
+      }
+    ],
+    "statement": "theorem theorem3_of_araki_lieb_structure : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  [inst_4 : Nonempty dA] [inst_5 : Nonempty dB],\n  QatlibQuantumInformation.Papers.DiscordUpper12.ArakiLiebEqualityStructure dB dA →\n    ∀ (ρ : MState (dA × dB)),\n      Sᵥₙ ρ.traceLeft - Sᵥₙ ρ.traceRight = Sᵥₙ ρ →\n        QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord ρ = Sᵥₙ ρ.traceRight ∧\n          QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord ρ.SWAP = Sᵥₙ ρ.traceRight ∧\n            ↑(EoF ρ) = Sᵥₙ ρ.traceRight",
+    "statement_sha256": "dd83fa2a4040a1937d46b2632e5b2ebe83d574453051b7cae0ab55f3f524eed3"
+  },
+  "QatlibQuantumInformation.Papers.DiscordUpper12.two_qubit_both_marginals_mixed_strict": {
+    "file": "QatlibQuantumInformation/Papers/DiscordUpper12/UpperBoundSaturation.lean",
+    "module": "QatlibQuantumInformation.Papers.DiscordUpper12.UpperBoundSaturation",
+    "note": "Repaired Sec. III.C Eq. (25) two-sided strict bound (proved unconditionally): for any mixed\ntwo-qubit state whose reduced states `ρ^A` and `ρ^B` are both mixed, both quantum discords\nstrictly obey `D(A|B) < S(B)` and `D(B|A) < S(A)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "DiscordUpper12"
+      }
+    ],
+    "statement": "theorem two_qubit_both_marginals_mixed_strict : ∀ (ρ : MState (Fin 2 × Fin 2)),\n  0 < Sᵥₙ ρ →\n    0 < Sᵥₙ ρ.traceRight →\n      0 < Sᵥₙ ρ.traceLeft →\n        QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord ρ < Sᵥₙ ρ.traceLeft ∧\n          QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord ρ.SWAP < Sᵥₙ ρ.traceRight",
+    "statement_sha256": "78001e548aaed190641dead7e6a848fdcafb49ae7d9e576f7c8e355f01ae331a"
+  },
+  "QatlibQuantumInformation.Papers.DiscordUpper12.two_qubit_mixed_strict_discord_bound": {
+    "file": "QatlibQuantumInformation/Papers/DiscordUpper12/UpperBoundSaturation.lean",
+    "module": "QatlibQuantumInformation.Papers.DiscordUpper12.UpperBoundSaturation",
+    "note": "Repaired Sec. III.C Eq. (25) single-sided strict upper bound (proved unconditionally,\nwithout assuming Zhang–Wu / HJPW): for any mixed two-qubit state `ρ` whose measured marginal\n`ρ^B` is also mixed (`0 < S(AB)` and `0 < S(B)`), we have strict Araki–Lieb inequality\n`S(A) - S(B) < S(AB)` and strict discord upper bound `D(A|B) < S(B)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "DiscordUpper12"
+      }
+    ],
+    "statement": "theorem two_qubit_mixed_strict_discord_bound : ∀ (ρ : MState (Fin 2 × Fin 2)),\n  0 < Sᵥₙ ρ →\n    0 < Sᵥₙ ρ.traceLeft →\n      Sᵥₙ ρ.traceRight - Sᵥₙ ρ.traceLeft < Sᵥₙ ρ ∧\n        QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord ρ < Sᵥₙ ρ.traceLeft",
+    "statement_sha256": "87925d088ceaa9a741ad7b235a7f2093a0fd7718d0e90c94a5d54beec7a5df58"
+  },
   "QatlibQuantumInformation.Papers.JointMeasEUR15.entropic_steering_of_jointly_measurable": {
     "file": "QatlibQuantumInformation/Papers/JointMeasEUR15/EntropicSteering.lean",
     "module": "QatlibQuantumInformation.Papers.JointMeasEUR15.EntropicSteering",

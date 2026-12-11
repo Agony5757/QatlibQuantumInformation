@@ -47,6 +47,22 @@
           "rating_source": "paper_record"
         }
       ]
+    },
+    {
+      "id": "arxiv:1111.3837",
+      "aliases": [
+        "doi:10.1103/physreva.85.032109"
+      ],
+      "source_version": "1111.3837v4",
+      "source_sha256": "3511e9053a66e192b3cd8a4ced875e099e54e3d9a8a33c0d09e3bbc09da7f64b",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/DiscordUpper12.json",
+          "lean_commit": "d251925e2751b3cf3c13364e4a72e259a5b7d99f",
+          "rating_source": "paper_record"
+        }
+      ]
     }
   ]
 }
