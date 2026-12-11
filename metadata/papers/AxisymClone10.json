@@ -1,0 +1,595 @@
+{
+  "id": "AxisymClone10",
+  "cite_key": "AxisymClone10",
+  "title": "Optimal cloning of qubits given by arbitrary axisymmetric distribution on Bloch sphere",
+  "authors": [
+    "Karol Bartkiewicz",
+    "Adam Miranowicz"
+  ],
+  "year": "2010",
+  "arxiv_id": "1007.0780",
+  "doi": "10.1103/PhysRevA.82.042330",
+  "venue": "Phys. Rev. A 82, 042330",
+  "summary": "Derives the optimal symmetric 1->2 phase-independent qubit cloning machine for arbitrary axisymmetric input distributions on the Bloch sphere. Expresses the single-copy fidelity through the first two Legendre moments (a1, a2), determines the closed-form optimal cloning angles in both the interior (|Gamma| <= 1) and Fiurasek PCC boundary regimes, recovers universal cloning (5/6), equatorial PCC ((2+sqrt(2))/4), general PCC and MPCC Table I formulas, proves global optimality over all symmetric phase-independent CPTP Choi matrices via 2+2+1+1+1+1 block diagonalization, constructs the six-gate three-qubit quantum circuit with U_CH decomposition, and documents four confirmed source errata in Eqs. (8), (15), (25), and (27).",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/1007.0780v3",
+    "version": "v3",
+    "sha256": "bc06a5e7c03cb43e34fb0296591850d6979e915d41a0a8b184bbceb6d100804b"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. II, Eqs. (4)–(9), pp. 2–3",
+      "statement": "The two-parameter symmetric 1->2 qubit cloning transformation V_{alpha_+, alpha_-} is a clone-exchange-symmetric isometry whose single-clone reduced density matrices coincide (rho_1 = rho_2, with the corrected sin^2(alpha_+) cos^2(theta/2) term in Eq. (8)) and yield the exact single-copy fidelity Eq. (9), which depends on the input Bloch polar angle only through cos(theta) and P_2(cos(theta)).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. II–III, Eqs. (10)–(13), pp. 3–4",
+      "statement": "Maximizing the axisymmetric average single-copy fidelity F(a1, a2, alpha_+, alpha_-) over (alpha_+, alpha_-) yields the closed-form interior optimum Eqs. (11)–(13) whenever |Gamma| <= 1 and the Fiurasek phase-covariant boundary optimum (alpha_+ = 0, alpha_- = pi/2 or its south-hemisphere mirror) outside the interior regime.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. IV and Table I, pp. 4–6",
+      "statement": "The general axisymmetric optimal cloner specializes to the universal cloner (a1 = a2 = 0, F = 5/6), the equatorial phase-covariant cloner (a1 = 0, a2 = -1/2, F = (2+sqrt(2))/4), the general PCC and mirror PCC Table I fidelity formulas, and the Bloch-sphere belt, von Mises-Fisher, and Brosseau moment distributions.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Sec. V, Eqs. (19)–(25), pp. 6–7",
+      "statement": "In the symmetry-adapted orthogonal basis, every symmetric phase-independent 8x8 CPTP Choi matrix chi and the phase-averaged fidelity operator R(a1, a2) simultaneously block-diagonalize into 2+2+1+1+1+1 blocks, and for every valid axisymmetric Bloch moment pair (a1, a2) the fidelity Tr(chi R) is globally maximized over all symmetric phase-independent CPTP maps by the extremal rank-one-block Choi family Eq. (25) with average fidelity equal to F(a1, a2, alpha_+, alpha_-).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Sec. VI, Eqs. (26)–(29), p. 7",
+      "statement": "The six-gate three-qubit unitary circuit U_CNOT^(32) U_CNOT^(21) U_CNOT^(13) U_CH^(32) U_Ry^(3)(2 alpha_+) U_CRy^(13)(2(alpha_- - alpha_+)), with U_CH^(32) = A^(2) U_CNOT^(32) A^(2) (Eq. (29)), implements the exact optimal two-clone and single-clone cloning channel on |psi> tensor |00> after tracing out ancilla qubit 3 (differing from Eq. (26) only by an ancilla X_3 bit-flip).",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.cloningIsometry_isometry",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves inner-product preservation (isometry) of the two-parameter 1->2 cloning map Eq. (4)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.cloningIsometry_swap_symm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves symmetry of the cloning isometry under exchanging clone qubits 1 and 2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.cloneReducedState2_eq_1",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves equality of the two single-clone reduced density matrices rho_2 = rho_1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.cloneReducedState1_eq_correctedEq8",
+      "claims": [
+        "c001"
+      ],
+      "note": "Derives the exact single-clone reduced density matrix Eq. (8) (with the corrected sin^2(alpha_+) cos^2(theta/2) entry)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.correctedEq8State_trace",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves unit trace of the corrected Eq. (8) single-clone density matrix."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.singleCopyFidelity_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Derives the exact single-copy fidelity formula Eq. (9) for arbitrary Bloch angles (theta, phi) and cloning angles (alpha_+, alpha_-)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.singleCopyFidelity_eq_avgFidelity_pointwise",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves that single-copy fidelity equals avgFidelity evaluated at the pointwise Legendre moments a1 = cos(theta) and a2 = (3 cos^2(theta) - 1)/2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.avgFidelity_optimal_interior",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves global upper bound and attainability of the interior analytical optimum Eqs. (10)–(13) for all |Gamma| <= 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.avgFidelity_optimal_pcc_north",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves global optimality of the north-hemisphere Fiurasek PCC boundary solution (alpha_+ = 0, alpha_- = pi/2) when Gamma >= 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.universal_cloner_optimal_fidelity",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves exact optimal fidelity 5/6 for the universal cloner (a1 = 0, a2 = 0)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.equatorial_pcc_optimal_fidelity",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves exact optimal fidelity (2 + sqrt(2))/4 for the equatorial phase-covariant cloner (a1 = 0, a2 = -1/2)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.pcc_table1_fidelity_formula",
+      "claims": [
+        "c003"
+      ],
+      "note": "Verifies the Table I closed-form PCC fidelity expression for north-hemisphere inputs."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.mpcc_table1_fidelity_formula",
+      "claims": [
+        "c003"
+      ],
+      "note": "Verifies the Table I closed-form mirror phase-covariant cloner (MPCC) fidelity expression."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.blockBasisU_orthogonal",
+      "claims": [
+        "c004"
+      ],
+      "note": "Proves orthogonality U^T U = U U^T = I of the Section V symmetry-adapted 8x8 change-of-basis matrix."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.axisymChoi_block_diag",
+      "claims": [
+        "c004"
+      ],
+      "note": "Proves Eq. (22) simultaneous 2+2+1+1+1+1 block diagonalization of the symmetric phase-independent Choi matrix chi."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.fidelityTargetOp_block_diag",
+      "claims": [
+        "c004"
+      ],
+      "note": "Proves Eq. (22) simultaneous 2+2+1+1+1+1 block diagonalization of the averaged fidelity target operator R(a1, a2)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.pointwiseFidelityOp_phase_avg",
+      "claims": [
+        "c004"
+      ],
+      "note": "Derives fidelityTargetOp(cos(theta), P_2(cos(theta))) directly from Eq. (19) via exact 4-point azimuthal phase averaging."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.choi_fidelity_trace_eq",
+      "claims": [
+        "c004"
+      ],
+      "note": "Proves the exact trace expansion Eq. (23) for Tr(chi R) and cancellation of antisymmetric parameters eta_3, xi_3."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.extremalChoi_is_cptp",
+      "claims": [
+        "c004"
+      ],
+      "note": "Verifies trace preservation and block positive semidefiniteness of the corrected extremal Choi matrix Eq. (25)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.extremalChoi_fidelity_eq_avgFidelity",
+      "claims": [
+        "c004"
+      ],
+      "note": "Proves Tr(extremalChoi(alpha_+, alpha_-) R(a1, a2)) = avgFidelity(a1, a2, alpha_+, alpha_-)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.extremalChoi_blocks_rank_one",
+      "claims": [
+        "c004"
+      ],
+      "note": "Proves the Eq. (24) extremality identity chi_i^2 = Tr(chi_i) chi_i for both 2x2 Choi blocks."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.choi_fidelity_le_optimal_isometry",
+      "claims": [
+        "c004"
+      ],
+      "note": "Proves global CPTP optimality across all valid Bloch moment pairs (a1, a2): every symmetric phase-independent CPTP Choi matrix is dominated by an extremal isometry cloner Eq. (25)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.choi_fidelity_le_interior_optimal",
+      "claims": [
+        "c004"
+      ],
+      "note": "Combines global CPTP optimality with the interior closed-form optimum Eqs. (10)–(13)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP.tp_zero",
+      "claims": [
+        "c004"
+      ],
+      "note": "Trace-preserving projection eta_1 + 2 eta_2 + eta_4 = 1 for input |0> in Eq. (21)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP.tp_one",
+      "claims": [
+        "c004"
+      ],
+      "note": "Trace-preserving projection xi_1 + 2 xi_2 + xi_4 = 1 for input |1> in Eq. (21)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP.η₁_nonneg",
+      "claims": [
+        "c004"
+      ],
+      "note": "Diagonal nonnegativity projection eta_1 >= 0 of block chi_1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP.ξ₁_nonneg",
+      "claims": [
+        "c004"
+      ],
+      "note": "Diagonal nonnegativity projection xi_1 >= 0 of block chi_2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP.η₄_nonneg",
+      "claims": [
+        "c004"
+      ],
+      "note": "Block nonnegativity projection eta_4 >= 0 of block chi_5."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP.ξ₄_nonneg",
+      "claims": [
+        "c004"
+      ],
+      "note": "Block nonnegativity projection xi_4 >= 0 of block chi_6."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP.η_sym_nonneg",
+      "claims": [
+        "c004"
+      ],
+      "note": "Symmetric diagonal nonnegativity projection eta_2 + eta_3 >= 0 of block chi_2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP.η_antisym_nonneg",
+      "claims": [
+        "c004"
+      ],
+      "note": "Antisymmetric block nonnegativity projection eta_2 - eta_3 >= 0 of block chi_4."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP.ξ_sym_nonneg",
+      "claims": [
+        "c004"
+      ],
+      "note": "Symmetric diagonal nonnegativity projection xi_2 + xi_3 >= 0 of block chi_1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP.ξ_antisym_nonneg",
+      "claims": [
+        "c004"
+      ],
+      "note": "Antisymmetric block nonnegativity projection xi_2 - xi_3 >= 0 of block chi_3."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP.det_block1",
+      "claims": [
+        "c004"
+      ],
+      "note": "Sylvester determinant projection 2 zeta_1^2 <= eta_1 (xi_2 + xi_3) of 2x2 block chi_1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP.det_block2",
+      "claims": [
+        "c004"
+      ],
+      "note": "Sylvester determinant projection 2 zeta_2^2 <= xi_1 (eta_2 + eta_3) of 2x2 block chi_2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.gateA_hermitian_involutory",
+      "claims": [
+        "c005"
+      ],
+      "note": "Proves Hermiticity and involutory property A^dagger = A and A^2 = I of the Eq. (29) single-qubit gate A."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.ch32_decomp_eq29",
+      "claims": [
+        "c005"
+      ],
+      "note": "Proves the controlled-Hadamard gate decomposition Eq. (29): U_CH^(32) = A^(2) U_CNOT^(32) A^(2)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.cloningCircuit_unitary",
+      "claims": [
+        "c005"
+      ],
+      "note": "Proves unitarity of the full six-gate three-qubit cloning circuit Eq. (27)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.circuitOutputState_eq",
+      "claims": [
+        "c005"
+      ],
+      "note": "Computes the exact three-qubit output state of Eq. (27) on arbitrary input |psi> tensor |00>."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.cloningCircuit_channel_equiv",
+      "claims": [
+        "c005"
+      ],
+      "note": "Proves exact equality of both the two-clone density matrix and single-clone reduced state between Eq. (27) and Eq. (26) after tracing out ancilla qubit 3."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.erratum_eq8_trace_ne_one",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Explicit witness showing the literal printed Eq. (8) matrix has trace 3/2 != 1 at alpha_+ = 0, theta = 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.erratum_eq15_vmf_a2_witness",
+      "claims": [],
+      "supplemental": "s002",
+      "note": "Explicit witness at kappa = 2 showing the literal printed Eq. (15) expression 1 - 3 kappa a1 falls strictly below -1 whereas the true vMF Legendre moment 1 - (3/kappa) a1 lies in [-1/2, 1]."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.erratum_eq25_non_hermitian",
+      "claims": [],
+      "supplemental": "s003",
+      "note": "Explicit witness at alpha_+ = 0, alpha_- = pi/2 showing literal printed Eq. (25) has unequal transpose entries (6,5) = 0 != 1/2 = (5,6)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.erratum_eq27_ancilla_bitflip",
+      "claims": [],
+      "supplemental": "s004",
+      "note": "Exact identity showing Eq. (27) equals (I tensor I tensor X) applied to Eq. (26) and explicit witness on |000> at alpha_+ = alpha_- = 0."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "Machine-checked counterexample to the literal printed Eq. (8) single-clone density matrix: replacing sin^2(alpha_+) with the printed cos^2(alpha_+) in the |1><1| entry gives trace 3/2 != 1 at alpha_+ = 0, theta = 0.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "s002",
+      "statement": "Machine-checked counterexample to the literal printed Eq. (15) von Mises-Fisher second Legendre moment: at kappa = 2, the printed formula 1 - 3 kappa a1 evaluates strictly below -1 (outside the Legendre range [-1/2, 1]), whereas the true moment 1 - (3/kappa) a1 lies in [-1/2, 1].",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "s003",
+      "statement": "Machine-checked counterexample to Hermiticity of the literal printed 8x8 extremal Choi matrix Eq. (25): entry (6,5) is printed as sin^2(alpha_+)/2 while entry (5,6) is sin^2(alpha_-)/2, giving 0 != 1/2 at alpha_+ = 0, alpha_- = pi/2.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "s004",
+      "statement": "Exact operator relation between the six-gate circuit Eq. (27) and the logical-basis isometry Eq. (26): the circuit outputs (I tensor I tensor X) applied to Eq. (26), differing by an ancilla qubit-3 bit-flip while inducing the identical two-clone channel.",
+      "aspects": [
+        "math",
+        "circuit"
+      ]
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c001"
+      ],
+      "classification": "typo",
+      "summary": "Eq. (8) prints cos^2(alpha_+) cos^2(theta/2) instead of sin^2(alpha_+) cos^2(theta/2) in the |1><1| diagonal entry of the single-clone reduced density matrix, violating Tr(rho) = 1.",
+      "source": {
+        "locator": "Sec. II, Eq. (8), line 314 of arXiv:1007.0780v3 LaTeX source",
+        "evidence_urls": [
+          "https://arxiv.org/abs/1007.0780v3"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Direct inspection of arXiv:1007.0780v3 LaTeX source line 314 and Lean proof erratum_eq8_trace_ne_one: evaluating the printed formula at alpha_+ = 0, theta = 0 yields trace 3/2 != 1, whereas cloneReducedState1_eq_correctedEq8 proves the exact reduced state has sin^2(alpha_+) cos^2(theta/2) and unit trace."
+      },
+      "repair": {
+        "status": "unrepaired"
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.erratum_eq8_trace_ne_one",
+          "file": "QatlibQuantumInformation/Papers/AxisymClone10/AxisymmetricIsometry.lean"
+        }
+      ]
+    },
+    {
+      "id": "e002",
+      "claims": [
+        "c003"
+      ],
+      "classification": "typo",
+      "summary": "Eq. (15) writes the von Mises-Fisher second Legendre moment as a2 = 1 - 3 kappa a1 instead of a2 = 1 - (3/kappa) a1.",
+      "source": {
+        "locator": "Sec. IV.A, Eq. (15), line 433 of arXiv:1007.0780v3 LaTeX source",
+        "evidence_urls": [
+          "https://arxiv.org/abs/1007.0780v3"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Direct inspection of arXiv:1007.0780v3 LaTeX source line 433 and Lean proof erratum_eq15_vmf_a2_witness: at kappa = 2, the printed 1 - 3 kappa a1 is strictly less than -1 (impossible for an expectation of P_2(cos theta) in [-1/2, 1]), whereas the true moment 1 - (3/kappa) a1 lies in [-1/2, 1]."
+      },
+      "repair": {
+        "status": "unrepaired"
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.erratum_eq15_vmf_a2_witness",
+          "file": "QatlibQuantumInformation/Papers/AxisymClone10/AxisymmetricIsometry.lean"
+        }
+      ]
+    },
+    {
+      "id": "e003",
+      "claims": [
+        "c004"
+      ],
+      "classification": "typo",
+      "summary": "Eq. (25) prints entry (7,6) (0-indexed (6,5)) of the extremal 8x8 Choi matrix as s_+^2 / 2 instead of s_-^2 / 2, breaking Hermiticity whenever sin^2(alpha_+) != sin^2(alpha_-).",
+      "source": {
+        "locator": "Sec. V, Eq. (25), line 752 of arXiv:1007.0780v3 LaTeX source",
+        "evidence_urls": [
+          "https://arxiv.org/abs/1007.0780v3"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Direct inspection of arXiv:1007.0780v3 LaTeX source line 752 and Lean proof erratum_eq25_non_hermitian: at alpha_+ = 0, alpha_- = pi/2, printed entry (6,5) equals 0 while entry (5,6) equals 1/2. Formalized extremalChoi uses the Hermitian entry sin^2(alpha_-)/2."
+      },
+      "repair": {
+        "status": "unrepaired"
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.erratum_eq25_non_hermitian",
+          "file": "QatlibQuantumInformation/Papers/AxisymClone10/ChoiOptimality.lean"
+        }
+      ]
+    },
+    {
+      "id": "e004",
+      "claims": [
+        "c005"
+      ],
+      "classification": "typo",
+      "summary": "The six-gate quantum circuit Eq. (27) outputs (I tensor I tensor X) applied to the logical-basis isometry Eq. (26), flipping the ancilla qubit 3 relative to Eq. (26) while leaving the traced two-clone and single-clone states unchanged.",
+      "source": {
+        "locator": "Sec. VI, Eqs. (26)–(27), lines 768–783 of arXiv:1007.0780v3 LaTeX source",
+        "evidence_urls": [
+          "https://arxiv.org/abs/1007.0780v3"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Direct symbolic multiplication of Eq. (27) in Lean (circuitOutputState_eq and erratum_eq27_ancilla_bitflip): on |000> at alpha_+ = alpha_- = 0, Eq. (27) yields |000> whereas Eq. (26) specifies |001>. Tracing out qubit 3 yields identical clone states (cloningCircuit_channel_equiv)."
+      },
+      "repair": {
+        "status": "unrepaired"
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.erratum_eq27_ancilla_bitflip",
+          "file": "QatlibQuantumInformation/Papers/AxisymClone10/CloningCircuit.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "B",
+      "target": "Axisymmetric 1->2 cloning isometry, single-clone reduced state and fidelity, interior and boundary analytical fidelity optima, classic UC/PCC/MPCC reductions, and global CPTP Choi-matrix optimality.",
+      "boundary": "Proves isometry and swap symmetry of Eq. (4), exact corrected single-clone reduced state Eq. (8) and single-copy fidelity Eq. (9), exact Legendre-moment form avgFidelity, full interior optimization Eqs. (10)–(13) for |Gamma| <= 1, north-hemisphere Fiurasek PCC boundary optimality, UC (5/6), equatorial PCC ((2+sqrt(2))/4), Table I PCC/MPCC formulas, exact 4-point azimuthal phase averaging for Eq. (19), simultaneous 2+2+1+1+1+1 block diagonalization Eq. (22), rank-one extremal Choi blocks Eq. (24)–(25), and global CPTP optimality over all symmetric phase-independent Choi matrices for every valid Bloch moment pair (a1, a2). Does not formalize the continuous Bloch-sphere surface integral for arbitrary distributions g(theta) or the explicit Brosseau/belt/vMF moment integrations in Sec. IV.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.cloneReducedState1_eq_correctedEq8",
+          "coverage": "full",
+          "note": "Derives the exact corrected Eq. (8) reduced density matrix from Eq. (4)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.singleCopyFidelity_eq",
+          "coverage": "full",
+          "note": "Proves the exact Eq. (9) single-copy fidelity formula."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.avgFidelity_optimal_interior",
+          "coverage": "full",
+          "note": "Proves global upper bound and attainability of Eqs. (10)–(13) in the interior regime |Gamma| <= 1."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.avgFidelity_optimal_pcc_north",
+          "coverage": "full",
+          "note": "Proves global optimality of the north-hemisphere PCC boundary solution for Gamma >= 1."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.universal_cloner_optimal_fidelity",
+          "coverage": "full",
+          "note": "Proves exact universal cloning optimal fidelity 5/6."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.equatorial_pcc_optimal_fidelity",
+          "coverage": "full",
+          "note": "Proves exact equatorial PCC optimal fidelity (2 + sqrt(2))/4."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.choi_fidelity_le_optimal_isometry",
+          "coverage": "full",
+          "note": "Proves global CPTP optimality of the two-parameter extremal Choi family over all symmetric phase-independent CPTP cloners."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.choi_fidelity_le_interior_optimal",
+          "coverage": "full",
+          "note": "Proves the combined global CPTP fidelity upper bound in the interior regime."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper solves an exact fixed-size 1->2 single-qubit optimal cloning problem without asymptotic scaling theorems."
+    },
+    "circuit": {
+      "rank": "B",
+      "target": "Six-gate three-qubit quantum circuit Eq. (27), controlled-Hadamard decomposition Eq. (29), unitarity, exact state action, and channel equivalence to Eq. (26).",
+      "boundary": "Proves unitarity of Eq. (27), exact controlled-Hadamard decomposition U_CH^(32) = A^(2) U_CNOT^(32) A^(2) Eq. (29), exact output state on arbitrary |psi> tensor |00>, the exact ancilla qubit-3 bit-flip relation to Eq. (26), and exact two-clone and single-clone channel equivalence after tracing out ancilla qubit 3. Does not formalize physical linear-optical or quantum-dot experimental implementations discussed qualitatively at the end of Sec. VI.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.ch32_decomp_eq29",
+          "coverage": "full",
+          "note": "Proves the exact Eq. (29) decomposition of U_CH^(32)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.cloningCircuit_unitary",
+          "coverage": "full",
+          "note": "Proves full three-qubit unitarity of Eq. (27)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.AxisymClone10.cloningCircuit_channel_equiv",
+          "coverage": "full",
+          "note": "Proves exact two-clone and single-clone channel equivalence between Eq. (27) and Eq. (26)."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The paper presents a fixed six-gate three-qubit circuit construction without asymptotic gate-count, depth, or fault-tolerant resource bounds."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "b193494e3614a1dbd7140e9ef5d50c81785a4e28",
+    "note": "Formalizes the cloning isometry, corrected single-clone reduced state and fidelity (Eqs. 4-9), analytical interior and boundary optimization (Eqs. 10-13), UC/PCC/MPCC special cases, Sec. V Choi block diagonalization and global CPTP optimality (Eqs. 19-25), Sec. VI six-gate circuit and U_CH decomposition (Eqs. 26-29), and machine-checked witnesses for four confirmed source errata (Eqs. 8, 15, 25, 27); continuous Bloch-sphere integration of Brosseau/belt/vMF distributions and physical hardware proposals remain outside scope."
+  }
+}

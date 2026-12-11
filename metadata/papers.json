@@ -1,4 +1,24 @@
 {
+  "AxisymClone10": {
+    "arxiv_id": "1007.0780",
+    "authors": [
+      "Karol Bartkiewicz",
+      "Adam Miranowicz"
+    ],
+    "cited_by": [],
+    "claims": 5,
+    "doi": "10.1103/PhysRevA.82.042330",
+    "file": "metadata/papers/AxisymClone10.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.AxisymClone10.AxisymmetricIsometry",
+      "QatlibQuantumInformation.Papers.AxisymClone10.ChoiOptimality",
+      "QatlibQuantumInformation.Papers.AxisymClone10.CloningCircuit"
+    ],
+    "supplemental_results": 4,
+    "theorems": 44,
+    "title": "Optimal cloning of qubits given by arbitrary axisymmetric distribution on Bloch sphere",
+    "year": "2010"
+  },
   "JointMeasEUR15": {
     "arxiv_id": "1410.1148",
     "authors": [

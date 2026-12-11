@@ -31,6 +31,22 @@
           "rating_source": "paper_record"
         }
       ]
+    },
+    {
+      "id": "arxiv:1007.0780",
+      "aliases": [
+        "doi:10.1103/physreva.82.042330"
+      ],
+      "source_version": "1007.0780v3",
+      "source_sha256": "bc06a5e7c03cb43e34fb0296591850d6979e915d41a0a8b184bbceb6d100804b",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/AxisymClone10.json",
+          "lean_commit": "b193494e3614a1dbd7140e9ef5d50c81785a4e28",
+          "rating_source": "paper_record"
+        }
+      ]
     }
   ]
 }

@@ -1,7 +1,8 @@
 {
-  "base_metadata_commit": "9c430865ddf2ecab50efd9f0bdf2e118192b4247",
-  "candidate_library_commit": "90a1c9773fe4121709aa04ed4b86fd895ce80f12",
+  "base_metadata_commit": "b42b2b75054b82c0062d4dfa8b92828e8ad9f1f7",
+  "candidate_library_commit": "b193494e3614a1dbd7140e9ef5d50c81785a4e28",
   "retained_papers": {
-    "JointMeasEUR15": "d1b14650dddfefa2cb25b48ed399e6f54ca6f8335c277301b030efc424d114f4"
+    "JointMeasEUR15": "d1b14650dddfefa2cb25b48ed399e6f54ca6f8335c277301b030efc424d114f4",
+    "WignerPermSym16": "666ea4f427166aa00b3c3475cd50fa7999f07a0d987862aaa555a5137b32d6a4"
   }
 }

@@ -362,6 +362,706 @@
     "statement": "theorem shannonEntropyNat_nonneg : ∀ {X : Type u_1} [inst : Fintype X] {p : X → ℝ},\n  (∀ (x : X), 0 ≤ p x) → (∀ (x : X), p x ≤ 1) → 0 ≤ QatlibQuantumInformation.Concepts.ShannonEntropy.shannonEntropyNat p",
     "statement_sha256": "13b34e12301ca3393d16b83b4972dcb95bdc0c65015c6feb87543b722107b23e"
   },
+  "QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP.det_block1": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/ChoiOptimality.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.ChoiOptimality",
+    "note": "Determinant nonnegativity of the `2 × 2` block `χ₁`: `(√2 ζ₁)² ≤ η₁ (ξ₂ + ξ₃)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem det_block1 : ∀ {p : QatlibQuantumInformation.Papers.AxisymClone10.AxisymChoiParams},\n  QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP p → 2 * p.ζ₁ ^ 2 ≤ p.η₁ * (p.ξ₂ + p.ξ₃)",
+    "statement_sha256": "9427c87d95c140e7321018675e0adaf1cf7bcb95d57b3f615586bfa3e7dd5c1f"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP.det_block2": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/ChoiOptimality.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.ChoiOptimality",
+    "note": "Determinant nonnegativity of the `2 × 2` block `χ₂`: `(√2 ζ₂)² ≤ ξ₁ (η₂ + η₃)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem det_block2 : ∀ {p : QatlibQuantumInformation.Papers.AxisymClone10.AxisymChoiParams},\n  QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP p → 2 * p.ζ₂ ^ 2 ≤ p.ξ₁ * (p.η₂ + p.η₃)",
+    "statement_sha256": "18328dca47890bc6cf598f8fbea4d269fe0ae7a815cc428aca5e82c865c264a1"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP.tp_one": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/ChoiOptimality.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.ChoiOptimality",
+    "note": "Trace-preserving condition for input `|1⟩`: `ξ₁ + 2 ξ₂ + ξ₄ = 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem tp_one : ∀ {p : QatlibQuantumInformation.Papers.AxisymClone10.AxisymChoiParams},\n  QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP p → p.ξ₁ + 2 * p.ξ₂ + p.ξ₄ = 1",
+    "statement_sha256": "e421eedf8317a1c87430bda8c70e5123d72802df0f89c15db355ff8629dbe033"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP.tp_zero": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/ChoiOptimality.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.ChoiOptimality",
+    "note": "Trace-preserving condition for input `|0⟩`: `η₁ + 2 η₂ + η₄ = 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem tp_zero : ∀ {p : QatlibQuantumInformation.Papers.AxisymClone10.AxisymChoiParams},\n  QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP p → p.η₁ + 2 * p.η₂ + p.η₄ = 1",
+    "statement_sha256": "901b7cf6bdb1a0cfcc900eec517e0f48b0ec496c94d2b893dc37cd40da6ca00e"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP.η_antisym_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/ChoiOptimality.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.ChoiOptimality",
+    "note": "Nonnegativity of the `|0⟩|Ψ_-⟩` diagonal entry `η₂ - η₃`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem η_antisym_nonneg : ∀ {p : QatlibQuantumInformation.Papers.AxisymClone10.AxisymChoiParams},\n  QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP p → 0 ≤ p.η₂ - p.η₃",
+    "statement_sha256": "e20b884d182e1a0e868248ba6436ca7160142aafa18f4beeb60d1a13a87ed1d9"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP.η_sym_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/ChoiOptimality.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.ChoiOptimality",
+    "note": "Nonnegativity of the `|0⟩|Ψ_+⟩` diagonal entry `η₂ + η₃`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem η_sym_nonneg : ∀ {p : QatlibQuantumInformation.Papers.AxisymClone10.AxisymChoiParams},\n  QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP p → 0 ≤ p.η₂ + p.η₃",
+    "statement_sha256": "e734b7b607cf44f100cf352c7038ac79ac7ba09eae44d7700993ba7c11e16467"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP.η₁_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/ChoiOptimality.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.ChoiOptimality",
+    "note": "Nonnegativity of `η₁ = ⟨000|χ|000⟩`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem η₁_nonneg : ∀ {p : QatlibQuantumInformation.Papers.AxisymClone10.AxisymChoiParams},\n  QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP p → 0 ≤ p.η₁",
+    "statement_sha256": "0cc7dacfe7c57ae72a738ec319dfb5a1f7dd19ef1c85f42e001638d172e852d3"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP.η₄_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/ChoiOptimality.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.ChoiOptimality",
+    "note": "Nonnegativity of `η₄ = ⟨011|χ|011⟩`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem η₄_nonneg : ∀ {p : QatlibQuantumInformation.Papers.AxisymClone10.AxisymChoiParams},\n  QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP p → 0 ≤ p.η₄",
+    "statement_sha256": "1ee37702c8ab0d00f16025f95375723f25a7cceeee13458b49c02a184f68ed12"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP.ξ_antisym_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/ChoiOptimality.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.ChoiOptimality",
+    "note": "Nonnegativity of the `|1⟩|Ψ_-⟩` diagonal entry `ξ₂ - ξ₃`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem ξ_antisym_nonneg : ∀ {p : QatlibQuantumInformation.Papers.AxisymClone10.AxisymChoiParams},\n  QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP p → 0 ≤ p.ξ₂ - p.ξ₃",
+    "statement_sha256": "ce6d14d74d1529aa1539047fb7b0d916080e51802c3665a0c6d85b833359cb5e"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP.ξ_sym_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/ChoiOptimality.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.ChoiOptimality",
+    "note": "Nonnegativity of the `|1⟩|Ψ_+⟩` diagonal entry `ξ₂ + ξ₃`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem ξ_sym_nonneg : ∀ {p : QatlibQuantumInformation.Papers.AxisymClone10.AxisymChoiParams},\n  QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP p → 0 ≤ p.ξ₂ + p.ξ₃",
+    "statement_sha256": "7e948193a4f95a9b529cddc7968db48bd8fc88c30f3f5fdcf7d94c8f04e4b097"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP.ξ₁_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/ChoiOptimality.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.ChoiOptimality",
+    "note": "Nonnegativity of `ξ₁ = ⟨111|χ|111⟩`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem ξ₁_nonneg : ∀ {p : QatlibQuantumInformation.Papers.AxisymClone10.AxisymChoiParams},\n  QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP p → 0 ≤ p.ξ₁",
+    "statement_sha256": "1321a2445c1d5322f9d20d542749beac132fb8f3792fb329f8ac10bb071059a7"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP.ξ₄_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/ChoiOptimality.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.ChoiOptimality",
+    "note": "Nonnegativity of `ξ₄ = ⟨100|χ|100⟩`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem ξ₄_nonneg : ∀ {p : QatlibQuantumInformation.Papers.AxisymClone10.AxisymChoiParams},\n  QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP p → 0 ≤ p.ξ₄",
+    "statement_sha256": "2999ea5fd249a79217a505de1fb24518b58b0519445539d5380427d458e6be4e"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.avgFidelity_optimal_interior": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/AxisymmetricIsometry.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.AxisymmetricIsometry",
+    "note": "**Global optimality in the interior regime `|Γ| ≤ 1` (Eqs. (11)–(13) of arXiv:1007.0780v3):**\nWhenever `x_+ x_- > 0`, `1 + 2 a₂ ≥ 0`, `a₂ ≤ 1`, `omegaDisc a₁ a₂ > 0`, and `|Γ| ≤ 1`,\nevery angle pair `(α_+, α_-)` obeys the exact upper bound\n`avgFidelity a₁ a₂ α_+ α_- ≤ 7/12 + a₂/6 + (1 + 2 a₂) √(omegaDisc / (48 x_+ x_-))`,\nand this maximum is attained at `(optimalAlphaPlus a₁ a₂, optimalAlphaMinus a₁ a₂)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem avgFidelity_optimal_interior : ∀ (a₁ a₂ : ℝ),\n  0 <\n      QatlibQuantumInformation.Papers.AxisymClone10.xPlus a₁ a₂ *\n        QatlibQuantumInformation.Papers.AxisymClone10.xMinus a₁ a₂ →\n    0 ≤ 1 + 2 * a₂ →\n      a₂ ≤ 1 →\n        0 < QatlibQuantumInformation.Papers.AxisymClone10.omegaDisc a₁ a₂ →\n          |QatlibQuantumInformation.Papers.AxisymClone10.gammaParam a₁ a₂| ≤ 1 →\n            have Fstar :=\n              7 / 12 + a₂ / 6 +\n                √(12 * (1 + 2 * a₂) ^ 2 * QatlibQuantumInformation.Papers.AxisymClone10.omegaDisc a₁ a₂ /\n                      (QatlibQuantumInformation.Papers.AxisymClone10.xPlus a₁ a₂ *\n                        QatlibQuantumInformation.Papers.AxisymClone10.xMinus a₁ a₂)) /\n                  24;\n            (∀ (αp αm : ℝ), QatlibQuantumInformation.Papers.AxisymClone10.avgFidelity a₁ a₂ αp αm ≤ Fstar) ∧\n              QatlibQuantumInformation.Papers.AxisymClone10.avgFidelity a₁ a₂\n                  (QatlibQuantumInformation.Papers.AxisymClone10.optimalAlphaPlus a₁ a₂)\n                  (QatlibQuantumInformation.Papers.AxisymClone10.optimalAlphaMinus a₁ a₂) =\n                Fstar",
+    "statement_sha256": "b2c9b089881e51320a696cadf793cc5eede4c400cfe7f75cf6853db2244c9ce1"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.avgFidelity_optimal_pcc_north": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/AxisymmetricIsometry.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.AxisymmetricIsometry",
+    "note": "**Boundary optimality (Fiurášek PCC regime, Sec. III of arXiv:1007.0780v3):**\nWhen `a₁ ≥ 0`, `a₂ ≤ 1`, and either `x_+ x_- ≤ 0` or `x_+ x_- > 0` with `Γ ≤ -1`\n(equivalently `x_+ x_- ≤ 6 √2 a₁ (1 - a₂)`), the optimal average single-copy fidelity over\nall `(α_+, α_-) ∈ ℝ²` is attained at `(α_+, α_-) = (0, π/2)`, giving\n`avgFidelity a₁ a₂ 0 (π / 2) = 7/12 + a₂/6 + a₁/4 + (√2 / 6)(1 - a₂)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem avgFidelity_optimal_pcc_north : ∀ (a₁ a₂ : ℝ),\n  0 ≤ a₁ →\n    a₂ ≤ 1 →\n      QatlibQuantumInformation.Papers.AxisymClone10.xPlus a₁ a₂ *\n            QatlibQuantumInformation.Papers.AxisymClone10.xMinus a₁ a₂ ≤\n          6 * √2 * a₁ * (1 - a₂) →\n        (∀ (αp αm : ℝ),\n            QatlibQuantumInformation.Papers.AxisymClone10.avgFidelity a₁ a₂ αp αm ≤\n              QatlibQuantumInformation.Papers.AxisymClone10.avgFidelity a₁ a₂ 0 (Real.pi / 2)) ∧\n          QatlibQuantumInformation.Papers.AxisymClone10.avgFidelity a₁ a₂ 0 (Real.pi / 2) =\n            7 / 12 + a₂ / 6 + a₁ / 4 + √2 / 6 * (1 - a₂)",
+    "statement_sha256": "11a511836cb8c889caab86c94425d507f5ef903b20d33f0e46893140f42fd930"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.axisymChoi_block_diag": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/ChoiOptimality.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.ChoiOptimality",
+    "note": "Block diagonalization Eq. (22) of the Choi matrix: `Uᵀ χ U = χ₁ ⊕ χ₂ ⊕ χ₃ ⊕ χ₄ ⊕ χ₅ ⊕ χ₆`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem axisymChoi_block_diag : ∀ (p : QatlibQuantumInformation.Papers.AxisymClone10.AxisymChoiParams),\n  QatlibQuantumInformation.Papers.AxisymClone10.blockBasisU.transpose *\n        QatlibQuantumInformation.Papers.AxisymClone10.axisymChoi p *\n      QatlibQuantumInformation.Papers.AxisymClone10.blockBasisU =\n    QatlibQuantumInformation.Papers.AxisymClone10.blockDiagChoi p",
+    "statement_sha256": "2287ffd1eafcd82318b800566cf13c05d00e2b5e5edda613edc941c7fd8857ff"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.blockBasisU_orthogonal": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/ChoiOptimality.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.ChoiOptimality",
+    "note": "The change-of-basis matrix `blockBasisU` is orthogonal (`Uᵀ U = I` and `U Uᵀ = I`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem blockBasisU_orthogonal : QatlibQuantumInformation.Papers.AxisymClone10.blockBasisU.transpose *\n      QatlibQuantumInformation.Papers.AxisymClone10.blockBasisU =\n    1 ∧\n  QatlibQuantumInformation.Papers.AxisymClone10.blockBasisU *\n      QatlibQuantumInformation.Papers.AxisymClone10.blockBasisU.transpose =\n    1",
+    "statement_sha256": "aba57344d30c19a59b0fc5d73bb44a5a19e2240ea455f28e4d12a15f8eb936a6"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.ch32_decomp_eq29": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/CloningCircuit.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.CloningCircuit",
+    "note": "Controlled-Hadamard decomposition Eq. (29) of arXiv:1007.0780v3:\n`U_CH^(32) = A^(2) U_CNOT^(32) A^(2)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem ch32_decomp_eq29 : QatlibQuantumInformation.Papers.AxisymClone10.ch32Gate =\n  QatlibQuantumInformation.Papers.AxisymClone10.gateA2 * QatlibQuantumInformation.Papers.AxisymClone10.cnot32Gate *\n    QatlibQuantumInformation.Papers.AxisymClone10.gateA2",
+    "statement_sha256": "18ed25f0ca4d5f1563a6a710b0637666c7ceb62963dda52162a3b4deea7a9248"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.choi_fidelity_le_interior_optimal": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/ChoiOptimality.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.ChoiOptimality",
+    "note": "Combined global CPTP upper bound in the interior regime `|Γ| ≤ 1`:\nno symmetric phase-independent CPTP cloner can exceed the closed-form optimal fidelity\nEq. (10)–(13) attained by `extremalChoi (optimalAlphaPlus a₁ a₂) (optimalAlphaMinus a₁ a₂)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem choi_fidelity_le_interior_optimal : ∀ (a₁ a₂ : ℝ),\n  -1 ≤ a₁ →\n    a₁ ≤ 1 →\n      (3 * a₁ ^ 2 - 1) / 2 ≤ a₂ →\n        a₂ ≤ 1 →\n          0 <\n              QatlibQuantumInformation.Papers.AxisymClone10.xPlus a₁ a₂ *\n                QatlibQuantumInformation.Papers.AxisymClone10.xMinus a₁ a₂ →\n            0 ≤ 1 + 2 * a₂ →\n              0 < QatlibQuantumInformation.Papers.AxisymClone10.omegaDisc a₁ a₂ →\n                |QatlibQuantumInformation.Papers.AxisymClone10.gammaParam a₁ a₂| ≤ 1 →\n                  ∀ (p : QatlibQuantumInformation.Papers.AxisymClone10.AxisymChoiParams),\n                    QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP p →\n                      (QatlibQuantumInformation.Papers.AxisymClone10.axisymChoi p *\n                            QatlibQuantumInformation.Papers.AxisymClone10.fidelityTargetOp a₁ a₂).trace ≤\n                        (QatlibQuantumInformation.Papers.AxisymClone10.extremalChoi\n                              (QatlibQuantumInformation.Papers.AxisymClone10.optimalAlphaPlus a₁ a₂)\n                              (QatlibQuantumInformation.Papers.AxisymClone10.optimalAlphaMinus a₁ a₂) *\n                            QatlibQuantumInformation.Papers.AxisymClone10.fidelityTargetOp a₁ a₂).trace",
+    "statement_sha256": "2adc6fcb18c8e6d19330b97f9854ed11b68285bb2ee70e22092960793e78dd0a"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.choi_fidelity_le_optimal_isometry": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/ChoiOptimality.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.ChoiOptimality",
+    "note": "**Global CPTP Optimality Theorem (Section V of arXiv:1007.0780v3)**:\nFor every valid axisymmetric Bloch moment pair `(a₁, a₂)` (`-1 ≤ a₁ ≤ 1`,\n`(3 a₁² - 1) / 2 ≤ a₂ ≤ 1`) and every symmetric phase-independent CPTP Choi matrix `χ`\nsatisfying `IsAxisymCPTP`, there exist cloning angles `(α_+, α_-)` such that\n`Tr(χ R(a₁, a₂)) ≤ avgFidelity a₁ a₂ α_+ α_- = Tr(extremalChoi α_+ α_- · R(a₁, a₂))`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem choi_fidelity_le_optimal_isometry : ∀ (a₁ a₂ : ℝ),\n  -1 ≤ a₁ →\n    a₁ ≤ 1 →\n      (3 * a₁ ^ 2 - 1) / 2 ≤ a₂ →\n        a₂ ≤ 1 →\n          ∀ (p : QatlibQuantumInformation.Papers.AxisymClone10.AxisymChoiParams),\n            QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP p →\n              ∃ αp αm,\n                (QatlibQuantumInformation.Papers.AxisymClone10.axisymChoi p *\n                      QatlibQuantumInformation.Papers.AxisymClone10.fidelityTargetOp a₁ a₂).trace ≤\n                  QatlibQuantumInformation.Papers.AxisymClone10.avgFidelity a₁ a₂ αp αm",
+    "statement_sha256": "4733003ede3bfede092f090b2ee930f5e9a4b153efe492834f7d72c3f021cab0"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.choi_fidelity_trace_eq": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/ChoiOptimality.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.ChoiOptimality",
+    "note": "Exact trace identity Eq. (23) for `F = Tr(χ R)` in terms of the symmetric Choi parameters\nand the Bloch moments `(a₁, a₂)`: the antisymmetric parameters `η₃, ξ₃` cancel identically\nfrom the diagonal terms, leaving only `η₁, η₂, η₄, ξ₁, ξ₂, ξ₄, ζ₁, ζ₂`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem choi_fidelity_trace_eq : ∀ (p : QatlibQuantumInformation.Papers.AxisymClone10.AxisymChoiParams) (a₁ a₂ : ℝ),\n  (QatlibQuantumInformation.Papers.AxisymClone10.axisymChoi p *\n        QatlibQuantumInformation.Papers.AxisymClone10.fidelityTargetOp a₁ a₂).trace =\n    p.η₁ * ((4 + 6 * a₁ + 2 * a₂) / 12) + 2 * p.η₂ * ((3 + 3 * a₁) / 12) + p.η₄ * ((2 - 2 * a₂) / 12) +\n            p.ξ₁ * ((4 - 6 * a₁ + 2 * a₂) / 12) +\n          2 * p.ξ₂ * ((3 - 3 * a₁) / 12) +\n        p.ξ₄ * ((2 - 2 * a₂) / 12) +\n      (p.ζ₁ + p.ζ₂) * ((4 - 4 * a₂) / 12)",
+    "statement_sha256": "55de2c5744201c2300acd5d75c2f6ae9b2628e1caff51cb7e91a8e68c24e48ee"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.circuitOutputState_eq": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/CloningCircuit.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.CloningCircuit",
+    "note": "Exact output state of the six-gate circuit Eq. (27) on `|ψ⟩ ⊗ |00⟩`:\n`cos α_+ ψ_0 |000⟩ + (sin α_+ / √2) ψ_0 (|011⟩ + |101⟩) +\n cos α_- ψ_1 |111⟩ + (sin α_- / √2) ψ_1 (|010⟩ + |100⟩)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem circuitOutputState_eq : ∀ (αp αm : ℝ) (ψ : Fin 2 → ℂ),\n  QatlibQuantumInformation.Papers.AxisymClone10.circuitOutputState αp αm ψ = fun x =>\n    match x with\n    | (0, 0, 0) => ↑(Real.cos αp) * ψ 0\n    | (0, 1, 1) => ↑(Real.sin αp / √2) * ψ 0\n    | (1, 0, 1) => ↑(Real.sin αp / √2) * ψ 0\n    | (1, 1, 1) => ↑(Real.cos αm) * ψ 1\n    | (0, 1, 0) => ↑(Real.sin αm / √2) * ψ 1\n    | (1, 0, 0) => ↑(Real.sin αm / √2) * ψ 1\n    | x => 0",
+    "statement_sha256": "55d55e7e57800bf76ff497c41feffda84a86e4810a798c3ff9109792dc8a60f2"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.cloneReducedState1_eq_correctedEq8": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/AxisymmetricIsometry.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.AxisymmetricIsometry",
+    "note": "Exact derivation of the single-clone reduced density matrix Eq. (8) (with the corrected\n`sin² α_+ cos²(θ/2)` term in the `|1⟩⟨1|` entry).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem cloneReducedState1_eq_correctedEq8 : ∀ (αp αm θ φ : ℝ),\n  QatlibQuantumInformation.Papers.AxisymClone10.cloneReducedState1 αp αm\n      (QatlibQuantumInformation.Papers.AxisymClone10.blochState θ φ) =\n    QatlibQuantumInformation.Papers.AxisymClone10.correctedEq8State αp αm θ φ",
+    "statement_sha256": "9203ec6f992cdf75322dbe9e3931c2de3c43b2f07be6042bf220d3765e72a644"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.cloneReducedState2_eq_1": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/AxisymmetricIsometry.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.AxisymmetricIsometry",
+    "note": "The two clones have identical reduced density matrices: `ρ₁ = ρ₂`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem cloneReducedState2_eq_1 : ∀ (αp αm : ℝ) (ψ : Fin 2 → ℂ),\n  QatlibQuantumInformation.Papers.AxisymClone10.cloneReducedState2 αp αm ψ =\n    QatlibQuantumInformation.Papers.AxisymClone10.cloneReducedState1 αp αm ψ",
+    "statement_sha256": "673ac0f4a80ae99ba5c53ecaf8f7f0146586ba7ce4e5402e81beeaecd9c5c24e"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.cloningCircuit_channel_equiv": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/CloningCircuit.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.CloningCircuit",
+    "note": "Channel equivalence: despite the ancilla bit-flip `X_3` between Eq. (27) and Eq. (26),\ntracing out the ancilla yields the exact same two-clone state and single-clone reduced state\nfor every input qubit `ψ` and every `(α_+, α_-)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem cloningCircuit_channel_equiv : ∀ (αp αm : ℝ) (ψ : Fin 2 → ℂ),\n  QatlibQuantumInformation.Papers.AxisymClone10.circuitTwoCloneState αp αm ψ =\n      QatlibQuantumInformation.Papers.AxisymClone10.isometryTwoCloneState αp αm ψ ∧\n    QatlibQuantumInformation.Papers.AxisymClone10.circuitReducedState1 αp αm ψ =\n      QatlibQuantumInformation.Papers.AxisymClone10.cloneReducedState1 αp αm ψ",
+    "statement_sha256": "d2df3e9d3929bb4484777b92afb4014064b55fb77015ec4ddc5c4085e06ed598"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.cloningCircuit_unitary": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/CloningCircuit.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.CloningCircuit",
+    "note": "The full six-gate circuit Eq. (27) is unitary for all angles `(α_+, α_-)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem cloningCircuit_unitary : ∀ (αp αm : ℝ),\n  (QatlibQuantumInformation.Papers.AxisymClone10.cloningCircuit αp αm).conjTranspose *\n      QatlibQuantumInformation.Papers.AxisymClone10.cloningCircuit αp αm =\n    1",
+    "statement_sha256": "28ab637ae0d6610064844ae73334ac7590e1ca464631071abd6f1159daf2de61"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.cloningIsometry_isometry": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/AxisymmetricIsometry.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.AxisymmetricIsometry",
+    "note": "`cloningIsometry αp αm` preserves inner products (is an isometry `ℂ² → ℂ⁸`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem cloningIsometry_isometry : ∀ (αp αm : ℝ) (ψ φ : Fin 2 → ℂ),\n  ∑ q,\n      star (QatlibQuantumInformation.Papers.AxisymClone10.cloningIsometry αp αm ψ q) *\n        QatlibQuantumInformation.Papers.AxisymClone10.cloningIsometry αp αm φ q =\n    ∑ i, star (ψ i) * φ i",
+    "statement_sha256": "b0c6dd40df531a961abbad19be970cba6d66cb017a2bce16a0934d86325b7d25"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.cloningIsometry_swap_symm": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/AxisymmetricIsometry.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.AxisymmetricIsometry",
+    "note": "The cloning isometry is symmetric under swapping clones 1 and 2.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem cloningIsometry_swap_symm : ∀ (αp αm : ℝ) (ψ : Fin 2 → ℂ) (a b c : Fin 2),\n  QatlibQuantumInformation.Papers.AxisymClone10.cloningIsometry αp αm ψ (b, a, c) =\n    QatlibQuantumInformation.Papers.AxisymClone10.cloningIsometry αp αm ψ (a, b, c)",
+    "statement_sha256": "945b7896658e1a402c5ca54f15b8367f863981eedc37b4816431d55b002bcd90"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.correctedEq8State_trace": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/AxisymmetricIsometry.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.AxisymmetricIsometry",
+    "note": "The corrected single-clone density matrix Eq. (8) always has trace `1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem correctedEq8State_trace : ∀ (αp αm θ φ : ℝ), (QatlibQuantumInformation.Papers.AxisymClone10.correctedEq8State αp αm θ φ).trace = 1",
+    "statement_sha256": "e3144cf7aa154143c70ddc8ada552794745d0877c2c6c1d6ff04f0eabcb434ea"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.equatorial_pcc_optimal_fidelity": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/AxisymmetricIsometry.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.AxisymmetricIsometry",
+    "note": "**Table I (Equatorial Phase-Covariant Cloner, `θ = π/2`, `a₁ = 0, a₂ = -1/2`):**\nthe optimal single-copy fidelity is `(2 + √2) / 4 = (1/2) + √2 / 4`, achieved at `α_+ = 0, α_- = π/2`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem equatorial_pcc_optimal_fidelity : (∀ (αp αm : ℝ), QatlibQuantumInformation.Papers.AxisymClone10.avgFidelity 0 (-1 / 2) αp αm ≤ (2 + √2) / 4) ∧\n  QatlibQuantumInformation.Papers.AxisymClone10.avgFidelity 0 (-1 / 2) 0 (Real.pi / 2) = (2 + √2) / 4",
+    "statement_sha256": "e729c0a083fb6ffa8b19355039c878b8a64c299e84d5663e8313defe14026f17"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.erratum_eq15_vmf_a2_witness": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/AxisymmetricIsometry.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.AxisymmetricIsometry",
+    "note": "**Erratum witness (Eq. (15), line 433 of arXiv:1007.0780v3):**\nFor the von Mises–Fisher distribution `g(θ) = κ exp(κ cos θ) / (4π sinh κ)`, the true\nfirst and second Legendre moments satisfy `a₁ = -1/κ + coth κ` and `a₂ = 1 - (3/κ) a₁ ∈ [-1/2, 1]`.\nThe printed Eq. (15) writes `a₂ = 1 - 3 κ a₁` instead; at `κ = 2`, the printed formula evaluates\nto strictly less than `-1`, violating `|P₂(cos θ)| ≤ 1` (indeed `P₂(z) ≥ -1/2`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "AxisymClone10",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem erratum_eq15_vmf_a2_witness : have κ := 2;\nhave a₁ := -1 / κ + (Real.exp κ + Real.exp (-κ)) / (Real.exp κ - Real.exp (-κ));\nhave printedA₂ := 1 - 3 * κ * a₁;\nhave trueA₂ := 1 - 3 / κ * a₁;\nprintedA₂ < -1 ∧ -1 / 2 ≤ trueA₂ ∧ trueA₂ ≤ 1",
+    "statement_sha256": "6c401b6fea07bff612f1662ffa79e6e016fa97333f5c7db600bea7712b91c0ca"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.erratum_eq25_non_hermitian": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/ChoiOptimality.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.ChoiOptimality",
+    "note": "Confirmed erratum witness for printed Eq. (25) of arXiv:1007.0780v3:\nat `α_+ = 0, α_- = π / 2`, entry `(6, 5)` equals `0` whereas entry `(5, 6)` equals `1 / 2`,\nso the printed matrix is not symmetric/Hermitian and cannot be a valid Choi matrix.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "AxisymClone10",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem erratum_eq25_non_hermitian : QatlibQuantumInformation.Papers.AxisymClone10.printedEq25Choi 0 (Real.pi / 2) 6 5 = 0 ∧\n  QatlibQuantumInformation.Papers.AxisymClone10.printedEq25Choi 0 (Real.pi / 2) 5 6 = 1 / 2 ∧\n    QatlibQuantumInformation.Papers.AxisymClone10.printedEq25Choi 0 (Real.pi / 2) ≠\n      (QatlibQuantumInformation.Papers.AxisymClone10.printedEq25Choi 0 (Real.pi / 2)).transpose",
+    "statement_sha256": "de2206679764c4ba8259774d14bcabd4caf0c132ab101cf87f0254e3120b4ae9"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.erratum_eq27_ancilla_bitflip": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/CloningCircuit.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.CloningCircuit",
+    "note": "Confirmed erratum between Eq. (26) and Eq. (27) of arXiv:1007.0780v3:\nthe six-gate circuit Eq. (27) implements `(I ⊗ I ⊗ X) V_{α_+, α_-}` rather than Eq. (26)\n`V_{α_+, α_-}` directly (differing by an `X` bit-flip on ancilla qubit 3). In particular,\non `|000⟩` at `α_+ = α_- = 0`, Eq. (27) outputs `|000⟩` whereas Eq. (26) specifies `|001⟩`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "AxisymClone10",
+        "supplemental": "s004"
+      }
+    ],
+    "statement": "theorem erratum_eq27_ancilla_bitflip : ∀ (αp αm : ℝ) (ψ : Fin 2 → ℂ),\n  QatlibQuantumInformation.Papers.AxisymClone10.circuitOutputState αp αm ψ =\n      QatlibQuantumInformation.Papers.AxisymClone10.ancillaX3Gate.mulVec\n        (QatlibQuantumInformation.Papers.AxisymClone10.cloningIsometry αp αm ψ) ∧\n    QatlibQuantumInformation.Papers.AxisymClone10.circuitOutputState 0 0\n        (QatlibQuantumInformation.Papers.AxisymClone10.blochState 0 0) (0, 0, 1) ≠\n      QatlibQuantumInformation.Papers.AxisymClone10.cloningIsometry 0 0\n        (QatlibQuantumInformation.Papers.AxisymClone10.blochState 0 0) (0, 0, 1)",
+    "statement_sha256": "1d6e686b92c16a216210294e64112a99bf08ee1d835d3089ad75647f9b2988b3"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.erratum_eq8_trace_ne_one": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/AxisymmetricIsometry.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.AxisymmetricIsometry",
+    "note": "**Erratum witness (Eq. (8), line 314 of arXiv:1007.0780v3):**\nThe printed Eq. (8) writes `cos² α_+ cos²(θ/2)` instead of `sin² α_+ cos²(θ/2)` in the\n`|1⟩⟨1|` diagonal entry; at `α_+ = α_- = 0, θ = 0` that printed expression yields trace `3/2 ≠ 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "AxisymClone10",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem erratum_eq8_trace_ne_one : have αp := 0;\nhave αm := 0;\nhave θ := 0;\nhave printedTrace :=\n  ((Real.cos αp ^ 2 + 1) * Real.cos (θ / 2) ^ 2 + Real.sin αm ^ 2 * Real.sin (θ / 2) ^ 2) / 2 +\n    ((Real.cos αm ^ 2 + 1) * Real.sin (θ / 2) ^ 2 + Real.cos αp ^ 2 * Real.cos (θ / 2) ^ 2) / 2;\nprintedTrace = 3 / 2 ∧ printedTrace ≠ 1",
+    "statement_sha256": "bce06e13b4ca8cd0046468c9dda7f03f7b10a8167a65e2bb16609a3d8ee03402"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.extremalChoi_blocks_rank_one": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/ChoiOptimality.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.ChoiOptimality",
+    "note": "Extremality condition `χ_i² = (Tr χ_i) χ_i` (rank `≤ 1`) for the two `2 × 2` blocks of\nEq. (24)–(25).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem extremalChoi_blocks_rank_one : ∀ (αp αm : ℝ),\n  have χ₁ := !![Real.cos αp ^ 2, Real.cos αp * Real.sin αm; Real.cos αp * Real.sin αm, Real.sin αm ^ 2];\n  have χ₂ := !![Real.cos αm ^ 2, Real.cos αm * Real.sin αp; Real.cos αm * Real.sin αp, Real.sin αp ^ 2];\n  χ₁ * χ₁ = (Real.cos αp ^ 2 + Real.sin αm ^ 2) • χ₁ ∧ χ₂ * χ₂ = (Real.cos αm ^ 2 + Real.sin αp ^ 2) • χ₂",
+    "statement_sha256": "098d78cdaf7de6b5cc16c1842ce8b4953a1bcd90ebdffd699650335a4e456dcc"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.extremalChoi_fidelity_eq_avgFidelity": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/ChoiOptimality.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.ChoiOptimality",
+    "note": "The extremal Choi matrix Eq. (25) achieves the exact average single-copy fidelity\n`avgFidelity a₁ a₂ α_+ α_-` of Eq. (9) / Eq. (10).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem extremalChoi_fidelity_eq_avgFidelity : ∀ (a₁ a₂ αp αm : ℝ),\n  (QatlibQuantumInformation.Papers.AxisymClone10.extremalChoi αp αm *\n        QatlibQuantumInformation.Papers.AxisymClone10.fidelityTargetOp a₁ a₂).trace =\n    QatlibQuantumInformation.Papers.AxisymClone10.avgFidelity a₁ a₂ αp αm",
+    "statement_sha256": "b8b5c3c113a805c8996cefeae470300864a1d397e725106dc89b32e473d84340"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.extremalChoi_is_cptp": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/ChoiOptimality.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.ChoiOptimality",
+    "note": "The extremal Choi matrix Eq. (25) is a valid symmetric phase-independent CPTP map.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem extremalChoi_is_cptp : ∀ (αp αm : ℝ),\n  QatlibQuantumInformation.Papers.AxisymClone10.IsAxisymCPTP\n    (QatlibQuantumInformation.Papers.AxisymClone10.extremalChoiParams αp αm)",
+    "statement_sha256": "c1ad7bec7341bee460a923d98b373bdff55491740234defaa2bdf6e100da9725"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.fidelityTargetOp_block_diag": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/ChoiOptimality.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.ChoiOptimality",
+    "note": "Block diagonalization Eq. (22) of the fidelity target operator:\n`Uᵀ R(a₁, a₂) U = R₁ ⊕ R₂ ⊕ R₃ ⊕ R₄ ⊕ R₅ ⊕ R₆`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem fidelityTargetOp_block_diag : ∀ (a₁ a₂ : ℝ),\n  QatlibQuantumInformation.Papers.AxisymClone10.blockBasisU.transpose *\n        QatlibQuantumInformation.Papers.AxisymClone10.fidelityTargetOp a₁ a₂ *\n      QatlibQuantumInformation.Papers.AxisymClone10.blockBasisU =\n    QatlibQuantumInformation.Papers.AxisymClone10.blockDiagFidelityOp a₁ a₂",
+    "statement_sha256": "b09bf67435df26f8594586a0c547a5f2f9efea962427ca6cdfb7f7b5b138e282"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.gateA_hermitian_involutory": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/CloningCircuit.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.CloningCircuit",
+    "note": "Gate `A` in Eq. (29) is Hermitian and involutory (`Aᴴ = A` and `A² = I`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem gateA_hermitian_involutory : QatlibQuantumInformation.Papers.AxisymClone10.gateA.conjTranspose =\n    QatlibQuantumInformation.Papers.AxisymClone10.gateA ∧\n  QatlibQuantumInformation.Papers.AxisymClone10.gateA * QatlibQuantumInformation.Papers.AxisymClone10.gateA = 1",
+    "statement_sha256": "29b88ded39fbb7090bf51f2b3abe1ff761c5459aa77e5f56634f682797e086bf"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.mpcc_table1_fidelity_formula": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/AxisymmetricIsometry.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.AxisymmetricIsometry",
+    "note": "**Table I (Mirror Phase-Covariant Cloner, `α_+ = α_- = α`, `Λ = cos α`, `Λ̄ = sin α`):**\nEvaluating `singleCopyFidelityFormula α α θ` recovers Table I's exact MPCC fidelity formula\n`(1 + Λ²) / 2 - (1 / 2) sin² θ * (Λ² - Λ Λ̄ √2)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem mpcc_table1_fidelity_formula : ∀ (α θ : ℝ),\n  QatlibQuantumInformation.Papers.AxisymClone10.singleCopyFidelityFormula α α θ =\n    (1 + Real.cos α ^ 2) / 2 - 1 / 2 * Real.sin θ ^ 2 * (Real.cos α ^ 2 - Real.cos α * Real.sin α * √2)",
+    "statement_sha256": "f8bc3cc30d3af19c58d44eff668f76fd478bcc6b1e880acb070bd941a3315efe"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.pcc_table1_fidelity_formula": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/AxisymmetricIsometry.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.AxisymmetricIsometry",
+    "note": "**Table I (General Northern-Hemisphere PCC, `z = cos θ ≥ 0`):**\nEvaluating `avgFidelity` at `α_+ = 0, α_- = π/2` recovers Table I's exact PCC fidelity formula\n`1/8 * (5 + √2 + 2 cos θ - (√2 - 1) cos(2θ))`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem pcc_table1_fidelity_formula : ∀ (θ : ℝ),\n  QatlibQuantumInformation.Papers.AxisymClone10.singleCopyFidelityFormula 0 (Real.pi / 2) θ =\n    (5 + √2 + 2 * Real.cos θ - (√2 - 1) * Real.cos (2 * θ)) / 8",
+    "statement_sha256": "9342bcbe0910db9a1aa65a515afac3436071a1cd77daf1f04c135245bd773bd0"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.pointwiseFidelityOp_phase_avg": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/ChoiOptimality.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.ChoiOptimality",
+    "note": "Exact 4-point azimuthal phase average of the Eq. (19) integrand equals\n`fidelityTargetOp (cos θ) ((3 cos² θ - 1) / 2)` (since `ρᵀ ⊗ ρ` has Fourier harmonics\nat most `e^{±2iφ}`, the discrete average over `φ ∈ {0, π/2, π, 3π/2}` coincides with\n`(1 / 2π) ∫_0^{2π} dφ`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem pointwiseFidelityOp_phase_avg : ∀ (θ : ℝ),\n  (1 / 4) •\n      (QatlibQuantumInformation.Papers.AxisymClone10.pointwiseFidelityOp θ 0 +\n            QatlibQuantumInformation.Papers.AxisymClone10.pointwiseFidelityOp θ (Real.pi / 2) +\n          QatlibQuantumInformation.Papers.AxisymClone10.pointwiseFidelityOp θ Real.pi +\n        QatlibQuantumInformation.Papers.AxisymClone10.pointwiseFidelityOp θ (3 * Real.pi / 2)) =\n    (QatlibQuantumInformation.Papers.AxisymClone10.fidelityTargetOp (Real.cos θ) ((3 * Real.cos θ ^ 2 - 1) / 2)).map\n      Complex.ofReal",
+    "statement_sha256": "001b98a815b4a00daf1504dd8e6b78b60f348fc295f61a5e7089a27cbb7d5842"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.singleCopyFidelity_eq": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/AxisymmetricIsometry.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.AxisymmetricIsometry",
+    "note": "**Eq. (9) of arXiv:1007.0780v3:** the single-copy fidelity `⟨ψ(θ,φ)| ρ₁ |ψ(θ,φ)⟩` equals\n`singleCopyFidelityFormula αp αm θ` (and is independent of the azimuthal angle `φ`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem singleCopyFidelity_eq : ∀ (αp αm θ φ : ℝ),\n  ∑ i,\n      ∑ j,\n        star (QatlibQuantumInformation.Papers.AxisymClone10.blochState θ φ i) *\n            QatlibQuantumInformation.Papers.AxisymClone10.cloneReducedState1 αp αm\n              (QatlibQuantumInformation.Papers.AxisymClone10.blochState θ φ) i j *\n          QatlibQuantumInformation.Papers.AxisymClone10.blochState θ φ j =\n    ↑(QatlibQuantumInformation.Papers.AxisymClone10.singleCopyFidelityFormula αp αm θ)",
+    "statement_sha256": "cf78578bdd829d9183461faf87ad97194157ce9ad416a70803c6c9dbad2823f4"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.singleCopyFidelity_eq_avgFidelity_pointwise": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/AxisymmetricIsometry.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.AxisymmetricIsometry",
+    "note": "Pointwise Legendre expansion identity: for every polar angle `θ`, the single-copy fidelity\nEq. (9) equals `avgFidelity (cos θ) ((3 cos² θ - 1) / 2) αp αm`. Because this expression is\naffine in `P₁(cos θ) = cos θ` and `P₂(cos θ) = (3 cos² θ - 1) / 2`, averaging over any\naxisymmetric probability distribution `g(θ)` depends only on `(a₁, a₂)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem singleCopyFidelity_eq_avgFidelity_pointwise : ∀ (αp αm θ : ℝ),\n  QatlibQuantumInformation.Papers.AxisymClone10.singleCopyFidelityFormula αp αm θ =\n    QatlibQuantumInformation.Papers.AxisymClone10.avgFidelity (Real.cos θ) ((3 * Real.cos θ ^ 2 - 1) / 2) αp αm",
+    "statement_sha256": "ada86bf4008ed56c79e1bb78f99e7145442d7fd81141b583b85569d75fb39dea"
+  },
+  "QatlibQuantumInformation.Papers.AxisymClone10.universal_cloner_optimal_fidelity": {
+    "file": "QatlibQuantumInformation/Papers/AxisymClone10/AxisymmetricIsometry.lean",
+    "module": "QatlibQuantumInformation.Papers.AxisymClone10.AxisymmetricIsometry",
+    "note": "**Table I (Universal Cloner, `a₁ = a₂ = 0`):** the optimal average single-copy fidelity\nfor the uniform distribution on the Bloch sphere is exactly `5/6`, achieved at\n`optimalAlphaPlus 0 0 = optimalAlphaMinus 0 0 = arcsin(2√2/3)/2`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "AxisymClone10"
+      }
+    ],
+    "statement": "theorem universal_cloner_optimal_fidelity : (∀ (αp αm : ℝ), QatlibQuantumInformation.Papers.AxisymClone10.avgFidelity 0 0 αp αm ≤ 5 / 6) ∧\n  QatlibQuantumInformation.Papers.AxisymClone10.avgFidelity 0 0\n      (QatlibQuantumInformation.Papers.AxisymClone10.optimalAlphaPlus 0 0)\n      (QatlibQuantumInformation.Papers.AxisymClone10.optimalAlphaMinus 0 0) =\n    5 / 6",
+    "statement_sha256": "d575c87d9fff6c48d1feb9ea57ab605689d003cbed171a274ab1002379bf7d59"
+  },
   "QatlibQuantumInformation.Papers.JointMeasEUR15.entropic_steering_of_jointly_measurable": {
     "file": "QatlibQuantumInformation/Papers/JointMeasEUR15/EntropicSteering.lean",
     "module": "QatlibQuantumInformation.Papers.JointMeasEUR15.EntropicSteering",
