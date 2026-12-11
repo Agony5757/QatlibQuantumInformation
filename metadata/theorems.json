@@ -1,0 +1,379 @@
+{
+  "QatlibQuantumInformation.Concepts.POVM.PostProcessing.measure_apply": {
+    "file": "QatlibQuantumInformation/Concepts/POVM/JointMeasurability.lean",
+    "module": "QatlibQuantumInformation.Concepts.POVM.JointMeasurability",
+    "note": "Outcome probabilities of a post-processed POVM equal the classical post-processing of\nthe parent POVM's outcome probabilities: `Tr(ρ E(x)) = ∑ λ, p(λ) p(x | λ)`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem measure_apply : ∀ {Λ : Type u_1} {X : Type u_2} {d : Type u_3} [inst : Fintype Λ] [inst_1 : Fintype X] [inst_2 : Fintype d]\n  [inst_3 : DecidableEq d] (P : QatlibQuantumInformation.Concepts.POVM.PostProcessing Λ X) (G : POVM Λ d) (ρ : MState d)\n  (x : X), ↑(((P.apply G).measure ρ) x) = ∑ l, ↑((G.measure ρ) l) * P.prob l x",
+    "statement_sha256": "37f8bd5a1dfb671f91f34698a58f17d2d483b5904bbd2684bbba9ca6f50af26b"
+  },
+  "QatlibQuantumInformation.Concepts.POVM.PostProcessing.nonneg": {
+    "file": "QatlibQuantumInformation/Concepts/POVM/JointMeasurability.lean",
+    "module": "QatlibQuantumInformation.Concepts.POVM.JointMeasurability",
+    "note": "All post-processing probabilities are nonnegative.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem nonneg : ∀ {Λ : Type u_1} {X : Type u_2} [inst : Fintype Λ] [inst_1 : Fintype X]\n  (self : QatlibQuantumInformation.Concepts.POVM.PostProcessing Λ X) (l : Λ) (x : X), 0 ≤ self.prob l x",
+    "statement_sha256": "1d30cd098f75f05e8f4912319c55833fb26ea46b1057fb6b85c60c99b6c2a5d5"
+  },
+  "QatlibQuantumInformation.Concepts.POVM.PostProcessing.sum_one": {
+    "file": "QatlibQuantumInformation/Concepts/POVM/JointMeasurability.lean",
+    "module": "QatlibQuantumInformation.Concepts.POVM.JointMeasurability",
+    "note": "For each parent outcome `l`, post-processing probabilities sum to `1`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem sum_one : ∀ {Λ : Type u_1} {X : Type u_2} [inst : Fintype Λ] [inst_1 : Fintype X]\n  (self : QatlibQuantumInformation.Concepts.POVM.PostProcessing Λ X) (l : Λ), ∑ x, self.prob l x = 1",
+    "statement_sha256": "021b105ac1fe105d99e3fbf7df5694dadb3240786118b2d4bda957f08ec5745e"
+  },
+  "QatlibQuantumInformation.Concepts.POVM.bipartiteJointProb_nonneg": {
+    "file": "QatlibQuantumInformation/Concepts/POVM/JointMeasurability.lean",
+    "module": "QatlibQuantumInformation.Concepts.POVM.JointMeasurability",
+    "note": "Bipartite joint Born probabilities are nonnegative.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem bipartiteJointProb_nonneg : ∀ {dA : Type u_1} {dB : Type u_2} {X : Type u_3} {Y : Type u_4} [inst : Fintype dA] [inst_1 : Fintype dB]\n  [inst_2 : Fintype X] [inst_3 : Fintype Y] [inst_4 : DecidableEq dA] [inst_5 : DecidableEq dB] (ρ : MState (dA × dB))\n  (A : POVM X dA) (B : POVM Y dB) (x : X) (y : Y),\n  0 ≤ QatlibQuantumInformation.Concepts.POVM.bipartiteJointProb ρ A B x y",
+    "statement_sha256": "c1b9bbb7e4f20d113c6e1a9e0c24e896d041c932dec51cc1948339b006e3d8b7"
+  },
+  "QatlibQuantumInformation.Concepts.POVM.bipartiteJointProb_sum_one": {
+    "file": "QatlibQuantumInformation/Concepts/POVM/JointMeasurability.lean",
+    "module": "QatlibQuantumInformation.Concepts.POVM.JointMeasurability",
+    "note": "Bipartite joint Born probabilities sum to `1` over all outcome pairs `(x, y)`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem bipartiteJointProb_sum_one : ∀ {dA : Type u_1} {dB : Type u_2} {X : Type u_3} {Y : Type u_4} [inst : Fintype dA] [inst_1 : Fintype dB]\n  [inst_2 : Fintype X] [inst_3 : Fintype Y] [inst_4 : DecidableEq dA] [inst_5 : DecidableEq dB] (ρ : MState (dA × dB))\n  (A : POVM X dA) (B : POVM Y dB), ∑ x, ∑ y, QatlibQuantumInformation.Concepts.POVM.bipartiteJointProb ρ A B x y = 1",
+    "statement_sha256": "7149e7a9539708cd545a1c9c303f3d6e428f089ee88c3bf75555b0c2e7e42b64"
+  },
+  "QatlibQuantumInformation.Concepts.POVM.inner_steeredOp": {
+    "file": "QatlibQuantumInformation/Concepts/POVM/JointMeasurability.lean",
+    "module": "QatlibQuantumInformation.Concepts.POVM.JointMeasurability",
+    "note": "Inner product with `steeredOp ρ E` reproduces the bipartite Born expectation\n`Tr((A ⊗ E) ρ)` whenever `0 ≤ E`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem inner_steeredOp : ∀ {dA : Type u_1} {dB : Type u_2} [inst : Fintype dA] [inst_1 : Fintype dB] [inst_2 : DecidableEq dA]\n  [inst_3 : DecidableEq dB] (ρ : MState (dA × dB)) (A : HermitianMat dA ℂ) {E : HermitianMat dB ℂ},\n  0 ≤ E → inner ℝ A (QatlibQuantumInformation.Concepts.POVM.steeredOp ρ E) = inner ℝ (A.kronecker E) ↑ρ",
+    "statement_sha256": "d085c98e93928d1ec055b9958326b5cebd878b70d3436e9083d5aa0ff4adc8c3"
+  },
+  "QatlibQuantumInformation.Concepts.POVM.jointlyMeasurablePair_iff_exists_marginal": {
+    "file": "QatlibQuantumInformation/Concepts/POVM/JointMeasurability.lean",
+    "module": "QatlibQuantumInformation.Concepts.POVM.JointMeasurability",
+    "note": "Two POVMs are jointly measurable if and only if they are the marginals of a single\nproduct-outcome POVM on `X₁ × X₂`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem jointlyMeasurablePair_iff_exists_marginal : ∀ {X₁ X₂ d : Type} [inst : Fintype X₁] [inst_1 : Fintype X₂] [inst_2 : Fintype d] [inst_3 : DecidableEq d]\n  [DecidableEq X₁] [DecidableEq X₂] (E₁ : POVM X₁ d) (E₂ : POVM X₂ d),\n  QatlibQuantumInformation.Concepts.POVM.JointlyMeasurablePair E₁ E₂ ↔\n    ∃ M,\n      E₁ = QatlibQuantumInformation.Concepts.POVM.marginalFst M ∧\n        E₂ = QatlibQuantumInformation.Concepts.POVM.marginalSnd M",
+    "statement_sha256": "c43787f8450edba10b4cd5f787d96fe9348485b0cfcbec49d9c353d7805316d0"
+  },
+  "QatlibQuantumInformation.Concepts.POVM.jointlyMeasurable_lhs_decomposition": {
+    "file": "QatlibQuantumInformation/Concepts/POVM/JointMeasurability.lean",
+    "module": "QatlibQuantumInformation.Concepts.POVM.JointMeasurability",
+    "note": "Jointly measurable POVMs on Bob induce a local hidden state (LHS) decomposition of the\nAlice–Bob joint measurement statistics for every bipartite quantum state `ρ`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem jointlyMeasurable_lhs_decomposition : ∀ {dA dB X₁ X₂ Y₁ Y₂ : Type} [inst : Fintype dA] [inst_1 : Fintype dB] [inst_2 : Fintype X₁] [inst_3 : Fintype X₂]\n  [inst_4 : Fintype Y₁] [inst_5 : Fintype Y₂] [inst_6 : DecidableEq dA] [inst_7 : DecidableEq dB] (ρ : MState (dA × dB))\n  (A₁ : POVM X₁ dA) (A₂ : POVM X₂ dA) (B₁ : POVM Y₁ dB) (B₂ : POVM Y₂ dB),\n  QatlibQuantumInformation.Concepts.POVM.JointlyMeasurablePair B₁ B₂ →\n    ∃ Λ x w σ P₁ P₂,\n      (∀ (l : Λ), 0 ≤ w l) ∧\n        ∑ l, w l = 1 ∧\n          (∀ (x₁ : X₁) (y₁ : Y₁),\n              QatlibQuantumInformation.Concepts.POVM.bipartiteJointProb ρ A₁ B₁ x₁ y₁ =\n                ∑ l, w l * P₁.prob l y₁ * ↑((A₁.measure (σ l)) x₁)) ∧\n            ∀ (x₂ : X₂) (y₂ : Y₂),\n              QatlibQuantumInformation.Concepts.POVM.bipartiteJointProb ρ A₂ B₂ x₂ y₂ =\n                ∑ l, w l * P₂.prob l y₂ * ↑((A₂.measure (σ l)) x₂)",
+    "statement_sha256": "5cf6f6b20e284cfe7c9fa54538df14625401e6d5f2c2103292e8b0fb680b0015"
+  },
+  "QatlibQuantumInformation.Concepts.POVM.povm_ext": {
+    "file": "QatlibQuantumInformation/Concepts/POVM/JointMeasurability.lean",
+    "module": "QatlibQuantumInformation.Concepts.POVM.JointMeasurability",
+    "note": "Two POVMs with the same effect operators are equal.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem povm_ext : ∀ {X : Type u_1} {d : Type u_2} [inst : Fintype X] [inst_1 : Fintype d] [inst_2 : DecidableEq d] {E₁ E₂ : POVM X d},\n  (∀ (x : X), E₁.mats x = E₂.mats x) → E₁ = E₂",
+    "statement_sha256": "145493324264cfb986c3289c8c38312afdd956c6f91c3f3397040a32acfc06dc"
+  },
+  "QatlibQuantumInformation.Concepts.POVM.steeredOp_nonneg": {
+    "file": "QatlibQuantumInformation/Concepts/POVM/JointMeasurability.lean",
+    "module": "QatlibQuantumInformation.Concepts.POVM.JointMeasurability",
+    "note": "The steered operator `steeredOp ρ E` is positive semidefinite.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem steeredOp_nonneg : ∀ {dA : Type u_1} {dB : Type u_2} [inst : Fintype dA] [inst_1 : Fintype dB] [inst_2 : DecidableEq dA]\n  [inst_3 : DecidableEq dB] (ρ : MState (dA × dB)) (E : HermitianMat dB ℂ),\n  0 ≤ QatlibQuantumInformation.Concepts.POVM.steeredOp ρ E",
+    "statement_sha256": "6e39bb845320326d27af7f725957c0a0076133d6cd1272a4141c3899d21b039c"
+  },
+  "QatlibQuantumInformation.Concepts.POVM.trace_steeredOp": {
+    "file": "QatlibQuantumInformation/Concepts/POVM/JointMeasurability.lean",
+    "module": "QatlibQuantumInformation.Concepts.POVM.JointMeasurability",
+    "note": "The trace of `steeredOp ρ E` equals the local Bob Born probability `⟪E, ρ.traceLeft.M⟫`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem trace_steeredOp : ∀ {dA : Type u_1} {dB : Type u_2} [inst : Fintype dA] [inst_1 : Fintype dB] [inst_2 : DecidableEq dA]\n  [inst_3 : DecidableEq dB] (ρ : MState (dA × dB)) {E : HermitianMat dB ℂ},\n  0 ≤ E → (QatlibQuantumInformation.Concepts.POVM.steeredOp ρ E).trace = inner ℝ E ↑ρ.traceLeft",
+    "statement_sha256": "afb55ac5e47eb70827b1e3b48bfa8a8402498f72b097335f5f1d476fd07a4ab9"
+  },
+  "QatlibQuantumInformation.Concepts.ShannonEntropy.binaryEntropyBit_half_one_add_ge_one_sub_sq": {
+    "file": "QatlibQuantumInformation/Concepts/ShannonEntropy/ConditionalEntropy.lean",
+    "module": "QatlibQuantumInformation.Concepts.ShannonEntropy.ConditionalEntropy",
+    "note": "Exact quadratic lower bound on the binary entropy in bits:\n`1 - t ^ 2 ≤ binaryEntropyBit ((1 + t) / 2)` for every `t ∈ [-1, 1]`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem binaryEntropyBit_half_one_add_ge_one_sub_sq : ∀ {t : ℝ}, -1 ≤ t → t ≤ 1 → 1 - t ^ 2 ≤ QatlibQuantumInformation.Concepts.ShannonEntropy.binaryEntropyBit ((1 + t) / 2)",
+    "statement_sha256": "820dc91a7c3e0f30fdd7bf3cbe28fc22445865392219a085889ebb7201ceda30"
+  },
+  "QatlibQuantumInformation.Concepts.ShannonEntropy.binaryEntropyBit_one_sub": {
+    "file": "QatlibQuantumInformation/Concepts/ShannonEntropy/ConditionalEntropy.lean",
+    "module": "QatlibQuantumInformation.Concepts.ShannonEntropy.ConditionalEntropy",
+    "note": "Binary entropy in bits is symmetric around `1 / 2`: `h₂(1 - p) = h₂(p)`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem binaryEntropyBit_one_sub : ∀ (p : ℝ),\n  QatlibQuantumInformation.Concepts.ShannonEntropy.binaryEntropyBit (1 - p) =\n    QatlibQuantumInformation.Concepts.ShannonEntropy.binaryEntropyBit p",
+    "statement_sha256": "af89203852334a460940e18a914ec8b2709dc1660861a8be04e496f1141a8dc2"
+  },
+  "QatlibQuantumInformation.Concepts.ShannonEntropy.condEntropyBit_ge_of_markov": {
+    "file": "QatlibQuantumInformation/Concepts/ShannonEntropy/ConditionalEntropy.lean",
+    "module": "QatlibQuantumInformation.Concepts.ShannonEntropy.ConditionalEntropy",
+    "note": "Data-processing inequality for conditional Shannon entropy in bits under a Markov\nfactorization `p(x, y) = ∑ l, w l * k l y * r l x`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem condEntropyBit_ge_of_markov : ∀ {Λ : Type u_1} {X : Type u_2} {Y : Type u_3} [inst : Fintype Λ] [inst_1 : Fintype X] [inst_2 : Fintype Y] {w : Λ → ℝ}\n  {k : Λ → Y → ℝ} {r : Λ → X → ℝ} {p : X → Y → ℝ},\n  (∀ (l : Λ), 0 ≤ w l) →\n    (∀ (l : Λ) (y : Y), 0 ≤ k l y) →\n      (∀ (l : Λ), ∑ y, k l y = 1) →\n        (∀ (l : Λ) (x : X), 0 ≤ r l x) →\n          (∀ (l : Λ), ∑ x, r l x = 1) →\n            (∀ (x : X) (y : Y), p x y = ∑ l, w l * k l y * r l x) →\n              ∑ l, w l * QatlibQuantumInformation.Concepts.ShannonEntropy.shannonEntropyBit (r l) ≤\n                QatlibQuantumInformation.Concepts.ShannonEntropy.condEntropyBit p",
+    "statement_sha256": "e8ae1126f0e89fb8229aa98ff310ae1f751d154ba4c20bf8cf94e9f6905210a3"
+  },
+  "QatlibQuantumInformation.Concepts.ShannonEntropy.condEntropyNat_eq_sub": {
+    "file": "QatlibQuantumInformation/Concepts/ShannonEntropy/ConditionalEntropy.lean",
+    "module": "QatlibQuantumInformation.Concepts.ShannonEntropy.ConditionalEntropy",
+    "note": "Chain rule for conditional Shannon entropy in nats:\n`H(X | Y) = H(X, Y) - H(Y)` for any nonnegative joint weights `p(x, y)`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem condEntropyNat_eq_sub : ∀ {X : Type u_1} {Y : Type u_2} [inst : Fintype X] [inst_1 : Fintype Y] {p : X → Y → ℝ},\n  (∀ (x : X) (y : Y), 0 ≤ p x y) →\n    QatlibQuantumInformation.Concepts.ShannonEntropy.condEntropyNat p =\n      ∑ y, ∑ x, (p x y).negMulLog - ∑ y, (QatlibQuantumInformation.Concepts.ShannonEntropy.marginalRight p y).negMulLog",
+    "statement_sha256": "2894708d21b54c347a4ea7a8a857f4e43f85116bb984dbb4243bea9ddc865569"
+  },
+  "QatlibQuantumInformation.Concepts.ShannonEntropy.condEntropyNat_ge_of_markov": {
+    "file": "QatlibQuantumInformation/Concepts/ShannonEntropy/ConditionalEntropy.lean",
+    "module": "QatlibQuantumInformation.Concepts.ShannonEntropy.ConditionalEntropy",
+    "note": "Data-processing inequality for conditional Shannon entropy in nats under a Markov\nfactorization `p(x, y) = ∑ l, w l * k l y * r l x`: conditioning on the post-processed\nvariable `Y` leaves at least the average entropy given the latent variable `Λ`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem condEntropyNat_ge_of_markov : ∀ {Λ : Type u_1} {X : Type u_2} {Y : Type u_3} [inst : Fintype Λ] [inst_1 : Fintype X] [inst_2 : Fintype Y] {w : Λ → ℝ}\n  {k : Λ → Y → ℝ} {r : Λ → X → ℝ} {p : X → Y → ℝ},\n  (∀ (l : Λ), 0 ≤ w l) →\n    (∀ (l : Λ) (y : Y), 0 ≤ k l y) →\n      (∀ (l : Λ), ∑ y, k l y = 1) →\n        (∀ (l : Λ) (x : X), 0 ≤ r l x) →\n          (∀ (l : Λ), ∑ x, r l x = 1) →\n            (∀ (x : X) (y : Y), p x y = ∑ l, w l * k l y * r l x) →\n              ∑ l, w l * QatlibQuantumInformation.Concepts.ShannonEntropy.shannonEntropyNat (r l) ≤\n                QatlibQuantumInformation.Concepts.ShannonEntropy.condEntropyNat p",
+    "statement_sha256": "65eec2a55c1833b7d3a27572a5a98020637bad237e25336c05330315b05f8188"
+  },
+  "QatlibQuantumInformation.Concepts.ShannonEntropy.shannonEntropyBit_fin2": {
+    "file": "QatlibQuantumInformation/Concepts/ShannonEntropy/ConditionalEntropy.lean",
+    "module": "QatlibQuantumInformation.Concepts.ShannonEntropy.ConditionalEntropy",
+    "note": "Shannon entropy in bits of a normalized distribution on `Fin 2` equals the binary entropy\nof its first probability.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem shannonEntropyBit_fin2 : ∀ {p : Fin 2 → ℝ},\n  p 0 + p 1 = 1 →\n    QatlibQuantumInformation.Concepts.ShannonEntropy.shannonEntropyBit p =\n      QatlibQuantumInformation.Concepts.ShannonEntropy.binaryEntropyBit (p 0)",
+    "statement_sha256": "67bc2943dc8c496bafaa9bdfeb2261057f9d7260ca3635eeb1c02c5f3c1d32cc"
+  },
+  "QatlibQuantumInformation.Concepts.ShannonEntropy.shannonEntropyBit_nonneg": {
+    "file": "QatlibQuantumInformation/Concepts/ShannonEntropy/ConditionalEntropy.lean",
+    "module": "QatlibQuantumInformation.Concepts.ShannonEntropy.ConditionalEntropy",
+    "note": "Shannon entropy in bits of a nonnegative distribution bounded by `1` is nonnegative.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem shannonEntropyBit_nonneg : ∀ {X : Type u_1} [inst : Fintype X] {p : X → ℝ},\n  (∀ (x : X), 0 ≤ p x) → (∀ (x : X), p x ≤ 1) → 0 ≤ QatlibQuantumInformation.Concepts.ShannonEntropy.shannonEntropyBit p",
+    "statement_sha256": "4ff709b2a299fbb393f1df32b436aa4354ce0086c8538fc82c1ee94a4d14d3c1"
+  },
+  "QatlibQuantumInformation.Concepts.ShannonEntropy.shannonEntropyNat_nonneg": {
+    "file": "QatlibQuantumInformation/Concepts/ShannonEntropy/ConditionalEntropy.lean",
+    "module": "QatlibQuantumInformation.Concepts.ShannonEntropy.ConditionalEntropy",
+    "note": "Shannon entropy in nats of a nonnegative distribution bounded by `1` is nonnegative.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem shannonEntropyNat_nonneg : ∀ {X : Type u_1} [inst : Fintype X] {p : X → ℝ},\n  (∀ (x : X), 0 ≤ p x) → (∀ (x : X), p x ≤ 1) → 0 ≤ QatlibQuantumInformation.Concepts.ShannonEntropy.shannonEntropyNat p",
+    "statement_sha256": "13b34e12301ca3393d16b83b4972dcb95bdc0c65015c6feb87543b722107b23e"
+  },
+  "QatlibQuantumInformation.Papers.JointMeasEUR15.entropic_steering_of_jointly_measurable": {
+    "file": "QatlibQuantumInformation/Papers/JointMeasEUR15/EntropicSteering.lean",
+    "module": "QatlibQuantumInformation.Papers.JointMeasEUR15.EntropicSteering",
+    "note": "General entropic steering inequality in the joint measurability regime (Sec. III,\nEq. (6) of arXiv:1410.1148v2). If Alice's POVMs `A₁, A₂` satisfy a single-system\nentropic uncertainty bound `c ≤ H₂(A₁, σ) + H₂(A₂, σ)` for every state `σ` on `dA`, and\nBob's POVMs `B₁, B₂` are jointly measurable, then for every bipartite quantum state `ρ` on\n`dA × dB`, `c ≤ H₂(A₁ | B₁) + H₂(A₂ | B₂)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "JointMeasEUR15"
+      }
+    ],
+    "statement": "theorem entropic_steering_of_jointly_measurable : ∀ {dA dB X₁ X₂ Y₁ Y₂ : Type} [inst : Fintype dA] [inst_1 : Fintype dB] [inst_2 : Fintype X₁] [inst_3 : Fintype X₂]\n  [inst_4 : Fintype Y₁] [inst_5 : Fintype Y₂] [inst_6 : DecidableEq dA] [inst_7 : DecidableEq dB] (ρ : MState (dA × dB))\n  (A₁ : POVM X₁ dA) (A₂ : POVM X₂ dA) (B₁ : POVM Y₁ dB) (B₂ : POVM Y₂ dB) {c : ℝ},\n  (∀ (σ : MState dA),\n      c ≤\n        (QatlibQuantumInformation.Concepts.ShannonEntropy.shannonEntropyBit fun x => ↑((A₁.measure σ) x)) +\n          QatlibQuantumInformation.Concepts.ShannonEntropy.shannonEntropyBit fun x => ↑((A₂.measure σ) x)) →\n    QatlibQuantumInformation.Concepts.POVM.JointlyMeasurablePair B₁ B₂ →\n      c ≤\n        QatlibQuantumInformation.Concepts.ShannonEntropy.condEntropyBit\n            (QatlibQuantumInformation.Concepts.POVM.bipartiteJointProb ρ A₁ B₁) +\n          QatlibQuantumInformation.Concepts.ShannonEntropy.condEntropyBit\n            (QatlibQuantumInformation.Concepts.POVM.bipartiteJointProb ρ A₂ B₂)",
+    "statement_sha256": "be3fc28bf41e6bfb1369e0b455944b04ee039df0d65ae84914a03b60d032ba62"
+  },
+  "QatlibQuantumInformation.Papers.JointMeasEUR15.eq3_trace_norm_weaker_witness": {
+    "file": "QatlibQuantumInformation/Papers/JointMeasEUR15/EntropicSteering.lean",
+    "module": "QatlibQuantumInformation.Papers.JointMeasEUR15.EntropicSteering",
+    "note": "Erratum witness for the parenthetical norm definition in Eq. (3) of arXiv:1410.1148v2\n(p. 2): the paper writes `‖A‖ = Tr[√(A† A)]` (the trace norm) instead of the operator\nnorm used by Krishna–Parthasarathy. On `Fin 2`, for the trivial 1-outcome identity POVM\n`E(0) = I₂`, the operator norm of `√I₂ · √I₂ = I₂` is `1` (giving `-2 log₂ 1 = 0`, matching\n`H₂(E) + H₂(E) = 0`), whereas the trace norm `Tr(I₂)` equals `2`, giving\n`-2 log₂ 2 = -2 < 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointMeasEUR15",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem eq3_trace_norm_weaker_witness : HermitianMat.trace 1 = 2 ∧ -2 * (Real.log 2 / Real.log 2) = -2 ∧ -2 * (Real.log 1 / Real.log 2) = 0",
+    "statement_sha256": "e32de9dd915c9508d44e77e2450520e0afbf1dafdf7fbf593e39b927f4e9dbe6"
+  },
+  "QatlibQuantumInformation.Papers.JointMeasEUR15.hermitian_pauliXZ_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/JointMeasEUR15/QubitUnsharpExample.lean",
+    "module": "QatlibQuantumInformation.Papers.JointMeasEUR15.QubitUnsharpExample",
+    "note": "Positivity criterion for a real symmetric `2 × 2` Hermitian matrix of the form\n`a • 1 + b • pauliX + c • pauliZ`: it is positive semidefinite whenever `0 ≤ a` and\n`b ^ 2 + c ^ 2 ≤ a ^ 2`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointMeasEUR15",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem hermitian_pauliXZ_nonneg : ∀ {a b c : ℝ},\n  0 ≤ a →\n    b ^ 2 + c ^ 2 ≤ a ^ 2 →\n      0 ≤\n        a • 1 + b • QatlibQuantumInformation.Papers.JointMeasEUR15.pauliX +\n          c • QatlibQuantumInformation.Papers.JointMeasEUR15.pauliZ",
+    "statement_sha256": "77da2722597f66cc5d15a6149e789031ce782367dfaa983589d64d07f9ae6337"
+  },
+  "QatlibQuantumInformation.Papers.JointMeasEUR15.qkd_berta_bound_le": {
+    "file": "QatlibQuantumInformation/Papers/JointMeasEUR15/EntropicSteering.lean",
+    "module": "QatlibQuantumInformation.Papers.JointMeasEUR15.EntropicSteering",
+    "note": "Algebraic derivation of the Berta-style QKD secret-key-rate lower bound (Sec. III.B,\nEqs. (12)–(15) of arXiv:1410.1148v2): from the Devetak–Winter bound `K ≥ S(X|E) - S(X|B)`,\nthe tripartite uncertainty trade-off `S(X|E) + S(Z|B) ≥ c`, and measurement entropy\nmonotonicity `H(X|X') ≥ S(X|B)`, `H(Z|Z') ≥ S(Z|B)`, one obtains\n`K ≥ c - (H(X|X') + H(Z|Z'))`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "JointMeasEUR15"
+      }
+    ],
+    "statement": "theorem qkd_berta_bound_le : ∀ {K S_XE S_XB S_ZB H_XX' H_ZZ' c : ℝ},\n  S_XE - S_XB ≤ K → c ≤ S_XE + S_ZB → S_XB ≤ H_XX' → S_ZB ≤ H_ZZ' → c - (H_XX' + H_ZZ') ≤ K",
+    "statement_sha256": "1728224d105ac1e52210abd15817dafe36b94b3a791a5a10d39a1ae9cdd5d48f"
+  },
+  "QatlibQuantumInformation.Papers.JointMeasEUR15.qkd_key_bound_nonpos_of_jointly_measurable": {
+    "file": "QatlibQuantumInformation/Papers/JointMeasEUR15/EntropicSteering.lean",
+    "module": "QatlibQuantumInformation.Papers.JointMeasEUR15.EntropicSteering",
+    "note": "Vanishing of the Berta-style QKD security lower bound under joint measurability\n(Sec. III.B, Eq. (15) consequence of arXiv:1410.1148v2): whenever Bob's POVMs `B₁, B₂`\nare jointly measurable, the key-rate lower bound `c - (H₂(A₁|B₁) + H₂(A₂|B₂))` is\nnonpositive for every bipartite state `ρ`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "JointMeasEUR15"
+      }
+    ],
+    "statement": "theorem qkd_key_bound_nonpos_of_jointly_measurable : ∀ {dA dB X₁ X₂ Y₁ Y₂ : Type} [inst : Fintype dA] [inst_1 : Fintype dB] [inst_2 : Fintype X₁] [inst_3 : Fintype X₂]\n  [inst_4 : Fintype Y₁] [inst_5 : Fintype Y₂] [inst_6 : DecidableEq dA] [inst_7 : DecidableEq dB] (ρ : MState (dA × dB))\n  (A₁ : POVM X₁ dA) (A₂ : POVM X₂ dA) (B₁ : POVM Y₁ dB) (B₂ : POVM Y₂ dB) {c : ℝ},\n  (∀ (σ : MState dA),\n      c ≤\n        (QatlibQuantumInformation.Concepts.ShannonEntropy.shannonEntropyBit fun x => ↑((A₁.measure σ) x)) +\n          QatlibQuantumInformation.Concepts.ShannonEntropy.shannonEntropyBit fun x => ↑((A₂.measure σ) x)) →\n    QatlibQuantumInformation.Concepts.POVM.JointlyMeasurablePair B₁ B₂ →\n      c -\n          (QatlibQuantumInformation.Concepts.ShannonEntropy.condEntropyBit\n              (QatlibQuantumInformation.Concepts.POVM.bipartiteJointProb ρ A₁ B₁) +\n            QatlibQuantumInformation.Concepts.ShannonEntropy.condEntropyBit\n              (QatlibQuantumInformation.Concepts.POVM.bipartiteJointProb ρ A₂ B₂)) ≤\n        0",
+    "statement_sha256": "0d93a7a804c4d3d2dcb33b6dd6a1c8efbfab4537fb032e922092fa4823fff423"
+  },
+  "QatlibQuantumInformation.Papers.JointMeasEUR15.qubit_bloch_xz_sq_le_one": {
+    "file": "QatlibQuantumInformation/Papers/JointMeasEUR15/QubitUnsharpExample.lean",
+    "module": "QatlibQuantumInformation.Papers.JointMeasEUR15.QubitUnsharpExample",
+    "note": "Bloch-ball constraint `⟪pauliX, ρ.M⟫ ^ 2 + ⟪pauliZ, ρ.M⟫ ^ 2 ≤ 1` for every\nqubit density matrix `ρ : MState (Fin 2)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointMeasEUR15",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem qubit_bloch_xz_sq_le_one : ∀ (ρ : MState (Fin 2)),\n  inner ℝ QatlibQuantumInformation.Papers.JointMeasEUR15.pauliX ↑ρ ^ 2 +\n      inner ℝ QatlibQuantumInformation.Papers.JointMeasEUR15.pauliZ ↑ρ ^ 2 ≤\n    1",
+    "statement_sha256": "0a56605b1ad9d130c09c69e121d0234ba04f89165175f076071e07654a0123e9"
+  },
+  "QatlibQuantumInformation.Papers.JointMeasEUR15.qubit_entropic_steering_of_jointly_measurable": {
+    "file": "QatlibQuantumInformation/Papers/JointMeasEUR15/QubitUnsharpExample.lean",
+    "module": "QatlibQuantumInformation.Papers.JointMeasEUR15.QubitUnsharpExample",
+    "note": "General two-party qubit entropic steering inequality: for any bipartite state `ρ` on\n`Fin 2 × dB` and any jointly measurable Bob POVMs `B₁, B₂`, Alice's sharp Pauli `X, Z`\noutcomes satisfy `1 ≤ H₂(X | B₁) + H₂(Z | B₂)` (Eq. (11) general form).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c003"
+        ],
+        "paper_id": "JointMeasEUR15"
+      }
+    ],
+    "statement": "theorem qubit_entropic_steering_of_jointly_measurable : ∀ {dB Y₁ Y₂ : Type} [inst : Fintype dB] [inst_1 : Fintype Y₁] [inst_2 : Fintype Y₂] [inst_3 : DecidableEq dB]\n  (ρ : MState (Fin 2 × dB)) (B₁ : POVM Y₁ dB) (B₂ : POVM Y₂ dB),\n  QatlibQuantumInformation.Concepts.POVM.JointlyMeasurablePair B₁ B₂ →\n    1 ≤\n      QatlibQuantumInformation.Concepts.ShannonEntropy.condEntropyBit\n          (QatlibQuantumInformation.Concepts.POVM.bipartiteJointProb ρ\n            QatlibQuantumInformation.Papers.JointMeasEUR15.sharpX B₁) +\n        QatlibQuantumInformation.Concepts.ShannonEntropy.condEntropyBit\n          (QatlibQuantumInformation.Concepts.POVM.bipartiteJointProb ρ\n            QatlibQuantumInformation.Papers.JointMeasEUR15.sharpZ B₂)",
+    "statement_sha256": "e8492574a576cd0b969584bf662345762d04ab27ca7d70e476cf544367d59df4"
+  },
+  "QatlibQuantumInformation.Papers.JointMeasEUR15.qubit_sharp_xz_eur": {
+    "file": "QatlibQuantumInformation/Papers/JointMeasEUR15/QubitUnsharpExample.lean",
+    "module": "QatlibQuantumInformation.Papers.JointMeasEUR15.QubitUnsharpExample",
+    "note": "Single-qubit Maassen–Uffink entropic uncertainty relation for sharp Pauli `X` and `Z`\nmeasurements (Eq. (3) instantiated for `d = 2` unbiased bases in arXiv:1410.1148v2):\n`1 ≤ H₂(X, ρ) + H₂(Z, ρ)` for every qubit state `ρ : MState (Fin 2)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "JointMeasEUR15"
+      }
+    ],
+    "statement": "theorem qubit_sharp_xz_eur : ∀ (ρ : MState (Fin 2)),\n  1 ≤\n    (QatlibQuantumInformation.Concepts.ShannonEntropy.shannonEntropyBit fun x =>\n        ↑((QatlibQuantumInformation.Papers.JointMeasEUR15.sharpX.measure ρ) x)) +\n      QatlibQuantumInformation.Concepts.ShannonEntropy.shannonEntropyBit fun z =>\n        ↑((QatlibQuantumInformation.Papers.JointMeasEUR15.sharpZ.measure ρ) z)",
+    "statement_sha256": "2f89e4f8e2f8989084241823a53929390b0cbd15b97e384ef9d022e03df50d17"
+  },
+  "QatlibQuantumInformation.Papers.JointMeasEUR15.qubit_unsharp_xz_jointly_measurable_iff": {
+    "file": "QatlibQuantumInformation/Papers/JointMeasEUR15/QubitUnsharpExample.lean",
+    "module": "QatlibQuantumInformation.Papers.JointMeasEUR15.QubitUnsharpExample",
+    "note": "Exact Busch–Stano joint measurability characterization for unsharp qubit Pauli `X`\nand `Z` POVMs (Sec. III.A of arXiv:1410.1148v2): for `0 ≤ η ≤ 1`, `unsharpX η` and\n`unsharpZ η` are jointly measurable if and only if `η ≤ 1 / √2`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "JointMeasEUR15"
+      }
+    ],
+    "statement": "theorem qubit_unsharp_xz_jointly_measurable_iff : ∀ {η : ℝ} (h0 : 0 ≤ η) (h1 : η ≤ 1),\n  QatlibQuantumInformation.Concepts.POVM.JointlyMeasurablePair\n      (QatlibQuantumInformation.Papers.JointMeasEUR15.unsharpX η h0 h1)\n      (QatlibQuantumInformation.Papers.JointMeasEUR15.unsharpZ η h0 h1) ↔\n    η ≤ 1 / √2",
+    "statement_sha256": "26477e5720e3ed89dfd1c18044788dd88323879da8dfb317a8fca33894008b24"
+  },
+  "QatlibQuantumInformation.Papers.JointMeasEUR15.singlet_cond_entropy_sum_eq": {
+    "file": "QatlibQuantumInformation/Papers/JointMeasEUR15/QubitUnsharpExample.lean",
+    "module": "QatlibQuantumInformation.Papers.JointMeasEUR15.QubitUnsharpExample",
+    "note": "Exact conditional entropy sum `H₂(X | X') + H₂(Z | Z') = 2 h₂((1 + η) / 2)` for the\ntwo-qubit singlet state under sharp Alice and unsharp Bob Pauli measurements (Eq. (10) of\narXiv:1410.1148v2).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "JointMeasEUR15"
+      }
+    ],
+    "statement": "theorem singlet_cond_entropy_sum_eq : ∀ {η : ℝ} (h0 : 0 ≤ η) (h1 : η ≤ 1),\n  QatlibQuantumInformation.Concepts.ShannonEntropy.condEntropyBit\n        (QatlibQuantumInformation.Concepts.POVM.bipartiteJointProb\n          QatlibQuantumInformation.Papers.JointMeasEUR15.singletState\n          QatlibQuantumInformation.Papers.JointMeasEUR15.sharpX\n          (QatlibQuantumInformation.Papers.JointMeasEUR15.unsharpX η h0 h1)) +\n      QatlibQuantumInformation.Concepts.ShannonEntropy.condEntropyBit\n        (QatlibQuantumInformation.Concepts.POVM.bipartiteJointProb\n          QatlibQuantumInformation.Papers.JointMeasEUR15.singletState\n          QatlibQuantumInformation.Papers.JointMeasEUR15.sharpZ\n          (QatlibQuantumInformation.Papers.JointMeasEUR15.unsharpZ η h0 h1)) =\n    2 * QatlibQuantumInformation.Concepts.ShannonEntropy.binaryEntropyBit ((1 + η) / 2)",
+    "statement_sha256": "63d9a5fef103eea5a973bc59760cf9e3183efe9fe7a0b27fdc2fdf26dec83dbf"
+  },
+  "QatlibQuantumInformation.Papers.JointMeasEUR15.singlet_entropic_steering_in_jm_range": {
+    "file": "QatlibQuantumInformation/Papers/JointMeasEUR15/QubitUnsharpExample.lean",
+    "module": "QatlibQuantumInformation.Papers.JointMeasEUR15.QubitUnsharpExample",
+    "note": "Entropic steering inequality for the two-qubit singlet state throughout the entire\njoint measurability range `0 ≤ η ≤ 1 / √2` (Eq. (11) of arXiv:1410.1148v2).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "JointMeasEUR15"
+      }
+    ],
+    "statement": "theorem singlet_entropic_steering_in_jm_range : ∀ {η : ℝ} (h0 : 0 ≤ η) (hjm : η ≤ 1 / √2),\n  have h1 := ⋯;\n  1 ≤\n    QatlibQuantumInformation.Concepts.ShannonEntropy.condEntropyBit\n        (QatlibQuantumInformation.Concepts.POVM.bipartiteJointProb\n          QatlibQuantumInformation.Papers.JointMeasEUR15.singletState\n          QatlibQuantumInformation.Papers.JointMeasEUR15.sharpX\n          (QatlibQuantumInformation.Papers.JointMeasEUR15.unsharpX η h0 h1)) +\n      QatlibQuantumInformation.Concepts.ShannonEntropy.condEntropyBit\n        (QatlibQuantumInformation.Concepts.POVM.bipartiteJointProb\n          QatlibQuantumInformation.Papers.JointMeasEUR15.singletState\n          QatlibQuantumInformation.Papers.JointMeasEUR15.sharpZ\n          (QatlibQuantumInformation.Papers.JointMeasEUR15.unsharpZ η h0 h1))",
+    "statement_sha256": "fc39c45323ea0466189076a745facb98bc484be14c5962e556c0d024023893ab"
+  },
+  "QatlibQuantumInformation.Papers.JointMeasEUR15.singlet_joint_prob_X": {
+    "file": "QatlibQuantumInformation/Papers/JointMeasEUR15/QubitUnsharpExample.lean",
+    "module": "QatlibQuantumInformation.Papers.JointMeasEUR15.QubitUnsharpExample",
+    "note": "Exact joint probability `p(x, x') = (1 - η x x') / 4` when Alice measures sharp `X`\nand Bob measures unsharp `X'` on the singlet state (Eq. (9) of arXiv:1410.1148v2).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "JointMeasEUR15"
+      }
+    ],
+    "statement": "theorem singlet_joint_prob_X : ∀ {η : ℝ} (h0 : 0 ≤ η) (h1 : η ≤ 1) (x x' : Fin 2),\n  QatlibQuantumInformation.Concepts.POVM.bipartiteJointProb QatlibQuantumInformation.Papers.JointMeasEUR15.singletState\n      QatlibQuantumInformation.Papers.JointMeasEUR15.sharpX\n      (QatlibQuantumInformation.Papers.JointMeasEUR15.unsharpX η h0 h1) x x' =\n    (1 -\n        η * QatlibQuantumInformation.Papers.JointMeasEUR15.pmSign x *\n          QatlibQuantumInformation.Papers.JointMeasEUR15.pmSign x') /\n      4",
+    "statement_sha256": "6997dbe51631af2b916c36962d15f389be6644ef53d788159f45fe162138a475"
+  },
+  "QatlibQuantumInformation.Papers.JointMeasEUR15.singlet_joint_prob_Z": {
+    "file": "QatlibQuantumInformation/Papers/JointMeasEUR15/QubitUnsharpExample.lean",
+    "module": "QatlibQuantumInformation.Papers.JointMeasEUR15.QubitUnsharpExample",
+    "note": "Exact joint probability `p(z, z') = (1 - η z z') / 4` when Alice measures sharp `Z`\nand Bob measures unsharp `Z'` on the singlet state (Eq. (9) of arXiv:1410.1148v2).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "JointMeasEUR15"
+      }
+    ],
+    "statement": "theorem singlet_joint_prob_Z : ∀ {η : ℝ} (h0 : 0 ≤ η) (h1 : η ≤ 1) (z z' : Fin 2),\n  QatlibQuantumInformation.Concepts.POVM.bipartiteJointProb QatlibQuantumInformation.Papers.JointMeasEUR15.singletState\n      QatlibQuantumInformation.Papers.JointMeasEUR15.sharpZ\n      (QatlibQuantumInformation.Papers.JointMeasEUR15.unsharpZ η h0 h1) z z' =\n    (1 -\n        η * QatlibQuantumInformation.Papers.JointMeasEUR15.pmSign z *\n          QatlibQuantumInformation.Papers.JointMeasEUR15.pmSign z') /\n      4",
+    "statement_sha256": "1750ed16b328c9893ca2c1744bacef15c60a49e153411daf77ce239bf45d75bb"
+  }
+}

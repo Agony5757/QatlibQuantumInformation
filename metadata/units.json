@@ -1,0 +1,18 @@
+{
+  "POVM": {
+    "domains": [
+      "information-metrology"
+    ],
+    "file": "metadata/units/Concepts/POVM.json",
+    "level": "Concepts",
+    "title": "POVM joint measurability and steering"
+  },
+  "ShannonEntropy": {
+    "domains": [
+      "information-metrology"
+    ],
+    "file": "metadata/units/Concepts/ShannonEntropy.json",
+    "level": "Concepts",
+    "title": "Finite Shannon and conditional entropies"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "JointMeasEUR15": {
+    "arxiv_id": "1410.1148",
+    "authors": [
+      "H. S. Karthik",
+      "A. R. Usha Devi",
+      "A. K. Rajagopal"
+    ],
+    "cited_by": [],
+    "claims": 5,
+    "doi": "10.1103/PhysRevA.91.012115",
+    "file": "metadata/papers/JointMeasEUR15.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.JointMeasEUR15.EntropicSteering",
+      "QatlibQuantumInformation.Papers.JointMeasEUR15.QubitUnsharpExample"
+    ],
+    "supplemental_results": 3,
+    "theorems": 13,
+    "title": "Joint measurability, steering and entropic uncertainty",
+    "year": "2015"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "works": [
+    {
+      "id": "arxiv:1410.1148",
+      "aliases": [
+        "doi:10.1103/physreva.91.012115"
+      ],
+      "source_version": "1410.1148v2",
+      "source_sha256": "8a7d8ee73e3dd680cb971df31aec8d21a72c2f764b6e28bc2715cd361509d17c",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/JointMeasEUR15.json",
+          "lean_commit": "9ac14c66f4c510738d607bcc85b280a913ca9438",
+          "rating_source": "paper_record"
+        }
+      ]
+    }
+  ]
+}

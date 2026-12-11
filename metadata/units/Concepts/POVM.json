@@ -1,0 +1,15 @@
+{
+  "id": "POVM",
+  "level": "Concepts",
+  "title": "POVM joint measurability and steering",
+  "summary": "Classical post-processing of finite POVMs, pairwise joint measurability and its equivalence to a product joint POVM, steered operators and states, and the local hidden state decomposition of bipartite measurement statistics.",
+  "domains": [
+    "information-metrology"
+  ],
+  "modules": [
+    {
+      "module": "QatlibQuantumInformation.Concepts.POVM.JointMeasurability",
+      "file": "QatlibQuantumInformation/Concepts/POVM/JointMeasurability.lean"
+    }
+  ]
+}

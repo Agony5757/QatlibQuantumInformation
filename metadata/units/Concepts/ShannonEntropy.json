@@ -1,0 +1,15 @@
+{
+  "id": "ShannonEntropy",
+  "level": "Concepts",
+  "title": "Finite Shannon and conditional entropies",
+  "summary": "Finite Shannon entropy, conditional Shannon entropy in nats and bits, Markov data-processing lower bounds for conditional entropy, and the quadratic lower bound for binary entropy.",
+  "domains": [
+    "information-metrology"
+  ],
+  "modules": [
+    {
+      "module": "QatlibQuantumInformation.Concepts.ShannonEntropy.ConditionalEntropy",
+      "file": "QatlibQuantumInformation/Concepts/ShannonEntropy/ConditionalEntropy.lean"
+    }
+  ]
+}

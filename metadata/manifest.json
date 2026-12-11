@@ -1,0 +1,11 @@
+{
+  "schema_version": 4,
+  "libraries": [
+    {
+      "repository": "Agony5757/QatlibQuantumInformation",
+      "namespace": "QatlibQuantumInformation",
+      "commit": "9ac14c66f4c510738d607bcc85b280a913ca9438",
+      "lean_toolchain": "leanprover/lean4:v4.35.0"
+    }
+  ]
+}

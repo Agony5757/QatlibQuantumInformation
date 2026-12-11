@@ -1,0 +1,126 @@
+{
+  "paper_id": "1410.1148v2",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/1410.1148v2",
+    "version": "v2",
+    "sha256": "8a7d8ee73e3dd680cb971df31aec8d21a72c2f764b6e28bc2715cd361509d17c"
+  },
+  "status": "core_steering_singlet_busch_stano_qkd_verified",
+  "core_targets": [
+    {
+      "id": "c001",
+      "locator": "Sec. III, Eq. (6), p. 2",
+      "statement": "Whenever Bob's pair of POVMs is jointly measurable, the sum of conditional Shannon entropies H(X|X') + H(Z|Z') for any bipartite quantum state obeys Alice's single-system entropic uncertainty bound c, so no entropic steering violation is possible.",
+      "status": "proved",
+      "gap": "General d-dimensional Krishna-Parthasarathy overlap bound c is passed as an explicit single-system entropic uncertainty hypothesis; instantiated unconditionally as c = 1 for sharp qubit Pauli X and Z.",
+      "lean": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.entropic_steering_of_jointly_measurable",
+          "module": "QatlibQuantumInformation.Papers.JointMeasEUR15.EntropicSteering",
+          "statement": "theorem entropic_steering_of_jointly_measurable : ∀ {dA dB X₁ X₂ Y₁ Y₂ : Type} [inst : Fintype dA] [inst_1 : Fintype dB] [inst_2 : Fintype X₁] [inst_3 : Fintype X₂]\n  [inst_4 : Fintype Y₁] [inst_5 : Fintype Y₂] [inst_6 : DecidableEq dA] [inst_7 : DecidableEq dB] (ρ : MState (dA × dB))\n  (A₁ : POVM X₁ dA) (A₂ : POVM X₂ dA) (B₁ : POVM Y₁ dB) (B₂ : POVM Y₂ dB) {c : ℝ},\n  (∀ (σ : MState dA),\n      c ≤\n        (QatlibQuantumInformation.Concepts.ShannonEntropy.shannonEntropyBit fun x => ↑((A₁.measure σ) x)) +\n          QatlibQuantumInformation.Concepts.ShannonEntropy.shannonEntropyBit fun x => ↑((A₂.measure σ) x)) →\n    QatlibQuantumInformation.Concepts.POVM.JointlyMeasurablePair B₁ B₂ →\n      c ≤\n        QatlibQuantumInformation.Concepts.ShannonEntropy.condEntropyBit\n            (QatlibQuantumInformation.Concepts.POVM.bipartiteJointProb ρ A₁ B₁) +\n          QatlibQuantumInformation.Concepts.ShannonEntropy.condEntropyBit\n            (QatlibQuantumInformation.Concepts.POVM.bipartiteJointProb ρ A₂ B₂)",
+          "note": "Proves Eq. (6) for arbitrary finite-dimensional bipartite states, arbitrary Alice POVMs satisfying a single-system entropic uncertainty bound c, and arbitrary jointly measurable Bob POVMs via the local hidden state decomposition and Markov conditional-entropy data processing."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qubit_entropic_steering_of_jointly_measurable",
+          "module": "QatlibQuantumInformation.Papers.JointMeasEUR15.QubitUnsharpExample",
+          "statement": "theorem qubit_entropic_steering_of_jointly_measurable : ∀ {dB Y₁ Y₂ : Type} [inst : Fintype dB] [inst_1 : Fintype Y₁] [inst_2 : Fintype Y₂] [inst_3 : DecidableEq dB]\n  (ρ : MState (Fin 2 × dB)) (B₁ : POVM Y₁ dB) (B₂ : POVM Y₂ dB),\n  QatlibQuantumInformation.Concepts.POVM.JointlyMeasurablePair B₁ B₂ →\n    1 ≤\n      QatlibQuantumInformation.Concepts.ShannonEntropy.condEntropyBit\n          (QatlibQuantumInformation.Concepts.POVM.bipartiteJointProb ρ\n            QatlibQuantumInformation.Papers.JointMeasEUR15.sharpX B₁) +\n        QatlibQuantumInformation.Concepts.ShannonEntropy.condEntropyBit\n          (QatlibQuantumInformation.Concepts.POVM.bipartiteJointProb ρ\n            QatlibQuantumInformation.Papers.JointMeasEUR15.sharpZ B₂)",
+          "note": "Instantiates Eq. (6) with the proved single-qubit bound c = 1 for sharp Pauli X and Z measurements on Alice and arbitrary jointly measurable POVMs on Bob."
+        }
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. III.A, Eqs. (7)–(8), p. 2",
+      "statement": "Sharp single-qubit Pauli X and Z projective measurements obey the entropic uncertainty bound H_2(X) + H_2(Z) >= 1 on every qubit state, and Bob's unsharp Pauli X' and Z' POVMs of sharpness eta in [0, 1] are jointly measurable if and only if eta <= 1/sqrt(2).",
+      "status": "proved",
+      "gap": "",
+      "lean": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qubit_sharp_xz_eur",
+          "module": "QatlibQuantumInformation.Papers.JointMeasEUR15.QubitUnsharpExample",
+          "statement": "theorem qubit_sharp_xz_eur : ∀ (ρ : MState (Fin 2)),\n  1 ≤\n    (QatlibQuantumInformation.Concepts.ShannonEntropy.shannonEntropyBit fun x =>\n        ↑((QatlibQuantumInformation.Papers.JointMeasEUR15.sharpX.measure ρ) x)) +\n      QatlibQuantumInformation.Concepts.ShannonEntropy.shannonEntropyBit fun z =>\n        ↑((QatlibQuantumInformation.Papers.JointMeasEUR15.sharpZ.measure ρ) z)",
+          "note": "Proves the unconditional single-qubit Maassen-Uffink bound H_2(X) + H_2(Z) >= 1 for sharp Pauli X and Z projective measurements on every qubit density matrix via the Bloch-ball constraint and the quadratic binary entropy lower bound."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qubit_unsharp_xz_jointly_measurable_iff",
+          "module": "QatlibQuantumInformation.Papers.JointMeasEUR15.QubitUnsharpExample",
+          "statement": "theorem qubit_unsharp_xz_jointly_measurable_iff : ∀ {η : ℝ} (h0 : 0 ≤ η) (h1 : η ≤ 1),\n  QatlibQuantumInformation.Concepts.POVM.JointlyMeasurablePair\n      (QatlibQuantumInformation.Papers.JointMeasEUR15.unsharpX η h0 h1)\n      (QatlibQuantumInformation.Papers.JointMeasEUR15.unsharpZ η h0 h1) ↔\n    η ≤ 1 / √2",
+          "note": "Proves both directions of the Busch-Stano threshold eta <= 1/sqrt(2) for joint measurability of unsharp qubit Pauli X and Z POVMs, using an explicit 4-outcome parent POVM for sufficiency and four positive semidefinite witness operators for necessity."
+        }
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. III.A, Eqs. (9)–(11), pp. 2–3",
+      "statement": "On the two-qubit singlet state under sharp Alice and unsharp Bob Pauli X and Z measurements of sharpness eta, the joint distributions are p(x, x') = (1 - eta x x')/4 and p(z, z') = (1 - eta z z')/4, the conditional entropy sum equals 2 h_2((1 + eta)/2), and the entropic steering inequality H_2(X|X') + H_2(Z|Z') >= 1 holds throughout the entire joint measurability regime 0 <= eta <= 1/sqrt(2).",
+      "status": "proved",
+      "gap": "Exact joint laws, conditional entropy sum, and steering inequality on [0, 1/sqrt(2)] are proved; the numerical violation threshold eta_s approx 0.78 is not formalized.",
+      "lean": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.singlet_joint_prob_X",
+          "module": "QatlibQuantumInformation.Papers.JointMeasEUR15.QubitUnsharpExample",
+          "statement": "theorem singlet_joint_prob_X : ∀ {η : ℝ} (h0 : 0 ≤ η) (h1 : η ≤ 1) (x x' : Fin 2),\n  QatlibQuantumInformation.Concepts.POVM.bipartiteJointProb QatlibQuantumInformation.Papers.JointMeasEUR15.singletState\n      QatlibQuantumInformation.Papers.JointMeasEUR15.sharpX\n      (QatlibQuantumInformation.Papers.JointMeasEUR15.unsharpX η h0 h1) x x' =\n    (1 -\n        η * QatlibQuantumInformation.Papers.JointMeasEUR15.pmSign x *\n          QatlibQuantumInformation.Papers.JointMeasEUR15.pmSign x') /\n      4",
+          "note": "Evaluates the exact joint probability p(x, x') = (1 - eta x x')/4 of Eq. (9) on the two-qubit singlet state for sharp X and unsharp X'."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.singlet_joint_prob_Z",
+          "module": "QatlibQuantumInformation.Papers.JointMeasEUR15.QubitUnsharpExample",
+          "statement": "theorem singlet_joint_prob_Z : ∀ {η : ℝ} (h0 : 0 ≤ η) (h1 : η ≤ 1) (z z' : Fin 2),\n  QatlibQuantumInformation.Concepts.POVM.bipartiteJointProb QatlibQuantumInformation.Papers.JointMeasEUR15.singletState\n      QatlibQuantumInformation.Papers.JointMeasEUR15.sharpZ\n      (QatlibQuantumInformation.Papers.JointMeasEUR15.unsharpZ η h0 h1) z z' =\n    (1 -\n        η * QatlibQuantumInformation.Papers.JointMeasEUR15.pmSign z *\n          QatlibQuantumInformation.Papers.JointMeasEUR15.pmSign z') /\n      4",
+          "note": "Evaluates the exact joint probability p(z, z') = (1 - eta z z')/4 of Eq. (9) on the two-qubit singlet state for sharp Z and unsharp Z'."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.singlet_cond_entropy_sum_eq",
+          "module": "QatlibQuantumInformation.Papers.JointMeasEUR15.QubitUnsharpExample",
+          "statement": "theorem singlet_cond_entropy_sum_eq : ∀ {η : ℝ} (h0 : 0 ≤ η) (h1 : η ≤ 1),\n  QatlibQuantumInformation.Concepts.ShannonEntropy.condEntropyBit\n        (QatlibQuantumInformation.Concepts.POVM.bipartiteJointProb\n          QatlibQuantumInformation.Papers.JointMeasEUR15.singletState\n          QatlibQuantumInformation.Papers.JointMeasEUR15.sharpX\n          (QatlibQuantumInformation.Papers.JointMeasEUR15.unsharpX η h0 h1)) +\n      QatlibQuantumInformation.Concepts.ShannonEntropy.condEntropyBit\n        (QatlibQuantumInformation.Concepts.POVM.bipartiteJointProb\n          QatlibQuantumInformation.Papers.JointMeasEUR15.singletState\n          QatlibQuantumInformation.Papers.JointMeasEUR15.sharpZ\n          (QatlibQuantumInformation.Papers.JointMeasEUR15.unsharpZ η h0 h1)) =\n    2 * QatlibQuantumInformation.Concepts.ShannonEntropy.binaryEntropyBit ((1 + η) / 2)",
+          "note": "Evaluates the exact conditional entropy sum H_2(X|X') + H_2(Z|Z') = 2 h_2((1 + eta)/2) of Eq. (10) on the two-qubit singlet state."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qubit_entropic_steering_of_jointly_measurable",
+          "module": "QatlibQuantumInformation.Papers.JointMeasEUR15.QubitUnsharpExample",
+          "statement": "theorem qubit_entropic_steering_of_jointly_measurable : ∀ {dB Y₁ Y₂ : Type} [inst : Fintype dB] [inst_1 : Fintype Y₁] [inst_2 : Fintype Y₂] [inst_3 : DecidableEq dB]\n  (ρ : MState (Fin 2 × dB)) (B₁ : POVM Y₁ dB) (B₂ : POVM Y₂ dB),\n  QatlibQuantumInformation.Concepts.POVM.JointlyMeasurablePair B₁ B₂ →\n    1 ≤\n      QatlibQuantumInformation.Concepts.ShannonEntropy.condEntropyBit\n          (QatlibQuantumInformation.Concepts.POVM.bipartiteJointProb ρ\n            QatlibQuantumInformation.Papers.JointMeasEUR15.sharpX B₁) +\n        QatlibQuantumInformation.Concepts.ShannonEntropy.condEntropyBit\n          (QatlibQuantumInformation.Concepts.POVM.bipartiteJointProb ρ\n            QatlibQuantumInformation.Papers.JointMeasEUR15.sharpZ B₂)",
+          "note": "Instantiates Eq. (6) with the proved single-qubit bound c = 1 for sharp Pauli X and Z measurements on Alice and arbitrary jointly measurable POVMs on Bob."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.singlet_entropic_steering_in_jm_range",
+          "module": "QatlibQuantumInformation.Papers.JointMeasEUR15.QubitUnsharpExample",
+          "statement": "theorem singlet_entropic_steering_in_jm_range : ∀ {η : ℝ} (h0 : 0 ≤ η) (hjm : η ≤ 1 / √2),\n  have h1 := ⋯;\n  1 ≤\n    QatlibQuantumInformation.Concepts.ShannonEntropy.condEntropyBit\n        (QatlibQuantumInformation.Concepts.POVM.bipartiteJointProb\n          QatlibQuantumInformation.Papers.JointMeasEUR15.singletState\n          QatlibQuantumInformation.Papers.JointMeasEUR15.sharpX\n          (QatlibQuantumInformation.Papers.JointMeasEUR15.unsharpX η h0 h1)) +\n      QatlibQuantumInformation.Concepts.ShannonEntropy.condEntropyBit\n        (QatlibQuantumInformation.Concepts.POVM.bipartiteJointProb\n          QatlibQuantumInformation.Papers.JointMeasEUR15.singletState\n          QatlibQuantumInformation.Papers.JointMeasEUR15.sharpZ\n          (QatlibQuantumInformation.Papers.JointMeasEUR15.unsharpZ η h0 h1))",
+          "note": "Proves the singlet entropic steering inequality H_2(X|X') + H_2(Z|Z') >= 1 of Eq. (11) across the entire joint measurability regime 0 <= eta <= 1/sqrt(2)."
+        }
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Sec. III.B, Eqs. (12)–(15), p. 3",
+      "statement": "Combining the Devetak-Winter secret-key-rate lower bound with the tripartite entropic uncertainty relation yields K >= c - (H(X|X') + H(Z|Z')), and this lower bound is nonpositive whenever Bob's measurements are jointly measurable.",
+      "status": "proved",
+      "gap": "Algebraic derivation from Devetak-Winter and tripartite uncertainty to Eq. (15) and nonpositivity under joint measurability are proved; the asymptotic Devetak-Winter coding theorem itself is not formalized.",
+      "lean": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qkd_berta_bound_le",
+          "module": "QatlibQuantumInformation.Papers.JointMeasEUR15.EntropicSteering",
+          "statement": "theorem qkd_berta_bound_le : ∀ {K S_XE S_XB S_ZB H_XX' H_ZZ' c : ℝ},\n  S_XE - S_XB ≤ K → c ≤ S_XE + S_ZB → S_XB ≤ H_XX' → S_ZB ≤ H_ZZ' → c - (H_XX' + H_ZZ') ≤ K",
+          "note": "Proves the algebraic reduction in Eqs. (12)-(15) from the Devetak-Winter key-rate inequality, the tripartite uncertainty bound, and measurement entropy monotonicity to K >= c - (H(X|X') + H(Z|Z'))."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.JointMeasEUR15.qkd_key_bound_nonpos_of_jointly_measurable",
+          "module": "QatlibQuantumInformation.Papers.JointMeasEUR15.EntropicSteering",
+          "statement": "theorem qkd_key_bound_nonpos_of_jointly_measurable : ∀ {dA dB X₁ X₂ Y₁ Y₂ : Type} [inst : Fintype dA] [inst_1 : Fintype dB] [inst_2 : Fintype X₁] [inst_3 : Fintype X₂]\n  [inst_4 : Fintype Y₁] [inst_5 : Fintype Y₂] [inst_6 : DecidableEq dA] [inst_7 : DecidableEq dB] (ρ : MState (dA × dB))\n  (A₁ : POVM X₁ dA) (A₂ : POVM X₂ dA) (B₁ : POVM Y₁ dB) (B₂ : POVM Y₂ dB) {c : ℝ},\n  (∀ (σ : MState dA),\n      c ≤\n        (QatlibQuantumInformation.Concepts.ShannonEntropy.shannonEntropyBit fun x => ↑((A₁.measure σ) x)) +\n          QatlibQuantumInformation.Concepts.ShannonEntropy.shannonEntropyBit fun x => ↑((A₂.measure σ) x)) →\n    QatlibQuantumInformation.Concepts.POVM.JointlyMeasurablePair B₁ B₂ →\n      c -\n          (QatlibQuantumInformation.Concepts.ShannonEntropy.condEntropyBit\n              (QatlibQuantumInformation.Concepts.POVM.bipartiteJointProb ρ A₁ B₁) +\n            QatlibQuantumInformation.Concepts.ShannonEntropy.condEntropyBit\n              (QatlibQuantumInformation.Concepts.POVM.bipartiteJointProb ρ A₂ B₂)) ≤\n        0",
+          "note": "Proves that the Berta-style QKD key-rate lower bound c - (H_2(A_1|B_1) + H_2(A_2|B_2)) is nonpositive whenever Bob's POVMs are jointly measurable."
+        }
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Sec. III.C, Eq. (17) and Table I, pp. 3–4",
+      "statement": "For two-qubit Werner states of visibility p under sharp Alice and unsharp Bob Pauli measurements, steering violation requires eta * p > eta_s (approximately 0.78), and analogous bounds apply to isotropic states and three-observable Pauli sets.",
+      "status": "not_formalized",
+      "gap": "Sec. III.C Werner/isotropic state and three-observable extensions remain outside current scope.",
+      "lean": []
+    }
+  ],
+  "errata_checked": [
+    "e001",
+    "e002"
+  ]
+}
