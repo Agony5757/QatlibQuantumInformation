@@ -15,6 +15,22 @@
           "rating_source": "paper_record"
         }
       ]
+    },
+    {
+      "id": "arxiv:1504.03773",
+      "aliases": [
+        "doi:10.1103/physrevlett.116.040501"
+      ],
+      "source_version": "1504.03773v2",
+      "source_sha256": "4b5c10c133494c8f3a8e6ed00e6f08f7fe0913ee6f1f20c82be4cbd36ad117aa",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/WignerPermSym16.json",
+          "lean_commit": "90a1c9773fe4121709aa04ed4b86fd895ce80f12",
+          "rating_source": "paper_record"
+        }
+      ]
     }
   ]
 }

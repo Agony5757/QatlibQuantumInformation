@@ -18,5 +18,23 @@
     "theorems": 13,
     "title": "Joint measurability, steering and entropic uncertainty",
     "year": "2015"
+  },
+  "WignerPermSym16": {
+    "arxiv_id": "1504.03773",
+    "authors": [
+      "Huangjun Zhu"
+    ],
+    "cited_by": [],
+    "claims": 5,
+    "doi": "10.1103/PhysRevLett.116.040501",
+    "file": "metadata/papers/WignerPermSym16.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.WignerPermSym16.OrbitCommutant",
+      "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint"
+    ],
+    "supplemental_results": 4,
+    "theorems": 58,
+    "title": "Permutation Symmetry Determines the Discrete Wigner Function",
+    "year": "2016"
   }
 }

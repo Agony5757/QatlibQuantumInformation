@@ -1,4 +1,12 @@
 {
+  "OperatorFrame": {
+    "domains": [
+      "information-metrology"
+    ],
+    "file": "metadata/units/Concepts/OperatorFrame.json",
+    "level": "Concepts",
+    "title": "Operator bases, unitary symmetry groups, and commutant orbit counting"
+  },
   "POVM": {
     "domains": [
       "information-metrology"

@@ -1,4 +1,196 @@
 {
+  "QatlibQuantumInformation.Concepts.OperatorFrame.BasisPermAction.conj_basis": {
+    "file": "QatlibQuantumInformation/Concepts/OperatorFrame/SymmetryOrbits.lean",
+    "module": "QatlibQuantumInformation.Concepts.OperatorFrame.SymmetryOrbits",
+    "note": "Conjugation by `ρ g` permutes the basis elements according to `perm g`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem conj_basis : ∀ {G : Type u_1} {d : Type u_2} {ι : Type u_3} [inst : Group G] [inst_1 : Fintype d] [inst_2 : DecidableEq d]\n  {ρ : G →* ↥𝐔[d]} {B : Module.Basis ι ℂ (Matrix d d ℂ)}\n  (self : QatlibQuantumInformation.Concepts.OperatorFrame.BasisPermAction ρ B) (g : G) (i : ι),\n  QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj (ρ g) (B i) = B ((self.perm g) i)",
+    "statement_sha256": "b0728f2fd209cea62ac2cce89021fd886f7f765a33d257c63f08ce4059bca00c"
+  },
+  "QatlibQuantumInformation.Concepts.OperatorFrame.commutant_eq_span_one_of_finrank_eq_one": {
+    "file": "QatlibQuantumInformation/Concepts/OperatorFrame/SymmetryOrbits.lean",
+    "module": "QatlibQuantumInformation.Concepts.OperatorFrame.SymmetryOrbits",
+    "note": "If a commutant is one-dimensional on a nonempty Hilbert space, it equals the scalar span\nof the identity matrix.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem commutant_eq_span_one_of_finrank_eq_one : ∀ {G : Type u_1} {d : Type u_2} [inst : Group G] [inst_1 : Fintype d] [inst_2 : DecidableEq d] [Nonempty d]\n  (ρ : G →* ↥𝐔[d]),\n  Module.finrank ℂ ↥(QatlibQuantumInformation.Concepts.OperatorFrame.commutant ρ) = 1 →\n    QatlibQuantumInformation.Concepts.OperatorFrame.commutant ρ = ℂ ∙ 1",
+    "statement_sha256": "825ea7766e66b753c50b048131861656da97235b2f8fdae82759a2571b85b6de"
+  },
+  "QatlibQuantumInformation.Concepts.OperatorFrame.commutant_finrank_eq_orbit_card": {
+    "file": "QatlibQuantumInformation/Concepts/OperatorFrame/SymmetryOrbits.lean",
+    "module": "QatlibQuantumInformation.Concepts.OperatorFrame.SymmetryOrbits",
+    "note": "**Orbit–commutant dimension theorem (Lemma 1):** for any unitary representation `ρ`\npermuting an operator basis `B` indexed by a finite set `ι`, the complex dimension of the\ncommutant `commutant ρ` equals the number of orbits of `G` on `ι`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "WignerPermSym16"
+      }
+    ],
+    "statement": "theorem commutant_finrank_eq_orbit_card : ∀ {G : Type u_1} {d : Type u_2} {ι : Type u_3} [inst : Group G] [inst_1 : Fintype d] [inst_2 : DecidableEq d]\n  [inst_3 : Fintype ι] {ρ : G →* ↥𝐔[d]} {B : Module.Basis ι ℂ (Matrix d d ℂ)}\n  (act : QatlibQuantumInformation.Concepts.OperatorFrame.BasisPermAction ρ B),\n  Module.finrank ℂ ↥(QatlibQuantumInformation.Concepts.OperatorFrame.commutant ρ) =\n    Fintype.card (Quotient (MulAction.orbitRel G ι))",
+    "statement_sha256": "4841e77477e0a47db4da8e9c9c1140fa55d0e54d2c88c2bea6b4f385aaf0d2bb"
+  },
+  "QatlibQuantumInformation.Concepts.OperatorFrame.doublyTransitive_iff_stabilizer_commutant_finrank_eq_two": {
+    "file": "QatlibQuantumInformation/Concepts/OperatorFrame/SymmetryOrbits.lean",
+    "module": "QatlibQuantumInformation.Concepts.OperatorFrame.SymmetryOrbits",
+    "note": "**Double transitivity via stabilizer commutant (Lemma 2):** if a symmetry group `G` acts\ntransitively on an operator basis `B` of cardinality at least `2`, then `B` is doubly\ntransitive (supersymmetric) if and only if the stabilizer of any basis element `i₀` has a\ntwo-dimensional commutant.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "WignerPermSym16"
+      }
+    ],
+    "statement": "theorem doublyTransitive_iff_stabilizer_commutant_finrank_eq_two : ∀ {G : Type u_1} {d : Type u_2} {ι : Type u_3} [inst : Group G] [inst_1 : Fintype d] [inst_2 : DecidableEq d]\n  [inst_3 : Fintype ι] {ρ : G →* ↥𝐔[d]} {B : Module.Basis ι ℂ (Matrix d d ℂ)}\n  (act : QatlibQuantumInformation.Concepts.OperatorFrame.BasisPermAction ρ B) (i₀ : ι),\n  2 ≤ Fintype.card ι →\n    (∀ (i j : ι), ∃ g, (act.perm g) i = j) →\n      (QatlibQuantumInformation.Concepts.OperatorFrame.DoublyTransitive act ↔\n        Module.finrank ℂ\n            ↥(QatlibQuantumInformation.Concepts.OperatorFrame.commutant\n                (QatlibQuantumInformation.Concepts.OperatorFrame.restrictRep ρ (MulAction.stabilizer G i₀))) =\n          2)",
+    "statement_sha256": "8830649ee87c4c962ed15471511ee2afdd380fb0f646d5a6b02332259212cd41"
+  },
+  "QatlibQuantumInformation.Concepts.OperatorFrame.isPretransitive_iff_commutant_finrank_eq_one": {
+    "file": "QatlibQuantumInformation/Concepts/OperatorFrame/SymmetryOrbits.lean",
+    "module": "QatlibQuantumInformation.Concepts.OperatorFrame.SymmetryOrbits",
+    "note": "A unitary symmetry group acts transitively on a nonempty operator basis if and only if\nits commutant is one-dimensional.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "WignerPermSym16"
+      }
+    ],
+    "statement": "theorem isPretransitive_iff_commutant_finrank_eq_one : ∀ {G : Type u_1} {d : Type u_2} {ι : Type u_3} [inst : Group G] [inst_1 : Fintype d] [inst_2 : DecidableEq d]\n  [Fintype ι] [Nonempty ι] {ρ : G →* ↥𝐔[d]} {B : Module.Basis ι ℂ (Matrix d d ℂ)}\n  (act : QatlibQuantumInformation.Concepts.OperatorFrame.BasisPermAction ρ B),\n  MulAction.IsPretransitive G ι ↔ Module.finrank ℂ ↥(QatlibQuantumInformation.Concepts.OperatorFrame.commutant ρ) = 1",
+    "statement_sha256": "1696a3a5398bae7142af82777f6f1e018f82b49eab626ade4fdbed441b42d58b"
+  },
+  "QatlibQuantumInformation.Concepts.OperatorFrame.mem_commutant_iff": {
+    "file": "QatlibQuantumInformation/Concepts/OperatorFrame/SymmetryOrbits.lean",
+    "module": "QatlibQuantumInformation.Concepts.OperatorFrame.SymmetryOrbits",
+    "note": "Membership characterization of `commutant ρ`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem mem_commutant_iff : ∀ {G : Type u_1} {d : Type u_2} [inst : Group G] [inst_1 : Fintype d] [inst_2 : DecidableEq d] (ρ : G →* ↥𝐔[d])\n  (M : Matrix d d ℂ),\n  M ∈ QatlibQuantumInformation.Concepts.OperatorFrame.commutant ρ ↔\n    ∀ (g : G), QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj (ρ g) M = M",
+    "statement_sha256": "8e5c0687c16a9692e0df8a8a6aa790314e757c2d46d646b9ca24db4d240679ce"
+  },
+  "QatlibQuantumInformation.Concepts.OperatorFrame.mem_commutant_iff_repr_invariant": {
+    "file": "QatlibQuantumInformation/Concepts/OperatorFrame/SymmetryOrbits.lean",
+    "module": "QatlibQuantumInformation.Concepts.OperatorFrame.SymmetryOrbits",
+    "note": "An operator lies in `commutant ρ` if and only if its basis coordinates are constant on\nevery orbit of `act`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem mem_commutant_iff_repr_invariant : ∀ {G : Type u_1} {d : Type u_2} {ι : Type u_3} [inst : Group G] [inst_1 : Fintype d] [inst_2 : DecidableEq d]\n  [Fintype ι] {ρ : G →* ↥𝐔[d]} {B : Module.Basis ι ℂ (Matrix d d ℂ)}\n  (act : QatlibQuantumInformation.Concepts.OperatorFrame.BasisPermAction ρ B) (M : Matrix d d ℂ),\n  M ∈ QatlibQuantumInformation.Concepts.OperatorFrame.commutant ρ ↔\n    ∀ (g : G) (i : ι), (B.repr M) ((act.perm g) i) = (B.repr M) i",
+    "statement_sha256": "a009518122056fe3ef9e6ea5f29d8456c197b940f2978f80cead05ffcb849ded"
+  },
+  "QatlibQuantumInformation.Concepts.OperatorFrame.one_mem_commutant": {
+    "file": "QatlibQuantumInformation/Concepts/OperatorFrame/SymmetryOrbits.lean",
+    "module": "QatlibQuantumInformation.Concepts.OperatorFrame.SymmetryOrbits",
+    "note": "The identity matrix always belongs to `commutant ρ`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem one_mem_commutant : ∀ {G : Type u_1} {d : Type u_2} [inst : Group G] [inst_1 : Fintype d] [inst_2 : DecidableEq d] (ρ : G →* ↥𝐔[d]),\n  1 ∈ QatlibQuantumInformation.Concepts.OperatorFrame.commutant ρ",
+    "statement_sha256": "568094bf3593c95c74bc5cc87c664ce19742687e84d67d1e4edfc915dc276672"
+  },
+  "QatlibQuantumInformation.Concepts.OperatorFrame.repr_unitaryConj_eq": {
+    "file": "QatlibQuantumInformation/Concepts/OperatorFrame/SymmetryOrbits.lean",
+    "module": "QatlibQuantumInformation.Concepts.OperatorFrame.SymmetryOrbits",
+    "note": "For a finite operator basis permuted by `ρ`, the basis coordinates of `unitaryConj (ρ g) M`\nare obtained by permuting the basis coordinates of `M`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem repr_unitaryConj_eq : ∀ {G : Type u_1} {d : Type u_2} {ι : Type u_3} [inst : Group G] [inst_1 : Fintype d] [inst_2 : DecidableEq d]\n  [Fintype ι] {ρ : G →* ↥𝐔[d]} {B : Module.Basis ι ℂ (Matrix d d ℂ)}\n  (act : QatlibQuantumInformation.Concepts.OperatorFrame.BasisPermAction ρ B) (g : G) (M : Matrix d d ℂ) (j : ι),\n  (B.repr (QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj (ρ g) M)) j = (B.repr M) ((act.perm g)⁻¹ j)",
+    "statement_sha256": "cc84dcf42df51ee4279b4d71bb20bb0fb0850a7bd2324d80ca0c9065c29d2ff5"
+  },
+  "QatlibQuantumInformation.Concepts.OperatorFrame.trace_conjTranspose_mul_unitaryConj": {
+    "file": "QatlibQuantumInformation/Concepts/OperatorFrame/SymmetryOrbits.lean",
+    "module": "QatlibQuantumInformation.Concepts.OperatorFrame.SymmetryOrbits",
+    "note": "Unitary conjugation preserves the Hilbert–Schmidt trace inner product `Tr(Aᴴ B)`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem trace_conjTranspose_mul_unitaryConj : ∀ {d : Type u_1} [inst : Fintype d] [inst_1 : DecidableEq d] (U : ↥𝐔[d]) (A B : Matrix d d ℂ),\n  ((QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj U A).conjTranspose *\n        QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj U B).trace =\n    (A.conjTranspose * B).trace",
+    "statement_sha256": "5a1202a3136f87c16d05dc238b41ba01c5a3b50f19407aa023e2adf94093ba3a"
+  },
+  "QatlibQuantumInformation.Concepts.OperatorFrame.trace_unitaryConj": {
+    "file": "QatlibQuantumInformation/Concepts/OperatorFrame/SymmetryOrbits.lean",
+    "module": "QatlibQuantumInformation.Concepts.OperatorFrame.SymmetryOrbits",
+    "note": "Unitary conjugation preserves the trace.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem trace_unitaryConj : ∀ {d : Type u_1} [inst : Fintype d] [inst_1 : DecidableEq d] (U : ↥𝐔[d]) (A : Matrix d d ℂ),\n  (QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj U A).trace = A.trace",
+    "statement_sha256": "597c433712bba6b317c9ec8e3f902de160f958615ac132e2c2a57f93fc8ff475"
+  },
+  "QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj_add": {
+    "file": "QatlibQuantumInformation/Concepts/OperatorFrame/SymmetryOrbits.lean",
+    "module": "QatlibQuantumInformation.Concepts.OperatorFrame.SymmetryOrbits",
+    "note": "Unitary conjugation is additive in the operator argument.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem unitaryConj_add : ∀ {d : Type u_1} [inst : Fintype d] [inst_1 : DecidableEq d] (U : ↥𝐔[d]) (A B : Matrix d d ℂ),\n  QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj U (A + B) =\n    QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj U A +\n      QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj U B",
+    "statement_sha256": "74fe685dfe08d388fe21cc9b018ee84fa52da480acdc87b706e96ce922d43bd0"
+  },
+  "QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj_eq_self_iff_commute": {
+    "file": "QatlibQuantumInformation/Concepts/OperatorFrame/SymmetryOrbits.lean",
+    "module": "QatlibQuantumInformation.Concepts.OperatorFrame.SymmetryOrbits",
+    "note": "A matrix is fixed by `unitaryConj U` if and only if it commutes with `U`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem unitaryConj_eq_self_iff_commute : ∀ {d : Type u_1} [inst : Fintype d] [inst_1 : DecidableEq d] (U : ↥𝐔[d]) (M : Matrix d d ℂ),\n  QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj U M = M ↔ ↑U * M = M * ↑U",
+    "statement_sha256": "9e4e2c88ba75551141fbcd8c21cbe6ebde45e48f9799e85a60457ce616d4febc"
+  },
+  "QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj_identity": {
+    "file": "QatlibQuantumInformation/Concepts/OperatorFrame/SymmetryOrbits.lean",
+    "module": "QatlibQuantumInformation.Concepts.OperatorFrame.SymmetryOrbits",
+    "note": "Unitary conjugation preserves the identity matrix.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem unitaryConj_identity : ∀ {d : Type u_1} [inst : Fintype d] [inst_1 : DecidableEq d] (U : ↥𝐔[d]),\n  QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj U 1 = 1",
+    "statement_sha256": "75dc99efdf20f5e35e330ee2a9cb018d0f499de2d6d71b2adab0ece8207fa121"
+  },
+  "QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj_mat_mul": {
+    "file": "QatlibQuantumInformation/Concepts/OperatorFrame/SymmetryOrbits.lean",
+    "module": "QatlibQuantumInformation.Concepts.OperatorFrame.SymmetryOrbits",
+    "note": "Unitary conjugation preserves matrix multiplication.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem unitaryConj_mat_mul : ∀ {d : Type u_1} [inst : Fintype d] [inst_1 : DecidableEq d] (U : ↥𝐔[d]) (A B : Matrix d d ℂ),\n  QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj U (A * B) =\n    QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj U A *\n      QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj U B",
+    "statement_sha256": "077a54eadfddb8006333857afac5851ff5502fc17a48176cc8e9fa7c6ea17cad"
+  },
+  "QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj_mul": {
+    "file": "QatlibQuantumInformation/Concepts/OperatorFrame/SymmetryOrbits.lean",
+    "module": "QatlibQuantumInformation.Concepts.OperatorFrame.SymmetryOrbits",
+    "note": "Unitary conjugation respects group multiplication.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem unitaryConj_mul : ∀ {d : Type u_1} [inst : Fintype d] [inst_1 : DecidableEq d] (U V : ↥𝐔[d]) (A : Matrix d d ℂ),\n  QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj (U * V) A =\n    QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj U\n      (QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj V A)",
+    "statement_sha256": "73323a4aaea421ca2e12c7a239159d16223bb1bc4b5a2e9ea7e79f8170f736c8"
+  },
+  "QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj_one": {
+    "file": "QatlibQuantumInformation/Concepts/OperatorFrame/SymmetryOrbits.lean",
+    "module": "QatlibQuantumInformation.Concepts.OperatorFrame.SymmetryOrbits",
+    "note": "Unitary conjugation by the identity matrix is the identity map.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem unitaryConj_one : ∀ {d : Type u_1} [inst : Fintype d] [inst_1 : DecidableEq d] (A : Matrix d d ℂ),\n  QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj 1 A = A",
+    "statement_sha256": "d9a853ab8009a0079fdbbbcf3b4bc24b72511c572ae36e760d438377ca06b93e"
+  },
+  "QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj_smul": {
+    "file": "QatlibQuantumInformation/Concepts/OperatorFrame/SymmetryOrbits.lean",
+    "module": "QatlibQuantumInformation.Concepts.OperatorFrame.SymmetryOrbits",
+    "note": "Unitary conjugation is `ℂ`-homogeneous in the operator argument.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem unitaryConj_smul : ∀ {d : Type u_1} [inst : Fintype d] [inst_1 : DecidableEq d] (U : ↥𝐔[d]) (c : ℂ) (A : Matrix d d ℂ),\n  QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj U (c • A) =\n    c • QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj U A",
+    "statement_sha256": "704ccb15ac2f6fe3add66fae18447d35f5072e2bb8d691f7a1fa500e718e0ca0"
+  },
+  "QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj_sum": {
+    "file": "QatlibQuantumInformation/Concepts/OperatorFrame/SymmetryOrbits.lean",
+    "module": "QatlibQuantumInformation.Concepts.OperatorFrame.SymmetryOrbits",
+    "note": "Unitary conjugation distributes over finite sums.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem unitaryConj_sum : ∀ {d : Type u_1} {α : Type u_2} [inst : Fintype d] [inst_1 : DecidableEq d] (U : ↥𝐔[d]) (s : Finset α)\n  (f : α → Matrix d d ℂ),\n  QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj U (∑ i ∈ s, f i) =\n    ∑ i ∈ s, QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj U (f i)",
+    "statement_sha256": "1d6daa8d91eeab60f9824c49fdaea2d378a27a5b55ee6dc74b5856634b831d33"
+  },
   "QatlibQuantumInformation.Concepts.POVM.PostProcessing.measure_apply": {
     "file": "QatlibQuantumInformation/Concepts/POVM/JointMeasurability.lean",
     "module": "QatlibQuantumInformation.Concepts.POVM.JointMeasurability",
@@ -375,5 +567,847 @@
     ],
     "statement": "theorem singlet_joint_prob_Z : ∀ {η : ℝ} (h0 : 0 ≤ η) (h1 : η ≤ 1) (z z' : Fin 2),\n  QatlibQuantumInformation.Concepts.POVM.bipartiteJointProb QatlibQuantumInformation.Papers.JointMeasEUR15.singletState\n      QatlibQuantumInformation.Papers.JointMeasEUR15.sharpZ\n      (QatlibQuantumInformation.Papers.JointMeasEUR15.unsharpZ η h0 h1) z z' =\n    (1 -\n        η * QatlibQuantumInformation.Papers.JointMeasEUR15.pmSign z *\n          QatlibQuantumInformation.Papers.JointMeasEUR15.pmSign z') /\n      4",
     "statement_sha256": "1750ed16b328c9893ca2c1744bacef15c60a49e153411daf77ce239bf45d75bb"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.eq_haarTwoCopyTwirl_of_mem_span": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/OrbitCommutant.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.OrbitCommutant",
+    "note": "Every element of `span {I ⊗ I, SWAP}` is uniquely determined by `Tr(X)` and `Tr(SWAP * X)`\nand coincides with `haarTwoCopyTwirl X`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "WignerPermSym16"
+      }
+    ],
+    "statement": "theorem eq_haarTwoCopyTwirl_of_mem_span : ∀ {d : Type u_1} [inst : Fintype d] [inst_1 : DecidableEq d],\n  2 ≤ Fintype.card d →\n    ∀ {X M : Matrix (d × d) (d × d) ℂ},\n      X ∈ Submodule.span ℂ {1, QatlibQuantumInformation.Papers.WignerPermSym16.swapMatrix d} →\n        X.trace = M.trace →\n          (QatlibQuantumInformation.Papers.WignerPermSym16.swapMatrix d * X).trace =\n              (QatlibQuantumInformation.Papers.WignerPermSym16.swapMatrix d * M).trace →\n            X = QatlibQuantumInformation.Papers.WignerPermSym16.haarTwoCopyTwirl M",
+    "statement_sha256": "28f224e155562c7985d5862ff4b195065c2da2061800dc8cf0f0fa0f979a6858"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.eq_pauliMat": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "Every `2 × 2` complex matrix admits a Pauli decomposition.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "WignerPermSym16",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem eq_pauliMat : ∀ (M : Matrix (Fin 2) (Fin 2) ℂ),\n  M =\n    QatlibQuantumInformation.Papers.WignerPermSym16.pauliMat ((M 0 0 + M 1 1) / 2) ((M 0 1 + M 1 0) / 2)\n      (Complex.I * (M 0 1 - M 1 0) / 2) ((M 0 0 - M 1 1) / 2)",
+    "statement_sha256": "c3bfc9b3fb3c4b7623d7d17fff366948411c54550c06abd22f20ff4b4a3aa99e"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.eq_smul_one_of_commute_hwDisp": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "Any matrix commuting with every Heisenberg–Weyl displacement operator `hwDisp p n μ`\nis a scalar multiple of the identity (irreducibility of the Heisenberg–Weyl group).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "WignerPermSym16",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem eq_smul_one_of_commute_hwDisp : ∀ (p n : ℕ) [inst : Fact (Nat.Prime p)] (hp_odd : Odd p)\n  {W :\n    Matrix (QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n)\n      (QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n) ℂ},\n  (∀ (ν : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n      QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj\n          (QatlibQuantumInformation.Papers.WignerPermSym16.hwDispU p n hp_odd ν) W =\n        W) →\n    ∃ c, W = c • 1",
+    "statement_sha256": "8a37fc097ab5c587dbc6e43e813d5d52ebeac8690152c0bc8d998f3573e6df82"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.finrank_span_one_parityOp": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "For odd prime `p` and `n ≥ 1`, the identity and parity operator span a two-dimensional\nsubspace of `Matrix (Reg p n) (Reg p n) ℂ`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "WignerPermSym16"
+      }
+    ],
+    "statement": "theorem finrank_span_one_parityOp : ∀ (p n : ℕ) [Fact (Nat.Prime p)],\n  Odd p →\n    1 ≤ n → Module.finrank ℂ ↥(Submodule.span ℂ {1, QatlibQuantumInformation.Papers.WignerPermSym16.parityOp p n}) = 2",
+    "statement_sha256": "9ca98325cc06b806aac99abd39789d2d3413f528a6b471ea705f2768867eb7f2"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.finrank_span_one_swapMatrix": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/OrbitCommutant.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.OrbitCommutant",
+    "note": "For `2 ≤ Fintype.card d`, the identity and SWAP operators span a two-dimensional\nsubspace of `Matrix (d × d) (d × d) ℂ`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "WignerPermSym16",
+        "supplemental": "s004"
+      }
+    ],
+    "statement": "theorem finrank_span_one_swapMatrix : ∀ {d : Type u_1} [inst : Fintype d] [inst_1 : DecidableEq d],\n  2 ≤ Fintype.card d →\n    Module.finrank ℂ ↥(Submodule.span ℂ {1, QatlibQuantumInformation.Papers.WignerPermSym16.swapMatrix d}) = 2",
+    "statement_sha256": "6cca8253c1ac39b98107e68dc74610ea3042d218672469b4d57abdabda800b76"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.half_add_half_zmod": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "Half-factor identity `(2 : ZMod p)⁻¹ + (2 : ZMod p)⁻¹ = 1` for odd prime `p`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "WignerPermSym16",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem half_add_half_zmod : ∀ (p : ℕ) [inst : Fact (Nat.Prime p)], Odd p → 2⁻¹ + 2⁻¹ = 1",
+    "statement_sha256": "491fcd37c3a9553c4ee8be3f53f5685b65f1a60a6b55de2e6cfaa492cfda60cc"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp_conjTranspose": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "Hermitian conjugate of a displacement operator equals the inverse displacement.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "WignerPermSym16",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem hwDisp_conjTranspose : ∀ (p n : ℕ) [inst : Fact (Nat.Prime p)],\n  Odd p →\n    ∀ (μ : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n      (QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n μ).conjTranspose =\n        QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n (-μ)",
+    "statement_sha256": "119ec837eeed495ef940773c04fb75b8ed94f46e2a6d8e5faddbab79bcd869ed"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp_conj_phasePointOp": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "Heisenberg–Weyl covariance of the Wootters phase-point operators:\n`D_ν V_μ D_ν† = V_{μ + ν}`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "WignerPermSym16"
+      }
+    ],
+    "statement": "theorem hwDisp_conj_phasePointOp : ∀ (p n : ℕ) [inst : Fact (Nat.Prime p)] (hp_odd : Odd p)\n  (ν μ : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n  QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj\n      (QatlibQuantumInformation.Papers.WignerPermSym16.hwDispU p n hp_odd ν)\n      (QatlibQuantumInformation.Papers.WignerPermSym16.phasePointOp p n hp_odd μ) =\n    QatlibQuantumInformation.Papers.WignerPermSym16.phasePointOp p n hp_odd (μ + ν)",
+    "statement_sha256": "3cf8fa73fe6bc97cca3e723a0075f709705696b4a3ccaf2a535a8c80385d7643"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp_expansion": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "Every matrix on `Reg p n` expands uniquely in the orthogonal basis `hwDisp p n μ`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "WignerPermSym16",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem hwDisp_expansion : ∀ (p n : ℕ) [inst : Fact (Nat.Prime p)]\n  (M :\n    Matrix (QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n)\n      (QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n) ℂ),\n  M =\n    ∑ μ,\n      (((QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n μ).conjTranspose * M).trace / ↑p ^ n) •\n        QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n μ",
+    "statement_sha256": "7528a6ebcca5b4126281800ac43f59cb6d1e80626757b334782f639e41f57d0d"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp_mem_unitaryGroup": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "Every displacement operator `hwDisp p n μ` is unitary.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "WignerPermSym16",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem hwDisp_mem_unitaryGroup : ∀ (p n : ℕ) [inst : Fact (Nat.Prime p)],\n  Odd p →\n    ∀ (μ : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n      QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n μ ∈\n        𝐔[QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n]",
+    "statement_sha256": "6fde4b111b218c7f44eb302d474ff9b790db21f9477678c468538ac455cd4c21"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp_mul": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "Weyl multiplication law for `hwDisp` in odd prime-power dimension `p^n`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "WignerPermSym16",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem hwDisp_mul : ∀ (p n : ℕ) [inst : Fact (Nat.Prime p)],\n  Odd p →\n    ∀ (μ ν : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n      QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n μ *\n          QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n ν =\n        QatlibQuantumInformation.Papers.WignerPermSym16.omegaPow p (2⁻¹ * (μ.2 ⬝ᵥ ν.1 - μ.1 ⬝ᵥ ν.2)) •\n          QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n (μ + ν)",
+    "statement_sha256": "b0d0706b36ebc7de15eb86215d78dedc5f23e1c12d72b469b379514eef562bcd"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp_zero": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "`hwDisp p n 0 = 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "WignerPermSym16",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem hwDisp_zero : ∀ (p n : ℕ), QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n 0 = 1",
+    "statement_sha256": "2352a18658c0fbfe8f0b1215615949afdb7d3cc5e91ed995974841c23cbd3974"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.kroneckerBasis_apply": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/OrbitCommutant.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.OrbitCommutant",
+    "note": "The basis elements of `kroneckerBasis B` are the Kronecker products `B p.1 ⊗ₖ B p.2`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "WignerPermSym16",
+        "supplemental": "s004"
+      }
+    ],
+    "statement": "theorem kroneckerBasis_apply : ∀ {d : Type u_1} {ι : Type u_2} [inst : Fintype d] [inst_1 : DecidableEq d] [inst_2 : Fintype ι]\n  [inst_3 : DecidableEq ι] (B : Module.Basis ι ℂ (Matrix d d ℂ)) (p : ι × ι),\n  (QatlibQuantumInformation.Papers.WignerPermSym16.kroneckerBasis B) p =\n    Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (B p.1) (B p.2)",
+    "statement_sha256": "2c88662deb80d769e1e0e3b5cc00df287abbf9dc247e2d7be664b489efb61b49"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.omegaPow_add": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "For prime `p`, `omegaPow p` is an additive character on `ZMod p`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "WignerPermSym16",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem omegaPow_add : ∀ (p : ℕ) [inst : Fact (Nat.Prime p)] (a b : ZMod p),\n  QatlibQuantumInformation.Papers.WignerPermSym16.omegaPow p (a + b) =\n    QatlibQuantumInformation.Papers.WignerPermSym16.omegaPow p a *\n      QatlibQuantumInformation.Papers.WignerPermSym16.omegaPow p b",
+    "statement_sha256": "7b2b53abe76200f4b5be54d3b23d8e19438df769f63486305154ca1281623cb4"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.omegaPow_ne_one_of_ne_zero": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "For prime `p` and nonzero `c : ZMod p`, `omegaPow p c ≠ 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "WignerPermSym16",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem omegaPow_ne_one_of_ne_zero : ∀ (p : ℕ) [inst : Fact (Nat.Prime p)] {c : ZMod p},\n  c ≠ 0 → QatlibQuantumInformation.Papers.WignerPermSym16.omegaPow p c ≠ 1",
+    "statement_sha256": "a72b63f274a8726b7360e640777d2a9557cd2f7c5b4031fe085330157e12e879"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.omegaPow_zero": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "`omegaPow p 0 = 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "WignerPermSym16",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem omegaPow_zero : ∀ (p : ℕ), QatlibQuantumInformation.Papers.WignerPermSym16.omegaPow p 0 = 1",
+    "statement_sha256": "2a53f60fc0de60b84c86a41d4b55ebe84e0e0036ffd34a3c2ffe7783ad98d5f4"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.parityOp_conj_hwDisp": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "Conjugating a Heisenberg–Weyl displacement operator by parity negates its phase-space label:\n`P D_μ P = D_{-μ}`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "WignerPermSym16",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem parityOp_conj_hwDisp : ∀ (p n : ℕ) [inst : NeZero p] (μ : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n  QatlibQuantumInformation.Papers.WignerPermSym16.parityOp p n *\n        QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n μ *\n      QatlibQuantumInformation.Papers.WignerPermSym16.parityOp p n =\n    QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n (-μ)",
+    "statement_sha256": "180b99a2ab807121690acd216533732dc49a5e0a76a05cc780782a364c1a78e4"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.parityOp_hermitian": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "`parityOp p n` is Hermitian.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "WignerPermSym16",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem parityOp_hermitian : ∀ (p n : ℕ),\n  (QatlibQuantumInformation.Papers.WignerPermSym16.parityOp p n).conjTranspose =\n    QatlibQuantumInformation.Papers.WignerPermSym16.parityOp p n",
+    "statement_sha256": "a41b9371bc6deaf7780e366c1abde1ef36b55c9e30fa38aaa5db38eb9f495472"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.parityOp_mem_unitaryGroup": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "`parityOp p n` is unitary.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "WignerPermSym16",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem parityOp_mem_unitaryGroup : ∀ (p n : ℕ) [inst : NeZero p],\n  QatlibQuantumInformation.Papers.WignerPermSym16.parityOp p n ∈\n    𝐔[QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n]",
+    "statement_sha256": "5f6aabbb22360c04d9557961f6a7f91ea29e6d3af4dc1163a8a8616b68d928b7"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.parityOp_mul_self": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "`parityOp p n` is an involution: `P * P = 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "WignerPermSym16",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem parityOp_mul_self : ∀ (p n : ℕ) [inst : NeZero p],\n  QatlibQuantumInformation.Papers.WignerPermSym16.parityOp p n *\n      QatlibQuantumInformation.Papers.WignerPermSym16.parityOp p n =\n    1",
+    "statement_sha256": "07c9b3fa725c815538cdaf19d93ba4afb4228c37697529c630cab1d05fa7893c"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.pauliMat_injective": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "The Pauli coordinates `(t, x, y, z)` of `pauliMat t x y z` are uniquely determined.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "WignerPermSym16",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem pauliMat_injective : ∀ {t₁ x₁ y₁ z₁ t₂ x₂ y₂ z₂ : ℂ},\n  QatlibQuantumInformation.Papers.WignerPermSym16.pauliMat t₁ x₁ y₁ z₁ =\n      QatlibQuantumInformation.Papers.WignerPermSym16.pauliMat t₂ x₂ y₂ z₂ →\n    t₁ = t₂ ∧ x₁ = x₂ ∧ y₁ = y₂ ∧ z₁ = z₂",
+    "statement_sha256": "8cebed5e17e82ac1564df3d8fc1ee9763ea7326771b2068c78b6d4b8bf904c52"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.phasePointOpBasis_apply": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "Evaluation of `phasePointOpBasis` on `μ` returns `phasePointOp p n hp_odd μ`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "WignerPermSym16"
+      }
+    ],
+    "statement": "theorem phasePointOpBasis_apply : ∀ (p n : ℕ) [inst : Fact (Nat.Prime p)] (hp_odd : Odd p)\n  (μ : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n  (QatlibQuantumInformation.Papers.WignerPermSym16.phasePointOpBasis p n hp_odd) μ =\n    QatlibQuantumInformation.Papers.WignerPermSym16.phasePointOp p n hp_odd μ",
+    "statement_sha256": "e9395513f34b6c99cf0ec64d27e8b2791a6aeec21a76f8dafb9b3da04252c038"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.phasePointOp_eq_hwDisp_mul_parityOp": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "Explicit displacement-parity form `V_μ = D_{2μ} P` (Eq. (4) of arXiv:1504.03773v2).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "WignerPermSym16"
+      }
+    ],
+    "statement": "theorem phasePointOp_eq_hwDisp_mul_parityOp : ∀ (p n : ℕ) [inst : Fact (Nat.Prime p)] (hp_odd : Odd p)\n  (μ : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n  QatlibQuantumInformation.Papers.WignerPermSym16.phasePointOp p n hp_odd μ =\n    QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n (μ + μ) *\n      QatlibQuantumInformation.Papers.WignerPermSym16.parityOp p n",
+    "statement_sha256": "ad65764b552def6d53eb865c1973280c8f1ae2b0cf821873733ddd6d31dc163a"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.phasePointOp_hermitian": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "Every Wootters phase-point operator is Hermitian.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "WignerPermSym16"
+      }
+    ],
+    "statement": "theorem phasePointOp_hermitian : ∀ (p n : ℕ) [inst : Fact (Nat.Prime p)] (hp_odd : Odd p)\n  (μ : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n  (QatlibQuantumInformation.Papers.WignerPermSym16.phasePointOp p n hp_odd μ).conjTranspose =\n    QatlibQuantumInformation.Papers.WignerPermSym16.phasePointOp p n hp_odd μ",
+    "statement_sha256": "3063b5edbf4ac19659e38693e9c3d42d24911ba1edfd2d910b68ea31eace3a90"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.phasePointOp_mul_self": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "Every Wootters phase-point operator is an involution (`V_μ^2 = I`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "WignerPermSym16"
+      }
+    ],
+    "statement": "theorem phasePointOp_mul_self : ∀ (p n : ℕ) [inst : Fact (Nat.Prime p)] (hp_odd : Odd p)\n  (μ : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n  QatlibQuantumInformation.Papers.WignerPermSym16.phasePointOp p n hp_odd μ *\n      QatlibQuantumInformation.Papers.WignerPermSym16.phasePointOp p n hp_odd μ =\n    1",
+    "statement_sha256": "cc5cc1b85334bd2c7a84df2191e12064207043da58a101ba0360ff5e8099fa3d"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.phasePointOp_zero": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "`phasePointOp p n hp_odd 0 = parityOp p n`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "WignerPermSym16"
+      }
+    ],
+    "statement": "theorem phasePointOp_zero : ∀ (p n : ℕ) [inst : Fact (Nat.Prime p)] (hp_odd : Odd p),\n  QatlibQuantumInformation.Papers.WignerPermSym16.phasePointOp p n hp_odd 0 =\n    QatlibQuantumInformation.Papers.WignerPermSym16.parityOp p n",
+    "statement_sha256": "347ab85f58405a93262960ded648bb08a7cc9665a5f9e7f99c1237f2eee7a02e"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.qubit_clifford_orbit_ge_six": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "Any non-scalar `2 × 2` matrix has at least `6` distinct images under conjugation by\nelements of `qubitCliffordSubgroup`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "WignerPermSym16",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem qubit_clifford_orbit_ge_six : ∀ (t x y z : ℂ),\n  x ≠ 0 ∨ y ≠ 0 ∨ z ≠ 0 →\n    ∃ f,\n      Function.Injective fun k =>\n        QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj (↑(f k))\n          (QatlibQuantumInformation.Papers.WignerPermSym16.pauliMat t x y z)",
+    "statement_sha256": "a5f1cfbab93309a0ced9c9a6f50122c5c59e2bb4f3416e18de30ddf1f20660e4"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.star_omegaPow": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "Complex conjugation inverts `omegaPow p a` to `omegaPow p (-a)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "WignerPermSym16",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem star_omegaPow : ∀ (p : ℕ) [inst : Fact (Nat.Prime p)] (a : ZMod p),\n  star (QatlibQuantumInformation.Papers.WignerPermSym16.omegaPow p a) =\n    QatlibQuantumInformation.Papers.WignerPermSym16.omegaPow p (-a)",
+    "statement_sha256": "e3058abcda4e0d6a77ab4800894f68c8454b251874ceb083493c04f7ccd43f2b"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.sum_omegaPow_reg": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "Character orthogonality sum over the register space `Reg p n`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "WignerPermSym16",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem sum_omegaPow_reg : ∀ (p n : ℕ) [inst : Fact (Nat.Prime p)] (v : QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n),\n  ∑ u, QatlibQuantumInformation.Papers.WignerPermSym16.omegaPow p (v ⬝ᵥ u) = if v = 0 then ↑p ^ n else 0",
+    "statement_sha256": "24488d21882f802d03c1eda46611f230dba7313c16d5bac9bd910945ae0f68c8"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.sum_omegaPow_zmod": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "Character orthogonality sum over `ZMod p`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "WignerPermSym16",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem sum_omegaPow_zmod : ∀ (p : ℕ) [inst : Fact (Nat.Prime p)] (c : ZMod p),\n  ∑ u, QatlibQuantumInformation.Papers.WignerPermSym16.omegaPow p (c * u) = if c = 0 then ↑p else 0",
+    "statement_sha256": "19d12e66c5245a8735dabe093cad643cb6019b7969f4382c7160d082a46cf80e"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.swapMatrix_mem_twoCopy_commutant": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/OrbitCommutant.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.OrbitCommutant",
+    "note": "`swapMatrix d` commutes with every Kronecker square `U ⊗ₖ U`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "WignerPermSym16",
+        "supplemental": "s004"
+      }
+    ],
+    "statement": "theorem swapMatrix_mem_twoCopy_commutant : ∀ {G : Type u_1} {d : Type u_2} [inst : Group G] [inst_1 : Fintype d] [inst_2 : DecidableEq d] (ρ : G →* ↥𝐔[d]),\n  QatlibQuantumInformation.Papers.WignerPermSym16.swapMatrix d ∈\n    QatlibQuantumInformation.Concepts.OperatorFrame.commutant\n      (QatlibQuantumInformation.Papers.WignerPermSym16.twoCopyRep ρ)",
+    "statement_sha256": "41a4a55349e4bfcdda23922600f72d91718df7125df3435c16223b834f5847e5"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.swapMatrix_mul_self": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/OrbitCommutant.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.OrbitCommutant",
+    "note": "`swapMatrix d` is an involution: `SWAP * SWAP = 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "WignerPermSym16",
+        "supplemental": "s004"
+      }
+    ],
+    "statement": "theorem swapMatrix_mul_self : ∀ (d : Type u_1) [inst : Fintype d] [inst_1 : DecidableEq d],\n  QatlibQuantumInformation.Papers.WignerPermSym16.swapMatrix d *\n      QatlibQuantumInformation.Papers.WignerPermSym16.swapMatrix d =\n    1",
+    "statement_sha256": "0706a2a66eef4cac0d13618c3a33d9e5daf1bdae3003b190259ef6a0f2335ed4"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.theorem1_supersymmetric_iff_two_copy_commutant": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/OrbitCommutant.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.OrbitCommutant",
+    "note": "**Theorem 1 (commutant form, arXiv:1504.03773v2):** for a finite operator basis `B` of\ncardinality at least `2` permuted by a unitary group `ρ : G →* U(d)`, `B` is supersymmetric\n(doubly transitive) if and only if the two-copy commutant has dimension `2`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "WignerPermSym16"
+      }
+    ],
+    "statement": "theorem theorem1_supersymmetric_iff_two_copy_commutant : ∀ {G : Type u_1} {d : Type u_2} {ι : Type u_3} [inst : Group G] [inst_1 : Fintype d] [inst_2 : DecidableEq d]\n  [inst_3 : Fintype ι] [DecidableEq ι] {ρ : G →* ↥𝐔[d]} {B : Module.Basis ι ℂ (Matrix d d ℂ)}\n  (act : QatlibQuantumInformation.Concepts.OperatorFrame.BasisPermAction ρ B),\n  2 ≤ Fintype.card ι →\n    (QatlibQuantumInformation.Concepts.OperatorFrame.DoublyTransitive act ↔\n      Module.finrank ℂ\n          ↥(QatlibQuantumInformation.Concepts.OperatorFrame.commutant\n              (QatlibQuantumInformation.Papers.WignerPermSym16.twoCopyRep ρ)) =\n        2)",
+    "statement_sha256": "a402e50bd2b2ac74a311467f66c897eb32db3cf1e095a20dfbe26eb4a31d3c4a"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.theorem1_supersymmetric_iff_unitary_two_design": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/OrbitCommutant.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.OrbitCommutant",
+    "note": "**Theorem 1 (full unitary 2-design equivalence, arXiv:1504.03773v2):** for a Hilbert space\nof dimension `d ≥ 2` and a finite unitary symmetry group `G` permuting an operator basis `B`,\nthe following are equivalent:\n1. `B` is supersymmetric (doubly transitive);\n2. the two-copy commutant of `ρ` has complex dimension `2`;\n3. the two-copy commutant of `ρ` equals `span {I ⊗ I, SWAP}`;\n4. `ρ` is a unitary 2-design in the sense of Eq. (2): `twoCopyTwirl ρ M = haarTwoCopyTwirl M`\n   for every bipartite operator `M`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "WignerPermSym16"
+      }
+    ],
+    "statement": "theorem theorem1_supersymmetric_iff_unitary_two_design : ∀ {G : Type u_1} {d : Type u_2} {ι : Type u_3} [inst : Group G] [inst_1 : Fintype G] [inst_2 : Fintype d]\n  [inst_3 : DecidableEq d] [Fintype ι] [DecidableEq ι] {ρ : G →* ↥𝐔[d]} {B : Module.Basis ι ℂ (Matrix d d ℂ)}\n  (act : QatlibQuantumInformation.Concepts.OperatorFrame.BasisPermAction ρ B),\n  2 ≤ Fintype.card d →\n    (QatlibQuantumInformation.Concepts.OperatorFrame.DoublyTransitive act ↔\n        Module.finrank ℂ\n            ↥(QatlibQuantumInformation.Concepts.OperatorFrame.commutant\n                (QatlibQuantumInformation.Papers.WignerPermSym16.twoCopyRep ρ)) =\n          2) ∧\n      (Module.finrank ℂ\n              ↥(QatlibQuantumInformation.Concepts.OperatorFrame.commutant\n                  (QatlibQuantumInformation.Papers.WignerPermSym16.twoCopyRep ρ)) =\n            2 ↔\n          QatlibQuantumInformation.Concepts.OperatorFrame.commutant\n              (QatlibQuantumInformation.Papers.WignerPermSym16.twoCopyRep ρ) =\n            Submodule.span ℂ {1, QatlibQuantumInformation.Papers.WignerPermSym16.swapMatrix d}) ∧\n        (QatlibQuantumInformation.Concepts.OperatorFrame.commutant\n              (QatlibQuantumInformation.Papers.WignerPermSym16.twoCopyRep ρ) =\n            Submodule.span ℂ {1, QatlibQuantumInformation.Papers.WignerPermSym16.swapMatrix d} ↔\n          ∀ (M : Matrix (d × d) (d × d) ℂ),\n            QatlibQuantumInformation.Papers.WignerPermSym16.twoCopyTwirl ρ M =\n              QatlibQuantumInformation.Papers.WignerPermSym16.haarTwoCopyTwirl M)",
+    "statement_sha256": "16f6783a223a27a1cca3034c4e008117b6237126acf463fd697c0a9b8a62987f"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.theorem2_odd_prime_power_exact_wootters": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "Corollary of Theorem 2: imposing unit trace `Tr(B 0) = 1` and the involutory condition\n`B 0 * B 0 = 1` uniquely fixes `B μ = phasePointOp p n hp_odd μ` for every `μ`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "WignerPermSym16"
+      }
+    ],
+    "statement": "theorem theorem2_odd_prime_power_exact_wootters : ∀ {p n : ℕ} [inst : Fact (Nat.Prime p)] (hp_odd : Odd p),\n  1 ≤ n →\n    ∀ {α β : ℂ},\n      β ≠ 0 →\n        ∀\n          {B :\n            QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n →\n              Matrix (QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n)\n                (QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n) ℂ},\n          (∀ (μ : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n              B μ = α • 1 + β • QatlibQuantumInformation.Papers.WignerPermSym16.phasePointOp p n hp_odd μ) →\n            (B 0).trace = 1 →\n              B 0 * B 0 = 1 →\n                ∀ (μ : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n                  B μ = QatlibQuantumInformation.Papers.WignerPermSym16.phasePointOp p n hp_odd μ",
+    "statement_sha256": "7013af8511c822b5d5cf86cbb8786cd41b7137402a17dedefda443df00b8c547"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.theorem2_odd_prime_power_uniqueness": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "**Theorem 2 (odd prime-power uniqueness, arXiv:1504.03773v2):**\nIn dimension `q = p^n` (`p` odd prime, `n ≥ 1`), suppose `B` is any Heisenberg–Weyl covariant\noperator basis whose origin element `B 0` is stabilized by a unitary subgroup `ρS : S →* U(q)`\nsuch that:\n1. the commutant of `ρS` has dimension `2` (equivalent via Lemma 2 to double transitivity /\n   supersymmetry of the full symmetry group), and\n2. `ρS` contains a phase-space inversion unitary `U` (`U D_μ U† = D_{-μ}`) that is\n   projectively centralized by `S` (`∀ s, ∃ φ, ρS s U (ρS s)† = φ • U`).\n\nThen `B` must be an affine Wootters phase-point basis: there exist unique scalars `α, β ∈ ℂ`\nwith `β ≠ 0` such that `B μ = α • I + β • V_μ` for all `μ ∈ PhaseSpace p n`.\nMoreover, if `Tr(B 0) = 1` and `(B 0) ^ 2 = 1`, then `B μ = V_μ` for all `μ` (or for `p^n > 1`,\n`α = 0` and `β = 1`, up to the involutory sign fixed by `Tr(B 0) = 1`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "WignerPermSym16"
+      }
+    ],
+    "statement": "theorem theorem2_odd_prime_power_uniqueness : ∀ {S : Type u_1} [inst : Group S] (p n : ℕ) [inst_1 : Fact (Nat.Prime p)] (hp_odd : Odd p),\n  1 ≤ n →\n    ∀\n      (B :\n        Module.Basis (QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n) ℂ\n          (Matrix (QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n)\n            (QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n) ℂ)),\n      (∀ (ν μ : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n          QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj\n              (QatlibQuantumInformation.Papers.WignerPermSym16.hwDispU p n hp_odd ν) (B μ) =\n            B (μ + ν)) →\n        ∀ (ρS : S →* ↥𝐔[QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n]),\n          B 0 ∈ QatlibQuantumInformation.Concepts.OperatorFrame.commutant ρS →\n            Module.finrank ℂ ↥(QatlibQuantumInformation.Concepts.OperatorFrame.commutant ρS) = 2 →\n              ∀ (U : ↥𝐔[QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n]),\n                (∀ (μ : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n                    QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj U\n                        (QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n μ) =\n                      QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n (-μ)) →\n                  (∀ (s : S), ∃ φ, QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj (ρS s) ↑U = φ • ↑U) →\n                    ∃ α β,\n                      β ≠ 0 ∧\n                        ∀ (μ : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n                          B μ = α • 1 + β • QatlibQuantumInformation.Papers.WignerPermSym16.phasePointOp p n hp_odd μ",
+    "statement_sha256": "2732b5a7c255a4e92500b52cb94eb7e352572fedec655e0d36422417d780049b"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.theorem2_qubit_no_clifford_covariant_basis": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "**Theorem 2 (qubit nonexistence, arXiv:1504.03773v2):**\nFor a single qubit (`d = 2`), there is no `4`-element operator basis of `Matrix (Fin 2) (Fin 2) ℂ`\nthat is covariant (permuted under unitary conjugation) under the single-qubit Clifford group.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "WignerPermSym16"
+      }
+    ],
+    "statement": "theorem theorem2_qubit_no_clifford_covariant_basis : ∀ {ι : Type u_1} [Fintype ι] [DecidableEq ι] (B : Module.Basis ι ℂ (Matrix (Fin 2) (Fin 2) ℂ)),\n  IsEmpty\n    (QatlibQuantumInformation.Concepts.OperatorFrame.BasisPermAction\n      QatlibQuantumInformation.Papers.WignerPermSym16.qubitCliffordSubgroup.subtype B)",
+    "statement_sha256": "35cb6cae11176048e50600d3f4e1bd9dbe4c0fb0506a9f36cf8a7716ffb464bd"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.trace_hwDisp": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "Trace of `hwDisp p n μ` is `p^n` at `μ = 0` and `0` otherwise.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "WignerPermSym16",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem trace_hwDisp : ∀ (p n : ℕ) [inst : Fact (Nat.Prime p)] (μ : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n  (QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n μ).trace = if μ = 0 then ↑p ^ n else 0",
+    "statement_sha256": "60c8f9e238a315727d16abe1a72e4ed812c777238b321d2ea1b262633dbde389"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.trace_hwDisp_conjTranspose_mul": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "Hilbert–Schmidt orthogonality of Heisenberg–Weyl displacement operators.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "WignerPermSym16",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem trace_hwDisp_conjTranspose_mul : ∀ (p n : ℕ) [inst : Fact (Nat.Prime p)],\n  Odd p →\n    ∀ (μ ν : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n      ((QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n μ).conjTranspose *\n            QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n ν).trace =\n        if μ = ν then ↑p ^ n else 0",
+    "statement_sha256": "0550ae452002c1e879e946c56958bdd91835c636c7797b523f4e8b1a63f598c4"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.trace_one_prod": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/OrbitCommutant.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.OrbitCommutant",
+    "note": "Trace of the bipartite identity matrix is `|d| ^ 2`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "WignerPermSym16",
+        "supplemental": "s004"
+      }
+    ],
+    "statement": "theorem trace_one_prod : ∀ (d : Type u_1) [inst : Fintype d] [inst_1 : DecidableEq d], Matrix.trace 1 = ↑(Fintype.card d) ^ 2",
+    "statement_sha256": "59231e301a6e9d88638ab4a3843d6ed855ff078f864a10a2b13ee1073e0cc404"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.trace_parityOp": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "For odd prime `p`, `Tr(parityOp p n) = 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "WignerPermSym16",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem trace_parityOp : ∀ (p n : ℕ) [inst : Fact (Nat.Prime p)],\n  Odd p → (QatlibQuantumInformation.Papers.WignerPermSym16.parityOp p n).trace = 1",
+    "statement_sha256": "e780188bc52cd70751193ba164826550ba6dc2a2077e40fcc4e8422e0ab648ba"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.trace_phasePointOp": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "Every Wootters phase-point operator has trace `1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "WignerPermSym16"
+      }
+    ],
+    "statement": "theorem trace_phasePointOp : ∀ (p n : ℕ) [inst : Fact (Nat.Prime p)] (hp_odd : Odd p)\n  (μ : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n  (QatlibQuantumInformation.Papers.WignerPermSym16.phasePointOp p n hp_odd μ).trace = 1",
+    "statement_sha256": "0dc2efd287bd9d62649d2ae431fb8c6b5e97120dd1952139a59d9917d1d512bf"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.trace_phasePointOp_mul": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "Hilbert–Schmidt orthogonality of Wootters phase-point operators:\n`Tr(V_μ V_ν) = p^n δ_{μ,ν}`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "WignerPermSym16"
+      }
+    ],
+    "statement": "theorem trace_phasePointOp_mul : ∀ (p n : ℕ) [inst : Fact (Nat.Prime p)] (hp_odd : Odd p)\n  (μ ν : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n  (QatlibQuantumInformation.Papers.WignerPermSym16.phasePointOp p n hp_odd μ *\n        QatlibQuantumInformation.Papers.WignerPermSym16.phasePointOp p n hp_odd ν).trace =\n    if μ = ν then ↑p ^ n else 0",
+    "statement_sha256": "89e531f563ae57c4256ea26821ccfc47b7c497bd2bf7caebd2ce6d361cdf6576"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.trace_swapMatrix": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/OrbitCommutant.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.OrbitCommutant",
+    "note": "Trace of `swapMatrix d` is `|d|`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "WignerPermSym16",
+        "supplemental": "s004"
+      }
+    ],
+    "statement": "theorem trace_swapMatrix : ∀ (d : Type u_1) [inst : Fintype d] [inst_1 : DecidableEq d],\n  (QatlibQuantumInformation.Papers.WignerPermSym16.swapMatrix d).trace = ↑(Fintype.card d)",
+    "statement_sha256": "7681533ccceb6d21bf72e8646163b6367b14ee7fe0ca09ba812c7323039c9ae2"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.trace_twoCopyTwirl": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/OrbitCommutant.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.OrbitCommutant",
+    "note": "`twoCopyTwirl ρ` preserves `Tr(M)` and `Tr(SWAP * M)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "WignerPermSym16",
+        "supplemental": "s004"
+      }
+    ],
+    "statement": "theorem trace_twoCopyTwirl : ∀ {G : Type u_1} {d : Type u_2} [inst : Group G] [inst_1 : Fintype G] [Nonempty G] [inst_3 : Fintype d]\n  [inst_4 : DecidableEq d] (ρ : G →* ↥𝐔[d]) (M : Matrix (d × d) (d × d) ℂ),\n  (QatlibQuantumInformation.Papers.WignerPermSym16.twoCopyTwirl ρ M).trace = M.trace ∧\n    (QatlibQuantumInformation.Papers.WignerPermSym16.swapMatrix d *\n          QatlibQuantumInformation.Papers.WignerPermSym16.twoCopyTwirl ρ M).trace =\n      (QatlibQuantumInformation.Papers.WignerPermSym16.swapMatrix d * M).trace",
+    "statement_sha256": "368a61ca016701bc2277042a04adbe2b35e576edcbb5078feef617f3a60d5012"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.twoCopyTwirl_eq_self_of_mem_commutant": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/OrbitCommutant.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.OrbitCommutant",
+    "note": "`twoCopyTwirl ρ` fixes every element of the two-copy commutant.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "WignerPermSym16",
+        "supplemental": "s004"
+      }
+    ],
+    "statement": "theorem twoCopyTwirl_eq_self_of_mem_commutant : ∀ {G : Type u_1} {d : Type u_2} [inst : Group G] [inst_1 : Fintype G] [Nonempty G] [inst_3 : Fintype d]\n  [inst_4 : DecidableEq d] (ρ : G →* ↥𝐔[d]) {M : Matrix (d × d) (d × d) ℂ},\n  M ∈\n      QatlibQuantumInformation.Concepts.OperatorFrame.commutant\n        (QatlibQuantumInformation.Papers.WignerPermSym16.twoCopyRep ρ) →\n    QatlibQuantumInformation.Papers.WignerPermSym16.twoCopyTwirl ρ M = M",
+    "statement_sha256": "eda4113271430a815fe9e4585eadbeedd8ede29393be2d19198c8313f81f0d64"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.twoCopyTwirl_mem_commutant": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/OrbitCommutant.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.OrbitCommutant",
+    "note": "`twoCopyTwirl ρ M` always lies in the two-copy commutant of `ρ`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "WignerPermSym16",
+        "supplemental": "s004"
+      }
+    ],
+    "statement": "theorem twoCopyTwirl_mem_commutant : ∀ {G : Type u_1} {d : Type u_2} [inst : Group G] [inst_1 : Fintype G] [inst_2 : Fintype d] [inst_3 : DecidableEq d]\n  (ρ : G →* ↥𝐔[d]) (M : Matrix (d × d) (d × d) ℂ),\n  QatlibQuantumInformation.Papers.WignerPermSym16.twoCopyTwirl ρ M ∈\n    QatlibQuantumInformation.Concepts.OperatorFrame.commutant\n      (QatlibQuantumInformation.Papers.WignerPermSym16.twoCopyRep ρ)",
+    "statement_sha256": "9c8db518174ee75724eb655373556572df3a15de48f1e7b937c6a1e2ebd6c98f"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.two_ne_zero_zmod": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "For an odd prime `p`, `(2 : ZMod p) ≠ 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "WignerPermSym16",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem two_ne_zero_zmod : ∀ (p : ℕ) [inst : Fact (Nat.Prime p)], Odd p → 2 ≠ 0",
+    "statement_sha256": "a51d68e4ebcb0fcefb2dbc17627979e6cd0acea19b87a4a1ccb28bbf68b83225"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.unitaryConj_qubitHU": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "Action of `qubitHU` on `pauliMat t x y z`: `(x, y, z) ↦ (z, -y, x)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "WignerPermSym16",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem unitaryConj_qubitHU : ∀ (t x y z : ℂ),\n  QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj QatlibQuantumInformation.Papers.WignerPermSym16.qubitHU\n      (QatlibQuantumInformation.Papers.WignerPermSym16.pauliMat t x y z) =\n    QatlibQuantumInformation.Papers.WignerPermSym16.pauliMat t z (-y) x",
+    "statement_sha256": "8b1640e3a460e0b36a5b2edc918f15a5e0072eacb1159547af9772f44cc896cd"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.unitaryConj_qubitSU": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "Action of `qubitSU` on `pauliMat t x y z`: `(x, y, z) ↦ (-y, x, z)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "WignerPermSym16",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem unitaryConj_qubitSU : ∀ (t x y z : ℂ),\n  QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj QatlibQuantumInformation.Papers.WignerPermSym16.qubitSU\n      (QatlibQuantumInformation.Papers.WignerPermSym16.pauliMat t x y z) =\n    QatlibQuantumInformation.Papers.WignerPermSym16.pauliMat t (-y) x z",
+    "statement_sha256": "2ffca7d0ec521c96c2ae13f45f35240b92b2ae08e1a0e4c20c832047b1dab3f3"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.unitaryConj_qubitXU": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "Action of `qubitXU` on `pauliMat t x y z`: `(x, y, z) ↦ (x, -y, -z)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "WignerPermSym16",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem unitaryConj_qubitXU : ∀ (t x y z : ℂ),\n  QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj QatlibQuantumInformation.Papers.WignerPermSym16.qubitXU\n      (QatlibQuantumInformation.Papers.WignerPermSym16.pauliMat t x y z) =\n    QatlibQuantumInformation.Papers.WignerPermSym16.pauliMat t x (-y) (-z)",
+    "statement_sha256": "3ca8cd83fef86409a7e8d8377c2fa9cb3a1aedd47cdc15d9f619f30e5ac64a6b"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.unitaryConj_qubitZU": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "Action of `qubitZU` on `pauliMat t x y z`: `(x, y, z) ↦ (-x, -y, z)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "WignerPermSym16",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem unitaryConj_qubitZU : ∀ (t x y z : ℂ),\n  QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj QatlibQuantumInformation.Papers.WignerPermSym16.qubitZU\n      (QatlibQuantumInformation.Papers.WignerPermSym16.pauliMat t x y z) =\n    QatlibQuantumInformation.Papers.WignerPermSym16.pauliMat t (-x) (-y) z",
+    "statement_sha256": "47faa938eba34f6dfa46c55e8f7c6a22a64edf10007bd9538c6cfdafb4168d4c"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.unitaryConj_twoCopyRep_kronecker": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/OrbitCommutant.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.OrbitCommutant",
+    "note": "Unitary conjugation by `twoCopyRep ρ g` factors over Kronecker products.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "WignerPermSym16",
+        "supplemental": "s004"
+      }
+    ],
+    "statement": "theorem unitaryConj_twoCopyRep_kronecker : ∀ {G : Type u_1} {d : Type u_2} [inst : Group G] [inst_1 : Fintype d] [inst_2 : DecidableEq d] (ρ : G →* ↥𝐔[d]) (g : G)\n  (A B : Matrix d d ℂ),\n  QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj\n      ((QatlibQuantumInformation.Papers.WignerPermSym16.twoCopyRep ρ) g)\n      (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) A B) =\n    Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj (ρ g) A)\n      (QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj (ρ g) B)",
+    "statement_sha256": "7c26aa8789a0c4f54e411221948c3a86cbb85641b2cc89114749e5b5e535e55f"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.unitary_eq_smul_parityOp_of_conj_hwDisp": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "Any unitary `U` satisfying `U D_μ U† = D_{-μ}` for all `μ` is a nonzero scalar multiple of\nthe parity operator `parityOp p n`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "WignerPermSym16"
+      }
+    ],
+    "statement": "theorem unitary_eq_smul_parityOp_of_conj_hwDisp : ∀ (p n : ℕ) [inst : Fact (Nat.Prime p)],\n  Odd p →\n    ∀ (U : ↥𝐔[QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n]),\n      (∀ (μ : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n          QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj U\n              (QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n μ) =\n            QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n (-μ)) →\n        ∃ c, c ≠ 0 ∧ ↑U = c • QatlibQuantumInformation.Papers.WignerPermSym16.parityOp p n",
+    "statement_sha256": "33044995a819b7d87b706247df07e389a4f3f2daea3caf1b3a7b3f7d9f42df11"
+  },
+  "QatlibQuantumInformation.Papers.WignerPermSym16.wigner_expansion": {
+    "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
+    "module": "QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint",
+    "note": "Discrete Wigner expansion of any operator `M` in the Wootters phase-point operator basis:\n`M = ∑_μ (Tr(M V_μ) / p^n) • V_μ`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "WignerPermSym16"
+      }
+    ],
+    "statement": "theorem wigner_expansion : ∀ (p n : ℕ) [inst : Fact (Nat.Prime p)] (hp_odd : Odd p)\n  (M :\n    Matrix (QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n)\n      (QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n) ℂ),\n  M =\n    ∑ μ,\n      ((M * QatlibQuantumInformation.Papers.WignerPermSym16.phasePointOp p n hp_odd μ).trace / ↑p ^ n) •\n        QatlibQuantumInformation.Papers.WignerPermSym16.phasePointOp p n hp_odd μ",
+    "statement_sha256": "79adeb09215f37f80c22b0db54b9ed5f06229a595c1508322c7da0900cd23e7a"
   }
 }

@@ -1,0 +1,15 @@
+{
+  "id": "OperatorFrame",
+  "level": "Concepts",
+  "title": "Operator bases, unitary symmetry groups, and commutant orbit counting",
+  "summary": "Unitary conjugation on finite-dimensional complex matrix algebras, commutant subspaces of unitary representations, permutation actions on operator bases, the orbit-commutant dimension equality, transitivity characterization, and the stabilizer-commutant criterion for double transitivity (supersymmetry).",
+  "domains": [
+    "information-metrology"
+  ],
+  "modules": [
+    {
+      "module": "QatlibQuantumInformation.Concepts.OperatorFrame.SymmetryOrbits",
+      "file": "QatlibQuantumInformation/Concepts/OperatorFrame/SymmetryOrbits.lean"
+    }
+  ]
+}
