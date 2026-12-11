@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "library": "QatlibQuantumInformation",
+  "repository": "Agony5757/QatlibQuantumInformation",
+  "source_plan": "quantph-intake-10000-20261201 / domain-plan (QatlibQuantumInformation: D08, D09, D13, D15)",
+  "papers": [
+    {
+      "field": "D08",
+      "field_name": "不相容观测、联合可测性与不确定关系",
+      "paper_id": "JointMeasEUR15",
+      "arxiv_id": "1410.1148",
+      "source_version": "1410.1148v2",
+      "qatlas_id": "qa_01m0qv3ntx9trwejv1y2qcmnhb",
+      "doi": "10.1103/PhysRevA.91.012115",
+      "source_pdf_sha256": "8a7d8ee73e3dd680cb971df31aec8d21a72c2f764b6e28bc2715cd361509d17c",
+      "title": "Joint measurability, steering and entropic uncertainty",
+      "authors": ["H. S. Karthik", "A. R. Usha Devi", "A. K. Rajagopal"],
+      "year": "2015",
+      "target": "联合可测性、导引与熵不确定关系的数学联系：联合可测 POVM 的主 POVM 后处理结构、任意双体态下熵导引不等式、单态双比特非锐测量解析例与 1/√2 兼容性阈值，以及 QKD 密钥率下界归零推论。"
+    },
+    {
+      "field": "D09",
+      "field_name": "量子失谐及超越纠缠的关联",
+      "paper_id": "DiscordUpper12",
+      "arxiv_id": "1111.3837",
+      "source_version": "1111.3837v4",
+      "qatlas_id": "qa_01m0qv1bmptdaj7zaevcebvmpa",
+      "doi": "10.1103/PhysRevA.85.032109",
+      "source_pdf_sha256": "3511e9053a66e192b3cd8a4ced875e099e54e3d9a8a33c0d09e3bbc09da7f64b",
+      "title": "Necessary and sufficient condition for saturating the upper bound of quantum discord",
+      "authors": ["Zhengjun Xi", "Xiao-Ming Lu", "Xiaoguang Wang", "Yongming Li"],
+      "year": "2012",
+      "target": "量子失谐上界 D(A|B) ≤ S(B)、三体纯态单配权衡 D(A|B)+J(E|B)=S(B)、混态推广、取等充要条件与 Araki–Lieb 等号刻画，以及 2×4 显式例子与两比特混态严格不等式。"
+    },
+    {
+      "field": "D13",
+      "field_name": "量子克隆、广播与可分发性",
+      "paper_id": "AxisymmetricClone10",
+      "arxiv_id": "1007.0780",
+      "source_version": "1007.0780v3",
+      "qatlas_id": "qa_01m0qv0ef783xnd099dphmd12q",
+      "doi": "10.1103/PhysRevA.82.042330",
+      "source_pdf_sha256": "bc06a5e7c03cb43e34fb0296591850d6979e915d41a0a8b184bbceb6d100804b",
+      "title": "Optimal cloning of qubits given by arbitrary axisymmetric distribution on Bloch sphere",
+      "authors": ["Karol Bartkiewicz", "Adam Miranowicz"],
+      "year": "2010",
+      "target": "Bloch 球轴对称分布下的最优 1→2 量子比特克隆：等距变换约化态与单副本保真度、Choi 矩阵对称约化与最优性证明、经典特例（UC 5/6、PCC、MPCC）以及 6 门 3 比特实现电路。"
+    },
+    {
+      "field": "D15",
+      "field_name": "离散 Wigner 函数与准概率表示",
+      "paper_id": "WignerPermSym16",
+      "arxiv_id": "1504.03773",
+      "source_version": "1504.03773v2",
+      "qatlas_id": "qa_01m0qv43060pmt70fe0a357syr",
+      "doi": "10.1103/PhysRevLett.116.040501",
+      "source_pdf_sha256": "4b5c10c133494c8f3a8e6ed00e6f08f7fe0913ee6f1f20c82be4cbd36ad117aa",
+      "title": "Permutation Symmetry Determines the Discrete Wigner Function",
+      "authors": ["Huangjun Zhu"],
+      "year": "2016",
+      "target": "以置换对称性刻画离散 Wigner 函数：轨道数=交换子维数（Lemma 1）、双传递稳定子刻画（Lemma 2）、超对称算子基等价于酉 2-design（Theorem 1）、奇素数幂维 Wootters 相点算子基与 Clifford 协变唯一性（Theorem 2）。"
+    }
+  ]
+}
