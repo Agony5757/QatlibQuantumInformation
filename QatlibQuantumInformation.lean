@@ -6,6 +6,8 @@ public import QatlibQuantumInformation.Concepts.ShannonEntropy.ConditionalEntrop
 public import QatlibQuantumInformation.Papers.AxisymClone10.AxisymmetricIsometry
 public import QatlibQuantumInformation.Papers.AxisymClone10.ChoiOptimality
 public import QatlibQuantumInformation.Papers.AxisymClone10.CloningCircuit
+public import QatlibQuantumInformation.Papers.DiscordUpper12.QuantumDiscord
+public import QatlibQuantumInformation.Papers.DiscordUpper12.UpperBoundSaturation
 public import QatlibQuantumInformation.Papers.JointMeasEUR15.EntropicSteering
 public import QatlibQuantumInformation.Papers.JointMeasEUR15.QubitUnsharpExample
 public import QatlibQuantumInformation.Papers.WignerPermSym16.OrbitCommutant
