@@ -1,0 +1,93 @@
+{
+  "paper_id": "RevMultiUR23",
+  "source_sha256": "795f46ba377bdc59f90b60ece335f45e6c26bf27e403ee0f922105c32547d72a",
+  "library_commit": "e13a3db670715ffdec1e78d1df7e33d0f1d875af",
+  "dimensions": {
+    "math": {
+      "target": "Operator sesquilinear form Cauchy-Schwarz inequality (Eqs. 6-10) and PSD trace-square bound (Eq. 15), mixed-state two-observable reverse uncertainty relations (Eqs. 14, 16, 17) with explicit qubit witness resolving Mondal's divergence, purity estimation bounds (Sec. II.C), and unified recursive auxiliary-operator framework for N-observable reverse uncertainty relations (Eqs. 4, 22-27).",
+      "boundary": "Formally proves all finite-dimensional algebraic and spectral inequalities for arbitrary density matrices and finite families of Hermitian observables. Numerical comparison plots for specific spin-1/2 and spin-1 trajectories are illustrative rather than additional analytic theorems.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.RevMultiUR23.opForm_cauchy_schwarz": {
+              "coverage": "full",
+              "note": "Unconditional operator Cauchy-Schwarz inequality Eqs. (6)-(10)."
+            },
+            "QatlibQuantumInformation.Papers.RevMultiUR23.trace_sq_le_sq_trace_of_posSemidef": {
+              "coverage": "full",
+              "note": "PSD trace-square inequality Eq. (15)."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.RevMultiUR23.reverse_uncertainty_eq14_16_17": {
+              "coverage": "full",
+              "note": "Reverse uncertainty relations Eqs. (14), (16), and (17)."
+            },
+            "QatlibQuantumInformation.Papers.RevMultiUR23.mondal_divergence_fixed_witness": {
+              "coverage": "full",
+              "note": "Explicit qubit witness resolving Mondal's divergence."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.RevMultiUR23.purity_bounds": {
+              "coverage": "full",
+              "note": "State-purity estimation bounds from Sec. II.C."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.RevMultiUR23.unified_framework_eq4": {
+              "coverage": "full",
+              "note": "Unified recursive auxiliary-operator framework Eq. (4)."
+            },
+            "QatlibQuantumInformation.Papers.RevMultiUR23.unified_step_identity": {
+              "coverage": "full",
+              "note": "Recursive step algebraic identity."
+            },
+            "QatlibQuantumInformation.Papers.RevMultiUR23.unifiedStepGain_nonneg": {
+              "coverage": "full",
+              "note": "Nonnegativity of each recursive gain."
+            },
+            "QatlibQuantumInformation.Papers.RevMultiUR23.unified_reverse_bound_general": {
+              "coverage": "full",
+              "note": "General N-observable recursive reverse bound."
+            },
+            "QatlibQuantumInformation.Papers.RevMultiUR23.reverse_uncertainty_eq26": {
+              "coverage": "full",
+              "note": "Multi-observable reverse bound Eq. (26)."
+            },
+            "QatlibQuantumInformation.Papers.RevMultiUR23.reverse_uncertainty_multi_eq27": {
+              "coverage": "full",
+              "note": "N-observable reverse bound Eq. (27)."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "The paper establishes exact finite-dimensional variance-sum upper bounds with no asymptotic limit claims."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "The paper contains no quantum gate circuit constructions."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "The paper does not analyze quantum circuit or algorithmic resource costs."
+    }
+  }
+}

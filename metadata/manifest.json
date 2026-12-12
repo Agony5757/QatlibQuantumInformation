@@ -4,7 +4,7 @@
     {
       "repository": "Agony5757/QatlibQuantumInformation",
       "namespace": "QatlibQuantumInformation",
-      "commit": "1d89e2897b5b47421886f4f093eea8f3363956d7",
+      "commit": "e13a3db670715ffdec1e78d1df7e33d0f1d875af",
       "lean_toolchain": "leanprover/lean4:v4.35.0"
     }
   ],
@@ -17,7 +17,8 @@
     "1351d79f00c4a3044c61f1b83aa41d2577b7efb6",
     "66f4b75313cbcb222729c03e82202bb30b5322d6",
     "ec2ec36350444e3267b71ad4cb85a0a70b1ae925",
-    "2ca422b5f4a47cce00bc1c42e9a28f1708398ada"
+    "2ca422b5f4a47cce00bc1c42e9a28f1708398ada",
+    "1d89e2897b5b47421886f4f093eea8f3363956d7"
   ],
-  "transition_sha256": "4386f2a7afb0861cd4abb2dc06c1dd8060ec454946786331fa4ca1209469aece"
+  "transition_sha256": "615349165a97dfbd276decfb41b56b235f0f88a75aa989a4a085cc96d88a0267"
 }

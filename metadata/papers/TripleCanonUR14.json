@@ -1,0 +1,305 @@
+{
+  "id": "TripleCanonUR14",
+  "cite_key": "TripleCanonUR14",
+  "title": "Heisenberg Uncertainty Relation for Three Canonical Observables",
+  "authors": [
+    "Spiros Kechrimparis",
+    "Stefan Weigert"
+  ],
+  "year": "2014",
+  "arxiv_id": "1407.0083",
+  "doi": "10.1103/PhysRevA.90.062118",
+  "venue": "Physical Review A 90, 062118 (2014)",
+  "summary": "Establishes tight multiplicative and additive Heisenberg-type uncertainty relations for the canonical triple of observables (p, q, r = -q - p). Formally proves the canonical commutator brackets, impossibility of four equicommuting linear observables (Sec. II), the threefold SL(2, Z) modular symmetry relations (Sec. III), the Robertson-Schrodinger inequality from first principles in arbitrary complex inner-product spaces, the global algebraic proof and unique equality conditions for the multiplicative triple uncertainty relation Delta_p Delta_q Delta_r >= (hbar / sqrt(3))^(3/2) (Eqs. 5-6), the additive triple uncertainty relation Eq. (33), saturation by the squeezed minimum-uncertainty state |Xi_0> and its >10% lower product than the vacuum state (Sec. IV-V), and the positivity and threefold phase-space symmetry of the corresponding Wigner function.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/1407.0083v2",
+    "version": "v2",
+    "sha256": "c31b5c57ef3ec549c74c9633fdf31c66df225335f8de4de0b7e4009209a24247"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Secs. II-III, Eqs. (1)-(4), (10)-(15), pp. 1-4",
+      "statement": "The canonical triple (p, q, r = -q - p) has uniform pairwise canonical brackets [q, p] = [p, r] = [r, q] = i*hbar, no four linear combinations of p and q can pairwise commute with equal nonzero magnitude, and the cyclic triple symmetry satisfies the SL(2, Z) modular relations.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. II-III, Eqs. (5)-(9), pp. 2-4",
+      "statement": "For any normalized state in a complex inner-product space supporting symmetric canonical operators (p, q, r = -q - p), the Robertson-Schrodinger inequality holds and implies the tight multiplicative triple uncertainty relation Delta_p * Delta_q * Delta_r >= (hbar / sqrt(3))^(3/2) (Eqs. 5-6), together with the covariance-dependent bound and exact saturation conditions.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. VI, Eq. (33), p. 7",
+      "statement": "The variances of the canonical triple (p, q, r = -q - p) satisfy the tight additive uncertainty relation Var(p) + Var(q) + Var(r) >= sqrt(3) * hbar (Eq. 33) and its covariance-sharpened form.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Secs. IV-V, Eqs. (24)-(32), pp. 4-6",
+      "statement": "The optimal squeezed Gaussian state |Xi_0> saturates the Robertson-Schrodinger inequality and both the multiplicative and additive triple uncertainty relations with a strictly positive threefold-symmetric Wigner function, achieving a triple uncertainty product more than 10% below the harmonic-oscillator vacuum state.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TripleCanonUR14.canonicalTriple_brackets",
+      "claims": [
+        "c001"
+      ],
+      "note": "Uniform pairwise canonical commutator brackets for (p, q, r = -q - p)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TripleCanonUR14.no_four_equicommuting_linear_observables",
+      "claims": [
+        "c001"
+      ],
+      "note": "Four-observable maximality: no four linear combinations of (p, q) have equal nonzero commutators."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TripleCanonUR14.threefold_symmetry_modular_relations",
+      "claims": [
+        "c001"
+      ],
+      "note": "Threefold SL(2, Z) modular symmetry relations for the canonical triple."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TripleCanonUR14.CanonicalStateData.robertson_schrodinger",
+      "claims": [
+        "c002"
+      ],
+      "note": "First-principles Robertson-Schrodinger inequality in arbitrary complex inner-product spaces."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TripleCanonUR14.triple_product_covariance_bound",
+      "claims": [
+        "c002"
+      ],
+      "note": "Covariance-dependent multiplicative triple uncertainty bound."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TripleCanonUR14.heisenberg_triple_product_ur",
+      "claims": [
+        "c002"
+      ],
+      "note": "Tight multiplicative triple uncertainty relation Eqs. (5)-(6) with exact saturation conditions."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TripleCanonUR14.triple_sum_covariance_bound",
+      "claims": [
+        "c003"
+      ],
+      "note": "Covariance-dependent additive triple uncertainty bound."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TripleCanonUR14.heisenberg_triple_sum_ur",
+      "claims": [
+        "c003"
+      ],
+      "note": "Tight additive triple uncertainty relation Eq. (33)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TripleCanonUR14.squeezed_saturates_robertson_schrodinger",
+      "claims": [
+        "c004"
+      ],
+      "note": "Squeezed Gaussian state |Xi_0> saturates the Robertson-Schrodinger inequality."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TripleCanonUR14.optimal_squeezed_state_saturates",
+      "claims": [
+        "c004"
+      ],
+      "note": "Optimal squeezed state |Xi_0> simultaneously saturates the multiplicative and additive triple bounds."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TripleCanonUR14.vacuum_state_comparison",
+      "claims": [
+        "c004"
+      ],
+      "note": "Quantitative comparison showing >10% improvement of |Xi_0> over the vacuum state."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TripleCanonUR14.wignerOptimal_properties",
+      "claims": [
+        "c004"
+      ],
+      "note": "Positivity and threefold phase-space symmetry of the optimal state's Wigner function."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TripleCanonUR14.CanonicalStateData.centeredR_eq",
+      "claims": [
+        "c002"
+      ],
+      "note": "Auxiliary CanonicalStateData projection for centered r = -q - p."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TripleCanonUR14.CanonicalStateData.comm_eq",
+      "claims": [
+        "c002"
+      ],
+      "note": "Auxiliary CanonicalStateData projection for the canonical commutator."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TripleCanonUR14.CanonicalStateData.norm_eq_one",
+      "claims": [
+        "c002"
+      ],
+      "note": "Auxiliary CanonicalStateData projection for state normalization."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TripleCanonUR14.CanonicalStateData.p_symm",
+      "claims": [
+        "c002"
+      ],
+      "note": "Auxiliary CanonicalStateData projection for symmetry of p."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TripleCanonUR14.CanonicalStateData.q_symm",
+      "claims": [
+        "c002"
+      ],
+      "note": "Auxiliary CanonicalStateData projection for symmetry of q."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TripleCanonUR14.CanonicalStateData.varR_eq",
+      "claims": [
+        "c002"
+      ],
+      "note": "Variance expansion Var(r) = Var(p) + Var(q) + 2 Cov(p, q)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TripleCanonUR14.tripleConst_eq_inv_sin",
+      "claims": [
+        "c002"
+      ],
+      "note": "Constant identity 2 / sqrt(3) = (sin(pi/3))^-1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TripleCanonUR14.tripleConst_eq_sqrt",
+      "claims": [
+        "c002"
+      ],
+      "note": "Constant identity for the triple uncertainty constant."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TripleCanonUR14.tripleConst_pos",
+      "claims": [
+        "c002"
+      ],
+      "note": "Positivity of the triple uncertainty constant."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TripleCanonUR14.tripleConst_sq",
+      "claims": [
+        "c002"
+      ],
+      "note": "Square identity for the triple uncertainty constant."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [
+    {
+      "target": "InfDimWSU25",
+      "kind": "related",
+      "locator": "Sec. II",
+      "note": "Both formalize variance-based uncertainty relations on general complex inner-product spaces beyond finite dimensions."
+    }
+  ],
+  "coverage_claims": {
+    "math": {
+      "rank": "A",
+      "target": "Canonical triple brackets and four-observable maximality (Sec. II), threefold SL(2, Z) symmetry (Sec. III), first-principles Robertson-Schrodinger and tight multiplicative triple uncertainty relation Eqs. (5)-(6) with saturation conditions, additive triple uncertainty relation Eq. (33), and optimal squeezed state |Xi_0> saturation, >10% vacuum comparison, and Wigner function positivity/symmetry (Secs. IV-V).",
+      "boundary": "Formally proves all analytical uncertainty bounds, algebraic maximality, modular symmetry, squeezed-state saturation, vacuum comparison, and Gaussian Wigner properties in arbitrary complex inner-product spaces supporting symmetric canonical operators. Unbounded self-adjoint domain construction on L^2(R) is abstracted via the CanonicalStateData inner-product interface.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TripleCanonUR14.CanonicalStateData.robertson_schrodinger",
+          "coverage": "full",
+          "note": "First-principles Robertson-Schrodinger inequality."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TripleCanonUR14.canonicalTriple_brackets",
+          "coverage": "full",
+          "note": "Uniform canonical brackets for (p, q, r)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TripleCanonUR14.heisenberg_triple_product_ur",
+          "coverage": "full",
+          "note": "Global algebraic proof and unique equality conditions for Eqs. (5)-(6)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TripleCanonUR14.heisenberg_triple_sum_ur",
+          "coverage": "full",
+          "note": "Tight additive triple uncertainty relation Eq. (33)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TripleCanonUR14.no_four_equicommuting_linear_observables",
+          "coverage": "full",
+          "note": "Four-observable maximality proof."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TripleCanonUR14.optimal_squeezed_state_saturates",
+          "coverage": "full",
+          "note": "Squeezed state |Xi_0> saturates both triple bounds."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TripleCanonUR14.squeezed_saturates_robertson_schrodinger",
+          "coverage": "full",
+          "note": "Squeezed state |Xi_0> saturates Robertson-Schrodinger."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TripleCanonUR14.threefold_symmetry_modular_relations",
+          "coverage": "full",
+          "note": "SL(2, Z) threefold symmetry relations."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TripleCanonUR14.triple_product_covariance_bound",
+          "coverage": "full",
+          "note": "Covariance-dependent multiplicative triple bound."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TripleCanonUR14.triple_sum_covariance_bound",
+          "coverage": "full",
+          "note": "Covariance-dependent additive triple bound."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TripleCanonUR14.vacuum_state_comparison",
+          "coverage": "full",
+          "note": "Exact >10% improvement over vacuum state."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TripleCanonUR14.wignerOptimal_properties",
+          "coverage": "full",
+          "note": "Positivity and threefold symmetry of optimal Wigner function."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper establishes exact three-observable canonical uncertainty constants with no asymptotic scaling claims."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper contains no quantum gate circuit constructions."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The paper does not analyze quantum circuit or algorithmic resource costs."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e13a3db670715ffdec1e78d1df7e33d0f1d875af"
+  }
+}

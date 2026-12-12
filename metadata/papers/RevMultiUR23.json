@@ -1,0 +1,314 @@
+{
+  "id": "RevMultiUR23",
+  "cite_key": "RevMultiUR23",
+  "title": "Stronger Reverse Uncertainty Relation for Multiple Incompatible Observables",
+  "authors": [
+    "Xiao Zheng",
+    "Ai-Ling Ji",
+    "Guo-Feng Zhang"
+  ],
+  "year": "2023",
+  "arxiv_id": "2308.13332",
+  "venue": "arXiv:2308.13332v1 (2023)",
+  "summary": "Develops stronger finite-dimensional reverse uncertainty relations for two and N incompatible observables in arbitrary mixed states. Formally proves the positive semidefiniteness of the density-matrix operator form and Cauchy-Schwarz inequality (Eqs. 6-10), the PSD trace-square bound (Eq. 15), the two-observable reverse uncertainty relations Eqs. (14), (16), and (17), the purity estimation lower/upper bounds (Sec. II.C), an explicit qubit witness showing the bound remains finite where Mondal's earlier bound diverges, and the unified recursive auxiliary-operator framework (Eqs. 4, 22-27) yielding multi-observable reverse uncertainty relations for arbitrary N observables.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2308.13332v1",
+    "version": "v1",
+    "sha256": "795f46ba377bdc59f90b60ece335f45e6c26bf27e403ee0f922105c32547d72a"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. II.A, Eqs. (6)-(10) and (15), pp. 2-3",
+      "statement": "The state-dependent operator sesquilinear form (X, Y)_rho = Tr(X^dagger Y rho) is positive semidefinite and satisfies the Cauchy-Schwarz inequality |(X, Y)_rho|^2 <= (X, X)_rho (Y, Y)_rho (Eqs. 6-10), while every PSD matrix P satisfies Tr(P^2) <= (Tr P)^2 (Eq. 15).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. II.A-B, Eqs. (14), (16)-(17), pp. 2-4",
+      "statement": "For any mixed state rho and two Hermitian observables A, B, the variance sum satisfies the reverse uncertainty bounds Eqs. (14), (16), and (17), which remain finite and nontrivial on qubit states where Mondal's inverse-variance bound diverges.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. II.C, pp. 4-5",
+      "statement": "Inverting the mixed-state reverse uncertainty relation yields explicit state-purity bounds relating Tr(rho^2) to observable variances and commutators/anticommutators.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Sec. III, Eqs. (4), (22)-(27), pp. 5-7",
+      "statement": "The unified recursive auxiliary-operator construction (Eq. 4) satisfies a monotone step gain identity and yields explicit generalized reverse uncertainty relations Eqs. (26)-(27) for any finite family of N Hermitian observables.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.RevMultiUR23.opForm_cauchy_schwarz",
+      "claims": [
+        "c001"
+      ],
+      "note": "Operator sesquilinear Cauchy-Schwarz inequality Eqs. (6)-(10)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.RevMultiUR23.trace_sq_le_sq_trace_of_posSemidef",
+      "claims": [
+        "c001"
+      ],
+      "note": "PSD trace-square inequality Eq. (15)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.RevMultiUR23.reverse_uncertainty_eq14_16_17",
+      "claims": [
+        "c002"
+      ],
+      "note": "Two-observable reverse uncertainty relations Eqs. (14), (16), and (17)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.RevMultiUR23.mondal_divergence_fixed_witness",
+      "claims": [
+        "c002"
+      ],
+      "note": "Explicit qubit witness resolving Mondal's reverse-bound divergence."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.RevMultiUR23.purity_bounds",
+      "claims": [
+        "c003"
+      ],
+      "note": "State-purity estimation bounds from Sec. II.C."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.RevMultiUR23.unified_framework_eq4",
+      "claims": [
+        "c004"
+      ],
+      "note": "Unified recursive auxiliary-operator framework Eq. (4)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.RevMultiUR23.unified_step_identity",
+      "claims": [
+        "c004"
+      ],
+      "note": "Single-step algebraic identity for the recursive framework."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.RevMultiUR23.unifiedStepGain_nonneg",
+      "claims": [
+        "c004"
+      ],
+      "note": "Nonnegativity of each recursive step gain."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.RevMultiUR23.unified_reverse_bound_general",
+      "claims": [
+        "c004"
+      ],
+      "note": "General N-observable recursive reverse uncertainty bound."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.RevMultiUR23.reverse_uncertainty_eq26",
+      "claims": [
+        "c004"
+      ],
+      "note": "Explicit multi-observable reverse uncertainty relation Eq. (26)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.RevMultiUR23.reverse_uncertainty_multi_eq27",
+      "claims": [
+        "c004"
+      ],
+      "note": "Explicit N-observable reverse uncertainty relation Eq. (27)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.RevMultiUR23.centeredMat_isHermitian",
+      "claims": [
+        "c001"
+      ],
+      "note": "Hermiticity of centered observable matrix."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.RevMultiUR23.genComm_add_genAntiComm_norm_sq",
+      "claims": [
+        "c002"
+      ],
+      "note": "Generalized commutator-anticommutator norm-square identity."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.RevMultiUR23.opForm_add_right",
+      "claims": [
+        "c001"
+      ],
+      "note": "Right additivity of the operator sesquilinear form."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.RevMultiUR23.opForm_conj_symm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Conjugate symmetry of the operator sesquilinear form."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.RevMultiUR23.opForm_maxMixedState",
+      "claims": [
+        "c001"
+      ],
+      "note": "Evaluation of operator form on maximally mixed state."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.RevMultiUR23.opForm_self_eq_ofReal",
+      "claims": [
+        "c001"
+      ],
+      "note": "Reality of diagonal operator form."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.RevMultiUR23.opForm_self_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Nonnegativity of diagonal operator form."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.RevMultiUR23.opForm_smul_left",
+      "claims": [
+        "c001"
+      ],
+      "note": "Left conjugate-homogeneity of the operator sesquilinear form."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.RevMultiUR23.opForm_smul_right",
+      "claims": [
+        "c001"
+      ],
+      "note": "Right homogeneity of the operator sesquilinear form."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.RevMultiUR23.opForm_sub_left",
+      "claims": [
+        "c001"
+      ],
+      "note": "Left subtraction linearity of the operator sesquilinear form."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.RevMultiUR23.opForm_sub_right",
+      "claims": [
+        "c001"
+      ],
+      "note": "Right subtraction linearity of the operator sesquilinear form."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.RevMultiUR23.quadOp_posSemidef",
+      "claims": [
+        "c001"
+      ],
+      "note": "Positive semidefiniteness of quadratic operator X^dagger X."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.RevMultiUR23.trace_rho_quadOp",
+      "claims": [
+        "c001"
+      ],
+      "note": "Trace identity linking quadOp and opForm."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [
+    {
+      "target": "SumUncertWeak26",
+      "kind": "related",
+      "locator": "Sec. II",
+      "note": "Both formalize reverse uncertainty relations for sums of variances in finite-dimensional Hilbert spaces."
+    }
+  ],
+  "coverage_claims": {
+    "math": {
+      "rank": "A",
+      "target": "Operator sesquilinear form Cauchy-Schwarz inequality (Eqs. 6-10) and PSD trace-square bound (Eq. 15), mixed-state two-observable reverse uncertainty relations (Eqs. 14, 16, 17) with explicit qubit witness resolving Mondal's divergence, purity estimation bounds (Sec. II.C), and unified recursive auxiliary-operator framework for N-observable reverse uncertainty relations (Eqs. 4, 22-27).",
+      "boundary": "Formally proves all finite-dimensional algebraic and spectral inequalities for arbitrary density matrices and finite families of Hermitian observables. Numerical comparison plots for specific spin-1/2 and spin-1 trajectories are illustrative rather than additional analytic theorems.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.RevMultiUR23.mondal_divergence_fixed_witness",
+          "coverage": "full",
+          "note": "Explicit qubit witness resolving Mondal's divergence."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.RevMultiUR23.opForm_cauchy_schwarz",
+          "coverage": "full",
+          "note": "Unconditional operator Cauchy-Schwarz inequality Eqs. (6)-(10)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.RevMultiUR23.purity_bounds",
+          "coverage": "full",
+          "note": "State-purity estimation bounds from Sec. II.C."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.RevMultiUR23.reverse_uncertainty_eq14_16_17",
+          "coverage": "full",
+          "note": "Reverse uncertainty relations Eqs. (14), (16), and (17)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.RevMultiUR23.reverse_uncertainty_eq26",
+          "coverage": "full",
+          "note": "Multi-observable reverse bound Eq. (26)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.RevMultiUR23.reverse_uncertainty_multi_eq27",
+          "coverage": "full",
+          "note": "N-observable reverse bound Eq. (27)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.RevMultiUR23.trace_sq_le_sq_trace_of_posSemidef",
+          "coverage": "full",
+          "note": "PSD trace-square inequality Eq. (15)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.RevMultiUR23.unifiedStepGain_nonneg",
+          "coverage": "full",
+          "note": "Nonnegativity of each recursive gain."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.RevMultiUR23.unified_framework_eq4",
+          "coverage": "full",
+          "note": "Unified recursive auxiliary-operator framework Eq. (4)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.RevMultiUR23.unified_reverse_bound_general",
+          "coverage": "full",
+          "note": "General N-observable recursive reverse bound."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.RevMultiUR23.unified_step_identity",
+          "coverage": "full",
+          "note": "Recursive step algebraic identity."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper establishes exact finite-dimensional variance-sum upper bounds with no asymptotic limit claims."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper contains no quantum gate circuit constructions."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The paper does not analyze quantum circuit or algorithmic resource costs."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e13a3db670715ffdec1e78d1df7e33d0f1d875af"
+  }
+}

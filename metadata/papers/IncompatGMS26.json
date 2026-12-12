@@ -1,0 +1,437 @@
+{
+  "id": "IncompatGMS26",
+  "cite_key": "IncompatGMS26",
+  "title": "Can every set of incompatible measurements lead to genuine multipartite steering?",
+  "authors": [
+    "Lucas E. A. Porto",
+    "Lucas Tendick",
+    "Daniel Cavalcanti",
+    "Roope Uola",
+    "Marco Túlio Quintino"
+  ],
+  "year": "2026",
+  "arxiv_id": "2603.25345",
+  "venue": "arXiv:2603.25345v1 (2026)",
+  "summary": "Determines when measurement incompatibility enables genuine multipartite steering (GMS). Formally proves all four End Matter Lemmas (kernel inclusion and unitary right-invariance for PSD sums, positive linear left inverse of the full-Schmidt-rank steering map, and symmetric tensor-power characterization of permutation-invariant factorized states), Theorem 1 (in one-sided DI scenarios with a full-Schmidt-rank pure state invariant under permutations of m >= 2 trusted parties, instantiated explicitly on GHZ and W states, incompatibility is equivalent to GMS), Theorem 2 (the noisy Pauli X, Y measurements with visibility 2^(-1/4) are incompatible yet admit the explicit 4x4 PSD decomposition Eqs. 14-16 and therefore never generate GMS for any state or k >= 2 untrusted parties), and Theorem 3 (exact equivalence between the generalized bipartite operator decomposition Eq. 11 and absence of GMS across all quantum states Eq. 9).",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2603.25345v1",
+    "version": "v1",
+    "sha256": "6313b43ac43a938b90176ac0fd553294dd6ac5eb33922eb2c503a1e157231d32"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "End Matter, Lemmas 1-4, pp. 7-8",
+      "statement": "For finite sums of positive semidefinite matrices, kernel membership and unitary right-invariance pass to every summand (Lemmas 1-2); every full-Schmidt-rank pure state steering map admits an explicit positive linear left inverse Lambda_psi(N) = B N^T B^dagger (Lemma 3); and any permutation-invariant normalized n-party matrix (n >= 2) factorizing across a nontrivial bipartition is a symmetric tensor power sigma^(otimes n) (Lemma 4).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. Results & End Matter, Theorem 1 and Eq. (13), pp. 4, 7-8",
+      "statement": "For any (m+1)-partite pure state (m >= 2) of full Schmidt rank across 1|2...(m+1) whose Schmidt vectors on parties 2...(m+1) are permutation-invariant (including GHZ and W states), a set of measurements is incompatible if and only if its steered assemblage exhibits genuine multipartite steering (Eq. 13).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. Results & End Matter, Theorem 2 and Eqs. (10), (14)-(16), pp. 4-5, 8",
+      "statement": "The noisy Pauli X and Y measurements M_{+/-|x} = (I +/- 2^(-1/4) sigma_x)/2 are incompatible yet admit the explicit positive semidefinite decomposition Eqs. (14)-(16) (G_{a0,a1,b|y} >= 0, H_{b0,b1,a|x} >= 0 with no-signaling marginals), guaranteeing that they never produce genuine multipartite steering for any tripartite or n-partite quantum state and any k >= 2 untrusted parties.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Sec. Results & End Matter, Theorem 3 and Eqs. (9), (11), pp. 5, 8",
+      "statement": "Two sets of measurements {A_{a|x}} and {B_{b|y}} admit the generalized bipartite operator decomposition Eq. (11) if and only if for every tripartite (and hence every n-partite) quantum state rho, the steered assemblage Tr_{AB}((A_{a|x} otimes B_{b|y} otimes I) rho) does not exhibit genuine multipartite steering (Eq. 9).",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.lemma1_psd_sum_ker",
+      "claims": [
+        "c001"
+      ],
+      "note": "End Matter Lemma 1: kernel inclusion for PSD sums."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.lemma2_psd_sum_unitary_right_inv",
+      "claims": [
+        "c001"
+      ],
+      "note": "End Matter Lemma 2: unitary right-invariance and conjugation invariance for PSD sums."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.lemma3_full_schmidt_positive_left_inverse",
+      "claims": [
+        "c001"
+      ],
+      "note": "End Matter Lemma 3: explicit positive linear left inverse of full-Schmidt-rank steering map."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.lemma4_perm_invariant_product_is_tensor_power",
+      "claims": [
+        "c001"
+      ],
+      "note": "End Matter Lemma 4: permutation-invariant factorized state is a symmetric tensor power."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.theorem1_one_sided_di_iff",
+      "claims": [
+        "c002"
+      ],
+      "note": "Theorem 1: joint measurability iff one-sided DI non-GMS (Eq. 13)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.theorem1_incompat_iff_gms",
+      "claims": [
+        "c002"
+      ],
+      "note": "Theorem 1 contrapositive: incompatibility iff GMS."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.theorem1_ghz",
+      "claims": [
+        "c002"
+      ],
+      "note": "Theorem 1 instantiated on arbitrary (m+1)-qubit GHZ states (m >= 2)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.theorem1_w_state",
+      "claims": [
+        "c002"
+      ],
+      "note": "Theorem 1 instantiated on arbitrary (m+1)-qubit W states (m >= 2)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.theorem2_noisyPauli_incompatible",
+      "claims": [
+        "c003"
+      ],
+      "note": "Incompatibility of noisy Pauli X, Y at visibility eta = 2^(-1/4) > 1/sqrt(2)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.thm2G_nonneg",
+      "claims": [
+        "c003"
+      ],
+      "note": "Positive semidefiniteness of explicit 4x4 Eq. (14) operators G_{a0,a1,b|y}."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.thm2H_nonneg",
+      "claims": [
+        "c003"
+      ],
+      "note": "Positive semidefiniteness of explicit 4x4 Eq. (15) operators H_{b0,b1,a|x}."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.thm2G_sum_b",
+      "claims": [
+        "c003"
+      ],
+      "note": "No-signaling marginal condition for Eq. (14) operators G_{a0,a1,b|y}."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.thm2H_sum_a",
+      "claims": [
+        "c003"
+      ],
+      "note": "No-signaling marginal condition for Eq. (15) operators H_{b0,b1,a|x}."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.theorem2_eq16_decomp",
+      "claims": [
+        "c003"
+      ],
+      "note": "Exact Eq. (16) operator decomposition of M_{a|x} otimes M_{b|y}."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.theorem2_admits_eq10",
+      "claims": [
+        "c003"
+      ],
+      "note": "Witness that noisy Pauli X, Y measurements satisfy Eq. (10)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.theorem2_noisyPauli_no_gms",
+      "claims": [
+        "c003"
+      ],
+      "note": "Theorem 2: noisy Pauli X, Y never generate GMS for any tripartite or n-partite state."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.extra_measurements_preserve_nonGMS",
+      "claims": [
+        "c003"
+      ],
+      "note": "Extra local measurements preserve non-GMS, extending Theorem 2 to arbitrary k >= 2 untrusted parties."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.theorem3_two_sided_di_iff",
+      "claims": [
+        "c004"
+      ],
+      "note": "Theorem 3: exact equivalence between Eq. (11) decomposition and universal non-GMS Eq. (9)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.eq10_implies_eq11",
+      "claims": [
+        "c004"
+      ],
+      "note": "Every Eq. (10) decomposition is a special case of Eq. (11)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.leftSteerOp_maxEntangled",
+      "claims": [
+        "c004"
+      ],
+      "note": "Steering the maximally entangled state |Phi^+> reproduces (1/d) E^T in the converse of Theorem 3."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.bipartitionProduct_posSemidef",
+      "claims": [
+        "c002"
+      ],
+      "note": "Auxiliary PSD lemma for bipartition tensor products across K and K^c."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.etaThm2_bounds",
+      "claims": [
+        "c003"
+      ],
+      "note": "Auxiliary positivity and ordering bounds 0 < 1/sqrt(2) < 2^(-1/4) <= 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.leftSteerOp_add",
+      "claims": [
+        "c004"
+      ],
+      "note": "Additivity of the left-subsystem steering map."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.leftSteerOp_posSemidef",
+      "claims": [
+        "c004"
+      ],
+      "note": "Positivity preservation of the left-subsystem steering map."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.leftSteerOp_smul",
+      "claims": [
+        "c004"
+      ],
+      "note": "Scalar homogeneity of the left-subsystem steering map."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.leftSteerOp_sum",
+      "claims": [
+        "c004"
+      ],
+      "note": "Finite-sum linearity of the left-subsystem steering map."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.permPartyUnitary_conj_apply",
+      "claims": [
+        "c001"
+      ],
+      "note": "Entrywise conjugation formula for party-permutation unitaries."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.posSemidef_eq_zero_of_trace_eq_zero",
+      "claims": [
+        "c002"
+      ],
+      "note": "Auxiliary lemma: PSD matrix of trace zero vanishes."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.posSemidef_trace_eq_ofReal_re",
+      "claims": [
+        "c002"
+      ],
+      "note": "Auxiliary lemma: trace of complex PSD matrix is nonnegative real."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.posSemidef_transpose",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary lemma: transpose preserves positive semidefiniteness."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.steerMap_eq_conj_transpose",
+      "claims": [
+        "c002"
+      ],
+      "note": "Congruence representation of the pure-state steering map."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.steerMap_posSemidef",
+      "claims": [
+        "c002"
+      ],
+      "note": "Positivity preservation of the pure-state steering map."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.steerMap_sum_smul",
+      "claims": [
+        "c002"
+      ],
+      "note": "Real-linear combination formula for the pure-state steering map."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.thm2_coeff_identities",
+      "claims": [
+        "c003"
+      ],
+      "note": "Exact algebraic identities for alpha, beta, eta in Eqs. (14)-(16)."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [
+    {
+      "target": "MargSurgJM20",
+      "kind": "related",
+      "locator": "Theorem 2",
+      "note": "Uses corollary1_two_unbiased_iff and blochEffect_nonneg_iff from MargSurgJM20 to prove incompatibility and 4x4 PSD decomposition of the noisy Pauli X, Y pair."
+    },
+    {
+      "target": "JointMeasEUR15",
+      "kind": "related",
+      "locator": "Theorem 1",
+      "note": "Extends the bipartite incompatibility-steering equivalence to multipartite genuine steering."
+    }
+  ],
+  "coverage_claims": {
+    "math": {
+      "rank": "A",
+      "target": "End Matter Lemmas 1-4 (kernel inclusion, unitary right-invariance, full-Schmidt-rank positive linear left inverse, permutation-invariant factorized state is symmetric tensor power), Theorem 1 (one-sided DI equivalence Eq. 13 plus GHZ and W state instances), Theorem 2 (incompatibility of noisy Pauli X, Y at visibility 2^(-1/4), explicit 4x4 PSD decomposition Eqs. 14-16, and universal non-GMS for arbitrary states and k >= 2 untrusted parties), and Theorem 3 (Eq. 11 iff non-GMS Eq. 9 for all states).",
+      "boundary": "Formally proves all four End Matter Lemmas and Theorems 1-3 in full finite-dimensional generality, including explicit GHZ and W state families, explicit analytic 4x4 PSD verification of Eqs. (14)-(16), extra-measurement preservation for k >= 2 untrusted parties, and maximally entangled witness converse for Theorem 3. Numerical SDP visibility thresholds discussed qualitatively in the discussion are outside the analytic theorems.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.eq10_implies_eq11",
+          "coverage": "full",
+          "note": "Inclusion Eq. (10) => Eq. (11)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.extra_measurements_preserve_nonGMS",
+          "coverage": "full",
+          "note": "Extension to arbitrary k >= 2 untrusted parties."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.leftSteerOp_maxEntangled",
+          "coverage": "full",
+          "note": "Maximally entangled state converse witness."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.lemma1_psd_sum_ker",
+          "coverage": "full",
+          "note": "End Matter Lemma 1."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.lemma2_psd_sum_unitary_right_inv",
+          "coverage": "full",
+          "note": "End Matter Lemma 2."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.lemma3_full_schmidt_positive_left_inverse",
+          "coverage": "full",
+          "note": "End Matter Lemma 3."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.lemma4_perm_invariant_product_is_tensor_power",
+          "coverage": "full",
+          "note": "End Matter Lemma 4."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.theorem1_ghz",
+          "coverage": "full",
+          "note": "Explicit GHZ state instance for all m >= 2."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.theorem1_incompat_iff_gms",
+          "coverage": "full",
+          "note": "Theorem 1 contrapositive form."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.theorem1_one_sided_di_iff",
+          "coverage": "full",
+          "note": "Theorem 1 general n-party equivalence."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.theorem1_w_state",
+          "coverage": "full",
+          "note": "Explicit W state instance for all m >= 2."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.theorem2_admits_eq10",
+          "coverage": "full",
+          "note": "Eq. (10) decomposition witness."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.theorem2_eq16_decomp",
+          "coverage": "full",
+          "note": "Exact Eq. (16) operator decomposition."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.theorem2_noisyPauli_incompatible",
+          "coverage": "full",
+          "note": "Noisy Pauli X, Y incompatibility at eta = 2^(-1/4)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.theorem2_noisyPauli_no_gms",
+          "coverage": "full",
+          "note": "Universal non-GMS for any tripartite or n-partite state."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.theorem3_two_sided_di_iff",
+          "coverage": "full",
+          "note": "Theorem 3 exact equivalence between Eq. (11) and universal non-GMS Eq. (9)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.thm2G_nonneg",
+          "coverage": "full",
+          "note": "Positivity of Eq. (14) operators."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.thm2G_sum_b",
+          "coverage": "full",
+          "note": "No-signaling marginal of Eq. (14)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.thm2H_nonneg",
+          "coverage": "full",
+          "note": "Positivity of Eq. (15) operators."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.IncompatGMS26.thm2H_sum_a",
+          "coverage": "full",
+          "note": "No-signaling marginal of Eq. (15)."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper proves exact finite-dimensional and finite-party steering-incompatibility characterizations with no asymptotic limit claims."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper contains no quantum gate circuit constructions."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The paper does not analyze quantum circuit or algorithmic resource costs."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "e13a3db670715ffdec1e78d1df7e33d0f1d875af"
+  }
+}
