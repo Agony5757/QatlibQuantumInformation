@@ -1,0 +1,226 @@
+{
+  "id": "StrongSchrod16",
+  "cite_key": "StrongSchrod16",
+  "title": "Stronger Schrödinger-like Uncertainty Relations",
+  "authors": [
+    "Qiu-Cheng Song",
+    "Cong-Feng Qiao"
+  ],
+  "year": "2016",
+  "arxiv_id": "1504.01137",
+  "doi": "10.1016/j.physleta.2016.06.054",
+  "venue": "Physics Letters A 380, 2925-2929 (2016); arXiv:1504.01137v3",
+  "summary": "Derives stronger additive and multiplicative Schrodinger-like uncertainty relations for two and three observables in complex Hilbert spaces and finite-dimensional Hermitian matrices. Formally proves the variational inequalities Eqs. (12)-(14), the two-observable sum and product bounds Eqs. (9)-(11), (17)-(21), the three-observable cube-root-of-unity bound Eqs. (23), (34) strictly improving Kechrimparis-Weigert's TripleCanonUR14 bound (Eq. 24), and the corrected symmetrized bound Eq. (26).",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/1504.01137v3",
+    "version": "v3",
+    "sha256": "a8f2e4c9ac173fa33c1c6b436837ce6d2c4510beff370b962a9fdc9fbddd3627"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. 2, Eqs. (9)-(14), (17)-(18), pp. 2-3",
+      "statement": "Using the variational orthogonal-projection inequalities Eqs. (12)-(14) in any complex inner product space (and finite-dimensional Hermitian matrices), the sum of variances satisfies the stronger Schrodinger-like uncertainty relation Eqs. (9)-(10)/(17)-(18), improving both Maccone-Pati and standard Schrodinger bounds.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. 2, Eqs. (11), (20)-(21), pp. 2-3",
+      "statement": "Rescaling the variational sum bound yields the stronger product-form Schrodinger-like uncertainty relation Eqs. (11), (20)-(21), strictly improving the standard Schrodinger uncertainty product whenever the orthogonal-projection remainder is nonzero.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. 3, Eqs. (23)-(26), (34), pp. 3-4",
+      "statement": "Generalizing to three observables via cube roots of unity yields the exact identity and stronger three-observable additive uncertainty relation Eqs. (23) and (34), which strictly strengthens the Kechrimparis-Weigert bound (Eq. 24) and symmetrizes unconditionally over all six permutations (Eq. 26, with the transpose pair explicitly included).",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StrongSchrod16.eq11_eq21_stronger_schrodinger_product",
+      "claims": [
+        "c002"
+      ],
+      "note": "Stronger multiplicative Schrodinger-like uncertainty relation Eqs. (11), (20)-(21)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StrongSchrod16.eq12_to_eq14_variational_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "Variational orthogonal-projection inequalities Eqs. (12)-(14)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StrongSchrod16.eq18_matrix_correlator_identity",
+      "claims": [
+        "c001"
+      ],
+      "note": "Finite-dimensional Hermitian matrix correlator identity Eq. (18)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StrongSchrod16.eq23_eq34_three_observable_sum_ur",
+      "claims": [
+        "c003"
+      ],
+      "note": "Stronger three-observable additive uncertainty relation Eqs. (23), (34)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StrongSchrod16.eq24_stronger_than_triple_canonical_ur",
+      "claims": [
+        "c003"
+      ],
+      "note": "Strict strengthening of TripleCanonUR14 Kechrimparis-Weigert bound Eq. (24)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StrongSchrod16.eq26_symmetrized_three_observable_ur",
+      "claims": [
+        "c003"
+      ],
+      "note": "Unconditionally valid symmetrized three-observable bound Eq. (26) including transpose terms."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StrongSchrod16.eq9_eq17_stronger_schrodinger_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "Stronger additive Schrodinger-like uncertainty relation Eqs. (9), (10), (17)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StrongSchrod16.eq9_matrix_form",
+      "claims": [
+        "c001"
+      ],
+      "note": "Finite-dimensional Hermitian matrix form of Eq. (9)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StrongSchrod16.exists_phase_align",
+      "claims": [
+        "c001"
+      ],
+      "note": "Phase-alignment / inner-product helper (exists_phase_align)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StrongSchrod16.norm_exp_I_mul_real",
+      "claims": [
+        "c001"
+      ],
+      "note": "Phase-alignment / inner-product helper (norm_exp_I_mul_real)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StrongSchrod16.norm_exp_neg_I_mul_real",
+      "claims": [
+        "c001"
+      ],
+      "note": "Phase-alignment / inner-product helper (norm_exp_neg_I_mul_real)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StrongSchrod16.norm_inner_sq_le_norm_sq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Phase-alignment / inner-product helper (norm_inner_sq_le_norm_sq)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StrongSchrod16.omega3_props",
+      "claims": [
+        "c001"
+      ],
+      "note": "Phase-alignment / inner-product helper (omega3_props)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StrongSchrod16.three_observable_exact_identity",
+      "claims": [
+        "c003"
+      ],
+      "note": "Cube-root-of-unity exact identity underlying Sec. 3."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [
+    {
+      "target": "TripleCanonUR14",
+      "kind": "extends",
+      "locator": "Sec. 3, Eq. (24)",
+      "note": "Strictly strengthens the Kechrimparis-Weigert three-observable additive uncertainty relation by adding nonnegative orthogonal-projection remainder terms."
+    }
+  ],
+  "coverage_claims": {
+    "math": {
+      "rank": "A",
+      "target": "Variational inequalities Eqs. (12)-(14), stronger additive (Eqs. 9-10, 17-18) and multiplicative (Eqs. 11, 20-21) Schrodinger-like uncertainty relations, and the three-observable cube-root-of-unity sum bound Eqs. (23)-(26), (34) improving TripleCanonUR14.",
+      "boundary": "Formally proves every analytic theorem in both abstract complex inner product spaces and finite-dimensional Hermitian matrices; illustrative spin-1/2 and spin-1 plots in Sec. 4 are numerical illustrations. Eq. (26) is proved in its unconditionally valid orientation-symmetric form.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StrongSchrod16.eq11_eq21_stronger_schrodinger_product",
+          "coverage": "full",
+          "note": "Stronger product bound Eqs. (11), (20)-(21)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StrongSchrod16.eq12_to_eq14_variational_bound",
+          "coverage": "full",
+          "note": "Variational inequalities Eqs. (12)-(14)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StrongSchrod16.eq18_matrix_correlator_identity",
+          "coverage": "full",
+          "note": "Matrix correlator identity Eq. (18)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StrongSchrod16.eq23_eq34_three_observable_sum_ur",
+          "coverage": "full",
+          "note": "Three-observable bound Eqs. (23), (34)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StrongSchrod16.eq24_stronger_than_triple_canonical_ur",
+          "coverage": "full",
+          "note": "Strict improvement over TripleCanonUR14 Eq. (24)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StrongSchrod16.eq26_symmetrized_three_observable_ur",
+          "coverage": "full",
+          "note": "Corrected orientation-symmetric Eq. (26)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StrongSchrod16.eq9_eq17_stronger_schrodinger_sum",
+          "coverage": "full",
+          "note": "Stronger sum bound Eqs. (9), (10), (17)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StrongSchrod16.eq9_matrix_form",
+          "coverage": "full",
+          "note": "Matrix form of Eq. (9)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StrongSchrod16.three_observable_exact_identity",
+          "coverage": "full",
+          "note": "Three-observable cube-root-of-unity identity."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No asymptotic limit claims appear in the paper."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No quantum gate circuit constructions appear in the paper."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "41fc59d6bc85c7114809e6ff43657a8bf2572bac"
+  }
+}

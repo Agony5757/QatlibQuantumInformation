@@ -3632,6 +3632,182 @@
     "statement": "theorem unitaryProp_mul : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (H : Matrix d d ℂ) (t₁ t₂ : ℝ),\n  QatlibQuantumInformation.Papers.CoherentTUR25.unitaryProp H t₁ *\n      QatlibQuantumInformation.Papers.CoherentTUR25.unitaryProp H t₂ =\n    QatlibQuantumInformation.Papers.CoherentTUR25.unitaryProp H (t₁ + t₂)",
     "statement_sha256": "196d21050aa8330194bf0ea1ce1d5a8bfb1fa9e7d98417247dffec30cc2564e4"
   },
+  "QatlibQuantumInformation.Papers.ControlRevUR25.bell_state_control_breaks_reverse_bound": {
+    "file": "QatlibQuantumInformation/Papers/ControlRevUR25/ControlReverseUR.lean",
+    "module": "QatlibQuantumInformation.Papers.ControlRevUR25.ControlReverseUR",
+    "note": "**Entanglement-assisted breaking of the unconditional reverse bound (Sec. II)**:\nOn the two-qubit maximally entangled Bell state `|Φ⁺⟩⟨Φ⁺| = maxEntangledState (Fin 2)` with\nobservables `σ_X, σ_Z` on Alice and matched projective control measurements `pauliXPOVM`,\n`pauliZPOVM` on Bob:\n1. Unconditional variances satisfy `V(σ_X) + V(σ_Z) = 2`;\n2. Control terms satisfy `V(E[σ_X | O_X]) = 1 > 0` and `V(E[σ_Z | O_Z]) = 1 > 0`;\n3. Conditional variances vanish identically: `E[V(σ_X | O_X)] + E[V(σ_Z | O_Z)] = 0 < 2`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "ControlRevUR25"
+      }
+    ],
+    "statement": "theorem bell_state_control_breaks_reverse_bound : have ρ := QatlibQuantumInformation.Papers.IncompatGMS26.maxEntangledState (Fin 2);\nQatlibQuantumInformation.Papers.RevMultiUR23.variance ρ.traceRight QatlibQuantumInformation.Papers.MargSurgJM20.pauliX +\n      QatlibQuantumInformation.Papers.RevMultiUR23.variance ρ.traceRight\n        QatlibQuantumInformation.Papers.MargSurgJM20.pauliZ =\n    2 ∧\n  QatlibQuantumInformation.Papers.ControlRevUR25.varOfCondExp ρ\n        QatlibQuantumInformation.Papers.ControlRevUR25.pauliXPOVM QatlibQuantumInformation.Papers.MargSurgJM20.pauliX =\n      1 ∧\n    QatlibQuantumInformation.Papers.ControlRevUR25.varOfCondExp ρ\n          QatlibQuantumInformation.Papers.ControlRevUR25.pauliZPOVM\n          QatlibQuantumInformation.Papers.MargSurgJM20.pauliZ =\n        1 ∧\n      QatlibQuantumInformation.Papers.ControlRevUR25.avgCondVar ρ\n            QatlibQuantumInformation.Papers.ControlRevUR25.pauliXPOVM\n            QatlibQuantumInformation.Papers.MargSurgJM20.pauliX +\n          QatlibQuantumInformation.Papers.ControlRevUR25.avgCondVar ρ\n            QatlibQuantumInformation.Papers.ControlRevUR25.pauliZPOVM\n            QatlibQuantumInformation.Papers.MargSurgJM20.pauliZ =\n        0",
+    "statement_sha256": "e7a575fde87d84005db77a3f0e803e395d892daaf2a87394446b3819acf674e5"
+  },
+  "QatlibQuantumInformation.Papers.ControlRevUR25.controlProb_mul_condExp": {
+    "file": "QatlibQuantumInformation/Papers/ControlRevUR25/ControlReverseUR.lean",
+    "module": "QatlibQuantumInformation.Papers.ControlRevUR25.ControlReverseUR",
+    "note": "Weighted conditional expectation equals the Born expectation with the unnormalized steered\noperator: `P(j) * E[Q_A | O_C := j] = ⟪Q, steeredOp ρ (O_j)⟫`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ControlRevUR25"
+      }
+    ],
+    "statement": "theorem controlProb_mul_condExp : ∀ {dA : Type u_1} {dC : Type u_2} {Λ : Type u_3} [inst : Fintype dA] [inst_1 : Fintype dC] [inst_2 : Fintype Λ]\n  [inst_3 : DecidableEq dA] [inst_4 : DecidableEq dC] (ρ : MState (dA × dC)) (O : POVM Λ dC) (Q : HermitianMat dA ℂ)\n  (j : Λ),\n  QatlibQuantumInformation.Papers.ControlRevUR25.controlProb ρ O j *\n      QatlibQuantumInformation.Papers.ControlRevUR25.condExp ρ O Q j =\n    inner ℝ Q (QatlibQuantumInformation.Concepts.POVM.steeredOp ρ (O.mats j))",
+    "statement_sha256": "f62e65c137f4c9acb88f8f0f6bdfbca0d0a6b43e66d91f0c0f5617fb5ca4c2c6"
+  },
+  "QatlibQuantumInformation.Papers.ControlRevUR25.controlProb_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/ControlRevUR25/ControlReverseUR.lean",
+    "module": "QatlibQuantumInformation.Papers.ControlRevUR25.ControlReverseUR",
+    "note": "theorem controlProb_nonneg : ∀ {dA : Type u_1} {dC : Type u_2} {Λ : Type u_3} [inst : Fintype dA] [inst_1 : Fintype dC] [inst_2 : Fintype Λ]\n  [inst_3 : DecidableEq dA] [inst_4 : DecidableEq dC] (ρ : MState (dA × dC)) (O : POVM Λ dC) (j : Λ),\n  0 ≤ QatlibQuantumInformation.Papers.ControlRevUR25.controlProb ρ O j",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ControlRevUR25"
+      }
+    ],
+    "statement": "theorem controlProb_nonneg : ∀ {dA : Type u_1} {dC : Type u_2} {Λ : Type u_3} [inst : Fintype dA] [inst_1 : Fintype dC] [inst_2 : Fintype Λ]\n  [inst_3 : DecidableEq dA] [inst_4 : DecidableEq dC] (ρ : MState (dA × dC)) (O : POVM Λ dC) (j : Λ),\n  0 ≤ QatlibQuantumInformation.Papers.ControlRevUR25.controlProb ρ O j",
+    "statement_sha256": "1bc4f28898164880b192c8e363ec9ff7d3ffcdaa856aa31bb010afdd8c5e81d9"
+  },
+  "QatlibQuantumInformation.Papers.ControlRevUR25.controlProb_sum_one": {
+    "file": "QatlibQuantumInformation/Papers/ControlRevUR25/ControlReverseUR.lean",
+    "module": "QatlibQuantumInformation.Papers.ControlRevUR25.ControlReverseUR",
+    "note": "theorem controlProb_sum_one : ∀ {dA : Type u_1} {dC : Type u_2} {Λ : Type u_3} [inst : Fintype dA] [inst_1 : Fintype dC] [inst_2 : Fintype Λ]\n  [inst_3 : DecidableEq dA] [inst_4 : DecidableEq dC] (ρ : MState (dA × dC)) (O : POVM Λ dC),\n  ∑ j, QatlibQuantumInformation.Papers.ControlRevUR25.controlProb ρ O j = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ControlRevUR25"
+      }
+    ],
+    "statement": "theorem controlProb_sum_one : ∀ {dA : Type u_1} {dC : Type u_2} {Λ : Type u_3} [inst : Fintype dA] [inst_1 : Fintype dC] [inst_2 : Fintype Λ]\n  [inst_3 : DecidableEq dA] [inst_4 : DecidableEq dC] (ρ : MState (dA × dC)) (O : POVM Λ dC),\n  ∑ j, QatlibQuantumInformation.Papers.ControlRevUR25.controlProb ρ O j = 1",
+    "statement_sha256": "e031620589928a42123805fb7b8b35f82825da3e79d3f13dd226727277b3909c"
+  },
+  "QatlibQuantumInformation.Papers.ControlRevUR25.eq11_quantum_control_reverse_ur": {
+    "file": "QatlibQuantumInformation/Papers/ControlRevUR25/ControlReverseUR.lean",
+    "module": "QatlibQuantumInformation.Papers.ControlRevUR25.ControlReverseUR",
+    "note": "**Eq. (11) — General Quantum-Control-Assisted Reverse Uncertainty Relation**:\nFor any `K` Hermitian observables `Q : Fin K → HermitianMat dA ℂ`, any control POVMs\n`O : Fin K → POVM Λ dC`, and any traditional unconditional upper bound `U_tra` on\n`∑ k, V(Q_k)` for the reduced state `ρ_A = Tr_C(ρ)`:\n`∑ k, E[V(Q_k | O_k)] ≤ U_tra - ∑ k, V(E[Q_k | O_k])`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "ControlRevUR25"
+      }
+    ],
+    "statement": "theorem eq11_quantum_control_reverse_ur : ∀ {dA : Type u_1} {dC : Type u_2} {Λ : Type u_3} [inst : Fintype dA] [inst_1 : Fintype dC] [inst_2 : Fintype Λ]\n  [inst_3 : DecidableEq dA] [inst_4 : DecidableEq dC] {K : ℕ} (ρ : MState (dA × dC)) (Q : Fin K → HermitianMat dA ℂ)\n  (O : Fin K → POVM Λ dC) (U_tra : ℝ),\n  ∑ k, QatlibQuantumInformation.Papers.RevMultiUR23.variance ρ.traceRight (Q k) ≤ U_tra →\n    ∑ k, QatlibQuantumInformation.Papers.ControlRevUR25.avgCondVar ρ (O k) (Q k) ≤\n      U_tra - ∑ k, QatlibQuantumInformation.Papers.ControlRevUR25.varOfCondExp ρ (O k) (Q k)",
+    "statement_sha256": "f7b1a87ffb9fd660e875194e3be7d45d2911f97aa4e2c4b0c06d8952e89dd8e7"
+  },
+  "QatlibQuantumInformation.Papers.ControlRevUR25.eq11_with_revMultiUR23_multi": {
+    "file": "QatlibQuantumInformation/Papers/ControlRevUR25/ControlReverseUR.lean",
+    "module": "QatlibQuantumInformation.Papers.ControlRevUR25.ControlReverseUR",
+    "note": "**Eq. (11) instantiated with `RevMultiUR23` multi-observable bound Eq. (27)** (Eq. (10) of the\npaper) for any `N` observables `Q_1, …, Q_N`, phases `θ`, control POVMs `O_1, …, O_N`, and\n`m ≥ 1` auxiliary operators `Aux` with `Aux 0 = ρ_A`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "ControlRevUR25"
+      }
+    ],
+    "statement": "theorem eq11_with_revMultiUR23_multi : ∀ {dA : Type u_1} {dC : Type u_2} {Λ : Type u_3} [inst : Fintype dA] [inst_1 : Fintype dC] [inst_2 : Fintype Λ]\n  [inst_3 : DecidableEq dA] [inst_4 : DecidableEq dC] [inst_5 : Nonempty dA] {N : ℕ} (ρ : MState (dA × dC))\n  (Q : Fin N → HermitianMat dA ℂ) (O : Fin N → POVM Λ dC) (θ : Fin N → ℝ) (Aux : ℕ → Matrix dA dA ℂ),\n  Aux 0 = ρ.traceRight.m →\n    ∀ {m : ℕ},\n      1 ≤ m →\n        have F₀ := QatlibQuantumInformation.Papers.RevMultiUR23.multiQuadOp ρ.traceRight Q θ;\n        have tail :=\n          ∑ r ∈ Finset.Ico 1 m,\n            QatlibQuantumInformation.Papers.RevMultiUR23.unifiedStepGain\n              (QatlibQuantumInformation.Papers.RevMultiUR23.maxMixedState dA) F₀ Aux r;\n        have cross :=\n          ∑ k,\n            ∑ l with k < l,\n              (ρ.traceRight.m *\n                    QatlibQuantumInformation.Papers.RevMultiUR23.genAntiComm\n                      (Complex.exp (↑(θ k) * Complex.I) •\n                        QatlibQuantumInformation.Papers.RevMultiUR23.centeredMat ρ.traceRight (Q k))\n                      (Complex.exp (↑(θ l) * Complex.I) •\n                        QatlibQuantumInformation.Papers.RevMultiUR23.centeredMat ρ.traceRight (Q l))).trace.re;\n        0 ≤ tail ∧\n          ∑ k, QatlibQuantumInformation.Papers.ControlRevUR25.avgCondVar ρ (O k) (Q k) ≤\n            -cross +\n                √(↑(Fintype.card dA) * QatlibQuantumInformation.Papers.RevMultiUR23.purity ρ.traceRight *\n                    ((QatlibQuantumInformation.Papers.RevMultiUR23.opFormMx F₀ F₀).re - tail)) -\n              ∑ k, QatlibQuantumInformation.Papers.ControlRevUR25.varOfCondExp ρ (O k) (Q k)",
+    "statement_sha256": "78c26acb0d9dc762767283bde41d21164c74f4b2c2c0869059b709be04918ede"
+  },
+  "QatlibQuantumInformation.Papers.ControlRevUR25.eq11_with_revMultiUR23_pair": {
+    "file": "QatlibQuantumInformation/Papers/ControlRevUR25/ControlReverseUR.lean",
+    "module": "QatlibQuantumInformation.Papers.ControlRevUR25.ControlReverseUR",
+    "note": "**Eq. (11) instantiated with `RevMultiUR23` Eqs. (14)/(16)/(17)** (Eqs. (8)–(9) of the paper):\nfor two observables `A, B` on `A` and control POVMs `O_A, O_B` on `C` (`s² = 1`),\n`E[V(A | O_A)] + E[V(B | O_B)] ≤ √(Tr ρ_A²) √(Tr Q²) + s · i⟨[A, B]⟩_{ρ_A} - V(E[A|O_A]) - V(E[B|O_B])`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "ControlRevUR25"
+      }
+    ],
+    "statement": "theorem eq11_with_revMultiUR23_pair : ∀ {dA : Type u_1} {dC : Type u_2} {Λ : Type u_3} [inst : Fintype dA] [inst_1 : Fintype dC] [inst_2 : Fintype Λ]\n  [inst_3 : DecidableEq dA] [inst_4 : DecidableEq dC] [Nonempty dA] (ρ : MState (dA × dC)) (A B : HermitianMat dA ℂ)\n  (OA OB : POVM Λ dC) {s : ℝ},\n  s ^ 2 = 1 →\n    have Q := QatlibQuantumInformation.Papers.RevMultiUR23.quadOp ρ.traceRight A B s;\n    QatlibQuantumInformation.Papers.ControlRevUR25.avgCondVar ρ OA A +\n          QatlibQuantumInformation.Papers.ControlRevUR25.avgCondVar ρ OB B ≤\n        √(QatlibQuantumInformation.Papers.RevMultiUR23.purity ρ.traceRight) * √(Q * Q).trace.re +\n            s * QatlibQuantumInformation.Papers.RevMultiUR23.imagCommExp ρ.traceRight A B -\n          (QatlibQuantumInformation.Papers.ControlRevUR25.varOfCondExp ρ OA A +\n            QatlibQuantumInformation.Papers.ControlRevUR25.varOfCondExp ρ OB B) ∧\n      QatlibQuantumInformation.Papers.ControlRevUR25.avgCondVar ρ OA A +\n          QatlibQuantumInformation.Papers.ControlRevUR25.avgCondVar ρ OB B ≤\n        √(QatlibQuantumInformation.Papers.RevMultiUR23.purity ρ.traceRight) * Q.trace.re +\n            s * QatlibQuantumInformation.Papers.RevMultiUR23.imagCommExp ρ.traceRight A B -\n          (QatlibQuantumInformation.Papers.ControlRevUR25.varOfCondExp ρ OA A +\n            QatlibQuantumInformation.Papers.ControlRevUR25.varOfCondExp ρ OB B)",
+    "statement_sha256": "e269b5a4475d55309eb12c0413eb62abd393a995e5c84e1663326b568064e577"
+  },
+  "QatlibQuantumInformation.Papers.ControlRevUR25.eq12_law_of_total_expectation": {
+    "file": "QatlibQuantumInformation/Papers/ControlRevUR25/ControlReverseUR.lean",
+    "module": "QatlibQuantumInformation.Papers.ControlRevUR25.ControlReverseUR",
+    "note": "**Eqs. (12) and (16) — Quantum Law of Total Expectation**:\n`∑ j, P(ρ, O_C := j) * E[Q_A | O_C := j] = E[Q_A]`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ControlRevUR25"
+      }
+    ],
+    "statement": "theorem eq12_law_of_total_expectation : ∀ {dA : Type u_1} {dC : Type u_2} {Λ : Type u_3} [inst : Fintype dA] [inst_1 : Fintype dC] [inst_2 : Fintype Λ]\n  [inst_3 : DecidableEq dA] [inst_4 : DecidableEq dC] (ρ : MState (dA × dC)) (O : POVM Λ dC) (Q : HermitianMat dA ℂ),\n  ∑ j,\n      QatlibQuantumInformation.Papers.ControlRevUR25.controlProb ρ O j *\n        QatlibQuantumInformation.Papers.ControlRevUR25.condExp ρ O Q j =\n    QatlibQuantumInformation.Papers.RevMultiUR23.expVal ρ.traceRight Q",
+    "statement_sha256": "792a5f4b1a242cc0a3d5748a2fbdac92a14ccba02ccc29504248444e90b5c32a"
+  },
+  "QatlibQuantumInformation.Papers.ControlRevUR25.eq17_law_of_total_variance": {
+    "file": "QatlibQuantumInformation/Papers/ControlRevUR25/ControlReverseUR.lean",
+    "module": "QatlibQuantumInformation.Papers.ControlRevUR25.ControlReverseUR",
+    "note": "**Eq. (17) — Quantum Law of Total Variance**:\nFor every bipartite state `ρ : MState (dA × dC)`, every observable `Q` on `A`, and every control\nPOVM `O` on `C`:\n`V(Q_A) = E[V(Q_A | O_C)] + V(E[Q_A | O_C])`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ControlRevUR25"
+      }
+    ],
+    "statement": "theorem eq17_law_of_total_variance : ∀ {dA : Type u_1} {dC : Type u_2} {Λ : Type u_3} [inst : Fintype dA] [inst_1 : Fintype dC] [inst_2 : Fintype Λ]\n  [inst_3 : DecidableEq dA] [inst_4 : DecidableEq dC] (ρ : MState (dA × dC)) (O : POVM Λ dC) (Q : HermitianMat dA ℂ),\n  QatlibQuantumInformation.Papers.RevMultiUR23.variance ρ.traceRight Q =\n    QatlibQuantumInformation.Papers.ControlRevUR25.avgCondVar ρ O Q +\n      QatlibQuantumInformation.Papers.ControlRevUR25.varOfCondExp ρ O Q",
+    "statement_sha256": "07503df12716f96775c48f6fc7b77556a5497d958905a149a33676f05ee9a552"
+  },
+  "QatlibQuantumInformation.Papers.ControlRevUR25.varOfCondExp_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/ControlRevUR25/ControlReverseUR.lean",
+    "module": "QatlibQuantumInformation.Papers.ControlRevUR25.ControlReverseUR",
+    "note": "theorem varOfCondExp_nonneg : ∀ {dA : Type u_1} {dC : Type u_2} {Λ : Type u_3} [inst : Fintype dA] [inst_1 : Fintype dC] [inst_2 : Fintype Λ]\n  [inst_3 : DecidableEq dA] [inst_4 : DecidableEq dC] (ρ : MState (dA × dC)) (O : POVM Λ dC) (Q : HermitianMat dA ℂ),\n  0 ≤ QatlibQuantumInformation.Papers.ControlRevUR25.varOfCondExp ρ O Q",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ControlRevUR25"
+      }
+    ],
+    "statement": "theorem varOfCondExp_nonneg : ∀ {dA : Type u_1} {dC : Type u_2} {Λ : Type u_3} [inst : Fintype dA] [inst_1 : Fintype dC] [inst_2 : Fintype Λ]\n  [inst_3 : DecidableEq dA] [inst_4 : DecidableEq dC] (ρ : MState (dA × dC)) (O : POVM Λ dC) (Q : HermitianMat dA ℂ),\n  0 ≤ QatlibQuantumInformation.Papers.ControlRevUR25.varOfCondExp ρ O Q",
+    "statement_sha256": "2d30bb2d93da8a8cb96374ff266e3f59085a91da758b5fb4345ce3feffa0c043"
+  },
+  "QatlibQuantumInformation.Papers.ControlRevUR25.variance_eq_expVal_sq_sub_sq": {
+    "file": "QatlibQuantumInformation/Papers/ControlRevUR25/ControlReverseUR.lean",
+    "module": "QatlibQuantumInformation.Papers.ControlRevUR25.ControlReverseUR",
+    "note": "Standard variance identity `variance ρ Q = expVal ρ (Q²) - (expVal ρ Q)²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "ControlRevUR25"
+      }
+    ],
+    "statement": "theorem variance_eq_expVal_sq_sub_sq : ∀ {d : Type u_1} [inst : Fintype d] [inst_1 : DecidableEq d] (ρ : MState d) (Q : HermitianMat d ℂ),\n  QatlibQuantumInformation.Papers.RevMultiUR23.variance ρ Q =\n    QatlibQuantumInformation.Papers.RevMultiUR23.expVal ρ (QatlibQuantumInformation.Papers.ControlRevUR25.hermSq Q) -\n      QatlibQuantumInformation.Papers.RevMultiUR23.expVal ρ Q ^ 2",
+    "statement_sha256": "955557450ced16f45a46b7d5c91504160f6bfd8d7438fdbfa47b83e7959013f7"
+  },
   "QatlibQuantumInformation.Papers.CuriositiesUR20.boxMomentumEigenfunc_in_domains": {
     "file": "QatlibQuantumInformation/Papers/CuriositiesUR20/UncertaintyCuriosities.lean",
     "module": "QatlibQuantumInformation.Papers.CuriositiesUR20.UncertaintyCuriosities",
@@ -7402,6 +7578,758 @@
     ],
     "statement": "theorem theorem3_2_1_gpt_entropic_mur_nat : ∀ {V : Type u_1} [inst : NormedAddCommGroup V] [inst_1 : InnerProductSpace ℝ V]\n  {G : QatlibQuantumInformation.Papers.GPTEUR20.WeaklySelfDualGPT V} {X : Type u_2} {Y : Type u_3} {Xhat : Type u_4}\n  {Yhat : Type u_5} [inst_2 : Fintype X] [inst_3 : Fintype Y] [inst_4 : Fintype Xhat] [inst_5 : Fintype Yhat]\n  [DecidableEq Xhat] [DecidableEq Yhat] (A : QatlibQuantumInformation.Papers.GPTEUR20.GPTMeasurement G X)\n  (B : QatlibQuantumInformation.Papers.GPTEUR20.GPTMeasurement G Y)\n  (M : QatlibQuantumInformation.Papers.GPTEUR20.GPTMeasurement G (Xhat × Yhat))\n  (haddA : ∀ (xhat : Xhat), ∑ yhat, M.effect (xhat, yhat) ∈ G.effectCone)\n  (haddB : ∀ (yhat : Yhat), ∑ xhat, M.effect (xhat, yhat) ∈ G.effectCone) {Γ : ℝ},\n  (∀ ω ∈ G.stateSpace,\n      QatlibQuantumInformation.Concepts.ShannonEntropy.shannonEntropyNat (A.prob ω) +\n          QatlibQuantumInformation.Concepts.ShannonEntropy.shannonEntropyNat (B.prob ω) ≥\n        Γ) →\n    Γ ≤\n        QatlibQuantumInformation.Papers.GPTEUR20.gptEntropicNoiseNat A M +\n          QatlibQuantumInformation.Papers.GPTEUR20.gptEntropicNoiseNat B M ∧\n      Γ ≤\n        QatlibQuantumInformation.Papers.GPTEUR20.gptEntropicNoiseNat A (M.marginalLeft haddA) +\n          QatlibQuantumInformation.Papers.GPTEUR20.gptEntropicNoiseNat B (M.marginalRight haddB)",
     "statement_sha256": "e64e935f5ba06e3de10b79c8f8a3249ff53db60eb3133b8ed491e7e870474186"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.buzano_hr_eq32": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Eq. (32)** — Weak Buzano-type three-observable Heisenberg–Robertson uncertainty relation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem buzano_hr_eq32 : ∀ {d : Type u_1} [inst : Fintype d] (φ : EuclideanSpace ℂ d),\n  ‖φ‖ = 1 →\n    ∀ (A₁ A₂ A₃ : HermitianMat d ℂ),\n      1 / 4 *\n            ‖inner ℂ φ\n                  (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₁\n                    (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₃ φ)) -\n                inner ℂ φ\n                  (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₃\n                    (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₁ φ))‖ *\n          ‖inner ℂ φ\n                (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₃\n                  (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₂ φ)) -\n              inner ℂ φ\n                (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₂\n                  (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₃ φ))‖ ≤\n        QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₁ *\n            QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₂ *\n          QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₃ ^ 2",
+    "statement_sha256": "a589a0420072a9780206eb2dcc37436e8c1512a3a688efbc9374c8e96a8236b1"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.buzano_inequality_eq10": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Eq. (10)** — Buzano's three-vector inequality in complex inner product spaces:\n`2 * ‖⟪ψ₁, ψ₃⟫ * ⟪ψ₃, ψ₂⟫‖ ≤ (‖ψ₁‖ * ‖ψ₂‖ + ‖⟪ψ₁, ψ₂⟫‖) * ‖ψ₃‖²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem buzano_inequality_eq10 : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℂ E] (ψ₁ ψ₂ ψ₃ : E),\n  2 * ‖inner ℂ ψ₁ ψ₃ * inner ℂ ψ₃ ψ₂‖ ≤ (‖ψ₁‖ * ‖ψ₂‖ + ‖inner ℂ ψ₁ ψ₂‖) * ‖ψ₃‖ ^ 2",
+    "statement_sha256": "17d4121bd4df4e3480c4ad2b1cd9eac12db25780c40270a09600a81d6c594fa0"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.buzano_sr_eq30": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Eq. (30)** — Buzano-type three-observable Robertson–Schrödinger uncertainty relation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem buzano_sr_eq30 : ∀ {d : Type u_1} [inst : Fintype d] (φ : EuclideanSpace ℂ d) (A₁ A₂ A₃ : HermitianMat d ℂ),\n  2 *\n      ‖QatlibQuantumInformation.Papers.GenSchwarzUR26.covPure φ A₁ A₃ *\n          QatlibQuantumInformation.Papers.GenSchwarzUR26.covPure φ A₃ A₂‖ ≤\n    (QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₁ *\n          QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₂ +\n        ‖QatlibQuantumInformation.Papers.GenSchwarzUR26.covPure φ A₁ A₂‖) *\n      QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₃ ^ 2",
+    "statement_sha256": "21c495ca3d43c5d22365b99696051065a8d6144bb99e3d597443fc801957a531"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.buzano_sr_weak_eq31": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Eq. (31)** — Weak Buzano-type three-observable Robertson–Schrödinger uncertainty relation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem buzano_sr_weak_eq31 : ∀ {d : Type u_1} [inst : Fintype d] (φ : EuclideanSpace ℂ d) (A₁ A₂ A₃ : HermitianMat d ℂ),\n  ‖QatlibQuantumInformation.Papers.GenSchwarzUR26.covPure φ A₁ A₃ *\n        QatlibQuantumInformation.Papers.GenSchwarzUR26.covPure φ A₃ A₂‖ ≤\n    QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₁ *\n        QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₂ *\n      QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₃ ^ 2",
+    "statement_sha256": "45baeedc748c806d18e64c95729db48da9e444122c7072c6e0e0b9f19b77bc44"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.buzano_weak_eq12": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Eq. (12)** — Weaker form of Buzano's inequality.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem buzano_weak_eq12 : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℂ E] (ψ₁ ψ₂ ψ₃ : E),\n  ‖inner ℂ ψ₁ ψ₃ * inner ℂ ψ₃ ψ₂‖ ≤ ‖ψ₁‖ * ‖ψ₂‖ * ‖ψ₃‖ ^ 2",
+    "statement_sha256": "323dc96c80590e4d0f3ff3afba5dbf78ce727dee73dd22ec0208764aa8b70bc0"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.centeredVec_sum_eq40": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "Linearity of `centeredVec` in a finite sum of Hermitian observables (Eq. (40)).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem centeredVec_sum_eq40 : ∀ {d : Type u_1} [inst : Fintype d] {N : ℕ} (φ : EuclideanSpace ℂ d) (A : Fin N → HermitianMat d ℂ),\n  QatlibQuantumInformation.Papers.GenSchwarzUR26.centeredVec φ (∑ i, A i) =\n    ∑ i, QatlibQuantumInformation.Papers.GenSchwarzUR26.centeredVec φ (A i)",
+    "statement_sha256": "a28a35a6ce3d9c4eb202b265b4445a3358329579655b2d28587387227af70c2f"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.corollary2_intelligent_transitivity": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Corollary 2 (Sec. VI)**:\nTransitivity of intelligent states: if `r_φ(A₁, A₂) = 1` and `r_φ(A₂, A₃) = 1`, then\n`r_φ(A₁, A₃) = 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem corollary2_intelligent_transitivity : ∀ {d : Type u_1} [inst : Fintype d] (φ : EuclideanSpace ℂ d) (A₁ A₂ A₃ : HermitianMat d ℂ),\n  0 < QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₁ →\n    0 < QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₂ →\n      0 < QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₃ →\n        QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff φ A₁ A₂ = 1 →\n          QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff φ A₂ A₃ = 1 →\n            QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff φ A₁ A₃ = 1",
+    "statement_sha256": "22a693959ed77943ac81bf60afd0def64526707d60c6741bb1b2a1c79a37551f"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.covPure_eq_inner_sub_prod": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Eq. (24) expansion**: `covPure φ A B = ⟪φ, A (B φ)⟫ - ⟨A⟩_φ ⟨B⟩_φ` for `‖φ‖ = 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem covPure_eq_inner_sub_prod : ∀ {d : Type u_1} [inst : Fintype d] (φ : EuclideanSpace ℂ d),\n  ‖φ‖ = 1 →\n    ∀ (A B : HermitianMat d ℂ),\n      QatlibQuantumInformation.Papers.GenSchwarzUR26.covPure φ A B =\n        inner ℂ φ\n            (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A\n              (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm B φ)) -\n          ↑(QatlibQuantumInformation.Papers.GenSchwarzUR26.expValPure φ A) *\n            ↑(QatlibQuantumInformation.Papers.GenSchwarzUR26.expValPure φ B)",
+    "statement_sha256": "9a8cd570efcee0dbd82af497c2d3fccf51da7106fa6642e6755b21dc6f365c24"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.cs_quad_product_eq9": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Eq. (9)** — Multiplicative Cauchy–Schwarz inequality for four vectors.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem cs_quad_product_eq9 : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℂ E] (ψ₁ ψ₂ ψ₃ ψ₄ : E),\n  ‖inner ℂ ψ₁ ψ₂‖ * ‖inner ℂ ψ₁ ψ₃‖ * ‖inner ℂ ψ₁ ψ₄‖ * ‖inner ℂ ψ₂ ψ₃‖ * ‖inner ℂ ψ₂ ψ₄‖ * ‖inner ℂ ψ₃ ψ₄‖ ≤\n    ‖ψ₁‖ ^ 3 * ‖ψ₂‖ ^ 3 * ‖ψ₃‖ ^ 3 * ‖ψ₄‖ ^ 3",
+    "statement_sha256": "c63621ea652cb071b7170bb29ea591aad0acc8a7fee24f41ef134b8ffcc5bf23"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.cs_triple_product_eq8": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Eq. (8)** — Multiplicative Cauchy–Schwarz inequality for three vectors.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem cs_triple_product_eq8 : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℂ E] (ψ₁ ψ₂ ψ₃ : E),\n  ‖inner ℂ ψ₁ ψ₂‖ * ‖inner ℂ ψ₂ ψ₃‖ * ‖inner ℂ ψ₁ ψ₃‖ ≤ ‖ψ₁‖ ^ 2 * ‖ψ₂‖ ^ 2 * ‖ψ₃‖ ^ 2",
+    "statement_sha256": "40944517308f115178cebd900a77e5b4650079cdc14880345155f3e48182d7c3"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.det_corrMat2_eq_and_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Eq. (62)** — Explicit determinant of `CM(2)` and its non-negativity.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem det_corrMat2_eq_and_nonneg : ∀ {d : Type u_1} [inst : Fintype d] (φ : EuclideanSpace ℂ d) (A₁ A₂ : HermitianMat d ℂ),\n  (QatlibQuantumInformation.Papers.GenSchwarzUR26.corrMat2 φ A₁ A₂).det =\n      1 - QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff φ A₁ A₂ ^ 2 ∧\n    0 ≤ (QatlibQuantumInformation.Papers.GenSchwarzUR26.corrMat2 φ A₁ A₂).det",
+    "statement_sha256": "cc57e9cc3f60786883c6fdcb560905ad5b2a684e2c567ef361c6121700ca4411"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.det_corrMat3_eq_and_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Eq. (63)** — Explicit determinant of `CM(3)` and its non-negativity.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem det_corrMat3_eq_and_nonneg : ∀ {d : Type u_1} [inst : Fintype d] (φ : EuclideanSpace ℂ d) (A₁ A₂ A₃ : HermitianMat d ℂ),\n  0 < QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₁ →\n    0 < QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₂ →\n      0 < QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₃ →\n        (QatlibQuantumInformation.Papers.GenSchwarzUR26.corrMat3 φ A₁ A₂ A₃).det =\n            1 +\n                    2 * QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff φ A₁ A₂ *\n                        QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff φ A₁ A₃ *\n                      QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff φ A₂ A₃ -\n                  QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff φ A₁ A₂ ^ 2 -\n                QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff φ A₁ A₃ ^ 2 -\n              QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff φ A₂ A₃ ^ 2 ∧\n          0 ≤ (QatlibQuantumInformation.Papers.GenSchwarzUR26.corrMat3 φ A₁ A₂ A₃).det",
+    "statement_sha256": "307b28a77093e793b965b0c5fe2d59d7d0077a1f64f46ca84931e867d4fa414e"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.generalized_schwarz_three_eq11": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Eq. (11)** — Generalized Schwarz inequality for three vectors (Lupu–Schwarz):\n`‖ψ₁‖² ‖⟪ψ₂, ψ₃⟫‖² + ‖ψ₂‖² ‖⟪ψ₃, ψ₁⟫‖² + ‖ψ₃‖² ‖⟪ψ₁, ψ₂⟫‖² ≤ ‖ψ₁‖² ‖ψ₂‖² ‖ψ₃‖² + 2 ‖⟪ψ₁, ψ₂⟫ ⟪ψ₂, ψ₃⟫ ⟪ψ₃, ψ₁⟫‖`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem generalized_schwarz_three_eq11 : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℂ E] (ψ₁ ψ₂ ψ₃ : E),\n  ‖ψ₁‖ ^ 2 * ‖inner ℂ ψ₂ ψ₃‖ ^ 2 + ‖ψ₂‖ ^ 2 * ‖inner ℂ ψ₃ ψ₁‖ ^ 2 + ‖ψ₃‖ ^ 2 * ‖inner ℂ ψ₁ ψ₂‖ ^ 2 ≤\n    ‖ψ₁‖ ^ 2 * ‖ψ₂‖ ^ 2 * ‖ψ₃‖ ^ 2 + 2 * ‖inner ℂ ψ₁ ψ₂ * inner ℂ ψ₂ ψ₃ * inner ℂ ψ₃ ψ₁‖",
+    "statement_sha256": "c167078768aaf94640d2905a822fe2471bf01bb2fce7010e4b0b961ed8d7a319"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.generalized_schwarz_three_weak_eq13": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Eq. (13)** — Weaker symmetric three-vector Schwarz inequality.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem generalized_schwarz_three_weak_eq13 : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℂ E] (ψ₁ ψ₂ ψ₃ : E),\n  ‖ψ₁‖ ^ 2 * ‖inner ℂ ψ₂ ψ₃‖ ^ 2 + ‖ψ₂‖ ^ 2 * ‖inner ℂ ψ₃ ψ₁‖ ^ 2 + ‖ψ₃‖ ^ 2 * ‖inner ℂ ψ₁ ψ₂‖ ^ 2 ≤\n    3 * (‖ψ₁‖ ^ 2 * ‖ψ₂‖ ^ 2 * ‖ψ₃‖ ^ 2)",
+    "statement_sha256": "7f9e864d68a110640530b603b4a940f98e1b604feb0b6ce4e577bf9ba14cc957"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.generalized_triangle_eq19": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Eq. (19)** — Generalized triangle inequality for `N` vectors.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem generalized_triangle_eq19 : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] {N : ℕ} (ψ : Fin N → E), ‖∑ i, ψ i‖ ≤ ∑ i, ‖ψ i‖",
+    "statement_sha256": "e4501ade470929e472a7266d161ed4b8f1656a7018f7490e1b3b005261cc5178"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.generalized_triple_hr_eq35_exact": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Eq. (35) (exact constant `1/12 = (1/3)·(1/2)^2`)** — Symmetric three-observable\nHeisenberg–Robertson relation. Note: the paper prints `1/6` in Eq. (35), whereas combining\nEq. (34)'s `1/3` with `|C|² ≥ (1/4)|⟨[A,B]⟩|²` gives `1/12`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem generalized_triple_hr_eq35_exact : ∀ {d : Type u_1} [inst : Fintype d] (φ : EuclideanSpace ℂ d),\n  ‖φ‖ = 1 →\n    ∀ (A₁ A₂ A₃ : HermitianMat d ℂ),\n      1 / 12 *\n          (QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₁ ^ 2 *\n                ‖inner ℂ φ\n                        (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₂\n                          (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₃ φ)) -\n                      inner ℂ φ\n                        (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₃\n                          (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₂ φ))‖ ^\n                  2 +\n              QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₂ ^ 2 *\n                ‖inner ℂ φ\n                        (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₁\n                          (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₃ φ)) -\n                      inner ℂ φ\n                        (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₃\n                          (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₁ φ))‖ ^\n                  2 +\n            QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₃ ^ 2 *\n              ‖inner ℂ φ\n                      (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₁\n                        (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₂ φ)) -\n                    inner ℂ φ\n                      (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₂\n                        (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₁ φ))‖ ^\n                2) ≤\n        QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₁ ^ 2 *\n            QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₂ ^ 2 *\n          QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₃ ^ 2",
+    "statement_sha256": "3b9f8edc4bbdc61a3f5449fe5b3df9212f5cd564a91cd378c43762bc836bc6b7"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.generalized_triple_sr_eq33": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Eq. (33)** — Generalized three-observable Robertson–Schrödinger relation from Eq. (11).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem generalized_triple_sr_eq33 : ∀ {d : Type u_1} [inst : Fintype d] (φ : EuclideanSpace ℂ d) (A₁ A₂ A₃ : HermitianMat d ℂ),\n  QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₁ ^ 2 *\n            ‖QatlibQuantumInformation.Papers.GenSchwarzUR26.covPure φ A₂ A₃‖ ^ 2 +\n          QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₂ ^ 2 *\n            ‖QatlibQuantumInformation.Papers.GenSchwarzUR26.covPure φ A₃ A₁‖ ^ 2 +\n        QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₃ ^ 2 *\n          ‖QatlibQuantumInformation.Papers.GenSchwarzUR26.covPure φ A₁ A₂‖ ^ 2 -\n      2 *\n        ‖QatlibQuantumInformation.Papers.GenSchwarzUR26.covPure φ A₁ A₂ *\n              QatlibQuantumInformation.Papers.GenSchwarzUR26.covPure φ A₂ A₃ *\n            QatlibQuantumInformation.Papers.GenSchwarzUR26.covPure φ A₃ A₁‖ ≤\n    QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₁ ^ 2 *\n        QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₂ ^ 2 *\n      QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₃ ^ 2",
+    "statement_sha256": "10b0d8fc0c321b65af404e7923045c90a17320f6813e192bb9b49cddff196cde"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.generalized_triple_sr_weak_eq34": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Eq. (34)** — Weaker symmetric three-observable Robertson–Schrödinger relation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem generalized_triple_sr_weak_eq34 : ∀ {d : Type u_1} [inst : Fintype d] (φ : EuclideanSpace ℂ d) (A₁ A₂ A₃ : HermitianMat d ℂ),\n  1 / 3 *\n      (QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₁ ^ 2 *\n            ‖QatlibQuantumInformation.Papers.GenSchwarzUR26.covPure φ A₂ A₃‖ ^ 2 +\n          QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₂ ^ 2 *\n            ‖QatlibQuantumInformation.Papers.GenSchwarzUR26.covPure φ A₃ A₁‖ ^ 2 +\n        QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₃ ^ 2 *\n          ‖QatlibQuantumInformation.Papers.GenSchwarzUR26.covPure φ A₁ A₂‖ ^ 2) ≤\n    QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₁ ^ 2 *\n        QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₂ ^ 2 *\n      QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₃ ^ 2",
+    "statement_sha256": "0627c4bfb18287d431e6c1a7f317a3755ff485122934137d7018a393d60f42c0"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.gram3_det_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Three-vector Gram determinant non-negativity**:\n`‖ψ₁‖² ‖ψ₂‖² ‖ψ₃‖² + 2 Re(⟪ψ₁, ψ₂⟫ ⟪ψ₂, ψ₃⟫ ⟪ψ₃, ψ₁⟫) - ‖ψ₁‖² ‖⟪ψ₂, ψ₃⟫‖² - ‖ψ₂‖² ‖⟪ψ₃, ψ₁⟫‖² - ‖ψ₃‖² ‖⟪ψ₁, ψ₂⟫‖² ≥ 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem gram3_det_nonneg : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℂ E] (ψ₁ ψ₂ ψ₃ : E),\n  ‖ψ₁‖ ^ 2 * ‖inner ℂ ψ₂ ψ₃‖ ^ 2 + ‖ψ₂‖ ^ 2 * ‖inner ℂ ψ₃ ψ₁‖ ^ 2 + ‖ψ₃‖ ^ 2 * ‖inner ℂ ψ₁ ψ₂‖ ^ 2 ≤\n    ‖ψ₁‖ ^ 2 * ‖ψ₂‖ ^ 2 * ‖ψ₃‖ ^ 2 + 2 * (inner ℂ ψ₁ ψ₂ * inner ℂ ψ₂ ψ₃ * inner ℂ ψ₃ ψ₁).re",
+    "statement_sha256": "dac4197cf45f6dafe54c3e1611497dd99813fd2fc9ffcffbc7da1caa166ea2aa"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.half_norm_comm_le_norm_covPure": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "`‖⟪φ, [A, B] φ⟫‖ / 2 ≤ ‖covPure φ A B‖`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem half_norm_comm_le_norm_covPure : ∀ {d : Type u_1} [inst : Fintype d] (φ : EuclideanSpace ℂ d),\n  ‖φ‖ = 1 →\n    ∀ (A B : HermitianMat d ℂ),\n      1 / 2 *\n          ‖inner ℂ φ\n                (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A\n                  (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm B φ)) -\n              inner ℂ φ\n                (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm B\n                  (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A φ))‖ ≤\n        ‖QatlibQuantumInformation.Papers.GenSchwarzUR26.covPure φ A B‖",
+    "statement_sha256": "bdf5639019586500d90ebc1ed98edd96b354f33bda716a021b851cc7c208cf70"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.heisenberg_robertson_eq25": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Eq. (25)** — Heisenberg–Robertson uncertainty relation for two observables.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem heisenberg_robertson_eq25 : ∀ {d : Type u_1} [inst : Fintype d] (φ : EuclideanSpace ℂ d),\n  ‖φ‖ = 1 →\n    ∀ (A B : HermitianMat d ℂ),\n      1 / 2 *\n          ‖inner ℂ φ\n                (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A\n                  (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm B φ)) -\n              inner ℂ φ\n                (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm B\n                  (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A φ))‖ ≤\n        QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A *\n          QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ B",
+    "statement_sha256": "6f419ad18b618b90e8a918fafb3505095e7dcd1b700cd00e9b440e1ac3b6654a"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.inner_applyHerm_left": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "Hermitian inner-product symmetry `⟪applyHerm A u, v⟫ = ⟪u, applyHerm A v⟫`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem inner_applyHerm_left : ∀ {d : Type u_1} [inst : Fintype d] (A : HermitianMat d ℂ) (u v : EuclideanSpace ℂ d),\n  inner ℂ (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A u) v =\n    inner ℂ u (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A v)",
+    "statement_sha256": "365f9b5ca13853aa059940791feda243a4a59d1c78aac8dd3ca10de31ee1ba20"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.inner_applyHerm_self_real": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "`⟪φ, A φ⟫` is real for every Hermitian matrix `A`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem inner_applyHerm_self_real : ∀ {d : Type u_1} [inst : Fintype d] (A : HermitianMat d ℂ) (φ : EuclideanSpace ℂ d),\n  inner ℂ φ (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A φ) =\n    ↑(QatlibQuantumInformation.Papers.GenSchwarzUR26.expValPure φ A)",
+    "statement_sha256": "9b39bd571df500fd9301216ec4dda971149cbb9de47e4efe2ed2e0a0d473f9b2"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.inner_self_centeredVec_eq_zero": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "For normalized `φ` (`‖φ‖ = 1`), `φ` is orthogonal to `centeredVec φ A`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem inner_self_centeredVec_eq_zero : ∀ {d : Type u_1} [inst : Fintype d] (φ : EuclideanSpace ℂ d),\n  ‖φ‖ = 1 → ∀ (A : HermitianMat d ℂ), inner ℂ φ (QatlibQuantumInformation.Papers.GenSchwarzUR26.centeredVec φ A) = 0",
+    "statement_sha256": "1de4e1b754d765cc50b9a401db95d7b032a42b1a9c87bcb7ea12475d161786d3"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.intelligent_buzano_eq37": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Eq. (37)** — Intelligent-state single-variance lower bound from Eq. (30).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem intelligent_buzano_eq37 : ∀ {d : Type u_1} [inst : Fintype d] (φ : EuclideanSpace ℂ d) (A₁ A₂ A₃ : HermitianMat d ℂ),\n  QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₁ *\n        QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₂ =\n      ‖QatlibQuantumInformation.Papers.GenSchwarzUR26.covPure φ A₁ A₂‖ →\n    ‖QatlibQuantumInformation.Papers.GenSchwarzUR26.covPure φ A₁ A₃ *\n          QatlibQuantumInformation.Papers.GenSchwarzUR26.covPure φ A₃ A₂‖ ≤\n      QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₃ ^ 2 *\n        ‖QatlibQuantumInformation.Papers.GenSchwarzUR26.covPure φ A₁ A₂‖",
+    "statement_sha256": "c9a6399e8d67f7426336177aaa7edf0dff9e1e90713f956372931dc01ddb03e8"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.intelligent_cov_ratio_eq39": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Eqs. (38)–(39)** — Intelligent-state covariance proportion identity from Eq. (33):\nif `stdDevPure φ A₁ * stdDevPure φ A₂ = ‖covPure φ A₁ A₂‖`, then\n`stdDevPure φ A₁ * ‖covPure φ A₂ A₃‖ = stdDevPure φ A₂ * ‖covPure φ A₁ A₃‖`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem intelligent_cov_ratio_eq39 : ∀ {d : Type u_1} [inst : Fintype d] (φ : EuclideanSpace ℂ d) (A₁ A₂ A₃ : HermitianMat d ℂ),\n  QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₁ *\n        QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₂ =\n      ‖QatlibQuantumInformation.Papers.GenSchwarzUR26.covPure φ A₁ A₂‖ →\n    QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₁ *\n        ‖QatlibQuantumInformation.Papers.GenSchwarzUR26.covPure φ A₂ A₃‖ =\n      QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₂ *\n        ‖QatlibQuantumInformation.Papers.GenSchwarzUR26.covPure φ A₁ A₃‖",
+    "statement_sha256": "8649b377fcfa521d75a18b3d82785de8ee46c97285f31ea52af8bfe6214c93d6"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.jensen_norm_eq17": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Eq. (17)** — Jensen's inequality for the Hilbert-space norm.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem jensen_norm_eq17 : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℂ E] {ι : Type u_2} (s : Finset ι)\n  (p : ι → ℝ) (ψ : ι → E), (∀ i ∈ s, 0 ≤ p i) → ‖∑ i ∈ s, ↑(p i) • ψ i‖ ≤ ∑ i ∈ s, p i * ‖ψ i‖",
+    "statement_sha256": "1df05ce3b5ae258df015e9f48e511d385ccc89614d85e5eed9de4414c74e2ffa"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.jensen_norm_sq_eq18": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Eq. (18)** — Jensen's inequality for the squared Hilbert-space norm.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem jensen_norm_sq_eq18 : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℂ E] {ι : Type u_2} (s : Finset ι)\n  (p : ι → ℝ) (ψ : ι → E),\n  (∀ i ∈ s, 0 ≤ p i) → ∑ i ∈ s, p i = 1 → ‖∑ i ∈ s, ↑(p i) • ψ i‖ ^ 2 ≤ ∑ i ∈ s, p i * ‖ψ i‖ ^ 2",
+    "statement_sha256": "71dcdb08f68c9bdc200e3fc29f8e6b6fc5e8a7314870345170e1e98d90b07b26"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff_le_one_eq54": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Eq. (54)** — Equivalent Pearson form of the Robertson–Schrödinger uncertainty relation:\n`r_φ(A, B) ≤ 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem pearsonCoeff_le_one_eq54 : ∀ {d : Type u_1} [inst : Fintype d] (φ : EuclideanSpace ℂ d) (A B : HermitianMat d ℂ),\n  QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff φ A B ≤ 1",
+    "statement_sha256": "8b9271878a9a33688834e326707ad8df82dc1a03cc0bba808dfd7f310590fdc7"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Eq. (53)** — Basic properties of `pearsonCoeff`: non-negativity, symmetry, and unit diagonal.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem pearsonCoeff_nonneg : ∀ {d : Type u_1} [inst : Fintype d] (φ : EuclideanSpace ℂ d) (A B : HermitianMat d ℂ),\n  0 ≤ QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff φ A B",
+    "statement_sha256": "4f851864487ebddc50e043318f52dff11d5f38187565dc636f14a9a7784e5588"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff_self": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "theorem pearsonCoeff_self : ∀ {d : Type u_1} [inst : Fintype d] (φ : EuclideanSpace ℂ d) (A : HermitianMat d ℂ),\n  0 < QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A →\n    QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff φ A A = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem pearsonCoeff_self : ∀ {d : Type u_1} [inst : Fintype d] (φ : EuclideanSpace ℂ d) (A : HermitianMat d ℂ),\n  0 < QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A →\n    QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff φ A A = 1",
+    "statement_sha256": "356035fd38f5b822bb574c0119a405dc6d50226d14bedd4a0e74cd859bf58f66"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff_symm": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "theorem pearsonCoeff_symm : ∀ {d : Type u_1} [inst : Fintype d] (φ : EuclideanSpace ℂ d) (A B : HermitianMat d ℂ),\n  QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff φ A B =\n    QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff φ B A",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem pearsonCoeff_symm : ∀ {d : Type u_1} [inst : Fintype d] (φ : EuclideanSpace ℂ d) (A B : HermitianMat d ℂ),\n  QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff φ A B =\n    QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff φ B A",
+    "statement_sha256": "00a36843689feb1f8a52d959ecfd31ccf2b86682f1ce43b3bf3e229d0f89014e"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.pearson_buzano_eq57": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Eq. (57)** — Pearson form of Buzano's uncertainty relation Eq. (30).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem pearson_buzano_eq57 : ∀ {d : Type u_1} [inst : Fintype d] (φ : EuclideanSpace ℂ d) (A₁ A₂ A₃ : HermitianMat d ℂ),\n  0 < QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₁ →\n    0 < QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₂ →\n      0 < QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₃ →\n        2 *\n            (QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff φ A₁ A₃ *\n              QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff φ A₂ A₃) ≤\n          1 + QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff φ A₁ A₂",
+    "statement_sha256": "3239801f61cd51a85c91957552fe2cba182e6003325092c6425fdddd7daed72b"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.pearson_triple_eq59": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Eq. (59)** — Pearson form of the three-observable generalized Schwarz relation Eq. (33).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem pearson_triple_eq59 : ∀ {d : Type u_1} [inst : Fintype d] (φ : EuclideanSpace ℂ d) (A₁ A₂ A₃ : HermitianMat d ℂ),\n  0 < QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₁ →\n    0 < QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₂ →\n      0 < QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₃ →\n        QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff φ A₁ A₂ ^ 2 +\n              QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff φ A₁ A₃ ^ 2 +\n            QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff φ A₂ A₃ ^ 2 ≤\n          1 +\n            2 * QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff φ A₁ A₂ *\n                QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff φ A₁ A₃ *\n              QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff φ A₂ A₃",
+    "statement_sha256": "47822312a793150efdf68d4c611dcbe70d99ae0b13e760ca0109753439b2260c"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.quad_hr_eq29_exact": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Eq. (29) (exact constant `1/64 = (1/2)^6`)** — Multiplicative four-observable\nHeisenberg–Robertson uncertainty relation. Note: the paper prints `1/16` in Eq. (29), whereas\nmultiplying six factors of `1/2` gives `1/64`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem quad_hr_eq29_exact : ∀ {d : Type u_1} [inst : Fintype d] (φ : EuclideanSpace ℂ d),\n  ‖φ‖ = 1 →\n    ∀ (A₁ A₂ A₃ A₄ : HermitianMat d ℂ),\n      1 / 64 *\n                    ‖inner ℂ φ\n                          (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₁\n                            (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₂ φ)) -\n                        inner ℂ φ\n                          (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₂\n                            (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₁ φ))‖ *\n                  ‖inner ℂ φ\n                        (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₁\n                          (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₃ φ)) -\n                      inner ℂ φ\n                        (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₃\n                          (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₁ φ))‖ *\n                ‖inner ℂ φ\n                      (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₁\n                        (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₄ φ)) -\n                    inner ℂ φ\n                      (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₄\n                        (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₁ φ))‖ *\n              ‖inner ℂ φ\n                    (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₂\n                      (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₃ φ)) -\n                  inner ℂ φ\n                    (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₃\n                      (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₂ φ))‖ *\n            ‖inner ℂ φ\n                  (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₂\n                    (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₄ φ)) -\n                inner ℂ φ\n                  (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₄\n                    (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₂ φ))‖ *\n          ‖inner ℂ φ\n                (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₃\n                  (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₄ φ)) -\n              inner ℂ φ\n                (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₄\n                  (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₃ φ))‖ ≤\n        QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₁ ^ 3 *\n              QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₂ ^ 3 *\n            QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₃ ^ 3 *\n          QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₄ ^ 3",
+    "statement_sha256": "58f1acf9bd68da51a0ad1e53a2bcf6cc3d4a38d8992bc784fb6d3d8d3a082537"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.quad_sr_eq28": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Eq. (28)** — Multiplicative four-observable Robertson–Schrödinger uncertainty relation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem quad_sr_eq28 : ∀ {d : Type u_1} [inst : Fintype d] (φ : EuclideanSpace ℂ d) (A₁ A₂ A₃ A₄ : HermitianMat d ℂ),\n  ‖QatlibQuantumInformation.Papers.GenSchwarzUR26.covPure φ A₁ A₂‖ *\n              ‖QatlibQuantumInformation.Papers.GenSchwarzUR26.covPure φ A₁ A₃‖ *\n            ‖QatlibQuantumInformation.Papers.GenSchwarzUR26.covPure φ A₁ A₄‖ *\n          ‖QatlibQuantumInformation.Papers.GenSchwarzUR26.covPure φ A₂ A₃‖ *\n        ‖QatlibQuantumInformation.Papers.GenSchwarzUR26.covPure φ A₂ A₄‖ *\n      ‖QatlibQuantumInformation.Papers.GenSchwarzUR26.covPure φ A₃ A₄‖ ≤\n    QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₁ ^ 3 *\n          QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₂ ^ 3 *\n        QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₃ ^ 3 *\n      QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₄ ^ 3",
+    "statement_sha256": "10cca74342278596ddfa63cc436644d4231e562556968f9a6a09f7a2d17644eb"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.robertson_schrodinger_eq23": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Eq. (23)** — Robertson–Schrödinger uncertainty relation for two observables.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem robertson_schrodinger_eq23 : ∀ {d : Type u_1} [inst : Fintype d] (φ : EuclideanSpace ℂ d) (A B : HermitianMat d ℂ),\n  ‖QatlibQuantumInformation.Papers.GenSchwarzUR26.covPure φ A B‖ ≤\n    QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A *\n      QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ B",
+    "statement_sha256": "6b2e78f2e527ceaf5b7c85256891b7c44ca5564d688a07719fab2c9c449694e8"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.second_triangle_eq21": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Eq. (21)** — Triangle inequality of the second kind for two vectors.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem second_triangle_eq21 : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [InnerProductSpace ℂ E] (ψ₁ ψ₂ : E),\n  1 / 2 * ‖ψ₁ + ψ₂‖ ^ 2 ≤ ‖ψ₁‖ ^ 2 + ‖ψ₂‖ ^ 2",
+    "statement_sha256": "37f05a57e698e87d936e39f5ce6b2bab773fa8c45483442de379c2b5c8562541"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.sum_norm_sq_ge_avg_eq20": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Eq. (20)** — Sum of squared norms dominates `(1 / N) * ‖∑ ψ_i‖²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem sum_norm_sq_ge_avg_eq20 : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [InnerProductSpace ℂ E] {N : ℕ},\n  0 < N → ∀ (ψ : Fin N → E), 1 / ↑N * ‖∑ i, ψ i‖ ^ 2 ≤ ∑ i, ‖ψ i‖ ^ 2",
+    "statement_sha256": "ee8c168ccde6f426a77d992284c553448bc45c6047afc57b6188cec17ebd9966"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.sum_stdDev_ur_eq42": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Eq. (42)** — `N`-observable sum uncertainty relation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem sum_stdDev_ur_eq42 : ∀ {d : Type u_1} [inst : Fintype d] {N : ℕ} (φ : EuclideanSpace ℂ d) (A : Fin N → HermitianMat d ℂ),\n  QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ (∑ i, A i) ≤\n    ∑ i, QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ (A i)",
+    "statement_sha256": "9bb5283a0e490f547a43dd24bcb353b7b09551151ce845d879185dd29a5f7c25"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.sum_var_ur_eq43": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Eq. (43)** — `N`-observable variance sum uncertainty relation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem sum_var_ur_eq43 : ∀ {d : Type u_1} [inst : Fintype d] {N : ℕ},\n  0 < N →\n    ∀ (φ : EuclideanSpace ℂ d) (A : Fin N → HermitianMat d ℂ),\n      1 / ↑N * QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ (∑ i, A i) ^ 2 ≤\n        ∑ i, QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ (A i) ^ 2",
+    "statement_sha256": "ebaa9397c7fb8a202401b1ae54dc6c7707ac598d9465a90bee359b03abe93e8e"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.theorem1_qubit_no_uncorrelated_non_eigenstate": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Theorem 1 & Corollary 1 (Sec. VI)**:\nIn a two-dimensional complex Hilbert space `EuclideanSpace ℂ (Fin 2)`, if `φ` is a normalized state\nthat is not an eigenstate of either `A` or `B` (so `Δ_φ A > 0` and `Δ_φ B > 0`), then `A` and `B`\ncannot be completely uncorrelated in `φ`: `covPure φ A B ≠ 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem theorem1_qubit_no_uncorrelated_non_eigenstate : ∀ (φ : EuclideanSpace ℂ (Fin 2)),\n  ‖φ‖ = 1 →\n    ∀ (A B : HermitianMat (Fin 2) ℂ),\n      0 < QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A →\n        0 < QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ B →\n          QatlibQuantumInformation.Papers.GenSchwarzUR26.covPure φ A B ≠ 0",
+    "statement_sha256": "2679771a2ed234a42267a5363cad43e3a98ed42dd17e8bdc2b7496d45b8405c3"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.theorem2_intelligent_state_equal_correlations": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Theorem 2 (Sec. VI, Eqs. (64)–(65))**:\nIf `φ` is an intelligent state for `(A₁, A₂)`, i.e., `r_φ(A₁, A₂) = 1`, then the Pearson\ncorrelations of `A₁` with `A₃` and `A₂` with `A₃` must coincide:\n`r_φ(A₁, A₃) = r_φ(A₂, A₃)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem theorem2_intelligent_state_equal_correlations : ∀ {d : Type u_1} [inst : Fintype d] (φ : EuclideanSpace ℂ d) (A₁ A₂ A₃ : HermitianMat d ℂ),\n  0 < QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₁ →\n    0 < QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₂ →\n      0 < QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₃ →\n        QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff φ A₁ A₂ = 1 →\n          QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff φ A₁ A₃ =\n            QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff φ A₂ A₃",
+    "statement_sha256": "ff137a1653f4744c752441297b59cef6a4149f5df1b3bc776d4038888e0b81ab"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.triple_hr_eq27": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Eq. (27)** — Multiplicative three-observable Heisenberg–Robertson uncertainty relation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem triple_hr_eq27 : ∀ {d : Type u_1} [inst : Fintype d] (φ : EuclideanSpace ℂ d),\n  ‖φ‖ = 1 →\n    ∀ (A₁ A₂ A₃ : HermitianMat d ℂ),\n      1 / 8 *\n              ‖inner ℂ φ\n                    (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₁\n                      (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₂ φ)) -\n                  inner ℂ φ\n                    (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₂\n                      (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₁ φ))‖ *\n            ‖inner ℂ φ\n                  (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₂\n                    (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₃ φ)) -\n                inner ℂ φ\n                  (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₃\n                    (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₂ φ))‖ *\n          ‖inner ℂ φ\n                (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₁\n                  (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₃ φ)) -\n              inner ℂ φ\n                (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₃\n                  (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A₁ φ))‖ ≤\n        QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₁ ^ 2 *\n            QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₂ ^ 2 *\n          QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₃ ^ 2",
+    "statement_sha256": "fd2e3ef56214369234f453c1a7eb5d2342ea8ee1ed5eae00df96e7dc835148a7"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.triple_sr_eq26": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Eq. (26)** — Multiplicative three-observable Robertson–Schrödinger uncertainty relation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem triple_sr_eq26 : ∀ {d : Type u_1} [inst : Fintype d] (φ : EuclideanSpace ℂ d) (A₁ A₂ A₃ : HermitianMat d ℂ),\n  ‖QatlibQuantumInformation.Papers.GenSchwarzUR26.covPure φ A₁ A₂‖ *\n        ‖QatlibQuantumInformation.Papers.GenSchwarzUR26.covPure φ A₂ A₃‖ *\n      ‖QatlibQuantumInformation.Papers.GenSchwarzUR26.covPure φ A₁ A₃‖ ≤\n    QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₁ ^ 2 *\n        QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₂ ^ 2 *\n      QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₃ ^ 2",
+    "statement_sha256": "f66beb2c50a0b2ec9e0cddfbee7f66e0c70cc1fbd1993086d2ae2217078e7b28"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.two_abs_covPure_im_eq_norm_comm": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "Imaginary part of `covPure φ A B` equals `(1 / (2i)) ⟪φ, [A, B] φ⟫`, i.e.,\n`2 * |(covPure φ A B).im| = ‖⟪φ, [A, B] φ⟫‖`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem two_abs_covPure_im_eq_norm_comm : ∀ {d : Type u_1} [inst : Fintype d] (φ : EuclideanSpace ℂ d),\n  ‖φ‖ = 1 →\n    ∀ (A B : HermitianMat d ℂ),\n      2 * |(QatlibQuantumInformation.Papers.GenSchwarzUR26.covPure φ A B).im| =\n        ‖inner ℂ φ\n              (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A\n                (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm B φ)) -\n            inner ℂ φ\n              (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm B\n                (QatlibQuantumInformation.Papers.GenSchwarzUR26.applyHerm A φ))‖",
+    "statement_sha256": "eef5d52a9a56789e300ca17806d05b74fdc314d30cdf44f5e59dd1e8d406d174"
+  },
+  "QatlibQuantumInformation.Papers.GenSchwarzUR26.uncorrelated_pair_correlation_circle_eq66": {
+    "file": "QatlibQuantumInformation/Papers/GenSchwarzUR26/GeneralizedSchwarzUR.lean",
+    "module": "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR",
+    "note": "**Eq. (66)** — Uncorrelated-pair correlation circle bound:\nif `r_φ(A₁, A₂) = 0`, then `r_φ(A₁, A₃)² + r_φ(A₂, A₃)² ≤ 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "GenSchwarzUR26"
+      }
+    ],
+    "statement": "theorem uncorrelated_pair_correlation_circle_eq66 : ∀ {d : Type u_1} [inst : Fintype d] (φ : EuclideanSpace ℂ d) (A₁ A₂ A₃ : HermitianMat d ℂ),\n  0 < QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₁ →\n    0 < QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₂ →\n      0 < QatlibQuantumInformation.Papers.GenSchwarzUR26.stdDevPure φ A₃ →\n        QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff φ A₁ A₂ = 0 →\n          QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff φ A₁ A₃ ^ 2 +\n              QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff φ A₂ A₃ ^ 2 ≤\n            1",
+    "statement_sha256": "1ed2ef4e239aaa87bf9ceca031d4fada013212d0d7f4634f8f52ac445a9ac5d3"
   },
   "QatlibQuantumInformation.Papers.HighOrderEUR07.corollary3_4_bb84_eur": {
     "file": "QatlibQuantumInformation/Papers/HighOrderEUR07/HighOrderEUR.lean",
@@ -13758,6 +14686,1254 @@
     "statement": "theorem wy_product_uncertainty_equality : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (ρ : MState d) (A B : Matrix d d ℂ),\n  0 < QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo ρ A →\n    0 < QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo ρ B →\n      ∀ (t : ℝ),\n        t ^ 2 = 1 →\n          have S := ↑(↑ρ).sqrt;\n          have a := √(QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo ρ A);\n          have b := √(QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo ρ B);\n          have A' := ↑a⁻¹ • A;\n          have B' := ↑b⁻¹ • B;\n          have U := A' + (↑t * Complex.I) • B';\n          have V := A' - (↑t * Complex.I) • B';\n          have ξ := U.conjTranspose * S * U;\n          have η := V * S * V.conjTranspose;\n          have σ := S - ρ.m;\n          have Ω :=\n            ((A.conjTranspose * A + A * A.conjTranspose) * σ).trace.re /\n                (4 * QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo ρ A) +\n              ((B.conjTranspose * B + B * B.conjTranspose) * σ).trace.re /\n                (4 * QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo ρ B);\n          a * b * (1 + Ω - 1 / 4 * ((ξ + η) * (1 - S)).trace.re) =\n            t * (1 / 4) *\n              (Complex.I *\n                  ((QatlibQuantumInformation.Papers.SkewInfoUR24.matComm A.conjTranspose B +\n                        QatlibQuantumInformation.Papers.SkewInfoUR24.matComm A B.conjTranspose) *\n                      S).trace).re",
     "statement_sha256": "4d1a5a4aafb93561ec5deb0fe94f5cab67ebbda46fe1518cd2792422d326bbb3"
   },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup.card_eq": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem card_eq : ∀ {n : ℕ} (self : QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup n), self.support.card = 2 ^ n",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem card_eq : ∀ {n : ℕ} (self : QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup n), self.support.card = 2 ^ n",
+    "statement_sha256": "b8c5cef3fbf0439d0b152c6e836db7d9c6486bb5dab8b86520758bad999a06ba"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup.comm": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem comm : ∀ {n : ℕ} (self : QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup n),\n  ∀ p ∈ self.support, ∀ q ∈ self.support, QatlibQuantumInformation.Papers.StabilizerEUR12.sympInner p q = 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem comm : ∀ {n : ℕ} (self : QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup n),\n  ∀ p ∈ self.support, ∀ q ∈ self.support, QatlibQuantumInformation.Papers.StabilizerEUR12.sympInner p q = 0",
+    "statement_sha256": "657f1bfa761c00f91ed9dd878a0dde322cbe08b7838b55c0efb5463386943e89"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup.mul_compat": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem mul_compat : ∀ {n : ℕ} (self : QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup n),\n  ∀ p ∈ self.support,\n    ∀ q ∈ self.support,\n      (if self.sign p = true then -1 else 1) • QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat p *\n          (if self.sign q = true then -1 else 1) • QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat q =\n        (if self.sign (QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor p q) = true then -1 else 1) •\n          QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat\n            (QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor p q)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem mul_compat : ∀ {n : ℕ} (self : QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup n),\n  ∀ p ∈ self.support,\n    ∀ q ∈ self.support,\n      (if self.sign p = true then -1 else 1) • QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat p *\n          (if self.sign q = true then -1 else 1) • QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat q =\n        (if self.sign (QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor p q) = true then -1 else 1) •\n          QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat\n            (QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor p q)",
+    "statement_sha256": "3de9d436d8d92519196a9abb599f89cc25aa75287ff186565b886affdb4d8632"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup.sign_zero": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem sign_zero : ∀ {n : ℕ} (self : QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup n), self.sign 0 = false",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem sign_zero : ∀ {n : ℕ} (self : QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup n), self.sign 0 = false",
+    "statement_sha256": "06a0ec5cf28d6de8403a815008fcdffe33ba4cfee8c29e0a3b48950fc35f82bf"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup.xor_mem": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem xor_mem : ∀ {n : ℕ} (self : QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup n),\n  ∀ p ∈ self.support, ∀ q ∈ self.support, QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor p q ∈ self.support",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem xor_mem : ∀ {n : ℕ} (self : QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup n),\n  ∀ p ∈ self.support, ∀ q ∈ self.support, QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor p q ∈ self.support",
+    "statement_sha256": "f251fd31437bee62fd2d8e54c7161f63813fe873cff78db11744882efa4307de"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup.zero_mem": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem zero_mem : ∀ {n : ℕ} (self : QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup n), 0 ∈ self.support",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem zero_mem : ∀ {n : ℕ} (self : QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup n), 0 ∈ self.support",
+    "statement_sha256": "2abd3d9718434967ca38c633152505191df7ee40627b31fce8cb0518022e2fae"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.appendixA_stabProj_overlap_eqA2": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "**Appendix A, Eq. (A2) — Exact overlap formula between any two stabilizer projectors**:\n`Tr(ρ_S ρ_T) = 0` if `S` and `T` disagree in sign on some shared operator `p ∈ S ∩ T`, and\n`Tr(ρ_S ρ_T) = |S ∩ T| / 2^n` otherwise. Crucially, the nonzero value depends only on the\nunsigned supports `S.support ∩ T.support`, and is invariant under all sign flips defining the\nremaining stabilizer basis states!",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem appendixA_stabProj_overlap_eqA2 : ∀ {n : ℕ} (S T : QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup n),\n  (QatlibQuantumInformation.Papers.StabilizerEUR12.stabProj S *\n          QatlibQuantumInformation.Papers.StabilizerEUR12.stabProj T).trace.re =\n    if ∃ p ∈ S.support ∩ T.support, S.sign p ≠ T.sign p then 0 else ↑(S.support ∩ T.support).card / 2 ^ n",
+    "statement_sha256": "31f28269aeea182eddc6ebc014986e2d203ae433d5c6b9b261c81f7b4febe314"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.appendixB_complete_graph_even_eqB6": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "**Appendix B, Eq. (B6)** — Exact maximal-strength overlap for complete graphs on every even\nnumber of qubits `n = 2m`: `|R_{2m}(y, K_{2m})| = 2^(-m) = 2^(-n/2)` for all `y : Fin (2m) → ZMod 2`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem appendixB_complete_graph_even_eqB6 : ∀ (m : ℕ) (y : Fin (2 * m) → ZMod 2),\n  |QatlibQuantumInformation.Papers.StabilizerEUR12.graphOverlap (2 * m) y\n        (QatlibQuantumInformation.Papers.StabilizerEUR12.completeGraphAdj (2 * m))| =\n    (1 / 2) ^ m",
+    "statement_sha256": "352e11e968b6e8d221ae2855921092cf7389cdb56d003952ede9fd2a259d4bbc"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.appendixB_odd_never_maximally_strong": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "**Appendix B — Odd-`n` impossibility**:\nFor every odd number of qubits `n = 2m + 1`, no graph-state overlap `graphOverlap (2m + 1) y A`\ncan satisfy `|R_n(y, A)| = 2 ^ (-(n : ℝ) / 2)`. Thus the Maassen–Uffink bound for any pair of\ngraph-state bases on an odd number of qubits is never maximally strong.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem appendixB_odd_never_maximally_strong : ∀ (m : ℕ) (y : Fin (2 * m + 1) → ZMod 2) (A : Matrix (Fin (2 * m + 1)) (Fin (2 * m + 1)) (ZMod 2)),\n  |QatlibQuantumInformation.Papers.StabilizerEUR12.graphOverlap (2 * m + 1) y A| ≠ 2 ^ (-↑(2 * m + 1) / 2)",
+    "statement_sha256": "3cad9d701912ea6cca79e8f39c75e6d7aad7f21aec7968dbb4a3841f76dab1bf"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.appendixB_recurrence_eqB5": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "**Appendix B, Eq. (B5)** — Exact recurrence relation for graph-state overlaps:\nsplitting off vertex `0` with label `υ = y 0`, neighbor vector `a' = fun i => A 0 i.succ`,\nremaining label `y' = fun i => y i.succ`, and sub-adjacency `A' i j = A i.succ j.succ`:\n`R_{n+1}(y, A) = (1/2) R_n(y', A') + (1/2) (-1)^υ R_n(y' + a', A')`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem appendixB_recurrence_eqB5 : ∀ (n : ℕ) (y : Fin (n + 1) → ZMod 2) (A : Matrix (Fin (n + 1)) (Fin (n + 1)) (ZMod 2)),\n  have υ := y 0;\n  have y' := fun i => y i.succ;\n  have a' := fun i => A 0 i.succ;\n  have A' := Matrix.of fun i j => A i.succ j.succ;\n  QatlibQuantumInformation.Papers.StabilizerEUR12.graphOverlap (n + 1) y A =\n    1 / 2 * QatlibQuantumInformation.Papers.StabilizerEUR12.graphOverlap n y' A' +\n      1 / 2 * (-1) ^ υ.val * QatlibQuantumInformation.Papers.StabilizerEUR12.graphOverlap n (y' + a') A'",
+    "statement_sha256": "9042789b2d1ae50cc7b27cd73454334ff400b7c7ba91021d4004460bdffedc6a"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.exists_anticomm_of_not_mem": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "Maximality of every `n`-qubit stabilizer group: any Pauli string `s ∉ T.support` must\nanticommute with at least one element of `T.support`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem exists_anticomm_of_not_mem : ∀ {n : ℕ} (T : QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup n)\n  {s : QatlibQuantumInformation.Papers.StabilizerEUR12.PauliStr n},\n  s ∉ T.support → ∃ t ∈ T.support, QatlibQuantumInformation.Papers.StabilizerEUR12.sympInner s t = 1",
+    "statement_sha256": "ad6a2292a6345106e0a6a187f8ed4eb04c77d2758ac6fe8359611018bc58b675"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.hasDerivAt_deriv_tsallisOfSq": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "**Eq. (14)** — Second derivative of `tsallisOfSq q` on `(0, 1)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem hasDerivAt_deriv_tsallisOfSq : ∀ {q x : ℝ},\n  1 < q →\n    0 < x →\n      x < 1 →\n        HasDerivAt (deriv (QatlibQuantumInformation.Papers.StabilizerEUR12.tsallisOfSq q))\n          (q / ((q - 1) * 2 ^ (q + 2) * (x * √x)) * QatlibQuantumInformation.Papers.StabilizerEUR12.tsallisAuxF q √x) x",
+    "statement_sha256": "89df3545d0c92b0d103d1f4b30ab3f17052aa8fea015e3a09b46dde3d22619d2"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.hasDerivAt_tsallisAuxF": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "**Eq. (16)** — Derivative of `f_q(y)` on `(0, 1)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem hasDerivAt_tsallisAuxF : ∀ (q : ℝ) {y : ℝ},\n  0 < y →\n    y < 1 →\n      HasDerivAt (QatlibQuantumInformation.Papers.StabilizerEUR12.tsallisAuxF q)\n        (-(q - 2) * (q - 1) * y * ((1 + y) ^ (q - 3) - (1 - y) ^ (q - 3))) y",
+    "statement_sha256": "e196cc600cd94c072ed8370e2ba7ed6218e654594cff980533e3f4de7223dd3e"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.hasDerivAt_tsallisOfSq": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "First derivative of `tsallisOfSq q` on `(0, 1)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem hasDerivAt_tsallisOfSq : ∀ {q x : ℝ},\n  1 < q →\n    0 < x →\n      x < 1 →\n        HasDerivAt (QatlibQuantumInformation.Papers.StabilizerEUR12.tsallisOfSq q)\n          (-(q / ((q - 1) * 2 ^ (q + 1) * √x)) * ((1 + √x) ^ (q - 1) - (1 - √x) ^ (q - 1))) x",
+    "statement_sha256": "fb24a9afab4113544e326e9be8ad1a6bba46da4fca5c88d756717515e91a9072"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.lemma1_maassen_uffink_average_eq": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "Corollary of Lemma 1 for basis overlap parameter `r > 0` (`c = r²`):\n`(1/2) * (S^S(A | b_{j₀}) + 0) = -log₂ r`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem lemma1_maassen_uffink_average_eq : ∀ {ι : Type u_1} [inst : Fintype ι] (p : ι → ℝ) {r : ℝ},\n  0 < r →\n    ∑ i, p i = 1 →\n      (∀ (i : ι), p i = 0 ∨ p i = r ^ 2) →\n        1 / 2 * (QatlibQuantumInformation.Papers.StabilizerEUR12.shannonEntropy2 p + 0) = -Real.logb 2 r",
+    "statement_sha256": "0c5b796029dc2519d06efc15e82924bd0facc45df42f192512fb4ffbce129bf0"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.lemma1_maassen_uffink_tight_two_valued": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "**Lemma 1 (Sec. III, Eqs. (8)–(9))**:\nIf a probability distribution `p : ι → ℝ` (`∑ i, p i = 1`) takes only values in `{0, c}` with\n`0 < c`, then `shannonEntropy2 p = -Real.logb 2 c`. In particular, for two bases with\n`|⟨a_i | b_j⟩| ∈ {0, r}` (`0 < r`), any basis state `|b_{j₀}⟩` gives `S^S(A | b_{j₀}) = -2 log₂ r`\nand `S^S(B | b_{j₀}) = 0`, attaining the Maassen–Uffink bound Eq. (6) tightly.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem lemma1_maassen_uffink_tight_two_valued : ∀ {ι : Type u_1} [inst : Fintype ι] (p : ι → ℝ) (c : ℝ),\n  ∑ i, p i = 1 →\n    (∀ (i : ι), p i = 0 ∨ p i = c) → QatlibQuantumInformation.Papers.StabilizerEUR12.shannonEntropy2 p = -Real.logb 2 c",
+    "statement_sha256": "1abef8649e40c1c0d0a4fe50e96a56fe4fe0e079253ef906dab8d1f4c9c663b6"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.lemma4_meta_ur_eq10": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "**Lemma 4 (Sec. IV, Eq. (10))**:\nFor `L` pairwise anticommuting Hermitian ±1-observables `Γ : AntiCommFamily d L`,\n`∑ k, ⟨A_k⟩_ρ² ≤ 1`, equivalently the sum of variances satisfies `∑ k, (1 - ⟨A_k⟩_ρ²) ≥ L - 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem lemma4_meta_ur_eq10 : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {L : ℕ}\n  (Γ : QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommFamily d L) (ρ : MState d),\n  ∑ k, QatlibQuantumInformation.Papers.AntiCommEUR08.bias Γ ρ k ^ 2 ≤ 1 ∧\n    ↑L - 1 ≤ ∑ k, (1 - QatlibQuantumInformation.Papers.AntiCommEUR08.bias Γ ρ k ^ 2)",
+    "statement_sha256": "adaca08a373f226b3802800b72ed02e805ee49d05a4fd85c7e2bf35e50751b93"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.lemma5_state_realizability": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "**Lemma 5 (Sec. IV)** — Converse Bloch-ball realizability:\nfor any `L ≥ 2` anticommuting ±1-observables and any vector `a : Fin L → ℝ` with `∑ k, a k ^ 2 ≤ 1`,\nthere exists a quantum state `ρ : MState d` realizing `bias Γ ρ k = a k` for all `k`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem lemma5_state_realizability : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] [Nonempty d] {L : ℕ}\n  (Γ : QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommFamily d L),\n  2 ≤ L →\n    ∀ (a : Fin L → ℝ),\n      ∑ k, a k ^ 2 ≤ 1 → ∃ ρ, ∀ (k : Fin L), QatlibQuantumInformation.Papers.AntiCommEUR08.bias Γ ρ k = a k",
+    "statement_sha256": "dfe309d1a5f60a794ddd7b49e7e2dd878dbb6729a2bf49a25523a676c29e20d2"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.lemma7_tsallis_concavity_eq13_16": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "**Lemma 7 (Sec. IV, Eqs. (13)–(16))**:\nThe binary Tsallis entropy `tsallisOfSq q` is:\n1. Concave on `[0, 1]` for `1 < q ≤ 2` and `3 ≤ q`;\n2. Convex on `[0, 1]` for `2 < q < 3`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem lemma7_tsallis_concavity_eq13_16 : ∀ (q : ℝ),\n  (1 < q ∧ q ≤ 2 ∨ 3 ≤ q → ConcaveOn ℝ (Set.Icc 0 1) (QatlibQuantumInformation.Papers.StabilizerEUR12.tsallisOfSq q)) ∧\n    (2 < q ∧ q < 3 → ConvexOn ℝ (Set.Icc 0 1) (QatlibQuantumInformation.Papers.StabilizerEUR12.tsallisOfSq q))",
+    "statement_sha256": "51e18ba73e2d485c0aeda4977e2a513d3fbcacc3391337ca7495b59a391adf1d"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.lemma8_anticomm_half": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "**Lemma 8 (Sec. V)**:\nIf a Pauli string `g` anticommutes with at least one element `s₀ ∈ S.support` of an `n`-qubit\nstabilizer group `S`, then `g` anticommutes with exactly half of `S.support`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem lemma8_anticomm_half : ∀ {n : ℕ} (S : QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup n)\n  (g : QatlibQuantumInformation.Papers.StabilizerEUR12.PauliStr n),\n  (∃ s₀ ∈ S.support, QatlibQuantumInformation.Papers.StabilizerEUR12.sympInner s₀ g = 1) →\n    2 * {s ∈ S.support | QatlibQuantumInformation.Papers.StabilizerEUR12.sympInner s g = 1}.card = S.support.card",
+    "statement_sha256": "bb57fd4827c213a6ae35100a9f2562247eb3767e488518a7b021368805f6a2ee"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.lemma9_symmetric_diff_matching": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "**Lemma 9 (Sec. V)**:\nFor any two `n`-qubit stabilizer groups `S` and `T`, the symmetric difference splits into\n`S̃ = S \\ T` and `T̃ = T \\ S` of equal cardinality, and there exists a bijection\n`f : S̃ ≃ T̃` pairing every `s ∈ S̃` with an anticommuting partner `f s ∈ T̃`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem lemma9_symmetric_diff_matching : ∀ {n : ℕ} (S T : QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup n),\n  (S.support \\ T.support).card = (T.support \\ S.support).card ∧\n    ∃ f,\n      Function.Bijective f ∧\n        ∀ (s : ↥(S.support \\ T.support)), QatlibQuantumInformation.Papers.StabilizerEUR12.sympInner ↑s ↑(f s) = 1",
+    "statement_sha256": "3cc2aeb8362709402d8bdb245b8c55d17f38201ca9dd4a56ae71aa6a4678d913"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.marriage_theorem_finset": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "**Hall's Marriage Theorem** for finite bipartite graphs (Halmos–Vaughan strong induction):\nif every subset `A' ⊆ A` satisfies `|A'| ≤ |⋃_{a ∈ A'} N a|`, then there exists an injection\n`f : {a // a ∈ A} → β` such that `∀ a, f a ∈ N a.1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem marriage_theorem_finset : ∀ {α : Type u_1} {β : Type u_2} [DecidableEq α] [inst : DecidableEq β] (A : Finset α) (N : α → Finset β),\n  (∀ A' ⊆ A, A'.card ≤ (A'.biUnion N).card) → ∃ f, (∀ (a : ↥A), f a ∈ N ↑a) ∧ Function.Injective f",
+    "statement_sha256": "49dbe9aa99c1c7c9b4e6b120df07997e554709aded25e1128a80d99423a9a184"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.pauli1_comm_sign": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem pauli1_comm_sign : ∀ (a b : Fin 4),\n  QatlibQuantumInformation.Papers.StabilizerEUR12.pauli1 a * QatlibQuantumInformation.Papers.StabilizerEUR12.pauli1 b =\n    (-1) ^ (QatlibQuantumInformation.Papers.StabilizerEUR12.pauliComm1 a b).val •\n      (QatlibQuantumInformation.Papers.StabilizerEUR12.pauli1 b *\n        QatlibQuantumInformation.Papers.StabilizerEUR12.pauli1 a)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem pauli1_comm_sign : ∀ (a b : Fin 4),\n  QatlibQuantumInformation.Papers.StabilizerEUR12.pauli1 a * QatlibQuantumInformation.Papers.StabilizerEUR12.pauli1 b =\n    (-1) ^ (QatlibQuantumInformation.Papers.StabilizerEUR12.pauliComm1 a b).val •\n      (QatlibQuantumInformation.Papers.StabilizerEUR12.pauli1 b *\n        QatlibQuantumInformation.Papers.StabilizerEUR12.pauli1 a)",
+    "statement_sha256": "d9ced46fc1f3ed564be9d6f82723ca61e229647cf4df9ee24fb8c6e17effca55"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.pauli1_herm": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem pauli1_herm : ∀ (a : Fin 4),\n  (QatlibQuantumInformation.Papers.StabilizerEUR12.pauli1 a).conjTranspose =\n    QatlibQuantumInformation.Papers.StabilizerEUR12.pauli1 a",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem pauli1_herm : ∀ (a : Fin 4),\n  (QatlibQuantumInformation.Papers.StabilizerEUR12.pauli1 a).conjTranspose =\n    QatlibQuantumInformation.Papers.StabilizerEUR12.pauli1 a",
+    "statement_sha256": "8c60a2e11203d7fac9410edfafd62ea343f79b86e944e1ea0710e7a53f3f3a4c"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.pauli1_mul": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem pauli1_mul : ∀ (a b : Fin 4),\n  QatlibQuantumInformation.Papers.StabilizerEUR12.pauli1 a * QatlibQuantumInformation.Papers.StabilizerEUR12.pauli1 b =\n    QatlibQuantumInformation.Papers.StabilizerEUR12.pauliPhase1 a b •\n      QatlibQuantumInformation.Papers.StabilizerEUR12.pauli1\n        (QatlibQuantumInformation.Papers.StabilizerEUR12.pauliXor a b)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem pauli1_mul : ∀ (a b : Fin 4),\n  QatlibQuantumInformation.Papers.StabilizerEUR12.pauli1 a * QatlibQuantumInformation.Papers.StabilizerEUR12.pauli1 b =\n    QatlibQuantumInformation.Papers.StabilizerEUR12.pauliPhase1 a b •\n      QatlibQuantumInformation.Papers.StabilizerEUR12.pauli1\n        (QatlibQuantumInformation.Papers.StabilizerEUR12.pauliXor a b)",
+    "statement_sha256": "59e8ce2cc9489904c657bb00ab1fbfe96aeb643bea3ed2252c312efbf5b687e2"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.pauli1_trace": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem pauli1_trace : ∀ (a : Fin 4), (QatlibQuantumInformation.Papers.StabilizerEUR12.pauli1 a).trace = if a = 0 then 2 else 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem pauli1_trace : ∀ (a : Fin 4), (QatlibQuantumInformation.Papers.StabilizerEUR12.pauli1 a).trace = if a = 0 then 2 else 0",
+    "statement_sha256": "1a6a06def574c81ddd0a99d8c39ef8991ed34de1a3b307314032ee111008af12"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.pauli1_trace_mul": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem pauli1_trace_mul : ∀ (a b : Fin 4),\n  (QatlibQuantumInformation.Papers.StabilizerEUR12.pauli1 a *\n        QatlibQuantumInformation.Papers.StabilizerEUR12.pauli1 b).trace =\n    if a = b then 2 else 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem pauli1_trace_mul : ∀ (a b : Fin 4),\n  (QatlibQuantumInformation.Papers.StabilizerEUR12.pauli1 a *\n        QatlibQuantumInformation.Papers.StabilizerEUR12.pauli1 b).trace =\n    if a = b then 2 else 0",
+    "statement_sha256": "687b2a1e1dc633fc0d3671bd3d6b30cbb972b5a49760f6a7f7cea7382786650c"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.pauliComm1_comm": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem pauliComm1_comm : ∀ (a b : Fin 4),\n  QatlibQuantumInformation.Papers.StabilizerEUR12.pauliComm1 a b =\n    QatlibQuantumInformation.Papers.StabilizerEUR12.pauliComm1 b a",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem pauliComm1_comm : ∀ (a b : Fin 4),\n  QatlibQuantumInformation.Papers.StabilizerEUR12.pauliComm1 a b =\n    QatlibQuantumInformation.Papers.StabilizerEUR12.pauliComm1 b a",
+    "statement_sha256": "f941ccec4fce7f6c999440d71eb196455aff6b51110f7a00a37ca26d5b2a833d"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.pauliComm1_xor_left": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem pauliComm1_xor_left : ∀ (a b c : Fin 4),\n  QatlibQuantumInformation.Papers.StabilizerEUR12.pauliComm1\n      (QatlibQuantumInformation.Papers.StabilizerEUR12.pauliXor a b) c =\n    QatlibQuantumInformation.Papers.StabilizerEUR12.pauliComm1 a c +\n      QatlibQuantumInformation.Papers.StabilizerEUR12.pauliComm1 b c",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem pauliComm1_xor_left : ∀ (a b c : Fin 4),\n  QatlibQuantumInformation.Papers.StabilizerEUR12.pauliComm1\n      (QatlibQuantumInformation.Papers.StabilizerEUR12.pauliXor a b) c =\n    QatlibQuantumInformation.Papers.StabilizerEUR12.pauliComm1 a c +\n      QatlibQuantumInformation.Papers.StabilizerEUR12.pauliComm1 b c",
+    "statement_sha256": "e818833a5515c902a009597616b54888fab9eb07d9e0d75a766ef7746bbe37c7"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat_comm": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem pauliStrMat_comm : ∀ {n : ℕ} (p q : QatlibQuantumInformation.Papers.StabilizerEUR12.PauliStr n),\n  QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat p *\n      QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat q =\n    (-1) ^ (QatlibQuantumInformation.Papers.StabilizerEUR12.sympInner p q).val •\n      (QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat q *\n        QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat p)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem pauliStrMat_comm : ∀ {n : ℕ} (p q : QatlibQuantumInformation.Papers.StabilizerEUR12.PauliStr n),\n  QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat p *\n      QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat q =\n    (-1) ^ (QatlibQuantumInformation.Papers.StabilizerEUR12.sympInner p q).val •\n      (QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat q *\n        QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat p)",
+    "statement_sha256": "a4e819dc41da9334b2ce5bd9b2601bb6c131d820fcb179995d2beddd28e22750"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat_herm": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem pauliStrMat_herm : ∀ {n : ℕ} (p : QatlibQuantumInformation.Papers.StabilizerEUR12.PauliStr n),\n  (QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat p).conjTranspose =\n    QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat p",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem pauliStrMat_herm : ∀ {n : ℕ} (p : QatlibQuantumInformation.Papers.StabilizerEUR12.PauliStr n),\n  (QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat p).conjTranspose =\n    QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat p",
+    "statement_sha256": "26470ef1b5e5a37cc744db6784e0aa6216dacc2eb3fa0b49c8851e523dfe3079"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat_mul": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem pauliStrMat_mul : ∀ {n : ℕ} (p q : QatlibQuantumInformation.Papers.StabilizerEUR12.PauliStr n),\n  QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat p *\n      QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat q =\n    QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrPhase p q •\n      QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat\n        (QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor p q)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem pauliStrMat_mul : ∀ {n : ℕ} (p q : QatlibQuantumInformation.Papers.StabilizerEUR12.PauliStr n),\n  QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat p *\n      QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat q =\n    QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrPhase p q •\n      QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat\n        (QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor p q)",
+    "statement_sha256": "ebadb2126887a435c34c84b4b5e75a9c83f38810b251cfadb0a6551da6dfbba8"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat_sq": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem pauliStrMat_sq : ∀ {n : ℕ} (p : QatlibQuantumInformation.Papers.StabilizerEUR12.PauliStr n),\n  QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat p *\n      QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat p =\n    1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem pauliStrMat_sq : ∀ {n : ℕ} (p : QatlibQuantumInformation.Papers.StabilizerEUR12.PauliStr n),\n  QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat p *\n      QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat p =\n    1",
+    "statement_sha256": "3db566033045bf5dc12340bee441fb812b637b1d489ebda630acca14816b3aa6"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat_trace": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem pauliStrMat_trace : ∀ {n : ℕ} (p : QatlibQuantumInformation.Papers.StabilizerEUR12.PauliStr n),\n  (QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat p).trace = if p = 0 then 2 ^ n else 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem pauliStrMat_trace : ∀ {n : ℕ} (p : QatlibQuantumInformation.Papers.StabilizerEUR12.PauliStr n),\n  (QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat p).trace = if p = 0 then 2 ^ n else 0",
+    "statement_sha256": "21e49697f10167efb73944cf12ac5d05e3abcb6c3101c854b04ca2382f1d6056"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat_trace_mul": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem pauliStrMat_trace_mul : ∀ {n : ℕ} (p q : QatlibQuantumInformation.Papers.StabilizerEUR12.PauliStr n),\n  (QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat p *\n        QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat q).trace =\n    if p = q then 2 ^ n else 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem pauliStrMat_trace_mul : ∀ {n : ℕ} (p q : QatlibQuantumInformation.Papers.StabilizerEUR12.PauliStr n),\n  (QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat p *\n        QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat q).trace =\n    if p = q then 2 ^ n else 0",
+    "statement_sha256": "b19500d0c7cb6ac1e7c7deefad825ec63593d311f28560c1be443a1c751acbed"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat_zero": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem pauliStrMat_zero : ∀ (n : ℕ), QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat 0 = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem pauliStrMat_zero : ∀ (n : ℕ), QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat 0 = 1",
+    "statement_sha256": "6ade113af6a60e3391fd4ef95c1e371c143e58cc620ee24693ddc21e0b2088dc"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor_assoc": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem pauliStrXor_assoc : ∀ {n : ℕ} (p q r : QatlibQuantumInformation.Papers.StabilizerEUR12.PauliStr n),\n  QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor\n      (QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor p q) r =\n    QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor p\n      (QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor q r)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem pauliStrXor_assoc : ∀ {n : ℕ} (p q r : QatlibQuantumInformation.Papers.StabilizerEUR12.PauliStr n),\n  QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor\n      (QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor p q) r =\n    QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor p\n      (QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor q r)",
+    "statement_sha256": "480b1c450149d7480af10642ada979eab575f77af0911be5ad307fdb173df3fe"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor_comm": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem pauliStrXor_comm : ∀ {n : ℕ} (p q : QatlibQuantumInformation.Papers.StabilizerEUR12.PauliStr n),\n  QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor p q =\n    QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor q p",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem pauliStrXor_comm : ∀ {n : ℕ} (p q : QatlibQuantumInformation.Papers.StabilizerEUR12.PauliStr n),\n  QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor p q =\n    QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor q p",
+    "statement_sha256": "c3a0ead076b37fb7c0db178676a88817db88d0bb1c676b85e3f1c24822148631"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor_self": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem pauliStrXor_self : ∀ {n : ℕ} (p : QatlibQuantumInformation.Papers.StabilizerEUR12.PauliStr n),\n  QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor p p = 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem pauliStrXor_self : ∀ {n : ℕ} (p : QatlibQuantumInformation.Papers.StabilizerEUR12.PauliStr n),\n  QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor p p = 0",
+    "statement_sha256": "d4014bb6dcabcea5fe822479a2d4316d3bf02903a04b74f0fdf0267b87957c84"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor_zero_left": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem pauliStrXor_zero_left : ∀ {n : ℕ} (p : QatlibQuantumInformation.Papers.StabilizerEUR12.PauliStr n),\n  QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor 0 p = p",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem pauliStrXor_zero_left : ∀ {n : ℕ} (p : QatlibQuantumInformation.Papers.StabilizerEUR12.PauliStr n),\n  QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor 0 p = p",
+    "statement_sha256": "37c7279a1e6be9e09be98919b850a24adb0d73573ed76bde98bddf0db8de880d"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor_zero_right": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem pauliStrXor_zero_right : ∀ {n : ℕ} (p : QatlibQuantumInformation.Papers.StabilizerEUR12.PauliStr n),\n  QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor p 0 = p",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem pauliStrXor_zero_right : ∀ {n : ℕ} (p : QatlibQuantumInformation.Papers.StabilizerEUR12.PauliStr n),\n  QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor p 0 = p",
+    "statement_sha256": "da8a18e852d7e8498f7bfd74d9984d2ace1c012338dc45c67298d6f9aba0ca5c"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.pauliXor_assoc": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem pauliXor_assoc : ∀ (a b c : Fin 4),\n  QatlibQuantumInformation.Papers.StabilizerEUR12.pauliXor\n      (QatlibQuantumInformation.Papers.StabilizerEUR12.pauliXor a b) c =\n    QatlibQuantumInformation.Papers.StabilizerEUR12.pauliXor a\n      (QatlibQuantumInformation.Papers.StabilizerEUR12.pauliXor b c)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem pauliXor_assoc : ∀ (a b c : Fin 4),\n  QatlibQuantumInformation.Papers.StabilizerEUR12.pauliXor\n      (QatlibQuantumInformation.Papers.StabilizerEUR12.pauliXor a b) c =\n    QatlibQuantumInformation.Papers.StabilizerEUR12.pauliXor a\n      (QatlibQuantumInformation.Papers.StabilizerEUR12.pauliXor b c)",
+    "statement_sha256": "16b56998cd1b27f2606028d4a5944ec969bd3f9774ebdd3d89fa3ba97359f0d1"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.pauliXor_comm": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem pauliXor_comm : ∀ (a b : Fin 4),\n  QatlibQuantumInformation.Papers.StabilizerEUR12.pauliXor a b =\n    QatlibQuantumInformation.Papers.StabilizerEUR12.pauliXor b a",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem pauliXor_comm : ∀ (a b : Fin 4),\n  QatlibQuantumInformation.Papers.StabilizerEUR12.pauliXor a b =\n    QatlibQuantumInformation.Papers.StabilizerEUR12.pauliXor b a",
+    "statement_sha256": "0ccc92c25f786ddd0a42ad3c53556e511c9953f1bd666e0155806a1f3dfe4a7e"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.pauliXor_self": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem pauliXor_self : ∀ (a : Fin 4), QatlibQuantumInformation.Papers.StabilizerEUR12.pauliXor a a = 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem pauliXor_self : ∀ (a : Fin 4), QatlibQuantumInformation.Papers.StabilizerEUR12.pauliXor a a = 0",
+    "statement_sha256": "3ecf8e919ed7a6249dc131af898b6c973084059d8c2440d84b482889660c01d6"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.pauliXor_zero_left": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem pauliXor_zero_left : ∀ (a : Fin 4), QatlibQuantumInformation.Papers.StabilizerEUR12.pauliXor 0 a = a",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem pauliXor_zero_left : ∀ (a : Fin 4), QatlibQuantumInformation.Papers.StabilizerEUR12.pauliXor 0 a = a",
+    "statement_sha256": "23835c183ffbaa6ea376b2d18e692a3059f62d7cd8d80241cd61ef14a2191704"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.pauliXor_zero_right": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem pauliXor_zero_right : ∀ (a : Fin 4), QatlibQuantumInformation.Papers.StabilizerEUR12.pauliXor a 0 = a",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem pauliXor_zero_right : ∀ (a : Fin 4), QatlibQuantumInformation.Papers.StabilizerEUR12.pauliXor a 0 = a",
+    "statement_sha256": "29d9c3e7c4e016c2356e48365f2e05a563ccfe840285afcab8107fddae86186e"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.sign_xor_hom": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "Sign disagreement between two stabilizer groups `S` and `T` on their common unsigned support\n`S ∩ T` is a group homomorphism `(S ∩ T, pauliStrXor) → (Bool, xor)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem sign_xor_hom : ∀ {n : ℕ} (S T : QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup n)\n  {p q : QatlibQuantumInformation.Papers.StabilizerEUR12.PauliStr n},\n  p ∈ S.support →\n    q ∈ S.support →\n      p ∈ T.support →\n        q ∈ T.support →\n          (S.sign (QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor p q) ^^\n              T.sign (QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor p q)) =\n            (S.sign p ^^ T.sign p ^^ (S.sign q ^^ T.sign q))",
+    "statement_sha256": "e73cbbec5294643b6bc0db5c984966d3b979d52860710c9766bbe0de885e8457"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.stabProj_herm": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem stabProj_herm : ∀ {n : ℕ} (S : QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup n),\n  (QatlibQuantumInformation.Papers.StabilizerEUR12.stabProj S).conjTranspose =\n    QatlibQuantumInformation.Papers.StabilizerEUR12.stabProj S",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem stabProj_herm : ∀ {n : ℕ} (S : QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup n),\n  (QatlibQuantumInformation.Papers.StabilizerEUR12.stabProj S).conjTranspose =\n    QatlibQuantumInformation.Papers.StabilizerEUR12.stabProj S",
+    "statement_sha256": "fb35654bfe59c46f0cfeafee78eeb0cc14655064cc11e9581216813c975405d8"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.stabProj_sq": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem stabProj_sq : ∀ {n : ℕ} (S : QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup n),\n  QatlibQuantumInformation.Papers.StabilizerEUR12.stabProj S *\n      QatlibQuantumInformation.Papers.StabilizerEUR12.stabProj S =\n    QatlibQuantumInformation.Papers.StabilizerEUR12.stabProj S",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem stabProj_sq : ∀ {n : ℕ} (S : QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup n),\n  QatlibQuantumInformation.Papers.StabilizerEUR12.stabProj S *\n      QatlibQuantumInformation.Papers.StabilizerEUR12.stabProj S =\n    QatlibQuantumInformation.Papers.StabilizerEUR12.stabProj S",
+    "statement_sha256": "e78b7946d5d80d619edb7fa4b62fe504560ab99b6d96b5fb305cb5b19218ddcd"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.stabProj_trace": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem stabProj_trace : ∀ {n : ℕ} (S : QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup n),\n  (QatlibQuantumInformation.Papers.StabilizerEUR12.stabProj S).trace = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem stabProj_trace : ∀ {n : ℕ} (S : QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup n),\n  (QatlibQuantumInformation.Papers.StabilizerEUR12.stabProj S).trace = 1",
+    "statement_sha256": "f8be66cad8f5e801c982e3de1871099088587119b958b5d147b819a392afb7b6"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.sympInner_comm": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem sympInner_comm : ∀ {n : ℕ} (p q : QatlibQuantumInformation.Papers.StabilizerEUR12.PauliStr n),\n  QatlibQuantumInformation.Papers.StabilizerEUR12.sympInner p q =\n    QatlibQuantumInformation.Papers.StabilizerEUR12.sympInner q p",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem sympInner_comm : ∀ {n : ℕ} (p q : QatlibQuantumInformation.Papers.StabilizerEUR12.PauliStr n),\n  QatlibQuantumInformation.Papers.StabilizerEUR12.sympInner p q =\n    QatlibQuantumInformation.Papers.StabilizerEUR12.sympInner q p",
+    "statement_sha256": "b41ea87dc0011e1a2e7630193b86c4b28b6d9b1c6ff4ac81a8c55253abe167ad"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.sympInner_xor_left": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem sympInner_xor_left : ∀ {n : ℕ} (p q r : QatlibQuantumInformation.Papers.StabilizerEUR12.PauliStr n),\n  QatlibQuantumInformation.Papers.StabilizerEUR12.sympInner\n      (QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor p q) r =\n    QatlibQuantumInformation.Papers.StabilizerEUR12.sympInner p r +\n      QatlibQuantumInformation.Papers.StabilizerEUR12.sympInner q r",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem sympInner_xor_left : ∀ {n : ℕ} (p q r : QatlibQuantumInformation.Papers.StabilizerEUR12.PauliStr n),\n  QatlibQuantumInformation.Papers.StabilizerEUR12.sympInner\n      (QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor p q) r =\n    QatlibQuantumInformation.Papers.StabilizerEUR12.sympInner p r +\n      QatlibQuantumInformation.Papers.StabilizerEUR12.sympInner q r",
+    "statement_sha256": "fabe25b9de4f9502ef693e90895854c471325d4ba267549dede7bf35f0f9724a"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.sympInner_xor_right": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem sympInner_xor_right : ∀ {n : ℕ} (p q r : QatlibQuantumInformation.Papers.StabilizerEUR12.PauliStr n),\n  QatlibQuantumInformation.Papers.StabilizerEUR12.sympInner p\n      (QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor q r) =\n    QatlibQuantumInformation.Papers.StabilizerEUR12.sympInner p q +\n      QatlibQuantumInformation.Papers.StabilizerEUR12.sympInner p r",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem sympInner_xor_right : ∀ {n : ℕ} (p q r : QatlibQuantumInformation.Papers.StabilizerEUR12.PauliStr n),\n  QatlibQuantumInformation.Papers.StabilizerEUR12.sympInner p\n      (QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor q r) =\n    QatlibQuantumInformation.Papers.StabilizerEUR12.sympInner p q +\n      QatlibQuantumInformation.Papers.StabilizerEUR12.sympInner p r",
+    "statement_sha256": "1f7ba0fe6b95a19393e9effa644d435535cfa4f7a0b31b52531b033928d98506"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.theorem10_stabilizing_operators_eur_eq19": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "**Theorem 10 (Sec. V, Eqs. (19)–(21)) — Uncertainty Relation for Stabilizing Operators**:\nLet `S, T : StabilizerGroup n` be two distinct `n`-qubit stabilizer groups, and let\n`M = (S \\ T) ∪ (T \\ S)` be their symmetric difference (`M.Nonempty`).\nFor any entropy function `S̃` concave on `[0, 1]` with `S̃(0) ≥ 0` and `S̃(1) = 0`:\n1. Every quantum state `ρ : MState (Fin n → Fin 2)` satisfies\n   `(1 / |M|) * ∑_{p ∈ M} S̃((Tr(ρ P_p))²) ≥ (1 / 2) * S̃(0)`;\n2. Tightness: the stabilizer state `ρ_T = stabState T` attains exact equality `(1 / 2) * S̃(0)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem theorem10_stabilizing_operators_eur_eq19 : ∀ {n : ℕ} (S T : QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup n),\n  (S.support \\ T.support).Nonempty →\n    ∀ (S_tilde : ℝ → ℝ),\n      ConcaveOn ℝ (Set.Icc 0 1) S_tilde →\n        0 ≤ S_tilde 0 →\n          S_tilde 1 = 0 →\n            have M := S.support \\ T.support ∪ T.support \\ S.support;\n            (∀ (ρ : MState (Fin n → Fin 2)),\n                1 / 2 * S_tilde 0 ≤\n                  1 / ↑M.card *\n                    ∑ p ∈ M,\n                      S_tilde ((ρ.m * QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat p).trace.re ^ 2)) ∧\n              1 / ↑M.card *\n                  ∑ p ∈ M,\n                    S_tilde\n                      (((QatlibQuantumInformation.Papers.StabilizerEUR12.stabState T).m *\n                              QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat p).trace.re ^\n                        2) =\n                1 / 2 * S_tilde 0",
+    "statement_sha256": "184ab5b6a5457f1b3131441921ebd412d5c2a2f38917fc4ec1979c802ce5f24d"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.theorem2_stabilizer_maassen_uffink_tight": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "**Theorem 2 (Sec. III & Appendix A)**:\nFor any pair of `n`-qubit stabilizer bases (indexed by sign configurations `T_i` sharing the same\nunsigned support `T₀.support` and forming a complete measurement `∑ i, Tr(ρ_S ρ_{T_i}) = 1`),\nevery overlap probability `p_i = Tr(ρ_S ρ_{T_i})` lies in `{0, |S ∩ T₀| / 2^n}`, so the base-2\nShannon entropy of measuring the `T`-basis on `|S⟩` equals `log₂(2^n / |S ∩ T₀|)` and attains\nthe Maassen–Uffink lower bound tightly.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem theorem2_stabilizer_maassen_uffink_tight : ∀ {n : ℕ} {ι : Type u_1} [inst : Fintype ι] (S T₀ : QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup n)\n  (T : ι → QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup n),\n  (∀ (i : ι), (T i).support = T₀.support) →\n    ∑ i,\n          (QatlibQuantumInformation.Papers.StabilizerEUR12.stabProj S *\n                QatlibQuantumInformation.Papers.StabilizerEUR12.stabProj (T i)).trace.re =\n        1 →\n      (QatlibQuantumInformation.Papers.StabilizerEUR12.shannonEntropy2 fun i =>\n          (QatlibQuantumInformation.Papers.StabilizerEUR12.stabProj S *\n                QatlibQuantumInformation.Papers.StabilizerEUR12.stabProj (T i)).trace.re) =\n        -Real.logb 2 (↑(S.support ∩ T₀.support).card / 2 ^ n)",
+    "statement_sha256": "19354756be69bd7fd9bd50e79993cf7112d0c045ece26063b94144eee7a82d74"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.theorem6_concave_eur_eq12": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "**Theorem 6 (Sec. IV, Eq. (12)) — General Concave-in-Squared-Expectation EUR**:\nLet `Γ : AntiCommFamily d L` (`L > 0`) and let `S̃ : ℝ → ℝ` be concave on `[0, 1]` with `S̃(1) = 0`\nand `S̃(0) ≥ 0` (as holds for Shannon and Tsallis entropies).\nFor every quantum state `ρ : MState d`,\n`((L - 1) / L) * S̃(0) ≤ (1 / L) * ∑ k, S̃(⟨A_k⟩_ρ²)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem theorem6_concave_eur_eq12 : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {L : ℕ}\n  (Γ : QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommFamily d L),\n  0 < L →\n    ∀ (S_tilde : ℝ → ℝ),\n      ConcaveOn ℝ (Set.Icc 0 1) S_tilde →\n        0 ≤ S_tilde 0 →\n          S_tilde 1 = 0 →\n            ∀ (ρ : MState d),\n              (↑L - 1) / ↑L * S_tilde 0 ≤\n                1 / ↑L * ∑ k, S_tilde (QatlibQuantumInformation.Papers.AntiCommEUR08.bias Γ ρ k ^ 2)",
+    "statement_sha256": "ac2f7e2d114fc2bdcba18c67b12041de7264b90ab380a52db4eb9e9134f3047f"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.theorem6_concave_eur_tight": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "**Theorem 6 (Tightness, Sec. IV, Eq. (12))**:\nWhen `2 ≤ L` and `Nonempty d`, the lower bound `((L - 1) / L) * S̃(0)` is attained by an explicit\nBloch state `ρ₀` with `⟨A_0⟩ = 1` and `⟨A_k⟩ = 0` (`k ≠ 0`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem theorem6_concave_eur_tight : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] [Nonempty d] {L : ℕ}\n  (Γ : QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommFamily d L),\n  2 ≤ L →\n    ∀ (S_tilde : ℝ → ℝ),\n      S_tilde 1 = 0 →\n        ∃ ρ,\n          1 / ↑L * ∑ k, S_tilde (QatlibQuantumInformation.Papers.AntiCommEUR08.bias Γ ρ k ^ 2) =\n            (↑L - 1) / ↑L * S_tilde 0",
+    "statement_sha256": "d4dcb45093af4299c0f9f2b5d8aa89af765b564029d12fa90278cc598920a574"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.theorem6_tsallis_eur": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "**Theorem 6 + Lemma 7 (Tight Tsallis EUR)**:\nFor `1 < q ≤ 2` or `3 ≤ q`, any `L ≥ 1` pairwise anticommuting ±1-observables satisfy\n`(1 / L) ∑ S_q^T(A_k | ρ) ≥ ((L - 1) / L) * (1 - 2^(1 - q)) / (q - 1)`, with tightness for `L ≥ 2`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem theorem6_tsallis_eur : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {L : ℕ}\n  (Γ : QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommFamily d L),\n  0 < L →\n    ∀ {q : ℝ},\n      1 < q ∧ q ≤ 2 ∨ 3 ≤ q →\n        ∀ (ρ : MState d),\n          (↑L - 1) / ↑L * ((1 - 2 ^ (1 - q)) / (q - 1)) ≤\n            1 / ↑L *\n              ∑ k,\n                QatlibQuantumInformation.Papers.StabilizerEUR12.tsallisOfSq q\n                  (QatlibQuantumInformation.Papers.AntiCommEUR08.bias Γ ρ k ^ 2)",
+    "statement_sha256": "add2804bdda32982349d45a53a3653c2edea83545263390bff27584a75104d4a"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.tsallisAuxF_sign": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "Sign of `tsallisAuxF q y` on `y ∈ (0, 1)` (Eqs. (15)–(16)).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem tsallisAuxF_sign : ∀ {q y : ℝ},\n  0 < y →\n    y < 1 →\n      (1 < q ∧ q < 2 → QatlibQuantumInformation.Papers.StabilizerEUR12.tsallisAuxF q y < 0) ∧\n        (2 < q ∧ q < 3 → 0 < QatlibQuantumInformation.Papers.StabilizerEUR12.tsallisAuxF q y) ∧\n          (3 < q → QatlibQuantumInformation.Papers.StabilizerEUR12.tsallisAuxF q y < 0)",
+    "statement_sha256": "29627a19a3f89f76f71b14d8a3575df7060681f0e5543cdb9538e8ea8fa4577c"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.tsallisOfSq_one": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem tsallisOfSq_one : ∀ {q : ℝ}, 1 < q → QatlibQuantumInformation.Papers.StabilizerEUR12.tsallisOfSq q 1 = 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem tsallisOfSq_one : ∀ {q : ℝ}, 1 < q → QatlibQuantumInformation.Papers.StabilizerEUR12.tsallisOfSq q 1 = 0",
+    "statement_sha256": "6785d8e0186318ff73e0bbb35f98c09c6ad35806ad82a10dd79c1fea2f8a5147"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.tsallisOfSq_three": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem tsallisOfSq_three : ∀ {x : ℝ}, 0 ≤ x → QatlibQuantumInformation.Papers.StabilizerEUR12.tsallisOfSq 3 x = 3 / 8 * (1 - x)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem tsallisOfSq_three : ∀ {x : ℝ}, 0 ≤ x → QatlibQuantumInformation.Papers.StabilizerEUR12.tsallisOfSq 3 x = 3 / 8 * (1 - x)",
+    "statement_sha256": "2890343384d3d7f96838953de2c38ac6be2df63c4dc6227bd4c45cfc1714091f"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.tsallisOfSq_two": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "Exact linearity of `S̃_q^T(x)` at `q = 2` and `q = 3` (Sec. IV, p. 5):\n`S̃_2^T(x) = (1 - x) / 2` and `S̃_3^T(x) = (3 / 8) * (1 - x)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem tsallisOfSq_two : ∀ {x : ℝ}, 0 ≤ x → QatlibQuantumInformation.Papers.StabilizerEUR12.tsallisOfSq 2 x = (1 - x) / 2",
+    "statement_sha256": "bc75477f6b4682a2847582bd645b34bc6d2a7ddc725733291d63b244d6e9fb85"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.tsallisOfSq_zero": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem tsallisOfSq_zero : ∀ {q : ℝ}, 1 < q → QatlibQuantumInformation.Papers.StabilizerEUR12.tsallisOfSq q 0 = (1 - 2 ^ (1 - q)) / (q - 1)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem tsallisOfSq_zero : ∀ {q : ℝ}, 1 < q → QatlibQuantumInformation.Papers.StabilizerEUR12.tsallisOfSq q 0 = (1 - 2 ^ (1 - q)) / (q - 1)",
+    "statement_sha256": "01004d6d8033556ed94ec7b574f334e30b5039568216fbaf49f7957f2088555f"
+  },
+  "QatlibQuantumInformation.Papers.StabilizerEUR12.tsallisOfSq_zero_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/StabilizerEUR12/StabilizerEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR",
+    "note": "theorem tsallisOfSq_zero_nonneg : ∀ {q : ℝ}, 1 < q → 0 ≤ QatlibQuantumInformation.Papers.StabilizerEUR12.tsallisOfSq q 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "StabilizerEUR12"
+      }
+    ],
+    "statement": "theorem tsallisOfSq_zero_nonneg : ∀ {q : ℝ}, 1 < q → 0 ≤ QatlibQuantumInformation.Papers.StabilizerEUR12.tsallisOfSq q 0",
+    "statement_sha256": "7a90eda5dcaae009a1ff97ea2394c6f35b7e0c844665dbf2f1f83b85fd9fb985"
+  },
+  "QatlibQuantumInformation.Papers.StrongSchrod16.eq11_eq21_stronger_schrodinger_product": {
+    "file": "QatlibQuantumInformation/Papers/StrongSchrod16/StrongerSchrodingerUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StrongSchrod16.StrongerSchrodingerUR",
+    "note": "**Second Stronger Schrödinger-like Uncertainty Relation — Product Form (Eqs. (11), (20)–(21))**:\nFor any nonzero centered observable vectors `a, b` (`‖a‖ > 0`, `‖b‖ > 0`) and any unit vector\n`ψ⊥` (`‖ψ⊥‖ = 1`), with `α = (inner ℂ a b).arg` and\n`p := (1 / 2) * ‖⟪(1/‖a‖) • a - (e^{-iα} / ‖b‖) • b, ψ⊥⟫_ℂ‖²`:\n1. `‖a‖ * ‖b‖ ≥ ‖a‖ * ‖b‖ * p + ‖⟪a, b⟫_ℂ‖` (Eq. (20));\n2. Whenever `p < 1`, `‖a‖ * ‖b‖ ≥ ‖⟪a, b⟫_ℂ‖ / (1 - p)` (Eq. (21)) and\n   `‖a‖² * ‖b‖² ≥ ‖⟪a, b⟫_ℂ‖² / (1 - p)² ≥ ‖⟪a, b⟫_ℂ‖²` (Eq. (11), strictly strengthening\n   the Schrödinger uncertainty relation Eq. (2)).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "StrongSchrod16"
+      }
+    ],
+    "statement": "theorem eq11_eq21_stronger_schrodinger_product : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (a b ψ_perp : H),\n  0 < ‖a‖ →\n    0 < ‖b‖ →\n      ‖ψ_perp‖ = 1 →\n        ∃ α,\n          Complex.exp (-Complex.I * ↑α) * inner ℂ a b = ↑‖inner ℂ a b‖ ∧\n            have p := 1 / 2 * ‖inner ℂ (↑‖a‖⁻¹ • a - (Complex.exp (-Complex.I * ↑α) * ↑‖b‖⁻¹) • b) ψ_perp‖ ^ 2;\n            0 ≤ p ∧\n              ‖a‖ * ‖b‖ * p + ‖inner ℂ a b‖ ≤ ‖a‖ * ‖b‖ ∧\n                (p < 1 →\n                  ‖inner ℂ a b‖ / (1 - p) ≤ ‖a‖ * ‖b‖ ∧\n                    ‖inner ℂ a b‖ ^ 2 ≤ ‖inner ℂ a b‖ ^ 2 / (1 - p) ^ 2 ∧\n                      ‖inner ℂ a b‖ ^ 2 / (1 - p) ^ 2 ≤ ‖a‖ ^ 2 * ‖b‖ ^ 2)",
+    "statement_sha256": "7c6da7e8d135c80d806b56bfba75d1d805d04318b5e023460b8f8f8a1b6bceb8"
+  },
+  "QatlibQuantumInformation.Papers.StrongSchrod16.eq12_to_eq14_variational_bound": {
+    "file": "QatlibQuantumInformation/Papers/StrongSchrod16/StrongerSchrodingerUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StrongSchrod16.StrongerSchrodingerUR",
+    "note": "**Variational inequality (Eqs. (12)–(14))**:\nFor any vectors `a, b, ψ, φ` in a complex inner-product space with `‖ψ‖ = 1`, `‖φ‖ = 1`,\n`⟪ψ, a⟫ = ⟪ψ, b⟫ = 0`, and real scalars `cA, cB, c, τ`:\n`cA² ‖a‖² + cB² ‖b‖² ≥ -λ c² + c · cross + cA cB · δ`\nwhere `λ = 2 (1 - Re ⟪ψ, φ⟫)`. Optimizing `c` when `λ > 0` yields Eq. (14).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StrongSchrod16"
+      }
+    ],
+    "statement": "theorem eq12_to_eq14_variational_bound : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (a b ψ φ : H),\n  ‖ψ‖ = 1 →\n    ‖φ‖ = 1 →\n      inner ℂ ψ a = 0 →\n        inner ℂ ψ b = 0 →\n          ∀ (cA cB c τ : ℝ),\n            have u := ↑cA • a - (↑cB * Complex.exp (Complex.I * ↑τ)) • b;\n            have lam := 2 * (1 - (inner ℂ ψ φ).re);\n            have cross := 2 * (inner ℂ u φ).re;\n            have delta := 2 * (Complex.exp (Complex.I * ↑τ) * inner ℂ a b).re;\n            cA ^ 2 * ‖a‖ ^ 2 + cB ^ 2 * ‖b‖ ^ 2 ≥ -lam * c ^ 2 + c * cross + cA * cB * delta",
+    "statement_sha256": "929e3bcc608ee00bb90b91e3d5a0bcea06b08b4496eb8200586ccd59b06953ff"
+  },
+  "QatlibQuantumInformation.Papers.StrongSchrod16.eq18_matrix_correlator_identity": {
+    "file": "QatlibQuantumInformation/Papers/StrongSchrod16/StrongerSchrodingerUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StrongSchrod16.StrongerSchrodingerUR",
+    "note": "**Eq. (18) operator decomposition identity**:\nFor Hermitian matrices `A, B` and a normalized state `ψ : EuclideanSpace ℂ d`,\n`2 ⟪Āψ, B̄ψ⟫_ℂ = ⟨[A, B]⟩ + ⟨{A, B}⟩ - 2 ⟨A⟩ ⟨B⟩` where `[A, B] = AB - BA`, `{A, B} = AB + BA`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StrongSchrod16"
+      }
+    ],
+    "statement": "theorem eq18_matrix_correlator_identity : ∀ {d : Type u_1} [inst : Fintype d] [DecidableEq d] (A B : Matrix d d ℂ),\n  A.IsHermitian →\n    B.IsHermitian →\n      ∀ (ψ : EuclideanSpace ℂ d),\n        ‖ψ‖ = 1 →\n          2 *\n              inner ℂ (QatlibQuantumInformation.Papers.StrongSchrod16.matCenteredVec A ψ)\n                (QatlibQuantumInformation.Papers.StrongSchrod16.matCenteredVec B ψ) =\n            QatlibQuantumInformation.Papers.StrongSchrod16.matExpVal (A * B - B * A) ψ +\n                QatlibQuantumInformation.Papers.StrongSchrod16.matExpVal (A * B + B * A) ψ -\n              2 * QatlibQuantumInformation.Papers.StrongSchrod16.matExpVal A ψ *\n                QatlibQuantumInformation.Papers.StrongSchrod16.matExpVal B ψ",
+    "statement_sha256": "35d0ba3a087b2af51a4196e8f0844adb9644db2b1de8b139ffae9cfce38b8a56"
+  },
+  "QatlibQuantumInformation.Papers.StrongSchrod16.eq23_eq34_three_observable_sum_ur": {
+    "file": "QatlibQuantumInformation/Papers/StrongSchrod16/StrongerSchrodingerUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StrongSchrod16.StrongerSchrodingerUR",
+    "note": "**Three-observable stronger additive uncertainty relation (Eqs. (23) and (34))**:\nFor any three centered observable vectors `a, b, c` in a complex inner-product space and any unit\nvector `ψ⊥` (`‖ψ⊥‖ = 1`), choosing `sgn = true` if `Im⟪a,b⟫ + Im⟪b,c⟫ + Im⟪c,a⟫ ≥ 0` and `false`\notherwise yields:\n`‖a‖² + ‖b‖² + ‖c‖² ≥ (1/3) ‖a + b + c‖² + (2√3/3) |Im⟪a,b⟫ + Im⟪b,c⟫ + Im⟪c,a⟫| +\n  (2/3) ‖⟪a + ω_s • b + ω_s² • c, ψ⊥⟫_ℂ‖²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "StrongSchrod16"
+      }
+    ],
+    "statement": "theorem eq23_eq34_three_observable_sum_ur : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (a b c ψ_perp : H),\n  ‖ψ_perp‖ = 1 →\n    have cyc := (inner ℂ a b).im + (inner ℂ b c).im + (inner ℂ c a).im;\n    have ω :=\n      if 0 ≤ cyc then QatlibQuantumInformation.Papers.StrongSchrod16.omega3\n      else star QatlibQuantumInformation.Papers.StrongSchrod16.omega3;\n    1 / 3 * ‖a + b + c‖ ^ 2 + 2 * √3 / 3 * |cyc| + 2 / 3 * ‖inner ℂ (a + ω • b + (ω * ω) • c) ψ_perp‖ ^ 2 ≤\n      ‖a‖ ^ 2 + ‖b‖ ^ 2 + ‖c‖ ^ 2",
+    "statement_sha256": "1beb6fafc6d1a6ea67c23f34530b75ce3a9913e5cb1b66cabe79b2703180e50a"
+  },
+  "QatlibQuantumInformation.Papers.StrongSchrod16.eq24_stronger_than_triple_canonical_ur": {
+    "file": "QatlibQuantumInformation/Papers/StrongSchrod16/StrongerSchrodingerUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StrongSchrod16.StrongerSchrodingerUR",
+    "note": "**Eq. (24) — Strict strengthening of Kechrimparis–Weigert's additive triple canonical relation\n(`TripleCanonUR14.heisenberg_triple_sum_ur`)**:\nFor any `CanonicalStateData H ℏ` (`[q, p] = [p, r] = [r, q] = iℏ`, `r = -q - p`) and any unit vector\n`ψ⊥` (`‖ψ⊥‖ = 1`),\n`Var(q) + Var(p) + Var(r) ≥ √3 ℏ + (2/3) ‖⟪q̄ + ω p̄ + ω² r̄, ψ⊥⟫_ℂ‖² ≥ √3 ℏ`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "StrongSchrod16"
+      }
+    ],
+    "statement": "theorem eq24_stronger_than_triple_canonical_ur : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {ℏ : ℝ}\n  (d : QatlibQuantumInformation.Papers.TripleCanonUR14.CanonicalStateData H ℏ) (ψ_perp : H),\n  ‖ψ_perp‖ = 1 →\n    √3 * ℏ +\n        2 / 3 *\n          ‖inner ℂ\n                (d.centeredQ + QatlibQuantumInformation.Papers.StrongSchrod16.omega3 • d.centeredP +\n                  (QatlibQuantumInformation.Papers.StrongSchrod16.omega3 *\n                      QatlibQuantumInformation.Papers.StrongSchrod16.omega3) •\n                    d.centeredR)\n                ψ_perp‖ ^\n            2 ≤\n      d.varQ + d.varP + d.varR",
+    "statement_sha256": "2538a94e9bdbd922ca419c2046d9de3236a525a240e7d4c3982abc0285a6c29e"
+  },
+  "QatlibQuantumInformation.Papers.StrongSchrod16.eq26_symmetrized_three_observable_ur": {
+    "file": "QatlibQuantumInformation/Papers/StrongSchrod16/StrongerSchrodingerUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StrongSchrod16.StrongerSchrodingerUR",
+    "note": "**Eq. (26) — Unconditional symmetrized three-observable uncertainty relation**:\nFor ANY three centered observable vectors `a, b, c` in any complex inner-product space,\n`‖a‖² + ‖b‖² + ‖c‖² ≥ (2√3/3) * (|Im⟪a,b⟫| + |Im⟪b,c⟫| + |Im⟪c,a⟫|)`.\nThis proves the paper's symmetrized bound Eq. (26) unconditionally by combining sign flips\n`(±a, ±b, ±c)` with the transposition `(a, b, c) ↦ (b, a, c)` (which flips the sign of\n`Im⟪a,b⟫ · Im⟪b,c⟫ · Im⟪c,a⟫`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "StrongSchrod16"
+      }
+    ],
+    "statement": "theorem eq26_symmetrized_three_observable_ur : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (a b c : H),\n  2 * √3 / 3 * (|(inner ℂ a b).im| + |(inner ℂ b c).im| + |(inner ℂ c a).im|) ≤ ‖a‖ ^ 2 + ‖b‖ ^ 2 + ‖c‖ ^ 2",
+    "statement_sha256": "3aafe0e714a996b4bb06bc4419977daae7c74b154b86142540c5133ea4fa6909"
+  },
+  "QatlibQuantumInformation.Papers.StrongSchrod16.eq9_eq17_stronger_schrodinger_sum": {
+    "file": "QatlibQuantumInformation/Papers/StrongSchrod16/StrongerSchrodingerUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StrongSchrod16.StrongerSchrodingerUR",
+    "note": "**First Stronger Schrödinger-like Uncertainty Relation (Eqs. (9), (10), (17))**:\nFor any centered observable vectors `a, b` in a complex inner-product space `H` and any unit vector\n`ψ⊥ : H` (`‖ψ⊥‖ = 1`), there exists `α : ℝ` (`α = (inner ℂ a b).arg`) such that:\n1. `‖a‖² + ‖b‖² ≥ 2 * ‖⟪a, b⟫_ℂ‖ + ‖⟪a - e^{-iα} • b, ψ⊥⟫_ℂ‖²` (Eq. (17) / Eq. (9));\n2. `‖a‖² + ‖b‖² ≥ 2 * ‖⟪a, b⟫_ℂ‖` (Eq. (10));\n3. `2 * ‖⟪a, b⟫_ℂ‖ ≥ 2 * |(⟪a, b⟫_ℂ).im|` (dominating Maccone–Pati Eq. (3) and Heisenberg–Robertson).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StrongSchrod16"
+      }
+    ],
+    "statement": "theorem eq9_eq17_stronger_schrodinger_sum : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (a b ψ_perp : H),\n  ‖ψ_perp‖ = 1 →\n    ∃ α,\n      Complex.exp (-Complex.I * ↑α) * inner ℂ a b = ↑‖inner ℂ a b‖ ∧\n        2 * ‖inner ℂ a b‖ + ‖inner ℂ (a - Complex.exp (-Complex.I * ↑α) • b) ψ_perp‖ ^ 2 ≤ ‖a‖ ^ 2 + ‖b‖ ^ 2 ∧\n          2 * ‖inner ℂ a b‖ ≤ ‖a‖ ^ 2 + ‖b‖ ^ 2 ∧ 2 * |(inner ℂ a b).im| ≤ 2 * ‖inner ℂ a b‖",
+    "statement_sha256": "790d02f93a249e3903cf8d56848468530f664cbc8086ae70fca50b57c722c453"
+  },
+  "QatlibQuantumInformation.Papers.StrongSchrod16.eq9_matrix_form": {
+    "file": "QatlibQuantumInformation/Papers/StrongSchrod16/StrongerSchrodingerUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StrongSchrod16.StrongerSchrodingerUR",
+    "note": "**Matrix form of Eq. (9)**: for Hermitian matrices `A, B`, normalized `ψ`, and unit `ψ⊥`\northogonal to `ψ`, `Var(A) + Var(B) ≥ ‖⟨[A,B]⟩ + ⟨{A,B}⟩ - 2⟨A⟩⟨B⟩‖ + ‖⟪(A - e^{-iα} B)ψ, ψ⊥⟫‖²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StrongSchrod16"
+      }
+    ],
+    "statement": "theorem eq9_matrix_form : ∀ {d : Type u_1} [inst : Fintype d] [DecidableEq d] (A B : Matrix d d ℂ),\n  A.IsHermitian →\n    B.IsHermitian →\n      ∀ (ψ ψ_perp : EuclideanSpace ℂ d),\n        ‖ψ‖ = 1 →\n          ‖ψ_perp‖ = 1 →\n            inner ℂ ψ ψ_perp = 0 →\n              ∃ α,\n                ‖QatlibQuantumInformation.Papers.StrongSchrod16.matExpVal (A * B - B * A) ψ +\n                          QatlibQuantumInformation.Papers.StrongSchrod16.matExpVal (A * B + B * A) ψ -\n                        2 * QatlibQuantumInformation.Papers.StrongSchrod16.matExpVal A ψ *\n                          QatlibQuantumInformation.Papers.StrongSchrod16.matExpVal B ψ‖ +\n                    ‖inner ℂ (WithLp.toLp 2 ((A - Complex.exp (-Complex.I * ↑α) • B).mulVec ψ.ofLp)) ψ_perp‖ ^ 2 ≤\n                  QatlibQuantumInformation.Papers.StrongSchrod16.matVar A ψ +\n                    QatlibQuantumInformation.Papers.StrongSchrod16.matVar B ψ",
+    "statement_sha256": "9c866d8d4a658167da40ae9af24498a5eb0f60f64e73a2a05ed388d1292c5e88"
+  },
+  "QatlibQuantumInformation.Papers.StrongSchrod16.exists_phase_align": {
+    "file": "QatlibQuantumInformation/Papers/StrongSchrod16/StrongerSchrodingerUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StrongSchrod16.StrongerSchrodingerUR",
+    "note": "Exact phase alignment: for any `z : ℂ`, there exists `α : ℝ` (`α = z.arg`) such that\n`Complex.exp (-Complex.I * α) * z = ‖z‖`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StrongSchrod16"
+      }
+    ],
+    "statement": "theorem exists_phase_align : ∀ (z : ℂ), ∃ α, Complex.exp (-Complex.I * ↑α) * z = ↑‖z‖",
+    "statement_sha256": "ae6b6b8eab6df121223e966e074c3df9a03bafc701b0dedd53ace7fd81c5f213"
+  },
+  "QatlibQuantumInformation.Papers.StrongSchrod16.norm_exp_I_mul_real": {
+    "file": "QatlibQuantumInformation/Papers/StrongSchrod16/StrongerSchrodingerUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StrongSchrod16.StrongerSchrodingerUR",
+    "note": "Unit-modulus property `‖Complex.exp (Complex.I * α)‖ = 1` for real `α`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StrongSchrod16"
+      }
+    ],
+    "statement": "theorem norm_exp_I_mul_real : ∀ (α : ℝ), ‖Complex.exp (Complex.I * ↑α)‖ = 1",
+    "statement_sha256": "40fc0f73fa1be5d7e38f54a647bb39c07c48323259739d4f5e75b5ccbff65801"
+  },
+  "QatlibQuantumInformation.Papers.StrongSchrod16.norm_exp_neg_I_mul_real": {
+    "file": "QatlibQuantumInformation/Papers/StrongSchrod16/StrongerSchrodingerUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StrongSchrod16.StrongerSchrodingerUR",
+    "note": "Unit-modulus property `‖Complex.exp (-Complex.I * α)‖ = 1` for real `α`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StrongSchrod16"
+      }
+    ],
+    "statement": "theorem norm_exp_neg_I_mul_real : ∀ (α : ℝ), ‖Complex.exp (-Complex.I * ↑α)‖ = 1",
+    "statement_sha256": "0894f5daf3a74da4e599b4bff19f17a035dfe954182464bcb37e16e00cb57bbe"
+  },
+  "QatlibQuantumInformation.Papers.StrongSchrod16.norm_inner_sq_le_norm_sq": {
+    "file": "QatlibQuantumInformation/Papers/StrongSchrod16/StrongerSchrodingerUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StrongSchrod16.StrongerSchrodingerUR",
+    "note": "Bessel/Cauchy–Schwarz lower bound: for any vector `u` and unit vector `e` (`‖e‖ = 1`) in a\ncomplex inner-product space, `‖⟪u, e⟫_ℂ‖² ≤ ‖u‖²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StrongSchrod16"
+      }
+    ],
+    "statement": "theorem norm_inner_sq_le_norm_sq : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (u e : H),\n  ‖e‖ = 1 → ‖inner ℂ u e‖ ^ 2 ≤ ‖u‖ ^ 2",
+    "statement_sha256": "159a7e7a1a3d69222628dfd7da4cd855e7f68c5788aaf73a3104568a4c460efa"
+  },
+  "QatlibQuantumInformation.Papers.StrongSchrod16.omega3_props": {
+    "file": "QatlibQuantumInformation/Papers/StrongSchrod16/StrongerSchrodingerUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StrongSchrod16.StrongerSchrodingerUR",
+    "note": "theorem omega3_props : ‖QatlibQuantumInformation.Papers.StrongSchrod16.omega3‖ = 1 ∧\n  star QatlibQuantumInformation.Papers.StrongSchrod16.omega3 = { re := -(1 / 2), im := -(√3 / 2) } ∧\n    star QatlibQuantumInformation.Papers.StrongSchrod16.omega3 * QatlibQuantumInformation.Papers.StrongSchrod16.omega3 =\n        1 ∧\n      QatlibQuantumInformation.Papers.StrongSchrod16.omega3 * QatlibQuantumInformation.Papers.StrongSchrod16.omega3 =\n          star QatlibQuantumInformation.Papers.StrongSchrod16.omega3 ∧\n        star QatlibQuantumInformation.Papers.StrongSchrod16.omega3 *\n            star QatlibQuantumInformation.Papers.StrongSchrod16.omega3 =\n          QatlibQuantumInformation.Papers.StrongSchrod16.omega3",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StrongSchrod16"
+      }
+    ],
+    "statement": "theorem omega3_props : ‖QatlibQuantumInformation.Papers.StrongSchrod16.omega3‖ = 1 ∧\n  star QatlibQuantumInformation.Papers.StrongSchrod16.omega3 = { re := -(1 / 2), im := -(√3 / 2) } ∧\n    star QatlibQuantumInformation.Papers.StrongSchrod16.omega3 * QatlibQuantumInformation.Papers.StrongSchrod16.omega3 =\n        1 ∧\n      QatlibQuantumInformation.Papers.StrongSchrod16.omega3 * QatlibQuantumInformation.Papers.StrongSchrod16.omega3 =\n          star QatlibQuantumInformation.Papers.StrongSchrod16.omega3 ∧\n        star QatlibQuantumInformation.Papers.StrongSchrod16.omega3 *\n            star QatlibQuantumInformation.Papers.StrongSchrod16.omega3 =\n          QatlibQuantumInformation.Papers.StrongSchrod16.omega3",
+    "statement_sha256": "5b6a40d97b8ba06355f4538aa7a7c9600ad5d5469913370ecb86537474911dfd"
+  },
+  "QatlibQuantumInformation.Papers.StrongSchrod16.three_observable_exact_identity": {
+    "file": "QatlibQuantumInformation/Papers/StrongSchrod16/StrongerSchrodingerUR.lean",
+    "module": "QatlibQuantumInformation.Papers.StrongSchrod16.StrongerSchrodingerUR",
+    "note": "Exact algebraic identity behind Eqs. (23) and (34): for any three vectors `a, b, c` in a\ncomplex inner-product space and `s ∈ {1, -1}` (corresponding to `ω` and `ω̄`),\n`‖a‖² + ‖b‖² + ‖c‖² = (1/3) ‖a + b + c‖² + (2√3/3) * s * (Im⟪a,b⟫ + Im⟪b,c⟫ + Im⟪c,a⟫) +\n  (2/3) ‖a + ω_s • b + ω_s² • c‖²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "StrongSchrod16"
+      }
+    ],
+    "statement": "theorem three_observable_exact_identity : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (a b c : H) (sgn : Bool),\n  have ω :=\n    if sgn = true then QatlibQuantumInformation.Papers.StrongSchrod16.omega3\n    else star QatlibQuantumInformation.Papers.StrongSchrod16.omega3;\n  have s := if sgn = true then 1 else -1;\n  ‖a‖ ^ 2 + ‖b‖ ^ 2 + ‖c‖ ^ 2 =\n    1 / 3 * ‖a + b + c‖ ^ 2 + 2 * √3 / 3 * s * ((inner ℂ a b).im + (inner ℂ b c).im + (inner ℂ c a).im) +\n      2 / 3 * ‖a + ω • b + (ω * ω) • c‖ ^ 2",
+    "statement_sha256": "9dd497348a42c698f3f6e68e5fbff788ccef927da83131d367b31e082c5e3adf"
+  },
   "QatlibQuantumInformation.Papers.StrongerUR25.eigenstate_first_ineq_collapse": {
     "file": "QatlibQuantumInformation/Papers/StrongerUR25/WeakPoint.lean",
     "module": "QatlibQuantumInformation.Papers.StrongerUR25.WeakPoint",
@@ -16396,6 +18572,198 @@
     ],
     "statement": "theorem wignerOptimal_properties : ∀ {ℏ : ℝ},\n  0 < ℏ →\n    ∀ (q p : ℝ),\n      0 < QatlibQuantumInformation.Papers.TripleCanonUR14.wignerOptimal ℏ q p ∧\n        QatlibQuantumInformation.Papers.TripleCanonUR14.wignerOptimal ℏ (-q - p) q =\n            QatlibQuantumInformation.Papers.TripleCanonUR14.wignerOptimal ℏ q p ∧\n          q ^ 2 + p ^ 2 + q * p = (q ^ 2 + p ^ 2 + (-q - p) ^ 2) / 2",
     "statement_sha256": "15a61191f6a1b576cd0bd67da05f4f36fe21239f46f4d9337265c94b7824c5ec"
+  },
+  "QatlibQuantumInformation.Papers.TrivialEUR23.corollary3_1_trivial_eur_bound": {
+    "file": "QatlibQuantumInformation/Papers/TrivialEUR23/TrivialOverlapEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.TrivialEUR23.TrivialOverlapEUR",
+    "note": "**Corollary 3.1 (Eqs. (46)–(47))**:\nBecause `c(W, Z) = 1`, the standard entropic uncertainty lower bound `-log₂ c(W, Z)` vanishes\nidentically (`= 0`), and the resulting extractable random-bit length estimate\n`n · (-log₂ c(W, Z)) - 2 n h(Q)` is always non-positive for any `n : ℕ` and `h(Q) ≥ 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "TrivialEUR23"
+      }
+    ],
+    "statement": "theorem corollary3_1_trivial_eur_bound : ∀ {P : ℕ} (hP : 0 < P) (w₀ : Fin 2 × Fin P → ℂ) (hw : QatlibQuantumInformation.Papers.TrivialEUR23.vecNormSq w₀ = 1),\n  -Real.logb 2 (QatlibQuantumInformation.Papers.TrivialEUR23.povmOverlap hP w₀ hw) = 0 ∧\n    ∀ (n : ℕ) (hQ : ℝ),\n      0 ≤ hQ → ↑n * -Real.logb 2 (QatlibQuantumInformation.Papers.TrivialEUR23.povmOverlap hP w₀ hw) - 2 * ↑n * hQ ≤ 0",
+    "statement_sha256": "0f29c5298afb8667799c36107ff5ebd5f4b1be232804eaa519a10d93208c52d2"
+  },
+  "QatlibQuantumInformation.Papers.TrivialEUR23.eq34_36_A_gram_and_opNormSq": {
+    "file": "QatlibQuantumInformation/Papers/TrivialEUR23/TrivialOverlapEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.TrivialEUR23.TrivialOverlapEUR",
+    "note": "**Eqs. (34)–(36)**: Explicit Gram matrix `(W₀ Z_b)ᴴ (W₀ Z_b)` and its exact squared operator\nnorm `‖√W₀ √Z_b‖_op² = λ₀^(b) = ‖α_b‖² + ‖β_b‖²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TrivialEUR23"
+      }
+    ],
+    "statement": "theorem eq34_36_A_gram_and_opNormSq : ∀ {P : ℕ} (w₀ : Fin 2 × Fin P → ℂ),\n  QatlibQuantumInformation.Papers.TrivialEUR23.vecNormSq w₀ = 1 →\n    ∀ (b : Fin P),\n      have Ab :=\n        ↑(QatlibQuantumInformation.Papers.TrivialEUR23.qwProjW0 w₀) *\n          ↑(QatlibQuantumInformation.Papers.TrivialEUR23.qwProjZ b);\n      (∀ (i j : Fin 2 × Fin P), (Ab.conjTranspose * Ab) i j = if i.2 = b ∧ j.2 = b then w₀ i * star (w₀ j) else 0) ∧\n        QatlibQuantumInformation.Papers.TrivialEUR23.opNormSq Ab =\n          QatlibQuantumInformation.Papers.TrivialEUR23.posProb w₀ b",
+    "statement_sha256": "9b3e594611d41bd18d179d9216202802b0b6826a73ce519e1f63aead66cbe97c"
+  },
+  "QatlibQuantumInformation.Papers.TrivialEUR23.eq39_45_B_gram_eigenvalues_and_opNormSq": {
+    "file": "QatlibQuantumInformation/Papers/TrivialEUR23/TrivialOverlapEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.TrivialEUR23.TrivialOverlapEUR",
+    "note": "**Eqs. (39)–(45)**: Explicit Gram matrix `(W₁ Z_b)ᴴ (W₁ Z_b)`, its exact eigenvalues\n`{1, 1 - λ₀^(b)}` on the 2-dimensional coin block at position `b`, and exact squared operator norm\n`‖√W₁ √Z_b‖_op² = 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TrivialEUR23"
+      }
+    ],
+    "statement": "theorem eq39_45_B_gram_eigenvalues_and_opNormSq : ∀ {P : ℕ} (w₀ : Fin 2 × Fin P → ℂ),\n  QatlibQuantumInformation.Papers.TrivialEUR23.vecNormSq w₀ = 1 →\n    ∀ (b : Fin P),\n      have Bb :=\n        ↑(QatlibQuantumInformation.Papers.TrivialEUR23.qwProjW1 w₀) *\n          ↑(QatlibQuantumInformation.Papers.TrivialEUR23.qwProjZ b);\n      (∀ (i j : Fin 2 × Fin P),\n          (Bb.conjTranspose * Bb) i j =\n            (if i.1 = j.1 ∧ i.2 = b ∧ j.2 = b then 1 else 0) - if i.2 = b ∧ j.2 = b then w₀ i * star (w₀ j) else 0) ∧\n        (∃ v₁ v₂,\n            QatlibQuantumInformation.Papers.TrivialEUR23.vecNormSq v₁ = 1 ∧\n              (Bb.conjTranspose * Bb).mulVec v₁ = v₁ ∧\n                (Bb.conjTranspose * Bb).mulVec v₂ =\n                    ↑(1 - QatlibQuantumInformation.Papers.TrivialEUR23.posProb w₀ b) • v₂ ∧\n                  QatlibQuantumInformation.Papers.TrivialEUR23.ketInner v₁ v₂ = 0 ∧\n                    (0 < QatlibQuantumInformation.Papers.TrivialEUR23.posProb w₀ b →\n                      QatlibQuantumInformation.Papers.TrivialEUR23.vecNormSq v₂ = 1)) ∧\n          QatlibQuantumInformation.Papers.TrivialEUR23.opNormSq Bb = 1",
+    "statement_sha256": "9e0ab5d7c8b1c8e120e4a1567b99f257a893bbf88efeb3f0c13817029e3f16a3"
+  },
+  "QatlibQuantumInformation.Papers.TrivialEUR23.ketInner_self": {
+    "file": "QatlibQuantumInformation/Papers/TrivialEUR23/TrivialOverlapEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.TrivialEUR23.TrivialOverlapEUR",
+    "note": "theorem ketInner_self : ∀ {d : Type u_1} [inst : Fintype d] (v : d → ℂ),\n  QatlibQuantumInformation.Papers.TrivialEUR23.ketInner v v =\n    ↑(QatlibQuantumInformation.Papers.TrivialEUR23.vecNormSq v)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TrivialEUR23"
+      }
+    ],
+    "statement": "theorem ketInner_self : ∀ {d : Type u_1} [inst : Fintype d] (v : d → ℂ),\n  QatlibQuantumInformation.Papers.TrivialEUR23.ketInner v v =\n    ↑(QatlibQuantumInformation.Papers.TrivialEUR23.vecNormSq v)",
+    "statement_sha256": "0a5c6b4a6ab2ffa92e915dcb46749e0623c8851a13fbe3fe9eaf269f68a8699e"
+  },
+  "QatlibQuantumInformation.Papers.TrivialEUR23.opNormSq_eq_of_bounds": {
+    "file": "QatlibQuantumInformation/Papers/TrivialEUR23/TrivialOverlapEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.TrivialEUR23.TrivialOverlapEUR",
+    "note": "Exact evaluation of `opNormSq A` given a universal upper bound `M` on unit vectors and a\nunit-vector witness achieving `M`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TrivialEUR23"
+      }
+    ],
+    "statement": "theorem opNormSq_eq_of_bounds : ∀ {d : Type u_1} [inst : Fintype d] (A : Matrix d d ℂ) (M : ℝ),\n  (∀ (v : d → ℂ),\n      QatlibQuantumInformation.Papers.TrivialEUR23.vecNormSq v = 1 →\n        QatlibQuantumInformation.Papers.TrivialEUR23.vecNormSq (A.mulVec v) ≤ M) →\n    (∃ v,\n        QatlibQuantumInformation.Papers.TrivialEUR23.vecNormSq v = 1 ∧\n          QatlibQuantumInformation.Papers.TrivialEUR23.vecNormSq (A.mulVec v) = M) →\n      QatlibQuantumInformation.Papers.TrivialEUR23.opNormSq A = M",
+    "statement_sha256": "d3abf530e81d106cbbf8fb5bd1f6c393844458f45b557143611fdc8657507b31"
+  },
+  "QatlibQuantumInformation.Papers.TrivialEUR23.posProb_props": {
+    "file": "QatlibQuantumInformation/Papers/TrivialEUR23/TrivialOverlapEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.TrivialEUR23.TrivialOverlapEUR",
+    "note": "theorem posProb_props : ∀ {P : ℕ} (w₀ : Fin 2 × Fin P → ℂ),\n  QatlibQuantumInformation.Papers.TrivialEUR23.vecNormSq w₀ = 1 →\n    (∀ (b : Fin P), 0 ≤ QatlibQuantumInformation.Papers.TrivialEUR23.posProb w₀ b) ∧\n      ∑ b, QatlibQuantumInformation.Papers.TrivialEUR23.posProb w₀ b = 1 ∧\n        ∀ (b : Fin P), QatlibQuantumInformation.Papers.TrivialEUR23.posProb w₀ b ≤ 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TrivialEUR23"
+      }
+    ],
+    "statement": "theorem posProb_props : ∀ {P : ℕ} (w₀ : Fin 2 × Fin P → ℂ),\n  QatlibQuantumInformation.Papers.TrivialEUR23.vecNormSq w₀ = 1 →\n    (∀ (b : Fin P), 0 ≤ QatlibQuantumInformation.Papers.TrivialEUR23.posProb w₀ b) ∧\n      ∑ b, QatlibQuantumInformation.Papers.TrivialEUR23.posProb w₀ b = 1 ∧\n        ∀ (b : Fin P), QatlibQuantumInformation.Papers.TrivialEUR23.posProb w₀ b ≤ 1",
+    "statement_sha256": "9ed8cfa5e0737c63e7f74713eca21357408a9837dde1a6d81932c78b44afc15d"
+  },
+  "QatlibQuantumInformation.Papers.TrivialEUR23.proj_nonneg_and_sqrt": {
+    "file": "QatlibQuantumInformation/Papers/TrivialEUR23/TrivialOverlapEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.TrivialEUR23.TrivialOverlapEUR",
+    "note": "An orthogonal projection `P` (`Pᴴ = P` and `P * P = P`) is positive semidefinite and equals its\nown Hermitian square root: `P.sqrt = P`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TrivialEUR23"
+      }
+    ],
+    "statement": "theorem proj_nonneg_and_sqrt : ∀ {d : Type u_1} [inst : Fintype d] [inst_1 : DecidableEq d] (P : HermitianMat d ℂ), ↑P * ↑P = ↑P → 0 ≤ P ∧ P.sqrt = P",
+    "statement_sha256": "bc7464a1f1550ded3b73ab299f7c962eff264c8f8c981ede97969a7bbaddf0a7"
+  },
+  "QatlibQuantumInformation.Papers.TrivialEUR23.proj_vecNormSq_le": {
+    "file": "QatlibQuantumInformation/Papers/TrivialEUR23/TrivialOverlapEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.TrivialEUR23.TrivialOverlapEUR",
+    "note": "An orthogonal projection `P` is a contraction: `‖P v‖₂² ≤ ‖v‖₂²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TrivialEUR23"
+      }
+    ],
+    "statement": "theorem proj_vecNormSq_le : ∀ {d : Type u_1} [inst : Fintype d] [DecidableEq d] (P : Matrix d d ℂ),\n  P.conjTranspose = P →\n    P * P = P →\n      ∀ (v : d → ℂ),\n        QatlibQuantumInformation.Papers.TrivialEUR23.vecNormSq (P.mulVec v) ≤\n          QatlibQuantumInformation.Papers.TrivialEUR23.vecNormSq v",
+    "statement_sha256": "bda9b87ed14a2708b466254d03151e872eab7c6d13e21657890ab94e508d0b8c"
+  },
+  "QatlibQuantumInformation.Papers.TrivialEUR23.qwProj_idem_and_sqrt": {
+    "file": "QatlibQuantumInformation/Papers/TrivialEUR23/TrivialOverlapEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.TrivialEUR23.TrivialOverlapEUR",
+    "note": "Idempotence of `W₀`, `W₁`, and `Z_b`, establishing `√W_a = W_a` and `√Z_b = Z_b`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TrivialEUR23"
+      }
+    ],
+    "statement": "theorem qwProj_idem_and_sqrt : ∀ {P : ℕ} (w₀ : Fin 2 × Fin P → ℂ),\n  QatlibQuantumInformation.Papers.TrivialEUR23.vecNormSq w₀ = 1 →\n    ∀ (b : Fin P),\n      (↑(QatlibQuantumInformation.Papers.TrivialEUR23.qwProjW0 w₀) *\n              ↑(QatlibQuantumInformation.Papers.TrivialEUR23.qwProjW0 w₀) =\n            ↑(QatlibQuantumInformation.Papers.TrivialEUR23.qwProjW0 w₀) ∧\n          0 ≤ QatlibQuantumInformation.Papers.TrivialEUR23.qwProjW0 w₀ ∧\n            (QatlibQuantumInformation.Papers.TrivialEUR23.qwProjW0 w₀).sqrt =\n              QatlibQuantumInformation.Papers.TrivialEUR23.qwProjW0 w₀) ∧\n        (↑(QatlibQuantumInformation.Papers.TrivialEUR23.qwProjW1 w₀) *\n                ↑(QatlibQuantumInformation.Papers.TrivialEUR23.qwProjW1 w₀) =\n              ↑(QatlibQuantumInformation.Papers.TrivialEUR23.qwProjW1 w₀) ∧\n            0 ≤ QatlibQuantumInformation.Papers.TrivialEUR23.qwProjW1 w₀ ∧\n              (QatlibQuantumInformation.Papers.TrivialEUR23.qwProjW1 w₀).sqrt =\n                QatlibQuantumInformation.Papers.TrivialEUR23.qwProjW1 w₀) ∧\n          ↑(QatlibQuantumInformation.Papers.TrivialEUR23.qwProjZ b) *\n                ↑(QatlibQuantumInformation.Papers.TrivialEUR23.qwProjZ b) =\n              ↑(QatlibQuantumInformation.Papers.TrivialEUR23.qwProjZ b) ∧\n            0 ≤ QatlibQuantumInformation.Papers.TrivialEUR23.qwProjZ b ∧\n              (QatlibQuantumInformation.Papers.TrivialEUR23.qwProjZ b).sqrt =\n                QatlibQuantumInformation.Papers.TrivialEUR23.qwProjZ b",
+    "statement_sha256": "5feb1c6b0dbdd049e265db7bb110ff089a0b15452b77b120d7b4d96249ed3f6d"
+  },
+  "QatlibQuantumInformation.Papers.TrivialEUR23.rankOneComp_proj_opNormSq_eq_one": {
+    "file": "QatlibQuantumInformation/Papers/TrivialEUR23/TrivialOverlapEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.TrivialEUR23.TrivialOverlapEUR",
+    "note": "**General obstruction**: If `W₀ = |w⟩⟨w|` is a rank-1 projection (`‖w‖₂² = 1`), `W₁ = I - W₀`,\nand `Z` is any orthogonal projection whose range contains two orthonormal vectors `u₁, u₂`,\nthen there is a unit vector `v` in `range(Z)` orthogonal to `|w⟩`, whence `‖W₁ Z‖_op² = 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TrivialEUR23"
+      }
+    ],
+    "statement": "theorem rankOneComp_proj_opNormSq_eq_one : ∀ {d : Type u_1} [inst : Fintype d] [inst_1 : DecidableEq d] (w : d → ℂ),\n  QatlibQuantumInformation.Papers.TrivialEUR23.vecNormSq w = 1 →\n    ∀ (Z : Matrix d d ℂ),\n      Z.conjTranspose = Z →\n        Z * Z = Z →\n          ∀ (u₁ u₂ : d → ℂ),\n            QatlibQuantumInformation.Papers.TrivialEUR23.vecNormSq u₁ = 1 →\n              QatlibQuantumInformation.Papers.TrivialEUR23.vecNormSq u₂ = 1 →\n                QatlibQuantumInformation.Papers.TrivialEUR23.ketInner u₁ u₂ = 0 →\n                  Z.mulVec u₁ = u₁ →\n                    Z.mulVec u₂ = u₂ →\n                      have W₁ := 1 - Matrix.vecMulVec w (star w);\n                      QatlibQuantumInformation.Papers.TrivialEUR23.opNormSq (W₁ * Z) = 1",
+    "statement_sha256": "b5598b904ac177bf64114e2eac9b363382df5a49f9658cf95c796ee3d9e9a2d5"
+  },
+  "QatlibQuantumInformation.Papers.TrivialEUR23.theorem3_povm_overlap_eq_one": {
+    "file": "QatlibQuantumInformation/Papers/TrivialEUR23/TrivialOverlapEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.TrivialEUR23.TrivialOverlapEUR",
+    "note": "**Theorem 3 (Eq. (29) and Eqs. (48)–(49))**:\nFor any normalized quantum-walk state `|w₀⟩` on `ℂ² ⊗ ℂ^P` (`P ≥ 1`), the POVMs\n`W = {|w₀⟩⟨w₀|, I - |w₀⟩⟨w₀|}` and `Z = {I_C ⊗ |b⟩⟨b|}_{b=0}^{P-1}` satisfy:\n1. `δ₀(W, Z) = max_b λ₀^(b) ≤ 1`,\n2. `δ₁(W, Z) = 1`,\n3. `c(W, Z) = max_{a, b} ‖√W_a √Z_b‖_op² = 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "TrivialEUR23"
+      }
+    ],
+    "statement": "theorem theorem3_povm_overlap_eq_one : ∀ {P : ℕ} (hP : 0 < P) (w₀ : Fin 2 × Fin P → ℂ) (hw : QatlibQuantumInformation.Papers.TrivialEUR23.vecNormSq w₀ = 1),\n  (QatlibQuantumInformation.Papers.TrivialEUR23.delta0 hP w₀ hw =\n      Finset.univ.sup' ⋯ fun b => QatlibQuantumInformation.Papers.TrivialEUR23.posProb w₀ b) ∧\n    QatlibQuantumInformation.Papers.TrivialEUR23.delta0 hP w₀ hw ≤ 1 ∧\n      QatlibQuantumInformation.Papers.TrivialEUR23.delta1 hP w₀ hw = 1 ∧\n        QatlibQuantumInformation.Papers.TrivialEUR23.povmOverlap hP w₀ hw = 1",
+    "statement_sha256": "65506acc81afa2f11a1df073d599fd197b171ee0d614373d7f2cf973f1908609"
+  },
+  "QatlibQuantumInformation.Papers.TrivialEUR23.vecNormSq_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/TrivialEUR23/TrivialOverlapEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.TrivialEUR23.TrivialOverlapEUR",
+    "note": "theorem vecNormSq_nonneg : ∀ {d : Type u_1} [inst : Fintype d] (v : d → ℂ), 0 ≤ QatlibQuantumInformation.Papers.TrivialEUR23.vecNormSq v",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TrivialEUR23"
+      }
+    ],
+    "statement": "theorem vecNormSq_nonneg : ∀ {d : Type u_1} [inst : Fintype d] (v : d → ℂ), 0 ≤ QatlibQuantumInformation.Papers.TrivialEUR23.vecNormSq v",
+    "statement_sha256": "d982f0992b99d3ca8aefc9ea5b42522836c2a32047deda827c146e70edf6a673"
   },
   "QatlibQuantumInformation.Papers.UnitaryUR18.erratum_secIC_higher_dim_commuting_nonsaturating": {
     "file": "QatlibQuantumInformation/Papers/UnitaryUR18/UnitaryOverlapUR.lean",
