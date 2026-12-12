@@ -1,5 +1,6 @@
 module
 
+public import QatlibQuantumInformation.Concepts.ObservableVariance.PureStateVariance
 public import QatlibQuantumInformation.Concepts.OperatorFrame.SymmetryOrbits
 public import QatlibQuantumInformation.Concepts.POVM.JointMeasurability
 public import QatlibQuantumInformation.Concepts.ShannonEntropy.ConditionalEntropy
@@ -8,7 +9,13 @@ public import QatlibQuantumInformation.Papers.AxisymClone10.ChoiOptimality
 public import QatlibQuantumInformation.Papers.AxisymClone10.CloningCircuit
 public import QatlibQuantumInformation.Papers.DiscordUpper12.QuantumDiscord
 public import QatlibQuantumInformation.Papers.DiscordUpper12.UpperBoundSaturation
+public import QatlibQuantumInformation.Papers.JointLocMeas11.DistanceBounds
+public import QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge
 public import QatlibQuantumInformation.Papers.JointMeasEUR15.EntropicSteering
 public import QatlibQuantumInformation.Papers.JointMeasEUR15.QubitUnsharpExample
+public import QatlibQuantumInformation.Papers.SkewInfoUR24.MixedUncertaintyEqualities
+public import QatlibQuantumInformation.Papers.SkewInfoUR24.StateIndependentBounds
+public import QatlibQuantumInformation.Papers.StrongerUR25.WeakPoint
+public import QatlibQuantumInformation.Papers.SumUncertWeak26.SumAndReverseUR
 public import QatlibQuantumInformation.Papers.WignerPermSym16.OrbitCommutant
 public import QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint

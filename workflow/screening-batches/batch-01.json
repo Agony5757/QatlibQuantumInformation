@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "batch": 1,
+  "field": "D08",
+  "ordinal_range": [1, 8],
+  "tracking_csv_sha256": "ddbfc233346fe82935da6775695aec07377a7887bad9dc24d2e5b99a69eb8baf",
+  "short_plan_issue": "https://github.com/Agony5757/QatlibQuantumInformation/issues/3",
+  "records": [
+    {
+      "field_ordinal": 1,
+      "arxiv_id": "2504.09122",
+      "source_version": "2504.09122v3",
+      "qatlas_id": "qa_01m0qvj2ank5g2p4ajxbd2rxn3",
+      "source_pdf_sha256": "42175669345e8c7953fa7ea3b3779bd5fd15d2d6ea0835b33f5e3c6c2f76871a",
+      "title": "Closer look at some sum uncertainty relations and related relations: Their weak points",
+      "disposition": "admitted",
+      "paper_id": "SumUncertWeak26",
+      "reason": "Rigorous Hilbert-space derivation of sum, stronger sum, and new reverse variance uncertainty relations Eqs. (52)-(54), eigenstate/uncorrelated critical-point degeneracies, Schrödinger-Robertson comparison, and collinearity singularity of the Mondal-Bagchi-Pati bound."
+    },
+    {
+      "field_ordinal": 2,
+      "arxiv_id": "1912.08457",
+      "source_version": "1912.08457v1",
+      "qatlas_id": "qa_01m0qv8x5pdxq76d289ak1g7y4",
+      "doi": "10.1103/physreva.101.032101",
+      "source_pdf_sha256": "84ba544f123dd53be830f352f287d18eab23cc0f5c62c2f1c45152bf032fdbcc",
+      "title": "Experimental investigation of entropic uncertainty relations and coherence uncertainty relations",
+      "disposition": "screened_out",
+      "reason": "Pure all-optical experimental demonstration (Sec. III-IV); Sec. II only restates published multi-measurement entropic and coherence uncertainty bounds (Refs. [7, 8, 18, 20, 36, 37]) with no independent original mathematical theorem."
+    },
+    {
+      "field_ordinal": 3,
+      "arxiv_id": "2503.09201",
+      "source_version": "2503.09201v1",
+      "qatlas_id": "qa_01m0qvhtjy21p122gaz0xddqvd",
+      "doi": "10.20935/AcadQuant7557",
+      "source_pdf_sha256": "60ffa55a25af8ba462507abbcbc6b1642ff2e46a17841a8480e226202819c3a1",
+      "title": "On the Weak Point of the Stronger Uncertainty Relation",
+      "disposition": "admitted",
+      "paper_id": "StrongerUR25",
+      "reason": "Self-contained Hilbert-space proof via the Aharonov-Vaidman identity showing that Maccone-Pati stronger uncertainty relations Eqs. (3)-(4) collapse trivially on eigenstates of either observable Eqs. (5)-(15), plus the equivalent real-covariance lower bound Eq. (16)."
+    },
+    {
+      "field_ordinal": 4,
+      "arxiv_id": "0807.3841",
+      "source_version": "0807.3841v2",
+      "qatlas_id": "qa_01m0qtz9x8qq98b56mcfrxfg5v",
+      "doi": "10.1143/ptp.120.797",
+      "source_pdf_sha256": "5e067f655087a4eba020bef2d7d83b555ab79cdb59ebf6c8b4083807faed05d2",
+      "title": "Clear evasion of the uncertainty relation with very small probability",
+      "disposition": "screened_out",
+      "reason": "Interpretive physics discussion of Ballentine slit-diffraction and Ozawa continuous-variable gedanken experiments using heuristic asymptotic scaling estimates (Sec. 2) and elementary two-spin singlet observations concluding no evasion occurs (Sec. 3); no original rigorous quantum-information theorem."
+    },
+    {
+      "field_ordinal": 5,
+      "arxiv_id": "1410.1148",
+      "source_version": "1410.1148v2",
+      "qatlas_id": "qa_01m0qv3ntx9trwejv1y2qcmnhb",
+      "doi": "10.1103/PhysRevA.91.012115",
+      "source_pdf_sha256": "8a7d8ee73e3dd680cb971df31aec8d21a72c2f764b6e28bc2715cd361509d17c",
+      "title": "Joint measurability, steering and entropic uncertainty",
+      "disposition": "admitted",
+      "paper_id": "JointMeasEUR15",
+      "reason": "Already formalized and verified on main commit 4fe4181e7a87b2ca053a2eba203a9e305839514c (CI run 48893023066)."
+    },
+    {
+      "field_ordinal": 6,
+      "arxiv_id": "2402.03159",
+      "source_version": "2402.03159v3",
+      "qatlas_id": "qa_01m0qvfs956t6cgk308x5zhdvb",
+      "source_pdf_sha256": "b19a7b0d3a310eea590968a8b344b1cd3f4760ea8e36fc6c85d3e3e14edf19ce",
+      "title": "State-dependent and state-independent uncertainty relations for skew information and standard deviation",
+      "disposition": "admitted",
+      "paper_id": "SkewInfoUR24",
+      "reason": "Original finite-dimensional uncertainty equalities for arbitrary (non-Hermitian) operators on mixed states (Theorem 1), Wigner-Yanase-Dyson skew-information product equality (Theorem 2, Corollary 1), Hermitian variance/skew decomposition (Theorem 3), and state-independent skew/variance/channel-coherence bounds (Theorems 4-6)."
+    },
+    {
+      "field_ordinal": 7,
+      "arxiv_id": "2312.07407",
+      "source_version": "2312.07407v1",
+      "qatlas_id": "qa_01m0qvffchkxxmefghhzhnszd9",
+      "source_pdf_sha256": "a429a9c3772758c828a7d13f64c66d6a96159c1969bfd9e9114e934708c24b18",
+      "title": "Quantum thermodynamic uncertainty relation under feedback control",
+      "disposition": "transferred",
+      "transfer_target": "QatlibQuantumDynamics",
+      "reason": "Continuous-measurement Lindblad and Wiseman-Milburn master equations with Markovian quantum feedback control and stochastic thermodynamics QTURs (Eqs. 1-20); belongs to open quantum systems and control (QatlibQuantumDynamics) rather than D08 incompatible observables."
+    },
+    {
+      "field_ordinal": 8,
+      "arxiv_id": "1104.2096",
+      "source_version": "1104.2096v2",
+      "qatlas_id": "qa_01m0qv0x7ajg5xpv7xww3gaxcx",
+      "doi": "10.1063/1.3614503",
+      "source_pdf_sha256": "afda03bfd8413eb7d733ee2969e8b356a59a2afc9b8a80af1aca2f2e54f1ead8",
+      "title": "Uncertainty Relations for Joint Localizability and Joint Measurability in Finite-Dimensional Systems",
+      "disposition": "admitted",
+      "paper_id": "JointLocMeas11",
+      "reason": "Core finite-dimensional D08 paper bridging Busch-Pearson joint localizability overall width and approximate joint measurement error bar width via remote state preparation (Theorem 1), Landau-Pollak ball-cardinality bounds and examples (Theorem 2, Examples 1-3), Werner and l_infinity joint-measurement bounds (Proposition 1, Theorems 3-4, Corollary 1), and C^3 converse counterexample (Sec. V)."
+    }
+  ]
+}

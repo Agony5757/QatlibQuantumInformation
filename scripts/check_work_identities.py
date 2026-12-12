@@ -62,7 +62,7 @@ def main():
             ):
                 raise SystemExit(f"Paper identity or fixed source differs across implementations: {path}")
         identity = "arxiv:" + b["arxiv_id"]
-        aliases = ["doi:" + b["doi"].casefold()]
+        aliases = ["doi:" + b["doi"].casefold()] if b.get("doi") else []
         edition = b["arxiv_id"] + b["source"]["version"]
         if (
             work["id"] != identity
