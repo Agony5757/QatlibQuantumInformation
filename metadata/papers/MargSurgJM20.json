@@ -1,0 +1,376 @@
+{
+  "id": "MargSurgJM20",
+  "cite_key": "MargSurgJM20",
+  "title": "Joint measurability structures realizable with qubit measurements: incompatibility via marginal surgery",
+  "authors": [
+    "Nikola Andrejic",
+    "Ravi Kunjwal"
+  ],
+  "year": "2020",
+  "arxiv_id": "2003.00785",
+  "doi": "10.1103/PhysRevResearch.2.043147",
+  "venue": "Physical Review Research 2, 043147 (2020); arXiv:2003.00785v2",
+  "summary": "Develops marginal surgery for binary qubit POVMs and proves single-qubit realizability of arbitrary N-cycle (N >= 4) and N-Specker (N >= 3) joint measurability structures together with a general sufficient compatibility condition for arbitrary biased binary qubit POVMs. Formally proves on Qatlib POVM / JointlyMeasurable: exact Bloch positivity (blochEffect_nonneg_iff), geometric symmetry invariances (Propositions 1-3: outcome relabeling, unitary conjugation, transpose reflection), the general sufficient condition Theorem 8 (Eqs. 102-110) via explicit 2N-outcome cyclic parent POVM Gs, the coplanar equal-purity sufficient condition Theorem 7 (Eqs. 94-99), the general necessary condition Theorem 4 part 1 (Eq. 26) and exact pairwise Busch characterization Corollary 1, the exact necessary and sufficient threshold Theorem 5 (Eqs. 32-35) for N planar symmetric POVMs, exact single-qubit N-cycle realization for all N >= 4 (Sec. III.A Eqs. 64-66), and Lemma 2 / Corollary 7 / Corollary 8 (Eqs. 89-93) realizing N-Specker scenarios on a single qubit for every N >= 3.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2003.00785v2",
+    "version": "v2",
+    "sha256": "86181d5a440182d3cd73f47de16a69b0e43b3a5361975a79a723cd51219ec32e"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. II.B.1-2, Propositions 1-3, Corollary 1, Theorem 4 part 1, Eqs. (26)",
+      "statement": "Joint measurability of finite POVMs is preserved by outcome permutations (Prop. 1), simultaneous unitary conjugation (Prop. 2), transposition / Bloch-plane reflection (Prop. 3), and restriction to subfamilies. For N unbiased binary qubit POVMs with unit Bloch vectors n_k and purity eta, joint measurability requires N * eta <= max_{x in {+-1}^N} ||sum x_k n_k|| (Theorem 4 part 1, Eq. 26), and two coplanar unbiased POVMs at angle phi in [0, pi] are jointly measurable iff eta * (sin(phi/2) + cos(phi/2)) <= 1 (Corollary 1).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. II.B.6, Theorem 5, Eqs. (32)-(35), pp. 9-10",
+      "statement": "For every N >= 1, N planar symmetric unbiased binary qubit POVMs with sharpness eta in [0, 1] are jointly measurable if and only if eta <= 1 / (N * sin(pi / (2N))).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. III.A, Eqs. (64)-(66), pp. 14-16",
+      "statement": "For every N >= 4, the interval ((sin(pi/N) + cos(pi/N))^(-1), (sin(pi/(2N)) + cos(pi/(2N)))^(-1)] is nonempty in (0, 1], and for every purity eta in this interval the N planar symmetric qubit POVMs realize the exact N-cycle compatibility graph (adjacent pairs compatible, all non-adjacent pairs incompatible).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Sec. III.B, Lemma 2, Corollaries 7-8, Eqs. (89)-(93), pp. 19-20",
+      "statement": "Any M-element subset {E_{k_1}, ..., E_{k_M}} of N planar symmetric qubit POVMs is jointly measurable whenever eta * (sum_{p=1}^{M-1} sin((k_{p+1}-k_p)pi/(2N)) + cos((k_M-k_1)pi/(2N))) <= 1 (Lemma 2); every (N-1)-element subset is jointly measurable for eta <= ((N-2)sin(pi/(2N)) + sin(pi/N))^(-1) (Corollary 7); consequently, for every N >= 3 the nonempty open-closed interval ((N sin(pi/(2N)))^(-1), ((N-2)sin(pi/(2N)) + sin(pi/N))^(-1)] realizes an exact N-Specker scenario on a single qubit (Corollary 8).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Sec. IV, Theorems 7-8, Eqs. (94)-(110), pp. 21-22",
+      "statement": "For N coplanar unbiased equal-purity binary qubit POVMs at ordered angles alpha_0 <= ... <= alpha_{N-1} <= alpha_0 + pi, joint measurability holds whenever eta * (sum sin((alpha_{p+1}-alpha_p)/2) + cos((alpha_{N-1}-alpha_0)/2)) <= 1 (Theorem 7). More generally, for any N (possibly biased, non-coplanar) binary qubit POVMs E_k(+-1) = ((1 +- b_k)I +- a_k . sigma)/2 ordered with 0 <= b_0 <= ... <= b_{N-1}, joint measurability holds whenever ||a_0 + a_{N-1}|| + sum_{p=0}^{N-2} ||a_p - a_{p+1}|| <= 2(1 - b_{N-1}) via the explicit 2N-outcome cyclic parent POVM Gs (Theorem 8).",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.blochEffect_nonneg_iff",
+      "claims": [
+        "c001",
+        "c005"
+      ],
+      "note": "Exact positivity characterization 0 <= alpha I + v . sigma iff ||v|| <= alpha."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.inner_pauliDot_le_norm_mul_trace",
+      "claims": [
+        "c001",
+        "c002"
+      ],
+      "note": "Hilbert-Schmidt upper bound <v . sigma, M> <= ||v|| Tr(M) for PSD M."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.jointlyMeasurable_subfamily",
+      "claims": [
+        "c001"
+      ],
+      "note": "Downward closure of joint measurability under taking subfamilies."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.jointlyMeasurable_relabel",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proposition 1: outcome permutation invariance of joint measurability."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.jointlyMeasurable_unitary_conj",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proposition 2: simultaneous unitary conjugation invariance."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.transposeHerm_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Positivity preservation of Hermitian matrix transposition."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.jointlyMeasurable_transpose",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proposition 3: transpose / anti-unitary Bloch reflection invariance."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.theorem4_necessary",
+      "claims": [
+        "c001",
+        "c002"
+      ],
+      "note": "Theorem 4 part 1 (Eq. 26): general necessary condition for N unbiased binary qubit POVMs."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.corollary1_two_unbiased_iff",
+      "claims": [
+        "c001",
+        "c003"
+      ],
+      "note": "Corollary 1: exact Busch necessary and sufficient condition for two coplanar unbiased qubit POVMs."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.theorem5_planar_symmetric_iff",
+      "claims": [
+        "c002",
+        "c004"
+      ],
+      "note": "Theorem 5 (Eqs. 32-35): exact necessary and sufficient condition for N planar symmetric POVMs."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.ncycle_planar_symmetric_realization",
+      "claims": [
+        "c003"
+      ],
+      "note": "Sec. III.A (Eqs. 64-66): exact single-qubit N-cycle realization for all N >= 4."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.lemma2_subset_sufficient",
+      "claims": [
+        "c004"
+      ],
+      "note": "Lemma 2 (Eq. 89): sufficient joint measurability condition for arbitrary M-subsets of planar symmetric POVMs."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.corollary7_N_minus_one_subset_sufficient",
+      "claims": [
+        "c004"
+      ],
+      "note": "Corollary 7 (Eq. 90): compatibility threshold for all (N-1)-element subsets."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.corollary8_N_specker_realization",
+      "claims": [
+        "c004"
+      ],
+      "note": "Corollary 8 (Eq. 93): exact single-qubit N-Specker realization for every N >= 3."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.theorem7_coplanar_sufficient",
+      "claims": [
+        "c005"
+      ],
+      "note": "Theorem 7 (Eqs. 94-99): sufficient condition for N coplanar unbiased equal-purity qubit POVMs."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.theorem8_general_sufficient",
+      "claims": [
+        "c005"
+      ],
+      "note": "Theorem 8 (Eqs. 102-110): general sufficient condition for N biased/non-coplanar binary qubit POVMs via 2N-outcome parent POVM Gs."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.theorem8_unbiased_sufficient",
+      "claims": [
+        "c005"
+      ],
+      "note": "Unbiased specialization of Theorem 8 (Eq. 103 with b_k = 0)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.blochDot_le_norm_mul_norm",
+      "claims": [
+        "c005"
+      ],
+      "note": "Auxiliary 3D Bloch vector norm and equatorial trigonometric lemma supporting Theorems 5, 7, and 8."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.blochNormSq_nonneg",
+      "claims": [
+        "c005"
+      ],
+      "note": "Auxiliary 3D Bloch vector norm and equatorial trigonometric lemma supporting Theorems 5, 7, and 8."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm_add_le",
+      "claims": [
+        "c005"
+      ],
+      "note": "Auxiliary 3D Bloch vector norm and equatorial trigonometric lemma supporting Theorems 5, 7, and 8."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm_eqUnitVec",
+      "claims": [
+        "c005"
+      ],
+      "note": "Auxiliary 3D Bloch vector norm and equatorial trigonometric lemma supporting Theorems 5, 7, and 8."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm_eqUnitVec_add",
+      "claims": [
+        "c005"
+      ],
+      "note": "Auxiliary 3D Bloch vector norm and equatorial trigonometric lemma supporting Theorems 5, 7, and 8."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm_eqUnitVec_sub",
+      "claims": [
+        "c005"
+      ],
+      "note": "Auxiliary 3D Bloch vector norm and equatorial trigonometric lemma supporting Theorems 5, 7, and 8."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm_eq_zero_iff",
+      "claims": [
+        "c005"
+      ],
+      "note": "Auxiliary 3D Bloch vector norm and equatorial trigonometric lemma supporting Theorems 5, 7, and 8."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm_neg",
+      "claims": [
+        "c005"
+      ],
+      "note": "Auxiliary 3D Bloch vector norm and equatorial trigonometric lemma supporting Theorems 5, 7, and 8."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm_nonneg",
+      "claims": [
+        "c005"
+      ],
+      "note": "Auxiliary 3D Bloch vector norm and equatorial trigonometric lemma supporting Theorems 5, 7, and 8."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm_smul",
+      "claims": [
+        "c005"
+      ],
+      "note": "Auxiliary 3D Bloch vector norm and equatorial trigonometric lemma supporting Theorems 5, 7, and 8."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm_sq",
+      "claims": [
+        "c005"
+      ],
+      "note": "Auxiliary 3D Bloch vector norm and equatorial trigonometric lemma supporting Theorems 5, 7, and 8."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [
+    {
+      "target": "JointMeasEUR15",
+      "kind": "extends",
+      "locator": "Sec. II.B",
+      "note": "Generalizes pairwise qubit joint measurability to N-measurement structures and marginal surgery."
+    },
+    {
+      "target": "NetIncompat25",
+      "kind": "related",
+      "locator": "Sec. II.B.1",
+      "note": "Shares Busch's pairwise binary qubit POVM compatibility criterion."
+    }
+  ],
+  "coverage_claims": {
+    "math": {
+      "rank": "A",
+      "target": "Geometric symmetries of joint measurability (Propositions 1-3), general necessary condition (Theorem 4 part 1) and pairwise Busch characterization (Corollary 1), exact N planar symmetric threshold (Theorem 5), N-cycle single-qubit realization for all N >= 4 (Sec. III.A), marginal-surgery M-subset and (N-1)-subset thresholds and N-Specker single-qubit realization for all N >= 3 (Lemma 2, Corollaries 7-8), and general sufficient conditions for coplanar and arbitrary biased binary qubit POVMs (Theorems 7-8).",
+      "boundary": "Formally proves all general mathematical theorems (Propositions 1-3, Corollary 1, Theorem 4 part 1, Theorem 5 iff, Sec. III.A N-cycle for all N >= 4, Lemma 2, Corollaries 7-8 N-Specker for all N >= 3, and Theorems 7-8) directly against Qatlib POVM and Concepts.POVM.JointlyMeasurable without axioms or placeholders. Section V's case-by-case catalog of miscellaneous 4-, 5-, and 6-vertex hypergraphs (and numerical SDP checks for N = 4) is outside the formalized general theorem scope.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.blochEffect_nonneg_iff",
+          "coverage": "full",
+          "note": "Exact qubit effect positivity."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.corollary1_two_unbiased_iff",
+          "coverage": "full",
+          "note": "Corollary 1 (exact pairwise Busch iff)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.corollary7_N_minus_one_subset_sufficient",
+          "coverage": "full",
+          "note": "Corollary 7 (Eq. 90)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.corollary8_N_specker_realization",
+          "coverage": "full",
+          "note": "Corollary 8 (Eq. 93) N-Specker realization for all N >= 3."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.jointlyMeasurable_relabel",
+          "coverage": "full",
+          "note": "Proposition 1 (outcome relabeling)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.jointlyMeasurable_transpose",
+          "coverage": "full",
+          "note": "Proposition 3 (transpose reflection)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.jointlyMeasurable_unitary_conj",
+          "coverage": "full",
+          "note": "Proposition 2 (unitary conjugation)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.lemma2_subset_sufficient",
+          "coverage": "full",
+          "note": "Lemma 2 (Eq. 89)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.ncycle_planar_symmetric_realization",
+          "coverage": "full",
+          "note": "Sec. III.A exact single-qubit N-cycle realization for all N >= 4."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.theorem4_necessary",
+          "coverage": "full",
+          "note": "Theorem 4 part 1 (Eq. 26)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.theorem5_planar_symmetric_iff",
+          "coverage": "full",
+          "note": "Theorem 5 (exact iff for N planar symmetric POVMs)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.theorem7_coplanar_sufficient",
+          "coverage": "full",
+          "note": "Theorem 7 (Eqs. 94-99)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.theorem8_general_sufficient",
+          "coverage": "full",
+          "note": "Theorem 8 (Eqs. 102-110)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MargSurgJM20.theorem8_unbiased_sufficient",
+          "coverage": "full",
+          "note": "Unbiased specialization of Theorem 8."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper proves exact finite-N compatibility thresholds and constructions without asymptotic scaling claims."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper studies POVM operator compatibility without quantum gate circuit constructions."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The paper does not analyze quantum circuit or algorithmic resource costs."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "1d89e2897b5b47421886f4f093eea8f3363956d7"
+  }
+}

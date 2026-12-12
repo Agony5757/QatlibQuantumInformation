@@ -1,0 +1,109 @@
+{
+  "paper_id": "AntiCommEUR08",
+  "source_sha256": "94d77da16579a76a7607c50f05fefadca76910eb5b2568b49361fb98e2296a7d",
+  "library_commit": "1d89e2897b5b47421886f4f093eea8f3363956d7",
+  "dimensions": {
+    "math": {
+      "target": "Jordan-Wigner representation of 2n+1 anti-commuting binary observables on n qubits, Clifford Bloch-ball Lemmas 1-2 (both directions), optimal collision-entropy uncertainty relation and tightness (Theorem 3), Appendix concavity lemma and optimal Shannon-entropy uncertainty relation 1 - 1/K with tightness (Theorem 4), and min-entropy uncertainty relation with tightness (Sec. V).",
+      "boundary": "Formally proves all main algebraic and entropic theorems (Lemmas 1-2, Jordan-Wigner 2n+1 family, Theorem 3, Appendix concavity, Theorem 4, and min-entropy bound + tightness) in arbitrary finite-dimensional Hilbert spaces using Qatlib MState without axioms or placeholders. Section VI's cryptographic application narrative (bounded-storage encoding protocol sketch) is non-theorem motivational discussion.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.AntiCommEUR08.sum_sq_bias_le_one": {
+              "coverage": "full",
+              "note": "Lemma 1 (Clifford Bloch-ball upper bound)."
+            },
+            "QatlibQuantumInformation.Papers.AntiCommEUR08.one_add_linearComb_posSemidef": {
+              "coverage": "full",
+              "note": "Lemma 2 positivity."
+            },
+            "QatlibQuantumInformation.Papers.AntiCommEUR08.bias_stateOfBias": {
+              "coverage": "full",
+              "note": "Lemma 2 explicit density-matrix realization."
+            },
+            "QatlibQuantumInformation.Papers.AntiCommEUR08.card_qubitSpace": {
+              "coverage": "full",
+              "note": "2^n-dimensional Jordan-Wigner representation of 2n+1 observables."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.AntiCommEUR08.theorem3_collision_entropy_ur": {
+              "coverage": "full",
+              "note": "Theorem 3 collision-entropy lower bound."
+            },
+            "QatlibQuantumInformation.Papers.AntiCommEUR08.theorem3_collision_entropy_tight": {
+              "coverage": "full",
+              "note": "Theorem 3 tightness witness."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.AntiCommEUR08.concaveOn_shannonOfSq": {
+              "coverage": "full",
+              "note": "Appendix concavity lemma."
+            },
+            "QatlibQuantumInformation.Papers.AntiCommEUR08.theorem4_shannon_entropy_ur": {
+              "coverage": "full",
+              "note": "Theorem 4 Shannon-entropy bound 1 - 1/K."
+            },
+            "QatlibQuantumInformation.Papers.AntiCommEUR08.theorem4_shannon_entropy_tight": {
+              "coverage": "full",
+              "note": "Theorem 4 tightness witness."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.AntiCommEUR08.min_entropy_ur": {
+              "coverage": "full",
+              "note": "Min-entropy uncertainty relation."
+            },
+            "QatlibQuantumInformation.Papers.AntiCommEUR08.min_entropy_tight": {
+              "coverage": "full",
+              "note": "Min-entropy tightness witness."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Large-K asymptotic behavior of the Theorem 3 collision-entropy bound 1 - log_2(1 + 1/K) = 1 - log_2(e)/K + O(1/K^2).",
+      "boundary": "Formally proves both explicit two-sided finite-K O(1/K^2) inequalities and the exact Filter.Tendsto limit K * log_2(1 + 1/K) -> log_2(e) as K -> infinity.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.AntiCommEUR08.theorem3_collision_entropy_asymptotic_bounds": {
+              "coverage": "full",
+              "note": "Two-sided finite-K O(1/K^2) bounds around 1 - log_2(e)/K."
+            },
+            "QatlibQuantumInformation.Papers.AntiCommEUR08.theorem3_collision_entropy_asymptotic_tendsto": {
+              "coverage": "full",
+              "note": "Exact Tendsto limit as K -> infinity."
+            }
+          }
+        }
+      }
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "The paper does not contain quantum gate circuit constructions."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "The paper does not analyze quantum circuit or algorithmic resource costs."
+    }
+  }
+}

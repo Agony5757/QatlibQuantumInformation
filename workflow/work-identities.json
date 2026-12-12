@@ -475,6 +475,84 @@
           "rating_source": "paper_record"
         }
       ]
+    },
+    {
+      "id": "arxiv:2305.13006",
+      "aliases": [],
+      "source_version": "2305.13006v3",
+      "source_sha256": "ae6e80b82c6cb16f4d05bcf5ebce3696d8da07598e4c6a5ac602f4bf37be1c94",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/BellUncert24.json",
+          "lean_commit": "1d89e2897b5b47421886f4f093eea8f3363956d7",
+          "rating_source": "paper_record"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2004.09736",
+      "aliases": [
+        "doi:10.1103/physrevd.102.096009"
+      ],
+      "source_version": "2004.09736v5",
+      "source_sha256": "51b4934c2bb3550a01542fea3fd84b38b62035d7fb91b4de801d19b16db0b970",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/AccelMultiEUR20.json",
+          "lean_commit": "1d89e2897b5b47421886f4f093eea8f3363956d7",
+          "rating_source": "paper_record"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2003.00785",
+      "aliases": [
+        "doi:10.1103/physrevresearch.2.043147"
+      ],
+      "source_version": "2003.00785v2",
+      "source_sha256": "86181d5a440182d3cd73f47de16a69b0e43b3a5361975a79a723cd51219ec32e",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/MargSurgJM20.json",
+          "lean_commit": "1d89e2897b5b47421886f4f093eea8f3363956d7",
+          "rating_source": "paper_record"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:0710.1185",
+      "aliases": [
+        "doi:10.1063/1.2943685"
+      ],
+      "source_version": "0710.1185v2",
+      "source_sha256": "94d77da16579a76a7607c50f05fefadca76910eb5b2568b49361fb98e2296a7d",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/AntiCommEUR08.json",
+          "lean_commit": "1d89e2897b5b47421886f4f093eea8f3363956d7",
+          "rating_source": "paper_record"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:1407.7752",
+      "aliases": [
+        "doi:10.1103/physrevlett.114.070402"
+      ],
+      "source_version": "1407.7752v2",
+      "source_sha256": "3d92175816554068c5c9f57f3e95882f6ed5663d56f878a2509d5bd76cae27bb",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/DirectTestMUR15.json",
+          "lean_commit": "1d89e2897b5b47421886f4f093eea8f3363956d7",
+          "rating_source": "paper_record"
+        }
+      ]
     }
   ]
 }
