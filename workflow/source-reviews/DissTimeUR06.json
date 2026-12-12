@@ -1,0 +1,197 @@
+{
+  "paper_id": "DissTimeUR06",
+  "source_sha256": "b4832b96c86e6e4b975dd46ef72eb9195e65e24993726d2a936787bf677920f0",
+  "library_commit": "2ca422b5f4a47cce00bc1c42e9a28f1708398ada",
+  "dimensions": {
+    "math": {
+      "target": "Operator Hilbert space generalized Schrödinger UR (Sec. II Eqs. 5-18), dissipative quantum dynamics exact rate equations and sharpest combined time-energy URs (Secs. I-II & IV Eqs. 1-2, 7-8, 13, 19-31, 39-54), entropy-rate and projector speed limits (Secs. III & V Eqs. 32-38, 51, 55-62), and steepest-entropy-ascent (SEA) orthogonality decomposition, nonequilibrium temperature bounds, time-energy/time-Massieu UR Eq. (76), time-energy/time-entropy UR Eq. (77), and entropy production bounds (Sec. VI Eqs. 63-80).",
+      "boundary": "Formally proves all finite-dimensional analytical theorems and equations in Secs. I-VI directly on Qatlib MState, HermitianMat, HermitianMat.sqrt, HermitianMat.log, and Sᵥₙ. The finite-time integral form Eq. (59) and the Sec. VII numerical Runge-Kutta ODE simulations for the 4-level dilute Boltzmann gas (Figs. 1-4) are not separately formalized.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.DissTimeUR06.hs_complex_cauchy_schwarz": {
+              "coverage": "full",
+              "note": "Complex Hilbert-Schmidt Cauchy-Schwarz inequality (Footnote [9])."
+            },
+            "QatlibQuantumInformation.Papers.DissTimeUR06.generalized_schrodinger_ur": {
+              "coverage": "full",
+              "note": "Generalized Schrödinger uncertainty relation Eq. (14)."
+            },
+            "QatlibQuantumInformation.Papers.DissTimeUR06.heisenberg_robertson_ur": {
+              "coverage": "full",
+              "note": "Heisenberg-Robertson inequality Eq. (15)."
+            },
+            "QatlibQuantumInformation.Papers.DissTimeUR06.corrR_sq_add_corrC_sq_le_one": {
+              "coverage": "full",
+              "note": "Correlation form Eq. (17)."
+            },
+            "QatlibQuantumInformation.Papers.DissTimeUR06.schrodinger_sharper_chain": {
+              "coverage": "full",
+              "note": "Sharpened correlation chain Eq. (18)."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.DissTimeUR06.drhoDt_eq_comm_anticomm": {
+              "coverage": "full",
+              "note": "Commutator/anticommutator form Eq. (2)."
+            },
+            "QatlibQuantumInformation.Papers.DissTimeUR06.trace_drhoDt_eq_zero": {
+              "coverage": "full",
+              "note": "Trace preservation Eq. (8)."
+            },
+            "QatlibQuantumInformation.Papers.DissTimeUR06.obsRate_eq_two_opInner": {
+              "coverage": "full",
+              "note": "Inner-product rate expression Eq. (7)."
+            },
+            "QatlibQuantumInformation.Papers.DissTimeUR06.obsRate_eq_eta_sigma": {
+              "coverage": "full",
+              "note": "Fundamental rate equation Eq. (13)."
+            },
+            "QatlibQuantumInformation.Papers.DissTimeUR06.exact_time_energy_ur": {
+              "coverage": "full",
+              "note": "General exact time-energy UR Eq. (22)."
+            },
+            "QatlibQuantumInformation.Papers.DissTimeUR06.unitary_sharper_time_energy_ur": {
+              "coverage": "full",
+              "note": "Purely unitary sharpened chain Eq. (23)."
+            },
+            "QatlibQuantumInformation.Papers.DissTimeUR06.commuting_obs_ur": {
+              "coverage": "full",
+              "note": "H-commuting observable bounds Eqs. (24)-(25)."
+            },
+            "QatlibQuantumInformation.Papers.DissTimeUR06.tauUD_le_charTime": {
+              "coverage": "full",
+              "note": "Universal lower bound τ_UD <= τ_F Eq. (44)."
+            },
+            "QatlibQuantumInformation.Papers.DissTimeUR06.sharpest_time_energy_ur_eq27": {
+              "coverage": "full",
+              "note": "Sharpest combined time-energy UR Eq. (27)."
+            },
+            "QatlibQuantumInformation.Papers.DissTimeUR06.sharpest_time_energy_ur_eq28": {
+              "coverage": "full",
+              "note": "Additive form Eq. (28)."
+            },
+            "QatlibQuantumInformation.Papers.DissTimeUR06.general_time_energy_ur_eq30": {
+              "coverage": "full",
+              "note": "Coarser dissipative UR Eq. (30)."
+            },
+            "QatlibQuantumInformation.Papers.DissTimeUR06.orthogonal_time_energy_ur_eq31": {
+              "coverage": "full",
+              "note": "Orthogonal unitary/dissipative UR Eq. (31)."
+            },
+            "QatlibQuantumInformation.Papers.DissTimeUR06.orthogonal_time_energy_sqrt2_bound": {
+              "coverage": "full",
+              "note": "Factor-sqrt(2) bound under a_τ <= 1."
+            },
+            "QatlibQuantumInformation.Papers.DissTimeUR06.purely_unitary_tauU_le_charTime": {
+              "coverage": "full",
+              "note": "Purely unitary bound Eq. (48)."
+            },
+            "QatlibQuantumInformation.Papers.DissTimeUR06.purely_dissipative_tauD_le_charTime": {
+              "coverage": "full",
+              "note": "Purely dissipative bound Eq. (50)."
+            },
+            "QatlibQuantumInformation.Papers.DissTimeUR06.inv_charTime_sq_chain": {
+              "coverage": "full",
+              "note": "Inverse-squared characteristic time chain Eq. (52)."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.DissTimeUR06.expect_entropyOp": {
+              "coverage": "full",
+              "note": "Entropy operator Eq. (33) linked to Qatlib Sᵥₙ."
+            },
+            "QatlibQuantumInformation.Papers.DissTimeUR06.entropyRate_eq": {
+              "coverage": "full",
+              "note": "Exact entropy change rate Eq. (32)."
+            },
+            "QatlibQuantumInformation.Papers.DissTimeUR06.entropy_time_energy_ur": {
+              "coverage": "full",
+              "note": "Entropy-rate URs Eqs. (35)-(36), (51), (56)."
+            },
+            "QatlibQuantumInformation.Papers.DissTimeUR06.entropyCharTime_tauUD_chain": {
+              "coverage": "full",
+              "note": "Chain relating τ_S, τ_UD, and τ_F Eqs. (37)-(38)."
+            },
+            "QatlibQuantumInformation.Papers.DissTimeUR06.projector_variance_eq": {
+              "coverage": "full",
+              "note": "Projector variance p(1-p)."
+            },
+            "QatlibQuantumInformation.Papers.DissTimeUR06.projector_rate_bounds": {
+              "coverage": "full",
+              "note": "Instantaneous projector speed limits Eqs. (57), (60) (finite-time integral Eq. 59 not separately formalized)."
+            },
+            "QatlibQuantumInformation.Papers.DissTimeUR06.energy_projector_rate_bounds": {
+              "coverage": "full",
+              "note": "Energy-projector bounds Eqs. (61)-(62)."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.DissTimeUR06.general_tau_product_identity": {
+              "coverage": "full",
+              "note": "General product identity Eq. (75)."
+            },
+            "QatlibQuantumInformation.Papers.DissTimeUR06.sea_entropy_gen_identity": {
+              "coverage": "full",
+              "note": "SEA orthogonality decomposition Eq. (67)."
+            },
+            "QatlibQuantumInformation.Papers.DissTimeUR06.sea_variance_and_tauK_le_tauD": {
+              "coverage": "full",
+              "note": "SEA variance ordering and τ_K <= τ_D Eq. (70)."
+            },
+            "QatlibQuantumInformation.Papers.DissTimeUR06.sea_corr_and_charTime_identities": {
+              "coverage": "full",
+              "note": "SEA correlation and characteristic-time identities Eqs. (71), (74)."
+            },
+            "QatlibQuantumInformation.Papers.DissTimeUR06.sea_noneq_temperature_bounds": {
+              "coverage": "full",
+              "note": "SEA nonequilibrium temperature bounds Eqs. (72)-(73)."
+            },
+            "QatlibQuantumInformation.Papers.DissTimeUR06.sea_time_energy_massieu_ur": {
+              "coverage": "full",
+              "note": "Main SEA time-energy/time-Massieu UR Eq. (76)."
+            },
+            "QatlibQuantumInformation.Papers.DissTimeUR06.sea_time_energy_entropy_ur": {
+              "coverage": "full",
+              "note": "Main SEA time-energy/time-entropy UR Eq. (77)."
+            },
+            "QatlibQuantumInformation.Papers.DissTimeUR06.sea_entropy_production_bounds": {
+              "coverage": "full",
+              "note": "SEA entropy production bounds Eqs. (78)-(79)."
+            },
+            "QatlibQuantumInformation.Papers.DissTimeUR06.sea_purely_dissipative_time_entropy_ur": {
+              "coverage": "full",
+              "note": "Purely dissipative SEA time-entropy UR Eq. (80)."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "The paper derives exact non-asymptotic uncertainty relations and numerical relaxation illustrations without asymptotic scaling claims."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "The paper does not contain quantum circuits."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "The paper does not analyze quantum algorithm or circuit resource costs."
+    }
+  }
+}

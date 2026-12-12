@@ -1,0 +1,1072 @@
+{
+  "id": "DissTimeUR06",
+  "cite_key": "DissTimeUR06",
+  "title": "Time-energy and time-entropy uncertainty relations in dissipative quantum dynamics",
+  "authors": [
+    "Gian Paolo Beretta"
+  ],
+  "year": "2006",
+  "arxiv_id": "quant-ph/0511091",
+  "venue": "arXiv:quant-ph/0511091v3 (2006)",
+  "summary": "Derives exact relations and general uncertainty inequalities extending Mandelstam-Tamm-Messiah time-energy uncertainty relations from unitary Hamiltonian dynamics to dissipative quantum dynamics of the form dρ/dt = -(i/ħ)[H, ρ] + (1/(2 k_B τ)){ΔM(ρ), ρ}. Formalizes the operator Hilbert space scalar product and skew form (Eqs. 5-6), complex Cauchy-Schwarz and generalized Schrödinger inequality (Eqs. 14-18), trace-preserving rate equation and exact time-energy UR (Eqs. 1-2, 7-8, 13, 19-26), shortest characteristic times τ_U, τ_D, τ_UD and sharpest combined bounds (Eqs. 27-31, 39-54), the entropy operator S = -k_B P_{ρ>0} ln ρ linked to Qatlib Sᵥₙ with entropy-rate URs (Eqs. 32-38, 51, 55-56), projector occupation speed limits (Eqs. 57, 60-62), and steepest-entropy-ascent (SEA) orthogonality decomposition, nonequilibrium temperature bounds, time-energy/time-Massieu UR (Eq. 76), time-energy/time-entropy UR (Eq. 77), and entropy-production bounds (Eqs. 63-80).",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/quant-ph/0511091v3",
+    "version": "v3",
+    "sha256": "b4832b96c86e6e4b975dd46ef72eb9195e65e24993726d2a936787bf677920f0"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. II, Eqs. (5)-(18) & Footnote [9], pp. 2-3, 11-12",
+      "statement": "On the operator Hilbert space with real scalar product (F|G) = Re Tr(F†G) and antisymmetric form (F\\G) = (F|iG), complex Cauchy-Schwarz yields the generalized Schrödinger uncertainty relation σ_{FF} σ_{GG} >= σ_{FG}^2 + η_{FG}^2 (Eq. 14), Heisenberg-Robertson inequality ΔF ΔG >= |η_{FG}| (Eq. 15), and sharpened correlation chain c_{FG}^2 <= 1/(1 + r_{FG}^2/c_{FG}^2) <= 1 - r_{FG}^2 <= 1 (Eqs. 17-18).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Secs. I-II & IV, Eqs. (1)-(2), (7)-(8), (13), (19)-(31), (39)-(54), pp. 1-5",
+      "statement": "For general dissipative quantum dynamics dρ/dt = -(i/ħ)[H, ρ] + (1/(2 k_B τ)){ΔM, ρ}, trace is preserved, d<F>/dt = η_{FH}/(ħ/2) + σ_{FM}/(k_B τ) (Eq. 13), (ħ/2)/(τ_F ΔH) = |c_{FH} + a_τ r_{FM}| (Eq. 22), purely unitary evolution obeys the sharpened chain Eq. (23), H-commuting observables obey Eqs. (24)-(26), and shortest characteristic times τ_U, τ_D, τ_UD = 1/sqrt(C|C) yield the sharpest combined time-energy uncertainty relations Eqs. (27)-(31), (44), (46), and (52).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Secs. III & V, Eqs. (32)-(38), (51), (55)-(62), pp. 3-6",
+      "statement": "For the entropy operator S = -k_B P_{ρ>0} ln ρ (expectation k_B S_vN(ρ)), the rate of entropy change is d<S>/dt = σ_{SM}/(k_B τ) obeying 1/τ_S = |r_{SM}|/τ_D <= 1/τ_D, |d<S>/dt| <= ΔS/τ_D, and (a_τ/(1+a_τ))|r_{SM}|τ_S <= τ_UD <= τ_F (Eqs. 32-38, 51, 55-56). For any orthogonal projector P with p = Tr(ρP), σ_{PP} = p(1-p), |dp/dt| <= sqrt(p(1-p))/τ_UD <= 1/(2 τ_UD), and energy projectors satisfy 1/τ_P = |r_{PM}|/τ_D <= 1/τ_D (Eqs. 57, 60-62).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Sec. VI, Eqs. (63)-(80), pp. 6-8",
+      "statement": "Within steepest-entropy-ascent (SEA) conservative dissipative dynamics M = S - H'/θ with σ_{MH'} = 0 and [H', H] = 0, σ_{SM} = σ_{MM} = σ_{SS} - σ_{H'H'}/θ^2 >= 0 (Eq. 67), τ_K <= τ_D, r_{SM}^2 = σ_{MM}/σ_{SS} = τ_K^2/τ_D^2 = 1 - r_{SH'}^2 = τ_K/τ_S, τ_S τ_K = τ_D^2 (Eqs. 70-71, 74-75), nonequilibrium temperature obeys |θ| >= ΔH'/ΔS (equality iff σ_{MM} = 0) and 2 ΔM ΔH' <= |θ| σ_{SS} (Eqs. 72-73), and observables satisfy the time-energy/time-Massieu UR (τ_F ΔH/(ħ/2))^2 + (τ_F ΔM/(k_B τ))^2 >= 1 (Eq. 76), the time-energy/time-entropy UR (τ_F ΔH/(ħ/2))^2 + (τ_F ΔS/(k_B τ))^2 >= 1 (Eq. 77), entropy production bounds Eqs. (78)-(79), and purely dissipative bound τ_K <= τ_F (Eq. 80).",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.hs_complex_cauchy_schwarz",
+      "claims": [
+        "c001"
+      ],
+      "note": "Complex Hilbert-Schmidt Cauchy-Schwarz inequality (Footnote [9])."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.generalized_schrodinger_ur",
+      "claims": [
+        "c001"
+      ],
+      "note": "Generalized Schrödinger uncertainty relation Eq. (14)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.heisenberg_robertson_ur",
+      "claims": [
+        "c001"
+      ],
+      "note": "Heisenberg-Robertson uncertainty relation Eq. (15)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.corrR_sq_add_corrC_sq_le_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Correlation form of Schrödinger inequality Eq. (17)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.schrodinger_sharper_chain",
+      "claims": [
+        "c001"
+      ],
+      "note": "Sharpened correlation chain Eq. (18)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.drhoDt_eq_comm_anticomm",
+      "claims": [
+        "c002"
+      ],
+      "note": "Commutator/anticommutator form of evolution Eq. (2)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.trace_drhoDt_eq_zero",
+      "claims": [
+        "c002"
+      ],
+      "note": "Trace preservation Eq. (8)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.obsRate_eq_two_opInner",
+      "claims": [
+        "c002"
+      ],
+      "note": "Inner-product rate expression Eq. (7)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.obsRate_eq_eta_sigma",
+      "claims": [
+        "c002"
+      ],
+      "note": "Fundamental rate equation Eq. (13)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.exact_time_energy_ur",
+      "claims": [
+        "c002"
+      ],
+      "note": "General exact time-energy uncertainty relation Eq. (22)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.unitary_sharper_time_energy_ur",
+      "claims": [
+        "c002"
+      ],
+      "note": "Purely unitary sharpened time-energy chain Eq. (23)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.commuting_obs_ur",
+      "claims": [
+        "c002"
+      ],
+      "note": "Dissipative bounds for H-commuting observables Eqs. (24)-(25)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.tauUD_le_charTime",
+      "claims": [
+        "c002"
+      ],
+      "note": "Universal lower bound τ_UD <= τ_F Eq. (44)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.sharpest_time_energy_ur_eq27",
+      "claims": [
+        "c002"
+      ],
+      "note": "Sharpest combined time-energy uncertainty relation Eq. (27)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.sharpest_time_energy_ur_eq28",
+      "claims": [
+        "c002"
+      ],
+      "note": "Additive form of sharpest combined time-energy UR Eq. (28)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.general_time_energy_ur_eq30",
+      "claims": [
+        "c002"
+      ],
+      "note": "General dissipative time-energy UR Eq. (30)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.orthogonal_time_energy_ur_eq31",
+      "claims": [
+        "c002"
+      ],
+      "note": "Orthogonal unitary/dissipative time-energy UR Eq. (31)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.orthogonal_time_energy_sqrt2_bound",
+      "claims": [
+        "c002"
+      ],
+      "note": "Factor-sqrt(2) lower bound under a_τ <= 1 and c_{MH} = 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.purely_unitary_tauU_le_charTime",
+      "claims": [
+        "c002"
+      ],
+      "note": "Purely unitary Mandelstam-Tamm bound Eq. (48)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.purely_dissipative_tauD_le_charTime",
+      "claims": [
+        "c002"
+      ],
+      "note": "Purely dissipative shortest-time bound Eq. (50)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.inv_charTime_sq_chain",
+      "claims": [
+        "c002"
+      ],
+      "note": "Unified inverse-squared characteristic time chain Eq. (52)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.expect_entropyOp",
+      "claims": [
+        "c003"
+      ],
+      "note": "Links Beretta entropy operator Eq. (33) directly to Qatlib Sᵥₙ."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.entropyRate_eq",
+      "claims": [
+        "c003"
+      ],
+      "note": "Exact entropy change rate Eq. (32)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.entropy_time_energy_ur",
+      "claims": [
+        "c003"
+      ],
+      "note": "Entropy-rate uncertainty relations Eqs. (35)-(36), (51), (56)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.entropyCharTime_tauUD_chain",
+      "claims": [
+        "c003"
+      ],
+      "note": "Chain relating τ_S, τ_UD, and τ_F Eqs. (37)-(38)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.projector_variance_eq",
+      "claims": [
+        "c003"
+      ],
+      "note": "Orthogonal projector variance identity p(1-p) (Sec. V)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.projector_rate_bounds",
+      "claims": [
+        "c003"
+      ],
+      "note": "Projector occupation speed limits Eqs. (57) and (60)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.energy_projector_rate_bounds",
+      "claims": [
+        "c003"
+      ],
+      "note": "Energy-eigenspace occupation bounds Eqs. (61)-(62)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.general_tau_product_identity",
+      "claims": [
+        "c004"
+      ],
+      "note": "General characteristic-time product identity Eq. (75)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.sea_entropy_gen_identity",
+      "claims": [
+        "c004"
+      ],
+      "note": "SEA orthogonality decomposition Eq. (67)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.sea_variance_and_tauK_le_tauD",
+      "claims": [
+        "c004"
+      ],
+      "note": "SEA variance ordering and τ_K <= τ_D Eq. (70)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.sea_corr_and_charTime_identities",
+      "claims": [
+        "c004"
+      ],
+      "note": "SEA correlation and characteristic-time identities Eqs. (71), (74)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.sea_noneq_temperature_bounds",
+      "claims": [
+        "c004"
+      ],
+      "note": "SEA nonequilibrium temperature bounds Eqs. (72)-(73)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.sea_time_energy_massieu_ur",
+      "claims": [
+        "c004"
+      ],
+      "note": "Main SEA time-energy/time-Massieu uncertainty relation Eq. (76)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.sea_time_energy_entropy_ur",
+      "claims": [
+        "c004"
+      ],
+      "note": "Main SEA time-energy/time-entropy uncertainty relation Eq. (77)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.sea_entropy_production_bounds",
+      "claims": [
+        "c004"
+      ],
+      "note": "SEA time-entropy UR and entropy production rate bounds Eqs. (78)-(79)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.sea_purely_dissipative_time_entropy_ur",
+      "claims": [
+        "c004"
+      ],
+      "note": "Purely dissipative SEA time-entropy UR Eq. (80)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.abs_corrC_le_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.abs_corrR_le_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.abs_obsRate_le",
+      "claims": [
+        "c002"
+      ],
+      "note": "Auxiliary dissipative evolution-rate lemma (Secs. II/IV)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.centered_add",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.centered_smul",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.centered_sub",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.commExp_add_left",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.commExp_antisymm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.commExp_entropyOp_zero",
+      "claims": [
+        "c003"
+      ],
+      "note": "Auxiliary entropy-operator rate lemma (Sec. III)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.commExp_eq_trace_comm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.commExp_eq_zero_of_commute",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.commExp_eq_zero_of_commute_state_left",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.commExp_self",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.commExp_smul_left",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.commExp_sub_left",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.corrC_antisymm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.corrR_comm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.cov_add_left",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.cov_add_right",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.cov_comm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.cov_eq_half_trace_anticomm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.cov_self_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.cov_smul_left",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.cov_smul_right",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.cov_sub_left",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.cov_sub_right",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.dimlessRatio_eq_tauU_div_tauD",
+      "claims": [
+        "c002"
+      ],
+      "note": "Auxiliary dissipative evolution-rate lemma (Secs. II/IV)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.entropyRate_eq_corr",
+      "claims": [
+        "c003"
+      ],
+      "note": "Auxiliary entropy-operator rate lemma (Sec. III)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.expect_add",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.expect_centered_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.expect_eq_opInner_sqrt",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.expect_eq_re_trace",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.expect_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.expect_smul",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.expect_sub",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.hs_real_cauchy_schwarz",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.obsRate_eq_corr",
+      "claims": [
+        "c002"
+      ],
+      "note": "Auxiliary dissipative evolution-rate lemma (Secs. II/IV)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.obsRate_eq_opInner_evolutionVec",
+      "claims": [
+        "c002"
+      ],
+      "note": "Auxiliary dissipative evolution-rate lemma (Secs. II/IV)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.obsRate_sq_le",
+      "claims": [
+        "c002"
+      ],
+      "note": "Auxiliary dissipative evolution-rate lemma (Secs. II/IV)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.opInnerC_add_left",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.opInnerC_add_right",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.opInnerC_conj_symm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.opInnerC_self_eq_ofReal",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.opInnerC_self_eq_sum_normSq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.opInnerC_smul_left",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.opInnerC_smul_right",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.opInnerC_sqrtCentered",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.opInnerC_sub_left",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.opInnerC_sub_right",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.opInner_I_both",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.opInner_add_left",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.opInner_add_right",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.opInner_comm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.opInner_eq_symm_trace",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.opInner_evolutionVec_self",
+      "claims": [
+        "c002"
+      ],
+      "note": "Auxiliary dissipative evolution-rate lemma (Secs. II/IV)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.opInner_evolutionVec_self_eq_factor",
+      "claims": [
+        "c002"
+      ],
+      "note": "Auxiliary dissipative evolution-rate lemma (Secs. II/IV)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.opInner_self_eq_sum_normSq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.opInner_self_eq_zero_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.opInner_self_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.opInner_smul_ofReal_left",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.opInner_smul_ofReal_right",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.opInner_smul_real_left",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.opInner_smul_real_right",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.opInner_sqrt_sqrtCentered_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.opInner_sub_left",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.opInner_sub_right",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.opInner_unitVec_self",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.opSkew_antisymm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.opSkew_eq_neg_im",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.opSkew_eq_trace",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.opSkew_self",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.sea_commExp_M_H_zero",
+      "claims": [
+        "c004"
+      ],
+      "note": "Auxiliary SEA orthogonality lemma (Sec. VI)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.sqrtCentered_add",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.sqrtCentered_smul",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.sqrtCentered_sub",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.stdDev_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.stdDev_sq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary operator Hilbert-space inner product / covariance lemma (Sec. II)."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [
+    {
+      "target": "ThermoFlowUR24",
+      "kind": "related",
+      "locator": "Secs. II-VI",
+      "note": "Both derive quantum uncertainty relations constraining dissipative/thermodynamic evolution rates."
+    }
+  ],
+  "coverage_claims": {
+    "math": {
+      "rank": "B",
+      "target": "Operator Hilbert space generalized Schrödinger UR (Sec. II Eqs. 5-18), dissipative quantum dynamics exact rate equations and sharpest combined time-energy URs (Secs. I-II & IV Eqs. 1-2, 7-8, 13, 19-31, 39-54), entropy-rate and projector speed limits (Secs. III & V Eqs. 32-38, 51, 55-62), and steepest-entropy-ascent (SEA) orthogonality decomposition, nonequilibrium temperature bounds, time-energy/time-Massieu UR Eq. (76), time-energy/time-entropy UR Eq. (77), and entropy production bounds (Sec. VI Eqs. 63-80).",
+      "boundary": "Formally proves all finite-dimensional analytical theorems and equations in Secs. I-VI directly on Qatlib MState, HermitianMat, HermitianMat.sqrt, HermitianMat.log, and Sᵥₙ. The finite-time integral form Eq. (59) and the Sec. VII numerical Runge-Kutta ODE simulations for the 4-level dilute Boltzmann gas (Figs. 1-4) are not separately formalized.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.commuting_obs_ur",
+          "coverage": "full",
+          "note": "H-commuting observable bounds Eqs. (24)-(25)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.corrR_sq_add_corrC_sq_le_one",
+          "coverage": "full",
+          "note": "Correlation form Eq. (17)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.drhoDt_eq_comm_anticomm",
+          "coverage": "full",
+          "note": "Commutator/anticommutator form Eq. (2)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.energy_projector_rate_bounds",
+          "coverage": "full",
+          "note": "Energy-projector bounds Eqs. (61)-(62)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.entropyCharTime_tauUD_chain",
+          "coverage": "full",
+          "note": "Chain relating τ_S, τ_UD, and τ_F Eqs. (37)-(38)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.entropyRate_eq",
+          "coverage": "full",
+          "note": "Exact entropy change rate Eq. (32)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.entropy_time_energy_ur",
+          "coverage": "full",
+          "note": "Entropy-rate URs Eqs. (35)-(36), (51), (56)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.exact_time_energy_ur",
+          "coverage": "full",
+          "note": "General exact time-energy UR Eq. (22)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.expect_entropyOp",
+          "coverage": "full",
+          "note": "Entropy operator Eq. (33) linked to Qatlib Sᵥₙ."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.general_tau_product_identity",
+          "coverage": "full",
+          "note": "General product identity Eq. (75)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.general_time_energy_ur_eq30",
+          "coverage": "full",
+          "note": "Coarser dissipative UR Eq. (30)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.generalized_schrodinger_ur",
+          "coverage": "full",
+          "note": "Generalized Schrödinger uncertainty relation Eq. (14)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.heisenberg_robertson_ur",
+          "coverage": "full",
+          "note": "Heisenberg-Robertson inequality Eq. (15)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.hs_complex_cauchy_schwarz",
+          "coverage": "full",
+          "note": "Complex Hilbert-Schmidt Cauchy-Schwarz inequality (Footnote [9])."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.inv_charTime_sq_chain",
+          "coverage": "full",
+          "note": "Inverse-squared characteristic time chain Eq. (52)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.obsRate_eq_eta_sigma",
+          "coverage": "full",
+          "note": "Fundamental rate equation Eq. (13)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.obsRate_eq_two_opInner",
+          "coverage": "full",
+          "note": "Inner-product rate expression Eq. (7)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.orthogonal_time_energy_sqrt2_bound",
+          "coverage": "full",
+          "note": "Factor-sqrt(2) bound under a_τ <= 1."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.orthogonal_time_energy_ur_eq31",
+          "coverage": "full",
+          "note": "Orthogonal unitary/dissipative UR Eq. (31)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.projector_rate_bounds",
+          "coverage": "full",
+          "note": "Instantaneous projector speed limits Eqs. (57), (60) (finite-time integral Eq. 59 not separately formalized)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.projector_variance_eq",
+          "coverage": "full",
+          "note": "Projector variance p(1-p)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.purely_dissipative_tauD_le_charTime",
+          "coverage": "full",
+          "note": "Purely dissipative bound Eq. (50)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.purely_unitary_tauU_le_charTime",
+          "coverage": "full",
+          "note": "Purely unitary bound Eq. (48)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.schrodinger_sharper_chain",
+          "coverage": "full",
+          "note": "Sharpened correlation chain Eq. (18)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.sea_corr_and_charTime_identities",
+          "coverage": "full",
+          "note": "SEA correlation and characteristic-time identities Eqs. (71), (74)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.sea_entropy_gen_identity",
+          "coverage": "full",
+          "note": "SEA orthogonality decomposition Eq. (67)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.sea_entropy_production_bounds",
+          "coverage": "full",
+          "note": "SEA entropy production bounds Eqs. (78)-(79)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.sea_noneq_temperature_bounds",
+          "coverage": "full",
+          "note": "SEA nonequilibrium temperature bounds Eqs. (72)-(73)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.sea_purely_dissipative_time_entropy_ur",
+          "coverage": "full",
+          "note": "Purely dissipative SEA time-entropy UR Eq. (80)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.sea_time_energy_entropy_ur",
+          "coverage": "full",
+          "note": "Main SEA time-energy/time-entropy UR Eq. (77)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.sea_time_energy_massieu_ur",
+          "coverage": "full",
+          "note": "Main SEA time-energy/time-Massieu UR Eq. (76)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.sea_variance_and_tauK_le_tauD",
+          "coverage": "full",
+          "note": "SEA variance ordering and τ_K <= τ_D Eq. (70)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.sharpest_time_energy_ur_eq27",
+          "coverage": "full",
+          "note": "Sharpest combined time-energy UR Eq. (27)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.sharpest_time_energy_ur_eq28",
+          "coverage": "full",
+          "note": "Additive form Eq. (28)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.tauUD_le_charTime",
+          "coverage": "full",
+          "note": "Universal lower bound τ_UD <= τ_F Eq. (44)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.trace_drhoDt_eq_zero",
+          "coverage": "full",
+          "note": "Trace preservation Eq. (8)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DissTimeUR06.unitary_sharper_time_energy_ur",
+          "coverage": "full",
+          "note": "Purely unitary sharpened chain Eq. (23)."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper derives exact non-asymptotic uncertainty relations and numerical relaxation illustrations without asymptotic scaling claims."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper does not contain quantum circuits."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The paper does not analyze quantum algorithm or circuit resource costs."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "2ca422b5f4a47cce00bc1c42e9a28f1708398ada"
+  }
+}

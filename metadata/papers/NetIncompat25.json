@@ -1,0 +1,544 @@
+{
+  "id": "NetIncompat25",
+  "cite_key": "NetIncompat25",
+  "title": "Measurement Incompatibility Based In-equivalence Between Bell and Network Nonlocality",
+  "authors": [
+    "Kaushiki Mukherjee",
+    "Biswajit Paul"
+  ],
+  "year": "2025",
+  "arxiv_id": "2508.10670",
+  "venue": "arXiv:2508.10670v1 (2025)",
+  "summary": "Establishes an operational inequivalence between Bell nonlocality and network nonlocality from the perspective of measurement incompatibility across linear and star n-local quantum networks. Formally proves both directions of Busch's joint measurability criterion for unbiased dichotomic qubit POVMs and equatorial XZ/XY specializations (Appendix A, Eqs. 8-9), all seven main theorems (Theorems 1-7, Appendices B-H) including full arbitrary-n and arbitrary-finite-dimension Qatlib MState Born-rule derivations of star n-local hidden-variable models (Theorem 6), bilocal hidden-variable models (Theorem 3 Part 2), and local-source decompositions ruling out full network nonlocality when even one edge party is compatible (Theorem 7), plus Fritz's chain reduction and explicit all-compatible non-n-local distributions for all n >= 3 (Theorem 3 Part 1). Formally identifies and refutes an arithmetic erratum in Section IV / Appendix F (e001) where V_{4-star} for v = 0.74 is < 0.81 < 1 rather than the printed 1.0114, and proves that linear and star identical-Werner thresholds coincide at v > 2^(-1/(2n)) for all n >= 2.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2508.10670v1",
+    "version": "v1",
+    "sha256": "7c435d6f028551e99771ee17c4b6f5ff5dd8365a26033d7af72410c8442cdbdf"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Appendix A, Eqs. (8)-(9), p. 6",
+      "statement": "Two unbiased dichotomic qubit POVMs with Bloch vectors b_0, b_1 (||b_0||, ||b_1|| <= 1) are jointly measurable iff ||b_0 + b_1|| + ||b_0 - b_1|| <= 2 (Busch 1986); in particular, noisy equatorial XZ-plane or XY-plane pairs with visibility η and angle t are compatible iff η(|cos t| + |sin t|) <= 1, and Pauli pairs {σ_1, σ_3} and {σ_1, σ_2} are incompatible.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorems 1 & 2, Sec. I & Appendices B-C, Eqs. (10)-(26), pp. 2-3, 6-8",
+      "statement": "In any standard linear n-local network satisfying Eq. (15), non-n-locality (violation of BRGP Eq. 1) is detected with one extreme party performing incompatible measurements and the other performing compatible ones (Theorem 1, witnessed at n = 2 by v_1 = 0.87, v_2 = 0.97). Conversely, when both extreme parties perform incompatible Pauli {σ_1, σ_3} measurements, Eq. (1) is never violated for any n two-qubit states (Theorem 2).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Theorem 3, Appendix D, Eqs. (27)-(32), pp. 3, 8-9",
+      "statement": "In a standard linear n-local network where all parties perform compatible measurements, correlations admit a bilocal HV model for n = 2 (Part 2), whereas for every finite n >= 3 non-n-local correlations can still be generated via Fritz's reduction from Bell/network nonlocality (Part 1).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Theorems 4, 5, 6 & Appendices E-G, Eqs. (36)-(59), pp. 3-4, 9-12",
+      "statement": "In any standard n-local star network (n >= 2) satisfying Eq. (41), non-n-locality (violation of Eq. 5) is detected with a single incompatible edge party and n - 1 compatible edge parties (Theorem 4, witnessed at n = 3 by v = 0.93). Conversely, incompatible Pauli {σ_1, σ_2} measurements at all n edge parties never violate Eq. (5) (Theorem 5), and all-compatible edge measurements always admit a star n-local HV model (Theorem 6). Note: Appendix F's n = 4, v = 0.74 advantage claim contains a verified arithmetic error (see e001).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Theorem 7, Appendix H, Eqs. (60)-(64), pp. 4, 12-13",
+      "statement": "To generate full network nonlocal correlations in a non-standard n-local network with arbitrary independent quantum sources, all edge parties must perform incompatible measurements: if even a single edge party performs compatible POVMs, the correlation admits the local-source decomposition Eq. (60)/(64) with that source replaced by a local hidden variable.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.jointlyMeasurable_of_subsingleton",
+      "claims": [
+        "c001",
+        "c003"
+      ],
+      "note": "Single-input measurement families are trivially jointly measurable."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.busch_joint_measurability_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Complete both-directions proof of Busch's joint measurability theorem for unbiased dichotomic qubit POVMs."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.equatorialXZ_compatible_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Equatorial XZ-plane compatibility criterion Eq. (9)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.equatorialXY_compatible_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Equatorial XY-plane compatibility criterion Eq. (9)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.pauliXZ_incompatible",
+      "claims": [
+        "c001",
+        "c002"
+      ],
+      "note": "Formal incompatibility proof for Pauli {σ_1, σ_3}."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.pauliXY_incompatible",
+      "claims": [
+        "c001",
+        "c004"
+      ],
+      "note": "Formal incompatibility proof for Pauli {σ_1, σ_2}."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.theorem1_linear_single_incompatible",
+      "claims": [
+        "c002"
+      ],
+      "note": "Theorem 1 (Appendix B): linear n-local violation with one incompatible and one compatible extreme party."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.sec1_bilocal_werner_example",
+      "claims": [
+        "c002"
+      ],
+      "note": "Section I bilocal Werner-state numerical witness (v_1 = 0.87, v_2 = 0.97)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.theorem2_linear_pauli_xz_no_violation",
+      "claims": [
+        "c002"
+      ],
+      "note": "Theorem 2 (Appendix C): incompatible Pauli {σ_1, σ_3} never violates linear n-local inequality Eq. (1)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.bell_local_chsh_bound",
+      "claims": [
+        "c003"
+      ],
+      "note": "Soundness of CHSH inequality |CHSH| <= 2 for bipartite Bell-local HV models."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.fritz_reduction_n3",
+      "claims": [
+        "c003"
+      ],
+      "note": "Fritz reduction: 3-local HV model for 4-party chain induces bipartite Bell-local HV model on conditional distribution."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.theorem3_chain_n3_nonlocal_compatible",
+      "claims": [
+        "c003"
+      ],
+      "note": "Theorem 3 Part 1 (n = 3): explicit 4-party single-measurement non-3-local correlation."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.theorem3_chain_all_ge3_nonlocal_compatible",
+      "claims": [
+        "c003"
+      ],
+      "note": "Theorem 3 Part 1 (all n >= 3): explicit (n+1)-party single-measurement non-n-local correlation."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.theorem3_bilocal_all_compatible_hv",
+      "claims": [
+        "c003"
+      ],
+      "note": "Theorem 3 Part 2 (n = 2, Appendix D Eqs. 27-32): exact Qatlib MState proof of bilocal HV model under compatible edge POVMs."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.theorem4_star_single_incompatible",
+      "claims": [
+        "c004"
+      ],
+      "note": "Theorem 4 (Appendix E): star n-local violation with one incompatible and n - 1 compatible edge parties."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.sec4_trilocal_star_werner_example",
+      "claims": [
+        "c004"
+      ],
+      "note": "Section IV n = 3 trilocal star Werner-state witness (v = 0.93)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.appendixF_werner_erratum",
+      "claims": [
+        "c004"
+      ],
+      "note": "Formal refutation of Appendix F n = 4, v = 0.74 claim (e001) and proof of identical linear/star Werner thresholds for all n >= 2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.theorem5_star_pauli_xy_no_violation",
+      "claims": [
+        "c004"
+      ],
+      "note": "Theorem 5 (Appendix G): incompatible Pauli {σ_1, σ_2} at all n edge parties never violates Eq. (5)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.theorem6_star_all_compatible_hv",
+      "claims": [
+        "c004"
+      ],
+      "note": "Theorem 6 (Sec. IV Eq. 7): full arbitrary-n Qatlib MState proof of star n-local HV model when all edge parties perform compatible POVMs."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.theorem7_single_compatible_not_full_network_nonlocal",
+      "claims": [
+        "c005"
+      ],
+      "note": "Theorem 7 (Appendix H Eqs. 60-64): full arbitrary-n Qatlib MState proof that even one compatible edge party induces local-source decomposition Eq. (60)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.JointMeasurabilityWitness.post_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary POVM / joint-measurability / Bloch-operator lemma (Appendix A)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.JointMeasurabilityWitness.post_sum_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary POVM / joint-measurability / Bloch-operator lemma (Appendix A)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.JointMeasurabilityWitness.reproduce",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary POVM / joint-measurability / Bloch-operator lemma (Appendix A)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.POVM.nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary POVM / joint-measurability / Bloch-operator lemma (Appendix A)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.POVM.sum_eq_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary POVM / joint-measurability / Bloch-operator lemma (Appendix A)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.blochNormSq_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary POVM / joint-measurability / Bloch-operator lemma (Appendix A)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.blochNorm_equatorialXYVec",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary POVM / joint-measurability / Bloch-operator lemma (Appendix A)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.blochNorm_equatorialXZVec",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary POVM / joint-measurability / Bloch-operator lemma (Appendix A)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.blochNorm_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary POVM / joint-measurability / Bloch-operator lemma (Appendix A)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.blochNorm_sq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary POVM / joint-measurability / Bloch-operator lemma (Appendix A)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.blochOp_00",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary POVM / joint-measurability / Bloch-operator lemma (Appendix A)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.blochOp_01",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary POVM / joint-measurability / Bloch-operator lemma (Appendix A)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.blochOp_10",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary POVM / joint-measurability / Bloch-operator lemma (Appendix A)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.blochOp_11",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary POVM / joint-measurability / Bloch-operator lemma (Appendix A)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.bloch_posSemidef_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary POVM / joint-measurability / Bloch-operator lemma (Appendix A)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.card_evenParityTuples",
+      "claims": [
+        "c004"
+      ],
+      "note": "Auxiliary star/network Born-rule probability lemma (Sec. IV & Appendices D-H)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.edgeMarginalAmp_eq_ofReal",
+      "claims": [
+        "c004"
+      ],
+      "note": "Auxiliary star/network Born-rule probability lemma (Sec. IV & Appendices D-H)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.edgeMarginalProb_nonneg",
+      "claims": [
+        "c004"
+      ],
+      "note": "Auxiliary star/network Born-rule probability lemma (Sec. IV & Appendices D-H)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.edgeMarginalProb_sum_one",
+      "claims": [
+        "c004"
+      ],
+      "note": "Auxiliary star/network Born-rule probability lemma (Sec. IV & Appendices D-H)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.hermitianMat_sum_mat",
+      "claims": [
+        "c004"
+      ],
+      "note": "Auxiliary star/network Born-rule probability lemma (Sec. IV & Appendices D-H)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.prod_abs_le_one",
+      "claims": [
+        "c002"
+      ],
+      "note": "Auxiliary linear-network optimization bound (Appendices B-C)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.sin_cos_linearOptAngle",
+      "claims": [
+        "c002"
+      ],
+      "note": "Auxiliary linear-network optimization bound (Appendices B-C)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.starBornAmplitude_nonneg_re",
+      "claims": [
+        "c004"
+      ],
+      "note": "Auxiliary star/network Born-rule probability lemma (Sec. IV & Appendices D-H)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.starBornProb_sum_central",
+      "claims": [
+        "c004"
+      ],
+      "note": "Auxiliary star/network Born-rule probability lemma (Sec. IV & Appendices D-H)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.trace_add_ge_two_blochNorm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary POVM / joint-measurability / Bloch-operator lemma (Appendix A)."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c004"
+      ],
+      "classification": "counterexample",
+      "summary": "In Section IV (p. 4) and Appendix F (Eqs. 55-57, pp. 11-12), the authors claim that four identical Werner states with visibility v = 0.74 violate the 4-local star inequality Eq. (5) with V_{4-star}^{(1, 1/sqrt(2), 1/sqrt(2), 1/sqrt(2))} = 1.0114 > 1 while failing to violate the linear 4-local inequality (B_{4-lin}^{(1, 1/sqrt(2))} = 0.6512 < 1). Under the paper's own exact formula Eq. (44), V_{4-star} = sqrt(2) * v and V_{4-star}^{(1, 1/sqrt(2), 1/sqrt(2), 1/sqrt(2))} = (1/sqrt(2))^(3/4) * sqrt(2) * 0.74 = 2^(1/8) * 0.74 < 0.81 < 1, so Eq. (5) is NOT violated. The printed 1.0114 arose from erroneously evaluating 2^(1/8) * 0.74^(1/4) = 1.01143... (applying a fourth root to v instead of v^4). Furthermore, for all n >= 2 and all identical Werner visibilities v > 0, the optimal single-incompatible / rest-compatible linear and star violation thresholds are strictly identical (both equivalent to 1 < 2 * v^(2n), i.e., v > 2^(-1/(2n))).",
+      "source": {
+        "locator": "Sec. IV p. 4 and Appendix F Eqs. (55)-(57), pp. 11-12 of arXiv:2508.10670v1",
+        "evidence_urls": [
+          "https://arxiv.org/abs/2508.10670v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Mechanically verified in QatlibQuantumInformation.Papers.NetIncompat25.appendixF_werner_erratum: proves B_{4-lin}^{(1, 1/sqrt(2))} < 0.66, V_{4-star}^{(1, 1/sqrt(2), 1/sqrt(2), 1/sqrt(2))} < 0.81, 2^(1/8) * 0.74^(1/4) > 1.011, and the general n >= 2 linear/star threshold equivalence."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.appendixF_werner_erratum",
+          "file": "QatlibQuantumInformation/Papers/NetIncompat25/NetworkIncompatibility.lean"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "target": "JointMeasEUR15",
+      "kind": "related",
+      "locator": "Appendix A",
+      "note": "Both build on Busch's joint measurability criterion for unsharp qubit POVMs."
+    }
+  ],
+  "coverage_claims": {
+    "math": {
+      "rank": "A",
+      "target": "Busch qubit POVM compatibility criterion (Appendix A Eqs. 8-9), all seven main theorems on measurement incompatibility in linear and star n-local networks (Theorems 1-7, Appendices B-H), and verification of the numerical witnesses and Appendix F comparison.",
+      "boundary": "Formally proves both directions of Busch's joint measurability theorem, equatorial XZ/XY criteria, Pauli pair incompatibility, all seven main theorems (Theorems 1-7) including arbitrary-n arbitrary-finite-dimension Qatlib MState Born-rule proofs for Theorems 3 (Part 2), 6, and 7, Fritz's reduction and non-n-local all-compatible chains for all n >= 3 (Theorem 3 Part 1), Sec. I and Sec. IV Werner-state witnesses, and formally refutes the Appendix F n = 4, v = 0.74 arithmetic erratum (e001) while proving identical linear/star Werner thresholds for all n >= 2. The intermediate correlation-tensor diagonalization derivation of noisy BRGP/star bounds Eqs. (10), (20), (36), (44) from prior refs [14, 29, 32] is taken as the paper's stated closed-form expressions.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.appendixF_werner_erratum",
+          "coverage": "full",
+          "note": "Formal refutation of Appendix F n = 4, v = 0.74 claim (e001) and general threshold equivalence."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.bell_local_chsh_bound",
+          "coverage": "full",
+          "note": "CHSH soundness for Bell-local HV models."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.busch_joint_measurability_iff",
+          "coverage": "full",
+          "note": "Complete necessary and sufficient Busch joint measurability theorem."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.equatorialXY_compatible_iff",
+          "coverage": "full",
+          "note": "Equatorial XY-plane compatibility criterion Eq. (9)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.equatorialXZ_compatible_iff",
+          "coverage": "full",
+          "note": "Equatorial XZ-plane compatibility criterion Eq. (9)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.fritz_reduction_n3",
+          "coverage": "full",
+          "note": "Fritz reduction for n = 3 linear chain."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.jointlyMeasurable_of_subsingleton",
+          "coverage": "full",
+          "note": "Single-input measurement families are trivially jointly measurable."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.pauliXY_incompatible",
+          "coverage": "full",
+          "note": "Incompatibility of Pauli {σ_1, σ_2}."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.pauliXZ_incompatible",
+          "coverage": "full",
+          "note": "Incompatibility of Pauli {σ_1, σ_3}."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.sec1_bilocal_werner_example",
+          "coverage": "full",
+          "note": "Section I bilocal Werner witness (v_1 = 0.87, v_2 = 0.97)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.sec4_trilocal_star_werner_example",
+          "coverage": "full",
+          "note": "Section IV n = 3 trilocal star Werner witness (v = 0.93)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.theorem1_linear_single_incompatible",
+          "coverage": "full",
+          "note": "Theorem 1 (Appendix B): single-incompatible linear n-local violation."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.theorem2_linear_pauli_xz_no_violation",
+          "coverage": "full",
+          "note": "Theorem 2 (Appendix C): incompatible Pauli {σ_1, σ_3} never violates Eq. (1)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.theorem3_bilocal_all_compatible_hv",
+          "coverage": "full",
+          "note": "Theorem 3 Part 2 (n = 2 bilocal HV model on Qatlib MState)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.theorem3_chain_all_ge3_nonlocal_compatible",
+          "coverage": "full",
+          "note": "Theorem 3 Part 1 for all n >= 3."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.theorem3_chain_n3_nonlocal_compatible",
+          "coverage": "full",
+          "note": "Theorem 3 Part 1 at n = 3."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.theorem4_star_single_incompatible",
+          "coverage": "full",
+          "note": "Theorem 4 (Appendix E): single-incompatible star n-local violation."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.theorem5_star_pauli_xy_no_violation",
+          "coverage": "full",
+          "note": "Theorem 5 (Appendix G): incompatible Pauli {σ_1, σ_2} never violates Eq. (5)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.theorem6_star_all_compatible_hv",
+          "coverage": "full",
+          "note": "Theorem 6 (Sec. IV Eq. 7): full arbitrary-n Qatlib MState star n-local HV model."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NetIncompat25.theorem7_single_compatible_not_full_network_nonlocal",
+          "coverage": "full",
+          "note": "Theorem 7 (Appendix H Eqs. 60-64): full arbitrary-n Qatlib MState proof of local-source decomposition."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper studies finite-n quantum network nonlocality without asymptotic scaling claims."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper does not contain quantum gate circuits."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The paper does not analyze quantum algorithm or circuit resource costs."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "2ca422b5f4a47cce00bc1c42e9a28f1708398ada"
+  }
+}

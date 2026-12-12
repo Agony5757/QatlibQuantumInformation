@@ -1,0 +1,402 @@
+{
+  "id": "MultiQMAEUR23",
+  "cite_key": "MultiQMAEUR23",
+  "title": "Entropic uncertainty relations with quantum memory in a multipartite scenario",
+  "authors": [
+    "Qing-Hua Zhang",
+    "Shao-Ming Fei"
+  ],
+  "year": "2023",
+  "arxiv_id": "2307.13202",
+  "doi": "10.1103/PhysRevA.108.012211",
+  "venue": "Physical Review A 108, 012211 (2023)",
+  "summary": "Derives multipartite quantum-memory-assisted entropic uncertainty relations (QMA-EURs) for m incompatible measurements partitioned across n quantum memories. Formalizes the ordered-pair combinatorial summation identities, Lemma 1 (uSCB Eq. 9), Theorem 1 mutual-information-tightened multipartite QMA-EUR (Eqs. 10-11) with n = 1 (Eq. 12) and n = m (Eq. 13) specializations, Theorem 2 Holevo-tightened multipartite QMA-EUR (Eqs. 14-22) together with an exact algebraic comparison proving δ'_{mn} <= δ_{mn} universally for mutually unbiased bases (strict whenever m >= 3 and S(A) < log d_A via Qatlib Sᵥₙ_le_log_d), Theorem 3 unified lifting framework and monotonicity (Eq. 23), and Sec. III.A-C Pauli specializations (Eqs. 24-29). Formally identifies and proves an erratum in printed Eq. (26) / Sec. III.B (e001) showing a sign error -(1/2) I(A:C) instead of +(1/2) I(A:C) that refutes the paper's Sec. III.B / Fig. 3 claim that Theorem 2 outperforms Theorem 1 on 3-qubit states.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2307.13202v1",
+    "version": "v1",
+    "sha256": "2f9d1a8319c214f009b4fa30bcbca00ba00fdbab5a6f1f3e539bf10852fcb09e"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. II, Lemma 1 & Theorem 1, Eqs. (9)-(13), pp. 2-3",
+      "statement": "For m measurements on subsystem A partitioned across n quantum memories B_1, ..., B_n, pairwise Berta bounds yield the multipartite uSCB lower bound (Lemma 1 Eq. 9), which tightens via mutual informations to the Theorem 1 bound uSCB + max{0, δ_{mn}} (Eqs. 10-11), specializing to the bipartite (n = 1, Eq. 12) and full multipartite (n = m, Eq. 13) cases.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. II, Theorem 2 & Theorem 3, Eqs. (14)-(23), pp. 3-4",
+      "statement": "Combining single-memory multi-measurement lower bounds with Holevo quantities yields Theorem 2 (Eqs. 14-22) with correction δ'_{mn}, which for mutually unbiased bases satisfies δ'_{mn} <= δ_{mn} universally (and strictly for m >= 3 whenever S(A) < log d_A); both Theorem 1 and Theorem 2 embed as instances of the unified monotone lifting Theorem 3 (Eq. 23).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. III.A-C, Eqs. (24)-(29), pp. 4-6",
+      "statement": "Specializes Theorems 1 and 2 to three Pauli measurements {σ_x, σ_y, σ_z} with 1, 2, and 3 quantum memories (Eqs. 24-29). Note: printed Eq. (26) contains a sign typo in the I(A:C) term and Sec. III.B / Fig. 3's claim that Theorem 2 outperforms Theorem 1 is refuted for all 3-qubit states (see e001); Eqs. (28)-(29) also contain a subscript typo δ_{31} for δ_{33}.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.card_orderedPairs",
+      "claims": [
+        "c001"
+      ],
+      "note": "Combinatorial cardinality m(m - 1) of ordered distinct pairs."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.sum_orderedPairs_add",
+      "claims": [
+        "c001"
+      ],
+      "note": "Ordered-pair summation identity."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.lemma1_uSCB",
+      "claims": [
+        "c001"
+      ],
+      "note": "Lemma 1 Eq. (9): multipartite uSCB lower bound."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.theorem1_eq11_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "Intermediate Eq. (11) bound for Theorem 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.uSCB_add_deltaMN_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact algebraic identity for uSCB + δ_{mn}."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.theorem1_multipartite_QMA_EUR",
+      "claims": [
+        "c001"
+      ],
+      "note": "Main Theorem 1 Eqs. (10)-(11)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.theorem1_bipartite_eq12",
+      "claims": [
+        "c001"
+      ],
+      "note": "Bipartite n = 1 specialization Eq. (12)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.theorem1_full_multipartite_eq13",
+      "claims": [
+        "c001"
+      ],
+      "note": "Full multipartite n = m specialization Eq. (13)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.theorem2_eq17_bound",
+      "claims": [
+        "c002"
+      ],
+      "note": "Intermediate Eq. (17) bound for Theorem 2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.uSCB_add_deltaPrimeMN_eq",
+      "claims": [
+        "c002"
+      ],
+      "note": "Exact algebraic identity for uSCB + δ'_{mn}."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.theorem2_multipartite_QMA_EUR",
+      "claims": [
+        "c002"
+      ],
+      "note": "Main Theorem 2 Eqs. (14)-(22)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.deltaPrimeMN_sub_deltaMN",
+      "claims": [
+        "c002"
+      ],
+      "note": "Exact difference δ'_{mn} - δ_{mn} for general (m, n)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.mub_deltaPrime_sub_delta_le_zero",
+      "claims": [
+        "c002"
+      ],
+      "note": "Universal MUB comparison δ'_{mn} <= δ_{mn} using Qatlib Sᵥₙ_le_log_d."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.mub_deltaPrime_lt_delta_of_three_le",
+      "claims": [
+        "c002"
+      ],
+      "note": "Strict MUB inequality δ'_{mn} < δ_{mn} for m >= 3 whenever S(A) < log d_A."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.theorem3_uniform_QMA_EUR",
+      "claims": [
+        "c002"
+      ],
+      "note": "Theorem 3 Eq. (23) unified lifting framework."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.theorem3_mono",
+      "claims": [
+        "c002"
+      ],
+      "note": "Monotonicity of Theorem 3 unified lifting."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.theorem1_eq_theorem3",
+      "claims": [
+        "c002"
+      ],
+      "note": "Embeds Theorem 1 as an exact instance of Theorem 3."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.theorem2_eq_theorem3",
+      "claims": [
+        "c002"
+      ],
+      "note": "Embeds Theorem 2 as an exact instance of Theorem 3."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.secIIIA_one_memory_pauli",
+      "claims": [
+        "c003"
+      ],
+      "note": "Sec. III.A single-memory three-Pauli specialization."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.secIIIB_two_memory_pauli_and_erratum",
+      "claims": [
+        "c003"
+      ],
+      "note": "Sec. III.B two-memory three-Pauli specialization and formal erratum e001 on printed Eq. (26) / Fig. 3."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.secIIIC_three_memory_pauli",
+      "claims": [
+        "c003"
+      ],
+      "note": "Sec. III.C three-memory three-Pauli specialization (noting subscript typo δ_{31} -> δ_{33} in Eqs. 28-29)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.MultipartiteScenario.c_pos",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary multipartite scenario / ordered-pair summation lemma for Lemma 1 & Theorem 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.MultipartiteScenario.marginal_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary multipartite scenario / ordered-pair summation lemma for Lemma 1 & Theorem 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.sum_log_orderedPairs_eq_log_prod",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary multipartite scenario / ordered-pair summation lemma for Lemma 1 & Theorem 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.sum_orderedPairs_same_owner",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary multipartite scenario / ordered-pair summation lemma for Lemma 1 & Theorem 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.totalMeasEntropy_eq_cond_add_holevo",
+      "claims": [
+        "c002"
+      ],
+      "note": "Auxiliary Holevo entropy decomposition for Theorem 2."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c003"
+      ],
+      "classification": "counterexample",
+      "summary": "In Section III.B, printed Eq. (26) states δ_{32} = 2 S(A) + (3/2) I(A:B) - (1/2) I(A:C) - ... with a minus sign before (1/2) I(A:C), whereas specializing Theorem 1 Eq. (10) to m = 3, n = 2 (two measurements on B, one on C) gives + (1/2) I(A:C), differing from printed Eq. (26) by I(A:C). Moreover, for all 3-qubit states with 3 Pauli MUB measurements, δ'_{32} - δ_{32} = (S(A) - log 2)/2 <= 0, so Theorem 2 NEVER outperforms the true Theorem 1 bound, directly refuting the Sec. III.B / Fig. 3 conclusion that Theorem 2 is tighter than Theorem 1 (which resulted from plotting the sign-flipped Eq. 26). Separately, Eqs. (28)-(29) in Sec. III.C contain a minor subscript typo writing δ_{31} for δ_{33}.",
+      "source": {
+        "locator": "Sec. III.B Eq. (26) & Fig. 3, Sec. III.C Eqs. (28)-(29), pp. 5-6 of arXiv:2307.13202v1",
+        "evidence_urls": [
+          "https://arxiv.org/abs/2307.13202v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Mechanically verified in QatlibQuantumInformation.Papers.MultiQMAEUR23.secIIIB_two_memory_pauli_and_erratum and mub_deltaPrime_sub_delta_le_zero."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.secIIIB_two_memory_pauli_and_erratum",
+          "file": "QatlibQuantumInformation/Papers/MultiQMAEUR23/MultipartiteQMAEUR.lean"
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.mub_deltaPrime_sub_delta_le_zero",
+          "file": "QatlibQuantumInformation/Papers/MultiQMAEUR23/MultipartiteQMAEUR.lean"
+        }
+      ],
+      "repair": {
+        "status": "unrepaired"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "target": "TripartEUR20",
+      "kind": "extends",
+      "locator": "Secs. I-II",
+      "note": "Generalizes tripartite QMA-EUR bounds to arbitrary m measurements partitioned across n quantum memories."
+    }
+  ],
+  "coverage_claims": {
+    "math": {
+      "rank": "A",
+      "target": "Multipartite multi-measurement QMA-EURs: Lemma 1 uSCB (Eq. 9), Theorem 1 mutual-information-tightened bound and n = 1, n = m specializations (Eqs. 10-13), Theorem 2 Holevo-tightened bound and MUB comparison (Eqs. 14-22), Theorem 3 unified lifting framework (Eq. 23), and Sec. III.A-C Pauli specializations (Eqs. 24-29).",
+      "boundary": "Formally proves Lemma 1, Theorems 1-3, MUB tightness comparison via Qatlib Sᵥₙ_le_log_d, and Sec. III.A-C Pauli specializations, and formally identifies and proves the printed Eq. (26) sign error and Sec. III.B / Fig. 3 refutation (e001) plus Eqs. (28)-(29) subscript typo. Numerical state-family plots (Figs. 1-4) are not separately plotted.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.card_orderedPairs",
+          "coverage": "full",
+          "note": "Combinatorial cardinality m(m - 1)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.deltaPrimeMN_sub_deltaMN",
+          "coverage": "full",
+          "note": "Exact difference δ'_{mn} - δ_{mn}."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.lemma1_uSCB",
+          "coverage": "full",
+          "note": "Lemma 1 Eq. (9) uSCB."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.mub_deltaPrime_lt_delta_of_three_le",
+          "coverage": "full",
+          "note": "Strict MUB inequality for m >= 3 when S(A) < log d_A."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.mub_deltaPrime_sub_delta_le_zero",
+          "coverage": "full",
+          "note": "Universal MUB inequality δ'_{mn} <= δ_{mn}."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.secIIIA_one_memory_pauli",
+          "coverage": "full",
+          "note": "Sec. III.A single-memory three-Pauli specialization."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.secIIIB_two_memory_pauli_and_erratum",
+          "coverage": "full",
+          "note": "Sec. III.B specialization and formal erratum e001 refuting printed Eq. (26) / Fig. 3."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.secIIIC_three_memory_pauli",
+          "coverage": "full",
+          "note": "Sec. III.C three-memory Pauli specialization."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.sum_orderedPairs_add",
+          "coverage": "full",
+          "note": "Ordered-pair summation identity."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.theorem1_bipartite_eq12",
+          "coverage": "full",
+          "note": "Bipartite n = 1 specialization Eq. (12)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.theorem1_eq11_bound",
+          "coverage": "full",
+          "note": "Intermediate Eq. (11) bound."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.theorem1_eq_theorem3",
+          "coverage": "full",
+          "note": "Theorem 1 as instance of Theorem 3."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.theorem1_full_multipartite_eq13",
+          "coverage": "full",
+          "note": "Full multipartite n = m specialization Eq. (13)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.theorem1_multipartite_QMA_EUR",
+          "coverage": "full",
+          "note": "Main Theorem 1 Eqs. (10)-(11)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.theorem2_eq17_bound",
+          "coverage": "full",
+          "note": "Intermediate Eq. (17) bound."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.theorem2_eq_theorem3",
+          "coverage": "full",
+          "note": "Theorem 2 as instance of Theorem 3."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.theorem2_multipartite_QMA_EUR",
+          "coverage": "full",
+          "note": "Main Theorem 2 Eqs. (14)-(22)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.theorem3_mono",
+          "coverage": "full",
+          "note": "Monotonicity of Theorem 3."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.theorem3_uniform_QMA_EUR",
+          "coverage": "full",
+          "note": "Theorem 3 Eq. (23) unified lifting."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.uSCB_add_deltaMN_eq",
+          "coverage": "full",
+          "note": "Exact algebraic identity for uSCB + δ_{mn}."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MultiQMAEUR23.uSCB_add_deltaPrimeMN_eq",
+          "coverage": "full",
+          "note": "Exact algebraic identity for uSCB + δ'_{mn}."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper derives exact finite-dimensional multipartite entropic inequalities without asymptotic scaling claims."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper does not contain quantum circuits."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The paper does not analyze quantum algorithm or circuit resource costs."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "2ca422b5f4a47cce00bc1c42e9a28f1708398ada"
+  }
+}

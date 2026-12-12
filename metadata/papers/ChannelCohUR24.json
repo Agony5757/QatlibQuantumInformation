@@ -1,0 +1,320 @@
+{
+  "id": "ChannelCohUR24",
+  "cite_key": "ChannelCohUR24",
+  "title": "The quantum uncertainty relations of quantum channels",
+  "authors": [
+    "Shi-Yun Kong",
+    "Ming-Jing Zhao",
+    "Zhi-Xi Wang",
+    "Shao-Ming Fei"
+  ],
+  "year": "2024",
+  "arxiv_id": "2408.09082",
+  "doi": "10.1007/s11128-024-04510-x",
+  "venue": "Quantum Information Processing 23, 311 (2024)",
+  "summary": "Establishes uncertainty relations for the coherence of qubit quantum channels with respect to two incompatible orthonormal bases using the Choi-Jamiołkowski isomorphism. Formalizes pure- and mixed-state overlap sum bounds (Lemma 1, Eqs. 8-12), the relative-entropy coherence uncertainty relation for arbitrary qubit CPTP maps (Theorem 1, Eqs. 13-15) and its saturation condition (Eq. 16), the spherical sine triangle inequality on S^2 (Lemma 2, Eqs. 19-25), the l1-norm coherence uncertainty relation for qubit unitary channels (Theorem 2, Eqs. 26-28), and the exact analytical R_y(α) channel evaluation (Example 4, Eq. 29).",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2408.09082v1",
+    "version": "v1",
+    "sha256": "0c21c69b67f393b38f907622239f2bd38c22f7b6c3014d93ffa938049b7ae19a"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. II, Lemma 1, Eqs. (8)-(12), pp. 3-4",
+      "statement": "For any two unit vectors |x>, |z> with overlap c = |<x|z>|^2 and any pure state |ψ> or mixed state ρ in finite dimension, |<x|ψ>|^2 + |<z|ψ>|^2 <= 1 + sqrt(c) and <x|ρ|x> + <z|ρ|z> <= 1 + sqrt(c); for qubits, the symmetric lower bound 1 - sqrt(c) <= <x|ρ|x> + <z|ρ|z> <= 1 + sqrt(c) also holds.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. II, Theorem 1, Eqs. (13)-(16), pp. 4-5",
+      "statement": "For any qubit CPTP channel Φ and two orthonormal bases X = {|x_0>, |x_1>}, Z = {|z_0>, |z_1>} with maximal overlap c, the relative-entropy channel coherences satisfy C_r^X(Φ) + C_r^Z(Φ) >= 2 log 2 + 2 H((1 + sqrt(c))/2) - 2 S(J_Φ) (Theorem 1), with explicit saturation characterization Eq. (16).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. III, Lemma 2, Theorem 2 & Example 4, Eqs. (19)-(29), pp. 6-8",
+      "statement": "For any three unit vectors u, v, w on S^2, sin(arccos(u·w)) + sin(arccos(v·w)) >= sin(arccos(u·v)) (Lemma 2). Consequently, for any qubit unitary channel M, the l1-norm channel coherences satisfy C_{l1}^X(M) + C_{l1}^Z(M) >= 4 sqrt(c(1 - c)) + 2 (Theorem 2), and for M = R_y(α) in the computational and Hadamard bases, C_{l1}^X(R_y(α)) = 2|sin(2α)| + 1, C_{l1}^Z(R_y(α)) = 2|cos(2α)| + 1, with sum >= 4 (Example 4, Eq. 29).",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ChannelCohUR24.lemma1_pure",
+      "claims": [
+        "c001"
+      ],
+      "note": "Arbitrary finite-dimensional pure-state overlap sum bound |<x|ψ>|^2 + |<z|ψ>|^2 <= 1 + sqrt(c) (Lemma 1)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ChannelCohUR24.lemma1_pure_qubit_lower",
+      "claims": [
+        "c001"
+      ],
+      "note": "Qubit pure-state lower bound 1 - sqrt(c) <= |<x|ψ>|^2 + |<z|ψ>|^2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ChannelCohUR24.lemma1_mixed",
+      "claims": [
+        "c001"
+      ],
+      "note": "Arbitrary finite-dimensional mixed-state overlap sum bound (Lemma 1)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ChannelCohUR24.lemma1_mixed_qubit_lower",
+      "claims": [
+        "c001"
+      ],
+      "note": "Qubit mixed-state two-sided bound 1 - sqrt(c) <= <x|ρ|x> + <z|ρ|z> <= 1 + sqrt(c)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ChannelCohUR24.binEnt_add_ge_binEnt_sqrt",
+      "claims": [
+        "c002"
+      ],
+      "note": "Binary-entropy convexity step H(a) + H(b) >= H((1 + sqrt(c))/2) under Lemma 1 bounds."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ChannelCohUR24.diagChoiEntropy_eq_four_term_entropy",
+      "claims": [
+        "c002"
+      ],
+      "note": "Exact four-term Choi-state diagonal entropy decomposition for qubit channels."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ChannelCohUR24.theorem1_channel_relEnt_coherence_UR",
+      "claims": [
+        "c002"
+      ],
+      "note": "Main Theorem 1: relative-entropy coherence uncertainty relation for arbitrary qubit CPTPMap."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ChannelCohUR24.theorem1_saturation_eq16",
+      "claims": [
+        "c002"
+      ],
+      "note": "Saturation condition Eq. (16) for Theorem 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ChannelCohUR24.lemma2_spherical_sine_ineq",
+      "claims": [
+        "c003"
+      ],
+      "note": "Spherical sine triangle inequality sin α + sin β >= sin γ on S^2 (Lemma 2)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ChannelCohUR24.unitaryChannelL1Coherence_eq",
+      "claims": [
+        "c003"
+      ],
+      "note": "Exact formula C_{l1}^X(M) = 4 sqrt(p(1-p)) + 1 for qubit unitary channels."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ChannelCohUR24.theorem2_unitary_channel_l1_coherence_UR",
+      "claims": [
+        "c003"
+      ],
+      "note": "Main Theorem 2: l1-norm coherence uncertainty relation for qubit unitary channels."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ChannelCohUR24.example4_ry_unitary_l1_coherence",
+      "claims": [
+        "c003"
+      ],
+      "note": "Exact Example 4 evaluation for R_y(α) channel (Eq. 29)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ChannelCohUR24.binEnt_add_le_of_spread",
+      "claims": [
+        "c002"
+      ],
+      "note": "Auxiliary binary-entropy concavity/monotonicity lemma for Theorem 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ChannelCohUR24.binEnt_half",
+      "claims": [
+        "c002"
+      ],
+      "note": "Auxiliary binary-entropy concavity/monotonicity lemma for Theorem 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ChannelCohUR24.binEnt_le_of_mem_symm",
+      "claims": [
+        "c002"
+      ],
+      "note": "Auxiliary binary-entropy concavity/monotonicity lemma for Theorem 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ChannelCohUR24.binEnt_mono_left",
+      "claims": [
+        "c002"
+      ],
+      "note": "Auxiliary binary-entropy concavity/monotonicity lemma for Theorem 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ChannelCohUR24.binEnt_one",
+      "claims": [
+        "c002"
+      ],
+      "note": "Auxiliary binary-entropy concavity/monotonicity lemma for Theorem 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ChannelCohUR24.binEnt_symm",
+      "claims": [
+        "c002"
+      ],
+      "note": "Auxiliary binary-entropy concavity/monotonicity lemma for Theorem 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ChannelCohUR24.binEnt_zero",
+      "claims": [
+        "c002"
+      ],
+      "note": "Auxiliary binary-entropy concavity/monotonicity lemma for Theorem 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ChannelCohUR24.blochVec_dot",
+      "claims": [
+        "c003"
+      ],
+      "note": "Auxiliary Bloch-vector geometry lemma for Lemma 2 / Theorem 2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ChannelCohUR24.blochVec_norm_sq",
+      "claims": [
+        "c003"
+      ],
+      "note": "Auxiliary Bloch-vector geometry lemma for Lemma 2 / Theorem 2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ChannelCohUR24.concaveOn_binEnt",
+      "claims": [
+        "c002"
+      ],
+      "note": "Auxiliary binary-entropy concavity/monotonicity lemma for Theorem 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ChannelCohUR24.ketProb_mem_Icc",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary overlap-probability lemma for Lemma 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ChannelCohUR24.ketProb_pure",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary overlap-probability lemma for Lemma 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ChannelCohUR24.sin_arccos_blochVec_dot",
+      "claims": [
+        "c003"
+      ],
+      "note": "Auxiliary Bloch-vector geometry lemma for Lemma 2 / Theorem 2."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [
+    {
+      "target": "TightSkewUR20",
+      "kind": "related",
+      "locator": "Secs. II-III",
+      "note": "Both establish uncertainty relations for quantum channels using Choi/Kraus formulations."
+    }
+  ],
+  "coverage_claims": {
+    "math": {
+      "rank": "A",
+      "target": "Coherence uncertainty relations for qubit quantum channels: overlap sum bounds Lemma 1 (Eqs. 8-12), relative-entropy channel coherence UR Theorem 1 and saturation Eq. (16) (Eqs. 13-16), spherical sine triangle inequality Lemma 2 (Eqs. 19-25), unitary channel l1-norm coherence UR Theorem 2 (Eqs. 26-28), and Example 4 R_y(α) evaluation (Eq. 29).",
+      "boundary": "Formally proves Lemmas 1-2, Theorems 1-2, saturation Eq. (16), and Example 4 directly on Qatlib CPTPMap, MState, Ket, and 𝐔[Fin 2]. Numerical plots for Examples 1-3 and 5 (depolarizing, amplitude damping, phase damping, random channels) are not separately instantiated.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ChannelCohUR24.binEnt_add_ge_binEnt_sqrt",
+          "coverage": "full",
+          "note": "Binary-entropy convexity step."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ChannelCohUR24.diagChoiEntropy_eq_four_term_entropy",
+          "coverage": "full",
+          "note": "Four-term Choi diagonal entropy identity."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ChannelCohUR24.example4_ry_unitary_l1_coherence",
+          "coverage": "full",
+          "note": "Exact Example 4 R_y(α) evaluation Eq. (29)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ChannelCohUR24.lemma1_mixed",
+          "coverage": "full",
+          "note": "Arbitrary finite-dimensional mixed-state overlap bound (Lemma 1)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ChannelCohUR24.lemma1_mixed_qubit_lower",
+          "coverage": "full",
+          "note": "Qubit mixed-state two-sided bound."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ChannelCohUR24.lemma1_pure",
+          "coverage": "full",
+          "note": "Arbitrary finite-dimensional pure-state overlap bound (Lemma 1)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ChannelCohUR24.lemma1_pure_qubit_lower",
+          "coverage": "full",
+          "note": "Qubit pure-state lower bound."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ChannelCohUR24.lemma2_spherical_sine_ineq",
+          "coverage": "full",
+          "note": "Spherical sine triangle inequality Lemma 2."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ChannelCohUR24.theorem1_channel_relEnt_coherence_UR",
+          "coverage": "full",
+          "note": "Main Theorem 1 for arbitrary qubit CPTPMap."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ChannelCohUR24.theorem1_saturation_eq16",
+          "coverage": "full",
+          "note": "Saturation condition Eq. (16)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ChannelCohUR24.theorem2_unitary_channel_l1_coherence_UR",
+          "coverage": "full",
+          "note": "Main Theorem 2 for arbitrary qubit unitary channel."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ChannelCohUR24.unitaryChannelL1Coherence_eq",
+          "coverage": "full",
+          "note": "Exact unitary l1-norm coherence formula."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper derives exact single-copy qubit channel coherence bounds without asymptotic scaling claims."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper does not contain quantum circuits."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The paper does not analyze quantum algorithm or circuit resource costs."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "2ca422b5f4a47cce00bc1c42e9a28f1708398ada"
+  }
+}
