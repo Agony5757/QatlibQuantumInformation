@@ -1,0 +1,92 @@
+{
+  "paper_id": "SumURMUS26",
+  "source_sha256": "356058404eb8fb5c612f0d5a61cdeaa7b357f5927bfc22131e294cc618a6ad2d",
+  "library_commit": "1351d79f00c4a3044c61f1b83aa41d2577b7efb6",
+  "dimensions": {
+    "math": {
+      "target": "Characterization of Maccone-Pati SUR minimum uncertainty states (Eqs. 5-11), variational eigenvalue conditions (Eqs. 12-23), position-momentum Gaussian ODE solutions and Eq. (36) non-normalizability (Eqs. 24-36), and angular-momentum intelligent/spin-squeezed states (Sec. IV.B).",
+      "boundary": "Claims c001-c003 (abstract Hilbert-space MUS characterization, squeezing equivalence, variational Eqs. 14/22, and position-momentum Riccati/Schrodinger Gaussian solutions + Eq. 36 non-normalizability) are fully proved without extra axioms; the explicit SU(2) angular-momentum representation formulas of Sec. IV.B (c004) are not instantiated separately beyond the general theorem c001.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SumURMUS26.every_state_saturates_maccone_pati_eq5": {
+              "coverage": "full",
+              "note": "Universal Eq. (5) saturation."
+            },
+            "QatlibQuantumInformation.Papers.SumURMUS26.sum_ur_commutator_lower_bound": {
+              "coverage": "full",
+              "note": "Commutator SUR lower bound."
+            },
+            "QatlibQuantumInformation.Papers.SumURMUS26.sum_ur_mus_iff_eigenstate": {
+              "coverage": "full",
+              "note": "Necessary and sufficient eigenstate condition for SUR-MUS."
+            },
+            "QatlibQuantumInformation.Papers.SumURMUS26.sum_ur_mus_implies_product_mus": {
+              "coverage": "full",
+              "note": "Every SUR-MUS is a product-UR MUS."
+            },
+            "QatlibQuantumInformation.Papers.SumURMUS26.quadrature_mus_and_squeezing_equivalence": {
+              "coverage": "full",
+              "note": "Quadrature squeezing equivalence."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SumURMUS26.mus_satisfies_variational_eq14": {
+              "coverage": "full",
+              "note": "Variational eigenvalue equation Eq. (14)."
+            },
+            "QatlibQuantumInformation.Papers.SumURMUS26.rhs_variational_orthogonality_iff": {
+              "coverage": "full",
+              "note": "Zero-mean orthogonality condition for RHS variation Eq. (22)."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SumURMUS26.riccati_lhs_gaussian_solution": {
+              "coverage": "full",
+              "note": "LHS Riccati Gaussian solution Eqs. (24)-(29)."
+            },
+            "QatlibQuantumInformation.Papers.SumURMUS26.schrodinger_lhs_gaussian_solution": {
+              "coverage": "full",
+              "note": "LHS Schrodinger Gaussian solution Eqs. (30)-(31)."
+            },
+            "QatlibQuantumInformation.Papers.SumURMUS26.riccati_and_schrodinger_rhs_gaussian_solution": {
+              "coverage": "full",
+              "note": "RHS Riccati/Schrodinger Gaussian solution Eqs. (32)-(34)."
+            },
+            "QatlibQuantumInformation.Papers.SumURMUS26.eq36_const_modulus_nonnormalizable": {
+              "coverage": "full",
+              "note": "Constant-modulus non-normalizability Eq. (36)."
+            }
+          }
+        },
+        "c004": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "The paper proves exact algebraic and analytic ODE characterizations of minimum uncertainty states with no asymptotic scaling claims."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "The paper does not construct quantum circuits or gate decompositions."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "The paper makes no query, gate, sample, or physical resource-cost claims."
+    }
+  }
+}

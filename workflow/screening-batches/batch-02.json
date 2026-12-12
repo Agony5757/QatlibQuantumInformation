@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "batch": 2,
+  "field": "D08",
+  "ordinal_range": [9, 16],
+  "tracking_csv_sha256": "ddbfc233346fe82935da6775695aec07377a7887bad9dc24d2e5b99a69eb8baf",
+  "short_plan_issue": "https://github.com/Agony5757/QatlibQuantumInformation/issues/6",
+  "records": [
+    {
+      "field_ordinal": 9,
+      "arxiv_id": "2305.09753",
+      "source_version": "2305.09753v1",
+      "qatlas_id": "qa_01m0qvecdkxmdn8x8r27zv97c5",
+      "source_pdf_sha256": "fde27da1c2bdde022f8932b688de05f7a0bd2af1dab2a8cab6017950c8b3ce96",
+      "title": "Entropic Uncertainty for Biased Measurements",
+      "disposition": "admitted",
+      "paper_id": "BiasedEUR23",
+      "reason": "Original sampling-based entropic uncertainty relation for biased qubit measurement bases (Lemma 3 Bell-superposition min-entropy Hamming-ball bound, Lemma 4 sampling error reduction, Theorem 2 biased-basis EUR, and cryptographic key-rate comparison)."
+    },
+    {
+      "field_ordinal": 10,
+      "arxiv_id": "quant-ph/0612014",
+      "source_version": "quant-ph/0612014v2",
+      "qatlas_id": "qa_01m0qtyc5cxgyrays062pq92q6",
+      "source_pdf_sha256": "9f83371d3ab23a44c988b7eeb97bcbc29a7b59d74f43e2eb4dc03fc5a263536f",
+      "title": "A Tight High-Order Entropic Quantum Uncertainty Relation With Applications",
+      "disposition": "admitted",
+      "paper_id": "HighOrderEUR07",
+      "reason": "Foundational tight smooth min-entropy uncertainty relation for n-register random basis measurements (Theorem 3.1, Theorem 3.3, Corollary 3.4, Lemma A.1, Min-Entropy-Splitting Lemma 4.2, Corollary 4.3, and Lemmas A.2-A.3)."
+    },
+    {
+      "field_ordinal": 11,
+      "arxiv_id": "1412.7065",
+      "source_version": "1412.7065v2",
+      "qatlas_id": "qa_01m0qv3t2sntfz3pv447frtdj5",
+      "doi": "10.1063/1.4944425",
+      "source_pdf_sha256": "f6816bb963650f2226eba7ca06d6fd49516e5122c4fbe0c4899b495198ac0da4",
+      "title": "Asymptotic entropic uncertainty relations",
+      "disposition": "admitted",
+      "paper_id": "AsympEUR15",
+      "reason": "Deterministic universal upper bound on tensor-product majorization entropy for any N >= 4 unitary (Proposition 12) and strong direct-sum majorization derivations of near-optimal entropic uncertainty bounds for two and L bases (Theorems 13, 16, Corollary 18)."
+    },
+    {
+      "field_ordinal": 12,
+      "arxiv_id": "2407.16530",
+      "source_version": "2407.16530v2",
+      "qatlas_id": "qa_01m0qvggnf1d1awf4a0mgtt9ne",
+      "source_pdf_sha256": "356058404eb8fb5c612f0d5a61cdeaa7b357f5927bfc22131e294cc618a6ad2d",
+      "title": "Minimum uncertainty states and squeezed states from sum uncertainty relation",
+      "disposition": "admitted",
+      "paper_id": "SumURMUS26",
+      "reason": "Characterizes minimum uncertainty states of the Maccone-Pati sum uncertainty relation via saturation of Eq. (5)/(7) (eigenstates of A +- i B coincide with product-UR MUS), variational eigenvalue equations (Eqs. 14, 22), and position-momentum Riccati Gaussian solutions (Eqs. 24-36)."
+    },
+    {
+      "field_ordinal": 13,
+      "arxiv_id": "2211.03301",
+      "source_version": "2211.03301v2",
+      "qatlas_id": "qa_01m0qvdgtr0375wfhjvpbmvgt2",
+      "doi": "10.1140/epjp/s13360-023-03873-x",
+      "source_pdf_sha256": "80b9d6ed18400a3355a94cf9c1b6ff8948cea579d77e542b16d7266e0bfb255f",
+      "title": "Parameterized Multi-observable Sum Uncertainty Relations",
+      "disposition": "admitted",
+      "paper_id": "ParamMultiUR23",
+      "reason": "Rigorous parameterized variance-sum lower bounds for arbitrary finite N observables on any finite-dimensional quantum state via parameterized parallelogram norm identities and Cauchy-Schwarz (Theorems 1-2, permutation form Eq. 15, specializations Eqs. 26-28, and concrete examples)."
+    },
+    {
+      "field_ordinal": 14,
+      "arxiv_id": "1909.11486",
+      "source_version": "1909.11486v2",
+      "qatlas_id": "qa_01m0qv8g1sn7vkphqt2mbar8t4",
+      "doi": "10.1103/PhysRevA.106.022203",
+      "source_pdf_sha256": "6cc72504cf32338ee8c2f3873770f575063e09d7af7bb9747d07f48a8c02fbb5",
+      "title": "Inferred-variance uncertainty relations in the presence of quantum entanglement",
+      "disposition": "admitted",
+      "paper_id": "InferredVarUR22",
+      "reason": "Exact two-qubit Pauli inferred-variance identity (Theorem Eqs. 13, 20) and entanglement-dependent sum and product lower bounds in terms of concurrence C and mixed-state correlation witness G(rho_AB) (Propositions 1-4, pure and Werner-state examples Eqs. 33-35)."
+    },
+    {
+      "field_ordinal": 15,
+      "arxiv_id": "0912.2253",
+      "source_version": "0912.2253v2",
+      "qatlas_id": "qa_01m0qv03jty27dmcqg77n8tsrw",
+      "doi": "10.1103/PhysRevD.81.084030",
+      "source_pdf_sha256": "939667996fe1d4937a158135cf2774ba4cd2f7072dd892f82bf319c783c310da",
+      "title": "Uncertainty relation on world crystal and its applications to micro black holes",
+      "disposition": "screened_out",
+      "reason": "High-energy theoretical physics / quantum gravity (hep-th, Phys. Rev. D 81, 084030) modeling Planck-scale world-crystal lattice GUP and Schwarzschild micro black hole Hawking temperature evaporation; outside quantum information theory scope."
+    },
+    {
+      "field_ordinal": 16,
+      "arxiv_id": "1912.03258",
+      "source_version": "1912.03258v1",
+      "qatlas_id": "qa_01m0qv8x3y3nnfadhbae177gs0",
+      "doi": "10.1103/PhysRevResearch.2.023106",
+      "source_pdf_sha256": "d9868b98940f1cb447a0e4870bfdcf630ed3d80b93b0d709df0c1baf9afd2c29",
+      "title": "Direct Experimental Test of Forward and Reverse Uncertainty Relations",
+      "disposition": "screened_out",
+      "reason": "Pure single-photon qutrit experimental test (Phys. Rev. Research 2, 023106); its theoretical framework Eqs. (1)-(7) restates published bounds of Maccone-Pati [4] and Mondal-Bagchi-Pati [5] with no original mathematical theorem."
+    }
+  ]
+}

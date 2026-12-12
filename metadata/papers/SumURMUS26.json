@@ -1,0 +1,230 @@
+{
+  "id": "SumURMUS26",
+  "cite_key": "SumURMUS26",
+  "title": "Minimum uncertainty states and squeezed states from sum uncertainty relation",
+  "authors": [
+    "Yatindra Kumar",
+    "Yashraj Jha",
+    "Namrata Shukla"
+  ],
+  "year": "2026",
+  "arxiv_id": "2407.16530",
+  "venue": "arXiv preprint arXiv:2407.16530v2",
+  "summary": "Analyzes minimum uncertainty states (MUS) and squeezed states for the Maccone-Pati sum uncertainty relation (SUR). Proves that the commutator lower bound Var(A) + Var(B) >= |<i[A,B]>| is saturated if and only if the state is an eigenstate of A +- i B, showing that every SUR-MUS is a traditional Heisenberg-Robertson product-UR MUS (hence quadrature coherent and squeezed states remain unchanged). Also derives the variational eigenvalue condition Eq. (14), clarifies the zero-mean orthogonality boundary of the RHS variation Eq. (22), and proves the exact position-momentum Gaussian Riccati/Schrodinger ODE solutions (Eqs. 24-34) and the Eq. (36) constant-modulus non-normalizability theorem.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2407.16530v2",
+    "version": "v2",
+    "sha256": "356058404eb8fb5c612f0d5a61cdeaa7b357f5927bfc22131e294cc618a6ad2d"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. II, Eqs. (5)-(11), pp. 2-3",
+      "statement": "Every pure state saturates the full Maccone-Pati sum uncertainty equality Eq. (5) at the Aharonov-Vaidman orthogonal vector, whereas the commutator-only SUR Var(A) + Var(B) >= +- i <[A, B]> is saturated if and only if (A_c +- i B_c)|psi> = 0, implying that every SUR minimum uncertainty state is simultaneously a product-UR minimum uncertainty state with equal variances Var(A) = Var(B) (and preserves quadrature squeezing equivalence).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. III, Eqs. (12)-(23), pp. 3-5",
+      "statement": "Varying the LHS sum of variances yields the stationary eigenvalue equation (A_c^2 + B_c^2)|psi> = (Var(A) + Var(B))|psi> (Eq. 14) satisfied by every SUR-MUS, while varying the RHS orthogonal-matrix-element term |<psi|A +- i B|psi_perp>|^2 yields Eq. (22) with zero-mean orthogonality condition characterized by <psi|A +- i B|psi> = 0.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. IV.A, Eqs. (24)-(36), pp. 5-7",
+      "statement": "For the canonical position-momentum pair, the LHS Riccati ODE and Schrodinger equation (Eqs. 24-34) admit explicit Gaussian minimum uncertainty wavefunctions (coherent/squeezed states), whereas the RHS equation (Eq. 36) yields a constant-modulus solution whose L^2 norm diverges (non-normalizable on R).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Sec. IV.B, Eqs. (37)-(46), pp. 7-9",
+      "statement": "For angular momentum operators (J_x, J_y, J_z), solving the SUR-MUS condition yields intelligent / spin-coherent and spin-squeezed states matching the product-UR minimum uncertainty states.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.every_state_saturates_maccone_pati_eq5",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves that every normalized state saturates Eq. (5) at the Aharonov-Vaidman orthogonal vector."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.sum_ur_commutator_lower_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves the commutator lower bound Var(A) + Var(B) >= +- i <[A, B]>."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.sum_ur_mus_iff_eigenstate",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves SUR-MUS saturation iff (A_c + s*i B_c)|psi> = 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.sum_ur_mus_implies_product_mus",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves every SUR-MUS is a product-UR MUS with Var(A) = Var(B)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.quadrature_mus_and_squeezing_equivalence",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves equivalence of rescaled-quadrature SUR-MUS and squeezed/coherent product-UR MUS."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.mus_satisfies_variational_eq14",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves every SUR-MUS satisfies the variational eigenvalue equation Eq. (14)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.rhs_variational_orthogonality_iff",
+      "claims": [
+        "c002"
+      ],
+      "note": "Characterizes the orthogonality boundary of the RHS variational condition Eq. (22)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.riccati_lhs_gaussian_solution",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves the Gaussian Riccati ODE solution for the LHS equation (Eqs. 24-29)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.schrodinger_lhs_gaussian_solution",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves the Gaussian Schrodinger ODE solution for the LHS equation (Eqs. 30-31)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.riccati_and_schrodinger_rhs_gaussian_solution",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves the Gaussian solution of the coupled RHS Riccati/Schrodinger system (Eqs. 32-34)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.eq36_const_modulus_nonnormalizable",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves non-normalizability (divergent L^2 integral) of the constant-modulus Eq. (36) solution."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [
+    {
+      "target": "ObsVariance",
+      "kind": "related",
+      "locator": "Sec. II-III",
+      "note": "Reuses PureStateVariance symmetric observable and Aharonov-Vaidman decomposition definitions."
+    },
+    {
+      "target": "StrongerUR25",
+      "kind": "related",
+      "locator": "Sec. II, Eq. (5)",
+      "note": "Reuses the Maccone-Pati stronger sum uncertainty inequalities formalized in StrongerUR25."
+    }
+  ],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "1351d79f00c4a3044c61f1b83aa41d2577b7efb6",
+    "note": "Proves all abstract Hilbert-space MUS and variational theorems (Eqs. 5-23) plus the analytic position-momentum Gaussian ODE solutions and Eq. (36) non-normalizability theorem (Eqs. 24-36); the concrete SU(2) angular-momentum specialization Sec. IV.B (c004) is covered only via the general Hilbert-space characterization c001."
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "B",
+      "target": "Characterization of Maccone-Pati SUR minimum uncertainty states (Eqs. 5-11), variational eigenvalue conditions (Eqs. 12-23), position-momentum Gaussian ODE solutions and Eq. (36) non-normalizability (Eqs. 24-36), and angular-momentum intelligent/spin-squeezed states (Sec. IV.B).",
+      "boundary": "Claims c001-c003 (abstract Hilbert-space MUS characterization, squeezing equivalence, variational Eqs. 14/22, and position-momentum Riccati/Schrodinger Gaussian solutions + Eq. 36 non-normalizability) are fully proved without extra axioms; the explicit SU(2) angular-momentum representation formulas of Sec. IV.B (c004) are not instantiated separately beyond the general theorem c001.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.eq36_const_modulus_nonnormalizable",
+          "coverage": "full",
+          "note": "Constant-modulus non-normalizability Eq. (36)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.every_state_saturates_maccone_pati_eq5",
+          "coverage": "full",
+          "note": "Universal Eq. (5) saturation."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.mus_satisfies_variational_eq14",
+          "coverage": "full",
+          "note": "Variational eigenvalue equation Eq. (14)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.quadrature_mus_and_squeezing_equivalence",
+          "coverage": "full",
+          "note": "Quadrature squeezing equivalence."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.rhs_variational_orthogonality_iff",
+          "coverage": "full",
+          "note": "Zero-mean orthogonality condition for RHS variation Eq. (22)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.riccati_and_schrodinger_rhs_gaussian_solution",
+          "coverage": "full",
+          "note": "RHS Riccati/Schrodinger Gaussian solution Eqs. (32)-(34)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.riccati_lhs_gaussian_solution",
+          "coverage": "full",
+          "note": "LHS Riccati Gaussian solution Eqs. (24)-(29)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.schrodinger_lhs_gaussian_solution",
+          "coverage": "full",
+          "note": "LHS Schrodinger Gaussian solution Eqs. (30)-(31)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.sum_ur_commutator_lower_bound",
+          "coverage": "full",
+          "note": "Commutator SUR lower bound."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.sum_ur_mus_iff_eigenstate",
+          "coverage": "full",
+          "note": "Necessary and sufficient eigenstate condition for SUR-MUS."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SumURMUS26.sum_ur_mus_implies_product_mus",
+          "coverage": "full",
+          "note": "Every SUR-MUS is a product-UR MUS."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper proves exact algebraic and analytic ODE characterizations of minimum uncertainty states with no asymptotic scaling claims."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper does not construct quantum circuits or gate decompositions."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The paper makes no query, gate, sample, or physical resource-cost claims."
+    }
+  }
+}

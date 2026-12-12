@@ -1,0 +1,147 @@
+{
+  "paper_id": "BiasedEUR23",
+  "source_sha256": "fde27da1c2bdde022f8932b688de05f7a0bd2af1dab2a8cab6017950c8b3ce96",
+  "library_commit": "1351d79f00c4a3044c61f1b83aa41d2577b7efb6",
+  "dimensions": {
+    "math": {
+      "target": "Hamming-ball Bell-superposition min-entropy bound (Lemma 3), 4-letter to 2-letter sampling reduction (Lemma 4), biased X_alpha-Bell overlap and Hoeffding truncation (Theorem 2, Eqs. 14-28), and asymptotic Corollary III.1.",
+      "boundary": "Unconditionally proves the Hamming-ball bound, X_alpha-Bell squared overlap table, Lemma 4 exact reduction, binomial tail monotonicity and Hoeffding bound, Eq. (28) weight transfer, and parameter calibrations (documenting e001). Cited quantum min-entropy/sampling primitives (Bouman-Fehr Theorem 1, Lemma 1, Lemma 2) are taken as explicit interface hypotheses in Lemma 3 and Theorem 2; AEP derivation of Corollary III.1 and Sec. IV cryptographic protocol rate analyses are only partially covered.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.BiasedEUR23.hammingBall_card_le": {
+              "coverage": "full",
+              "note": "Unconditional Hamming ball volume bound."
+            },
+            "QatlibQuantumInformation.Papers.BiasedEUR23.bellVec_hadamard_parity": {
+              "coverage": "full",
+              "note": "Exact Hadamard-basis parity of Bell states."
+            },
+            "QatlibQuantumInformation.Papers.BiasedEUR23.lemma3_bell_superposition_min_entropy": {
+              "coverage": "partial_support",
+              "note": "Proves Lemma 3 Eq. (6) taking Lemma 1 and Eq. (5) as explicit hypotheses."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.BiasedEUR23.subsetRelCount13_eq_project": {
+              "coverage": "full",
+              "note": "Exact subset count projection."
+            },
+            "QatlibQuantumInformation.Papers.BiasedEUR23.lemma4_ideal_word_equiv": {
+              "coverage": "full",
+              "note": "Exact ideal-word equivalence."
+            },
+            "QatlibQuantumInformation.Papers.BiasedEUR23.lemma4_sampling_reduction": {
+              "coverage": "full",
+              "note": "Full Lemma 4 reduction."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.BiasedEUR23.biasedBell_overlap_sq": {
+              "coverage": "full",
+              "note": "Exact X_alpha-Bell squared overlap matrix."
+            },
+            "QatlibQuantumInformation.Papers.BiasedEUR23.binomTail_mono_trials": {
+              "coverage": "full",
+              "note": "Binomial tail monotonicity Eq. (24)."
+            },
+            "QatlibQuantumInformation.Papers.BiasedEUR23.binomTail_le_hoeffding": {
+              "coverage": "full",
+              "note": "Unconditional Hoeffding tail bound Eq. (25)."
+            },
+            "QatlibQuantumInformation.Papers.BiasedEUR23.eq28_weight_transfer": {
+              "coverage": "full",
+              "note": "Weight transfer inequality Eq. (28)."
+            },
+            "QatlibQuantumInformation.Papers.BiasedEUR23.eq15_delta_calibration": {
+              "coverage": "full",
+              "note": "Exact delta calibration Eq. (15)."
+            },
+            "QatlibQuantumInformation.Papers.BiasedEUR23.eq16_nu_exact_calibration": {
+              "coverage": "full",
+              "note": "Corrected exact nu calibration."
+            },
+            "QatlibQuantumInformation.Papers.BiasedEUR23.eq16_nu_printed_hoeffding_value": {
+              "coverage": "full",
+              "note": "Diagnostic of printed Eq. (16) factor (e001)."
+            },
+            "QatlibQuantumInformation.Papers.BiasedEUR23.theorem2_biased_sampling_eur": {
+              "coverage": "partial_support",
+              "note": "End-to-end Theorem 2 combination taking Bouman-Fehr Theorem 1 and Lemma 2 as explicit hypotheses."
+            }
+          }
+        },
+        "c004": {
+          "core": false,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.BiasedEUR23.asympRateBiased_zero_bias": {
+              "coverage": "partial_support",
+              "note": "Verifies zero-bias rate reduction; full AEP and Sec. IV QKD/QRNG evaluations are not formalized."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Asymptotic finite-size error scaling (delta, nu -> 0 as m -> infinity) and asymptotic rate 1 - hHat(Q_X + 4 b^2) in Theorem 2 and Corollary III.1.",
+      "boundary": "Exact finite-size expressions for delta(m, n, eps) and nu(m, b, eps) and the zero-bias asymptotic rate comparison are verified; the AEP limit derivation of Corollary III.1 is not formalized.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.BiasedEUR23.eq15_delta_calibration": {
+              "coverage": "full",
+              "note": "Exact finite-size delta formula."
+            },
+            "QatlibQuantumInformation.Papers.BiasedEUR23.eq16_nu_exact_calibration": {
+              "coverage": "full",
+              "note": "Exact finite-size nu formula."
+            }
+          }
+        },
+        "c004": {
+          "core": false,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.BiasedEUR23.asympRateBiased_zero_bias": {
+              "coverage": "partial_support",
+              "note": "Zero-bias asymptotic rate match."
+            }
+          }
+        }
+      }
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "The paper analyzes basis measurements and sampling-based entropy bounds without gate-level quantum circuits."
+    },
+    "resource": {
+      "target": "Secret key generation rates for faulty-device BB84 QKD and QRNG protocols in Sec. IV.",
+      "boundary": "The Sec. IV cryptographic key-rate curves and protocol security reductions are not formalized beyond the zero-bias rate formula.",
+      "claims": {
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.BiasedEUR23.asympRateBiased_zero_bias": {
+              "coverage": "partial_support",
+              "note": "Asymptotic per-qubit rate definition and b = 0 match."
+            }
+          }
+        }
+      }
+    }
+  }
+}

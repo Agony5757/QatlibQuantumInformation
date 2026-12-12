@@ -1,0 +1,338 @@
+{
+  "id": "InferredVarUR22",
+  "cite_key": "InferredVarUR22",
+  "title": "Inferred-variance uncertainty relations in the presence of quantum entanglement",
+  "authors": [
+    "Shrobona Bagchi",
+    "Chandan Datta",
+    "Pankaj Agrawal"
+  ],
+  "year": "2022",
+  "arxiv_id": "1909.11486",
+  "doi": "10.1103/PhysRevA.106.022203",
+  "venue": "Physical Review A 106, 022203",
+  "summary": "Formulates exact inferred-variance uncertainty relations for two-qubit Pauli observables in the presence of bipartite correlations and entanglement. Proves the exact single-observable identity Delta^2(sigma_n)_inf = Delta^2(sigma_n)_A - CC(sigma_n, sigma_n)^2 / Delta^2(sigma_n)_B (Eq. 20) and the two-observable sum theorem (Eq. 13/22), the entanglement-witness sum and product bounds (Propositions 1-4), and explicit pure Schmidt-state and Werner-state evaluations (Eqs. 33-35). Also identifies and proves a concrete diagonal-state counterexample to the printed cross-term denominator pairing in Eqs. (29)-(32) (where Delta^2 S_A / Delta^2 Q_B + Delta^2 Q_A / Delta^2 S_B was misprinted as Delta^2 S_A / Delta^2 S_B + Delta^2 Q_A / Delta^2 Q_B) and proves the corrected Propositions 3-4 unconditionally.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/1909.11486v2",
+    "version": "v2",
+    "sha256": "6cc72504cf32338ee8c2f3873770f575063e09d7af7bb9747d07f48a8c02fbb5"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. III.A.1, Theorem & Eqs. (13)-(22), pp. 3-4",
+      "statement": "For any two-qubit density matrix rho_AB and any two Pauli observables S = n . sigma and Q = m . sigma with nonzero Bob local variances, the inferred variances satisfy Delta^2 S_inf = Delta^2 S_A - CC(S, S)^2 / Delta^2 S_B (Eq. 20) and Delta^2 S_inf + Delta^2 Q_inf = Delta^2 S_A + Delta^2 Q_A - (CC(S, S)^2 / Delta^2 S_B + CC(Q, Q)^2 / Delta^2 Q_B) (Theorem, Eqs. 13 & 22).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. III.A.2-3, Propositions 1-2 & Eqs. (23)-(28), pp. 4-5",
+      "statement": "Bounding |CC(S, S)|, |CC(Q, Q)| by CC_max (equal to concurrence C on pure two-qubit states) and by sqrt(G(rho_AB)) on arbitrary mixed two-qubit states yields the sum inferred-variance lower bounds Propositions 1-2 (Eqs. 23, 27), together with the state-independent local lower bound Delta^2 S_A + Delta^2 Q_A >= 1 - |n . m| (Eq. 26).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. III.B, Propositions 3-4 & Eqs. (29)-(32), pp. 5-6",
+      "statement": "Multiplying Eqs. (20) and (21) and discarding the nonnegative product term CC(S,S)^2 CC(Q,Q)^2 / (Delta^2 S_B Delta^2 Q_B) yields product inferred-variance lower bounds in terms of CC_max^2 (Proposition 3) and G(rho_AB) (Proposition 4) with the exact cross-term factor Delta^2 S_A / Delta^2 Q_B + Delta^2 Q_A / Delta^2 S_B (correcting the printed denominator pairing in Eqs. 29-32).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Sec. III.C, Eqs. (33)-(35), pp. 6-7",
+      "statement": "Explicit evaluation on pure Schmidt states |Psi(theta)> = cos theta |00> + sin theta |11> gives Delta^2(sigma_x)_inf + Delta^2(sigma_y)_inf = 2 - 2 sin^2(2 theta) (Eqs. 33-34), and on two-qubit Werner states rho_W(p) gives Delta^2(sigma_x)_inf + Delta^2(sigma_y)_inf = 2 - 2 p^2 and G(rho_W(p)) = 3 p^2 (Eq. 35).",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InferredVarUR22.inferredVar_eq_localVar_sub_cc_sq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves the exact inferred-variance identity Eq. (20)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InferredVarUR22.theorem_sum_inferred_var_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves the main Theorem Eqs. (13) and (22) for two Pauli observables on arbitrary two-qubit states."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InferredVarUR22.connCorr_sq_le_gWitness",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves unconditionally that CC(sigma_n, sigma_m)^2 <= G(rho_AB) for all unit vectors n, m."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InferredVarUR22.localVarA_sum_ge_one_sub_abs_dot",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves unconditionally that 1 - |n . m| <= Delta^2 S_A + Delta^2 Q_A (Eq. 26)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InferredVarUR22.proposition1_sum_ccmax_bound",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves Proposition 1 / Eq. (24) in terms of any upper bound C >= |CC(S,S)|, |CC(Q,Q)|."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InferredVarUR22.proposition2_sum_gWitness_bound",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves Proposition 2 (Eq. 27) unconditionally for arbitrary two-qubit mixed states using G(rho_AB)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InferredVarUR22.prod_inferred_var_eq",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves the exact corrected product expansion Eq. (30) with cross terms Delta^2 S_A CC(Q,Q)^2 / Delta^2 Q_B + Delta^2 Q_A CC(S,S)^2 / Delta^2 S_B."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InferredVarUR22.proposition3_prod_ccmax_bound",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves corrected Proposition 3 (Eq. 29/31) for any correlator upper bound C."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InferredVarUR22.proposition4_prod_gWitness_bound",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves corrected Proposition 4 (Eq. 32) unconditionally for arbitrary two-qubit mixed states using G(rho_AB)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InferredVarUR22.printed_prop4_counterexample",
+      "claims": [
+        "c003"
+      ],
+      "note": "Explicit diagonal two-qubit counterexample diag(7/8, 1/16, 0, 1/16) with S = sigma_x, Q = sigma_z refuting the printed denominator pairing in Eqs. (31)-(32) (LHS = 1/8 = 512/4096 < 659/4096 = RHS_printed)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InferredVarUR22.example_pure_schmidt_state",
+      "claims": [
+        "c004"
+      ],
+      "note": "Proves exact inferred-variance evaluation Eqs. (33)-(34) on pure Schmidt states |Psi(theta)>."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InferredVarUR22.example_werner_state",
+      "claims": [
+        "c004"
+      ],
+      "note": "Proves exact inferred-variance and G-witness evaluation Eq. (35) on two-qubit Werner states."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InferredVarUR22.asymDiagMat_herm",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary two-qubit Bloch-Fano representation or state-construction lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InferredVarUR22.blochA_norm_sq_le_one",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary two-qubit Bloch-Fano representation or state-construction lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InferredVarUR22.connCorr_eq_sum_entries",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary two-qubit Bloch-Fano representation or state-construction lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InferredVarUR22.dirX_unit",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary two-qubit Bloch-Fano representation or state-construction lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InferredVarUR22.dirY_unit",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary two-qubit Bloch-Fano representation or state-construction lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InferredVarUR22.jointProb_eq_bloch",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary two-qubit Bloch-Fano representation or state-construction lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InferredVarUR22.localVarA_nonneg",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary two-qubit Bloch-Fano representation or state-construction lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InferredVarUR22.margB_eq_bloch",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary two-qubit Bloch-Fano representation or state-construction lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InferredVarUR22.pauliDir_isHermitian",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary two-qubit Bloch-Fano representation or state-construction lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InferredVarUR22.pauliDir_sq_eq_one",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary two-qubit Bloch-Fano representation or state-construction lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InferredVarUR22.pauliMat_isHermitian",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary two-qubit Bloch-Fano representation or state-construction lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InferredVarUR22.schmidtStateMat_herm",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary two-qubit Bloch-Fano representation or state-construction lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InferredVarUR22.wernerStateMat_herm",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary two-qubit Bloch-Fano representation or state-construction lemma."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "Two-qubit Pauli Bloch-Fano representation lemmas, unconditional Bloch-ball bound ||r||^2 <= 1, joint/marginal outcome probabilities in Bloch coordinates, and Hermiticity proofs for concrete example density matrices.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c003"
+      ],
+      "classification": "typo",
+      "summary": "In Eq. (30) and Propositions 3-4 (Eqs. 29, 31, 32), the cross-term denominators of the product expansion (Delta^2 S_A - CC(S,S)^2 / Delta^2 S_B)(Delta^2 Q_A - CC(Q,Q)^2 / Delta^2 Q_B) are misprinted as Delta^2 S_A / Delta^2 S_B + Delta^2 Q_A / Delta^2 Q_B instead of Delta^2 S_A / Delta^2 Q_B + Delta^2 Q_A / Delta^2 S_B.",
+      "source": {
+        "locator": "Sec. III.B, Eqs. (29)-(32), pp. 5-6 of arXiv:1909.11486v2",
+        "evidence_urls": [
+          "https://arxiv.org/abs/1909.11486v2"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Direct algebraic expansion of Eqs. (20)-(21) in prod_inferred_var_eq and explicit counterexample printed_prop4_counterexample on the diagonal two-qubit state diag(7/8, 1/16, 0, 1/16) with S = sigma_x, Q = sigma_z (LHS = 1/8 = 512/4096 < 659/4096 = RHS_printed), whereas the corrected pairing holds unconditionally in proposition3_prod_ccmax_bound and proposition4_prod_gWitness_bound."
+      },
+      "repair": {
+        "status": "unrepaired"
+      }
+    }
+  ],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "1351d79f00c4a3044c61f1b83aa41d2577b7efb6",
+    "note": "Proves the exact two-qubit inferred-variance identity (Eqs. 13, 20, 22), unconditional G-witness sum and corrected product bounds (Propositions 2 and 4), general CC_max bounds (Propositions 1 and 3, taking the cited literature identity CC_max = concurrence for pure two-qubit states as an explicit hypothesis), pure Schmidt and Werner examples (Eqs. 33-35), and a formal counterexample to the printed denominator pairing in Eqs. (29)-(32)."
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "B",
+      "target": "Exact two-qubit Pauli inferred-variance identity (Theorem Eqs. 13, 20, 22), sum and product entanglement-witness lower bounds (Propositions 1-4, Eqs. 23-32), and pure Schmidt and Werner state evaluations (Eqs. 33-35).",
+      "boundary": "Theorem Eqs. (13)/(20)/(22), Propositions 2 and 4 (with corrected cross-term denominator pairing and explicit counterexample e001 to the printed Eqs. 29-32 pairing), Eq. (26) local-variance bound, and pure Schmidt / Werner examples (Eqs. 33-35) are proved unconditionally on MState (Fin 2 x Fin 2). Propositions 1 and 3 are proved for any correlator upper bound C >= |CC|, leaving the cited literature identification CC_max(|psi>) = concurrence(|psi>) and G <= 1 + 2 C^2 (Eq. 28) as external literature identities.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InferredVarUR22.connCorr_sq_le_gWitness",
+          "coverage": "full",
+          "note": "Unconditional CC^2 <= G(rho_AB)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InferredVarUR22.example_pure_schmidt_state",
+          "coverage": "full",
+          "note": "Exact pure Schmidt-state evaluation Eqs. (33)-(34)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InferredVarUR22.example_werner_state",
+          "coverage": "full",
+          "note": "Exact Werner-state evaluation Eq. (35)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InferredVarUR22.inferredVar_eq_localVar_sub_cc_sq",
+          "coverage": "full",
+          "note": "Exact Eq. (20) identity."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InferredVarUR22.localVarA_sum_ge_one_sub_abs_dot",
+          "coverage": "full",
+          "note": "Unconditional Eq. (26) local variance bound."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InferredVarUR22.printed_prop4_counterexample",
+          "coverage": "full",
+          "note": "Refutes the printed denominator pairing in Eqs. (31)-(32)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InferredVarUR22.prod_inferred_var_eq",
+          "coverage": "full",
+          "note": "Exact corrected product expansion Eq. (30)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InferredVarUR22.proposition1_sum_ccmax_bound",
+          "coverage": "partial_support",
+          "note": "Proves Eq. (24) for any upper bound C >= |CC|; cited pure-state identity CC_max = C(|psi>) is supplied externally."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InferredVarUR22.proposition2_sum_gWitness_bound",
+          "coverage": "full",
+          "note": "Unconditional Proposition 2 Eq. (27)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InferredVarUR22.proposition3_prod_ccmax_bound",
+          "coverage": "partial_support",
+          "note": "Proves corrected Proposition 3 for any C >= |CC|."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InferredVarUR22.proposition4_prod_gWitness_bound",
+          "coverage": "full",
+          "note": "Unconditional corrected Proposition 4."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InferredVarUR22.theorem_sum_inferred_var_eq",
+          "coverage": "full",
+          "note": "Exact Theorem Eqs. (13) and (22)."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper derives exact two-qubit variance identities and bounds with no asymptotic scaling claims."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper does not specify quantum circuits or gate implementations."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The paper makes no query, gate, sample, or physical resource-cost claims."
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "paper_id": "ParamMultiUR23",
+  "source_sha256": "80b9d6ed18400a3355a94cf9c1b6ff8948cea579d77e542b16d7266e0bfb255f",
+  "library_commit": "1351d79f00c4a3044c61f1b83aa41d2577b7efb6",
+  "dimensions": {
+    "math": {
+      "target": "Parameterized multi-observable variance-sum uncertainty relations (Theorems 1 and 2, Eqs. 5-28), permutation extension Eq. (15), specializations Eqs. (6) and (26)-(28), and the non-triviality/vanishing criterion.",
+      "boundary": "All general multi-observable theorems (Eqs. 5-28) are formally proved for arbitrary finite N >= 2 Hermitian observables and arbitrary finite-dimensional density matrices without extra axioms; numerical comparison plots for specific qubit/qutrit families in Sec. 3 are illustrative evaluations of the proved theorems.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.ParamMultiUR23.norm_fluctVec_sq_eq_mixVar": {
+              "coverage": "full",
+              "note": "Eq. (7) variance-norm identity."
+            },
+            "QatlibQuantumInformation.Papers.ParamMultiUR23.eq5_song_sum_ur": {
+              "coverage": "full",
+              "note": "Song Eq. (5) multi-observable sum UR."
+            },
+            "QatlibQuantumInformation.Papers.ParamMultiUR23.param_parallelogram_pairs": {
+              "coverage": "full",
+              "note": "Parameterized parallelogram identity Eq. (10)."
+            },
+            "QatlibQuantumInformation.Papers.ParamMultiUR23.eq11_cauchy_schwarz_pairs": {
+              "coverage": "full",
+              "note": "Pairwise Cauchy-Schwarz bound Eq. (11)."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.ParamMultiUR23.theorem1_param_sum_ur": {
+              "coverage": "full",
+              "note": "Theorem 1 Eq. (12)."
+            },
+            "QatlibQuantumInformation.Papers.ParamMultiUR23.theorem1_eq6_zhang_special": {
+              "coverage": "full",
+              "note": "Specialization to Eq. (6) at alpha = 1."
+            },
+            "QatlibQuantumInformation.Papers.ParamMultiUR23.theorem1_perm_sum_ur": {
+              "coverage": "full",
+              "note": "Permutation form Eq. (15)."
+            },
+            "QatlibQuantumInformation.Papers.ParamMultiUR23.theorem1_lb1_eq_zero_iff": {
+              "coverage": "full",
+              "note": "Vanishing characterization LB1 = 0 iff all variances vanish."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.ParamMultiUR23.eq18_ab_parallelogram": {
+              "coverage": "full",
+              "note": "Two-parameter parallelogram identity Eq. (18)."
+            },
+            "QatlibQuantumInformation.Papers.ParamMultiUR23.theorem2_param_sum_ur": {
+              "coverage": "full",
+              "note": "Theorem 2 max{X, Y, Z} bound."
+            },
+            "QatlibQuantumInformation.Papers.ParamMultiUR23.theorem2_eq26_28_special": {
+              "coverage": "full",
+              "note": "Specialized branches Eqs. (26)-(28)."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "The paper establishes finite-N algebraic variance-sum inequalities without asymptotic scaling or complexity claims."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "The paper treats abstract finite-dimensional Hermitian observables without quantum circuit constructions."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "The paper makes no query, gate, sample, or physical resource-cost claims."
+    }
+  }
+}

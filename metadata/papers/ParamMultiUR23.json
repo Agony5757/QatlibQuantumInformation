@@ -1,0 +1,412 @@
+{
+  "id": "ParamMultiUR23",
+  "cite_key": "ParamMultiUR23",
+  "title": "Parameterized Multi-observable Sum Uncertainty Relations",
+  "authors": [
+    "Jing-Feng Wu",
+    "Qing-Hua Zhang",
+    "Shao-Ming Fei"
+  ],
+  "year": "2023",
+  "arxiv_id": "2211.03301",
+  "doi": "10.1140/epjp/s13360-023-03873-x",
+  "venue": "European Physical Journal Plus 138, 287",
+  "summary": "Derives two families of parameterized multi-observable variance-sum uncertainty relations (Theorems 1 and 2, Eqs. 12-28) for arbitrary finite N >= 2 Hermitian observables on any finite-dimensional quantum state via Hilbert-Schmidt fluctuation-vector norms, parameterized parallelogram identities, and Cauchy-Schwarz bounds. Recovers Zhang-Fei Eq. (6) at alpha = 1, Song Eq. (5) as a direct norm corollary, the permutation-averaged form Eq. (15), the specialized branches Eqs. (26)-(28), and proves that the lower bound vanishes if and only if every observable has zero variance on the state.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2211.03301v2",
+    "version": "v2",
+    "sha256": "80b9d6ed18400a3355a94cf9c1b6ff8948cea579d77e542b16d7266e0bfb255f"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. 1-2, Eqs. (5)-(11), pp. 1-3",
+      "statement": "For any finite-dimensional density matrix rho and N Hermitian observables A_1, ..., A_N, the mixed-state variances equal squared Hilbert-Schmidt norms ||u_i||^2 = Var_rho(A_i) of fluctuation vectors u_i = (A_i - <A_i> I) rho^{1/2}, yielding Song's multi-observable sum uncertainty relation Eq. (5) and the pairwise parameterized parallelogram identity Eq. (10) together with the Cauchy-Schwarz inequality Eq. (11).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. 2, Theorem 1 & Eqs. (6), (12)-(15), pp. 3-4",
+      "statement": "For any N >= 2 observables and real parameter alpha >= 1, sum_i Var_rho(A_i) >= LB1(alpha) = max_{x_i in {+-1}} [ (alpha/(alpha+1))(1/(N-1)) ||sum_i x_i u_i||^2 + ... ] (Theorem 1, Eq. 12), which reduces to Zhang-Fei Eq. (6) at alpha = 1, extends to arbitrary permutations pi in S_N (Eq. 15), and satisfies LB1 = 0 if and only if Var_rho(A_i) = 0 for every i.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. 2, Theorem 2 & Eqs. (16)-(28), pp. 4-6",
+      "statement": "Using the two-parameter parallelogram identity Eq. (18) for a, b > 0, sum_i Var_rho(A_i) >= LB2(a, b) = max{X(a, b), Y(a, b), Z(a, b)} (Theorem 2, Eqs. 19-25), specializing to the explicit closed forms Eqs. (26)-(28) at (a, b) = (1, 1) and symmetric ratios.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.norm_fluctVec_sq_eq_mixVar",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves ||u_i||^2 = Var_rho(A_i) (Eq. 7)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.norm_fluctVec_eq_mixStdDev",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves ||u_i|| = Delta_rho(A_i)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.eq5_song_sum_ur",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves Song's multi-observable sum uncertainty relation Eq. (5)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.param_parallelogram_pairs",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves the multi-observable parameterized parallelogram identity Eq. (10)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.eq11_cauchy_schwarz_pairs",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves the pairwise Cauchy-Schwarz bound Eq. (11)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.theorem1_branch_le",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves each sign-assignment branch of Theorem 1 (Eq. 12)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.theorem1_param_sum_ur",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves Theorem 1 parameterized sum uncertainty relation with LB1 (Eq. 12)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.theorem1_eq6_zhang_special",
+      "claims": [
+        "c002"
+      ],
+      "note": "Specializes Theorem 1 at alpha = 1 to recover Zhang-Fei Eq. (6)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.theorem1_perm_sum_ur",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves the permutation-indexed generalization Eq. (15) of Theorem 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.theorem1_lb1_eq_zero_iff",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves LB1 = 0 iff every observable has zero variance on rho."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.eq16_sum_add_sq",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves the pairwise sum-of-squares expansion Eq. (16)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.eq17_sum_sub_sq",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves the pairwise difference-of-squares expansion Eq. (17)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.eq18_ab_parallelogram",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves the two-parameter (a, b) parallelogram identity Eq. (18)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.theorem2_param_sum_ur_X",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves the X-branch lower bound of Theorem 2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.theorem2_param_sum_ur_Y",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves the Y-branch lower bound of Theorem 2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.theorem2_param_sum_ur_Z",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves the Z-branch lower bound of Theorem 2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.theorem2_param_sum_ur",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves Theorem 2 (LB2 = max{X, Y, Z}) for arbitrary a, b > 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.theorem2_eq26_28_special",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves the specialized Theorem 2 bounds Eqs. (26)-(28)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.bitSign_sq",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary mixed-state fluctuation-vector or ordered-pair combinatorics lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.card_pairIndexSet_real",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary mixed-state fluctuation-vector or ordered-pair combinatorics lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.fluctVec_add",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary mixed-state fluctuation-vector or ordered-pair combinatorics lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.fluctVec_smul_real",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary mixed-state fluctuation-vector or ordered-pair combinatorics lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.fluctVec_sub",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary mixed-state fluctuation-vector or ordered-pair combinatorics lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.fluctVec_sum",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary mixed-state fluctuation-vector or ordered-pair combinatorics lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.isHermitian_finset_sum",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary mixed-state fluctuation-vector or ordered-pair combinatorics lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.isHermitian_real_lincomb",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary mixed-state fluctuation-vector or ordered-pair combinatorics lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.isHermitian_real_lincomb_sub",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary mixed-state fluctuation-vector or ordered-pair combinatorics lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.mixCenteredOp_add",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary mixed-state fluctuation-vector or ordered-pair combinatorics lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.mixCenteredOp_smul_real",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary mixed-state fluctuation-vector or ordered-pair combinatorics lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.mixCenteredOp_sub",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary mixed-state fluctuation-vector or ordered-pair combinatorics lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.mixCenteredOp_sum",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary mixed-state fluctuation-vector or ordered-pair combinatorics lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.mixExpectVal_add",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary mixed-state fluctuation-vector or ordered-pair combinatorics lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.mixExpectVal_smul_real",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary mixed-state fluctuation-vector or ordered-pair combinatorics lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.mixExpectVal_sub",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary mixed-state fluctuation-vector or ordered-pair combinatorics lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.mixVar_nonneg",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary mixed-state fluctuation-vector or ordered-pair combinatorics lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.norm_sum_sq_le_pairs_add_sq",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary mixed-state fluctuation-vector or ordered-pair combinatorics lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.pair_param_parallelogram_two",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary mixed-state fluctuation-vector or ordered-pair combinatorics lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.paramPair_sq_sum",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary mixed-state fluctuation-vector or ordered-pair combinatorics lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.sum_pairs_add_eq",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary mixed-state fluctuation-vector or ordered-pair combinatorics lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.sum_univ_prod_eq_two_mul_pairs_add_diag",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary mixed-state fluctuation-vector or ordered-pair combinatorics lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.two_mul_card_pairIndexSet",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary mixed-state fluctuation-vector or ordered-pair combinatorics lemma."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "Auxiliary mixed-state expectation linearity, Hermiticity preservation, fluctuation-vector linearity, and ordered pair-index combinatorics supporting Theorems 1 and 2.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "errata": [],
+  "relations": [
+    {
+      "target": "SkewInfoUR24",
+      "kind": "related",
+      "locator": "Sec. 2, Eq. (7)",
+      "note": "Shares the finite-dimensional Hilbert-Schmidt fluctuation-vector representation u_i = (A_i - <A_i> I) rho^{1/2} for mixed-state variances."
+    }
+  ],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "1351d79f00c4a3044c61f1b83aa41d2577b7efb6",
+    "note": "Formalizes Theorems 1 and 2 (Eqs. 5-28), permutation form Eq. (15), Zhang-Fei specialization Eq. (6), and the zero-bound characterization for arbitrary finite N >= 2 observables on arbitrary finite-dimensional mixed states."
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "A",
+      "target": "Parameterized multi-observable variance-sum uncertainty relations (Theorems 1 and 2, Eqs. 5-28), permutation extension Eq. (15), specializations Eqs. (6) and (26)-(28), and the non-triviality/vanishing criterion.",
+      "boundary": "All general multi-observable theorems (Eqs. 5-28) are formally proved for arbitrary finite N >= 2 Hermitian observables and arbitrary finite-dimensional density matrices without extra axioms; numerical comparison plots for specific qubit/qutrit families in Sec. 3 are illustrative evaluations of the proved theorems.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.eq11_cauchy_schwarz_pairs",
+          "coverage": "full",
+          "note": "Pairwise Cauchy-Schwarz bound Eq. (11)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.eq18_ab_parallelogram",
+          "coverage": "full",
+          "note": "Two-parameter parallelogram identity Eq. (18)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.eq5_song_sum_ur",
+          "coverage": "full",
+          "note": "Song Eq. (5) multi-observable sum UR."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.norm_fluctVec_sq_eq_mixVar",
+          "coverage": "full",
+          "note": "Eq. (7) variance-norm identity."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.param_parallelogram_pairs",
+          "coverage": "full",
+          "note": "Parameterized parallelogram identity Eq. (10)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.theorem1_eq6_zhang_special",
+          "coverage": "full",
+          "note": "Specialization to Eq. (6) at alpha = 1."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.theorem1_lb1_eq_zero_iff",
+          "coverage": "full",
+          "note": "Vanishing characterization LB1 = 0 iff all variances vanish."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.theorem1_param_sum_ur",
+          "coverage": "full",
+          "note": "Theorem 1 Eq. (12)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.theorem1_perm_sum_ur",
+          "coverage": "full",
+          "note": "Permutation form Eq. (15)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.theorem2_eq26_28_special",
+          "coverage": "full",
+          "note": "Specialized branches Eqs. (26)-(28)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ParamMultiUR23.theorem2_param_sum_ur",
+          "coverage": "full",
+          "note": "Theorem 2 max{X, Y, Z} bound."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper establishes finite-N algebraic variance-sum inequalities without asymptotic scaling or complexity claims."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper treats abstract finite-dimensional Hermitian observables without quantum circuit constructions."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The paper makes no query, gate, sample, or physical resource-cost claims."
+    }
+  }
+}
