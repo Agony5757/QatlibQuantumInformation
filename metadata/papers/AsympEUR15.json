@@ -1,0 +1,238 @@
+{
+  "id": "AsympEUR15",
+  "cite_key": "AsympEUR15",
+  "title": "Asymptotic entropic uncertainty relations",
+  "authors": [
+    "Radosław Adamczak",
+    "Rafał Latała",
+    "Zbigniew Puchała",
+    "Karol Życzkowski"
+  ],
+  "year": "2016",
+  "arxiv_id": "1412.7065",
+  "doi": "10.1063/1.4944425",
+  "venue": "Journal of Mathematical Physics 57, 032204",
+  "summary": "Investigates entropic uncertainty relations for two and L bases in N-dimensional Hilbert spaces. Formalizes unconditionally the Schur concavity of Shannon entropy via Abel summation (Sec. II), the direct-sum strong majorization entropy lower bound (Theorem 3, Eq. 9), the Coles-Piani dominance over Maassen-Uffink (Eqs. 1-2), the deterministic unitary entry lower bound max |U_{ij}|^2 >= 1/N and Proposition 12 proving that the tensor-product majorization bound H(Q) is universally capped at (3/4) ln(N - 1) + (1/4) ln 4 + (3/4) ln(4/3) for every N >= 4 unitary matrix (Appendix D), and the deterministic Wehner-Winter upper bound together with the Corollary 18 limit theorem h(L) = 1 - 1/L. The Haar-measure concentration estimates on U(N) (Theorems 5-9, Proposition 14, Lemma 17, and the high-probability events of Theorems 13, 15, 16) remain open.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/1412.7065v2",
+    "version": "v2",
+    "sha256": "f6816bb963650f2226eba7ca06d6fd49516e5122c4fbe0c4899b495198ac0da4"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. II, Eqs. (1)-(2), (6)-(9), pp. 2-4",
+      "statement": "Shannon entropy H(p) = sum_i -p_i ln p_i is Schur concave (x majorized by y implies H(x) >= H(y)), yielding the direct-sum strong majorization entropic uncertainty bound H(p) + H(q) >= H(r) (Theorem 3, Eq. 9), while Coles-Piani improves on Maassen-Uffink (B_MU <= B_CP).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. IV & App. D, Proposition 12 & Eq. (27), pp. 7, 22",
+      "statement": "For every N >= 4 and every N x N unitary matrix U, the tensor-product majorization vector Q = (R_1, R_2 - R_1, ..., R_N - R_{N-1}) has first atom R_1 >= 1/4 and satisfies H(Q) <= (3/4) ln(N - 1) + (1/4) ln 4 + (3/4) ln(4/3).",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. III-IV & App. A-B, Theorems 5-9, 13, 15 & Propositions 10, 11, 14, pp. 4-9, 14-21",
+      "statement": "For Haar-random N x N unitary matrices U, maximal submatrix operator norms obey high-probability concentration bounds (Theorems 5-9, Proposition 14), yielding asymptotic bounds for Maassen-Uffink and Coles-Piani (Propositions 10-11) and the near-optimal strong majorization sandwich ln N - C_0 >= min_psi (H(p) + H(q)) >= ln N - C_1 with high probability (Theorems 13 and 15).",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Sec. V & App. C, Theorem 16, Lemma 17, Corollary 18 & Eqs. (52)-(69), pp. 10-13, 21",
+      "statement": "For L >= 2 independent Haar-random bases, min_psi (1/L) sum_i H(p^(psi,i)) >= ((L-1)/L) ln N - C_3 with high probability uniformly in L (Theorem 16, via Lemma 17); combined with the deterministic upper bound ((L-1)/L) ln N, this proves the Wehner-Winter conjecture h(L) = 1 - 1/L (Corollary 18, Eq. 69).",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AsympEUR15.shannonEntropyNat_schur_concave",
+      "claims": [
+        "c001"
+      ],
+      "note": "Unconditional proof of Schur concavity of Shannon entropy via Abel summation."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AsympEUR15.theorem3_direct_sum_entropy_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves the direct-sum strong majorization entropy bound Theorem 3 Eq. (9)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AsympEUR15.boundMU_le_boundCP",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves B_MU <= B_CP (Eqs. 1-2)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AsympEUR15.unitary_max_entry_sq_ge_inv",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves every N x N unitary has max |U_{ij}|^2 >= 1/N."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AsympEUR15.tensor_majorization_R1_ge_quarter",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves R_1 = ((1 + c)/2)^2 >= 1/4 for all c >= 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AsympEUR15.proposition12_tensor_majorization_ceiling",
+      "claims": [
+        "c002"
+      ],
+      "note": "Full unconditional proof of Proposition 12 (Eq. 27 / Appendix D Eqs. D4-D8) for all N >= 4."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AsympEUR15.shannonEntropyNat_le_log_card",
+      "claims": [
+        "c004"
+      ],
+      "note": "Proves H(p) <= ln N for every distribution on Fin N."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AsympEUR15.wehner_winter_upper_bound",
+      "claims": [
+        "c004"
+      ],
+      "note": "Proves the deterministic upper bound (1/L) sum_i H(p^(i)) <= ((L-1)/L) ln N on a basis state."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AsympEUR15.corollary18_wehner_winter_limit",
+      "claims": [
+        "c004"
+      ],
+      "note": "Proves Corollary 18 limit convergence h(L) = 1 - 1/L from the deterministic upper bound and Theorem 16 lower bound."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AsympEUR15.abel_summation_prefix",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary tangent inequality or prefix Abel summation lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AsympEUR15.negMulLog_sub_ge_tangent",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary tangent inequality or prefix Abel summation lemma."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "Tangent inequality for Real.negMulLog and finite prefix Abel summation identity supporting Schur concavity.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "errata": [],
+  "relations": [
+    {
+      "target": "ShannonEntropy",
+      "kind": "related",
+      "locator": "Sec. II, IV, V",
+      "note": "Reuses shannonEntropyNat and binaryEntropyNat from Concepts.ShannonEntropy."
+    }
+  ],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "1351d79f00c4a3044c61f1b83aa41d2577b7efb6",
+    "note": "Unconditionally proves Schur concavity of Shannon entropy, the direct-sum majorization entropy corollary (Theorem 3 Eq. 9), Coles-Piani dominance, Proposition 12 (Eq. 27 / Appendix D) for all N >= 4 unitaries, the deterministic Wehner-Winter upper bound, and the Corollary 18 limit convergence theorem. Haar-measure concentration on U(N) (Theorems 5-9, 13, 15, 16, Proposition 14, Lemma 17) is not formalized."
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Schur concavity and direct-sum majorization bounds (Sec. II), Proposition 12 deterministic ceiling on tensor-product majorization (Sec. IV, App. D), Haar-random submatrix norm concentration and two-basis asymptotic EUR (Theorems 5-9, 13, 15, Prop. 14), and L-basis Wehner-Winter theorem and limit (Theorem 16, Lemma 17, Corollary 18).",
+      "boundary": "Unconditionally proves Schur concavity of Shannon entropy, Theorem 3 Eq. (9) direct-sum entropy bound, Coles-Piani dominance, Proposition 12 (Eq. 27 / Appendix D) for arbitrary N >= 4 unitaries, the deterministic Wehner-Winter upper bound, and Corollary 18 limit convergence given the Theorem 16 existence lower bound. Haar-measure concentration on U(N) (Theorems 5-9, 13, 15, 16, Propositions 10-11, 14, Lemma 17) is not formalized.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.AsympEUR15.boundMU_le_boundCP",
+          "coverage": "full",
+          "note": "Coles-Piani dominates Maassen-Uffink."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.AsympEUR15.corollary18_wehner_winter_limit",
+          "coverage": "partial_support",
+          "note": "Proves limit convergence h(L) = 1 - 1/L assuming the Theorem 16 existence lower bound."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.AsympEUR15.proposition12_tensor_majorization_ceiling",
+          "coverage": "full",
+          "note": "Full Proposition 12 Eq. (27) proof."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.AsympEUR15.shannonEntropyNat_le_log_card",
+          "coverage": "full",
+          "note": "Maximum entropy ln N bound."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.AsympEUR15.shannonEntropyNat_schur_concave",
+          "coverage": "full",
+          "note": "Unconditional Schur concavity of Shannon entropy."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.AsympEUR15.tensor_majorization_R1_ge_quarter",
+          "coverage": "full",
+          "note": "R_1 >= 1/4."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.AsympEUR15.theorem3_direct_sum_entropy_bound",
+          "coverage": "full",
+          "note": "Direct-sum strong majorization entropy bound Eq. (9)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.AsympEUR15.unitary_max_entry_sq_ge_inv",
+          "coverage": "full",
+          "note": "Unitary entry lower bound 1/N."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.AsympEUR15.wehner_winter_upper_bound",
+          "coverage": "full",
+          "note": "Deterministic Wehner-Winter upper bound ((L-1)/L) ln N."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "Large-N asymptotic behavior of tensor-product majorization ((3/4) ln(N - 1) ceiling), two-basis Haar-random EUR (ln N - C_1), and L-basis Wehner-Winter limit h(L) = 1 - 1/L.",
+      "boundary": "Proves the exact N >= 4 asymptotic ceiling (3/4) ln(N - 1) + O(1) of Proposition 12 and the N -> infinity limit theorem Corollary 18 (conditional on the Theorem 16 lower bound); the Haar-measure large-N concentration theorems (c003, Theorem 16) are not formalized.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.AsympEUR15.corollary18_wehner_winter_limit",
+          "coverage": "partial_support",
+          "note": "Limit convergence h(L) = 1 - 1/L conditional on Theorem 16."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.AsympEUR15.proposition12_tensor_majorization_ceiling",
+          "coverage": "full",
+          "note": "Exact (3/4) ln(N - 1) + O(1) ceiling for all N >= 4."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper proves measure-concentration and majorization entropy bounds for abstract unitary bases without circuit constructions."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The paper mentions information locking as motivation in Sec. V without establishing explicit resource-cost bounds."
+    }
+  }
+}

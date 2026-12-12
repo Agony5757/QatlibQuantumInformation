@@ -1,10 +1,14 @@
 {
-  "base_metadata_commit": "4fe4181e7a87b2ca053a2eba203a9e305839514c",
-  "candidate_library_commit": "efa96109f84277d2eb751717b7c2557f7f323a24",
+  "base_metadata_commit": "9c0982206ade20cb5c4982e4412c155d52ba39ed",
+  "candidate_library_commit": "1351d79f00c4a3044c61f1b83aa41d2577b7efb6",
   "retained_papers": {
     "AxisymClone10": "c979e451a0d6413b1abe3a818ce66c75ba26663dfb3266c984de4a9dd7a817d7",
     "DiscordUpper12": "44f1a650011509c42dc3ce30858d5956235ccfd528d3ebce9f8511907cd76a15",
+    "JointLocMeas11": "3db095c122f66fc7db913161b41c2308a9881459e207c85ccd9760f702cbc4e5",
     "JointMeasEUR15": "d1b14650dddfefa2cb25b48ed399e6f54ca6f8335c277301b030efc424d114f4",
+    "SkewInfoUR24": "0688ec5fb6616fdda550dd9a94986021490ca49f2c3bed4b55e04178480830dd",
+    "StrongerUR25": "25d85e1c44f31323e6fb98f16e1beed2b4da4070b69025069b396e997d41c843",
+    "SumUncertWeak26": "895f7597a78e3bf968fa65092e948de8c65ac2985c969a9ae8127caa7dac2694",
     "WignerPermSym16": "666ea4f427166aa00b3c3475cd50fa7999f07a0d987862aaa555a5137b32d6a4"
   }
 }

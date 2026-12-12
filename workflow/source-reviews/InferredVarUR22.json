@@ -1,0 +1,97 @@
+{
+  "paper_id": "InferredVarUR22",
+  "source_sha256": "6cc72504cf32338ee8c2f3873770f575063e09d7af7bb9747d07f48a8c02fbb5",
+  "library_commit": "1351d79f00c4a3044c61f1b83aa41d2577b7efb6",
+  "dimensions": {
+    "math": {
+      "target": "Exact two-qubit Pauli inferred-variance identity (Theorem Eqs. 13, 20, 22), sum and product entanglement-witness lower bounds (Propositions 1-4, Eqs. 23-32), and pure Schmidt and Werner state evaluations (Eqs. 33-35).",
+      "boundary": "Theorem Eqs. (13)/(20)/(22), Propositions 2 and 4 (with corrected cross-term denominator pairing and explicit counterexample e001 to the printed Eqs. 29-32 pairing), Eq. (26) local-variance bound, and pure Schmidt / Werner examples (Eqs. 33-35) are proved unconditionally on MState (Fin 2 x Fin 2). Propositions 1 and 3 are proved for any correlator upper bound C >= |CC|, leaving the cited literature identification CC_max(|psi>) = concurrence(|psi>) and G <= 1 + 2 C^2 (Eq. 28) as external literature identities.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.InferredVarUR22.inferredVar_eq_localVar_sub_cc_sq": {
+              "coverage": "full",
+              "note": "Exact Eq. (20) identity."
+            },
+            "QatlibQuantumInformation.Papers.InferredVarUR22.theorem_sum_inferred_var_eq": {
+              "coverage": "full",
+              "note": "Exact Theorem Eqs. (13) and (22)."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.InferredVarUR22.connCorr_sq_le_gWitness": {
+              "coverage": "full",
+              "note": "Unconditional CC^2 <= G(rho_AB)."
+            },
+            "QatlibQuantumInformation.Papers.InferredVarUR22.localVarA_sum_ge_one_sub_abs_dot": {
+              "coverage": "full",
+              "note": "Unconditional Eq. (26) local variance bound."
+            },
+            "QatlibQuantumInformation.Papers.InferredVarUR22.proposition1_sum_ccmax_bound": {
+              "coverage": "partial_support",
+              "note": "Proves Eq. (24) for any upper bound C >= |CC|; cited pure-state identity CC_max = C(|psi>) is supplied externally."
+            },
+            "QatlibQuantumInformation.Papers.InferredVarUR22.proposition2_sum_gWitness_bound": {
+              "coverage": "full",
+              "note": "Unconditional Proposition 2 Eq. (27)."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.InferredVarUR22.prod_inferred_var_eq": {
+              "coverage": "full",
+              "note": "Exact corrected product expansion Eq. (30)."
+            },
+            "QatlibQuantumInformation.Papers.InferredVarUR22.proposition3_prod_ccmax_bound": {
+              "coverage": "partial_support",
+              "note": "Proves corrected Proposition 3 for any C >= |CC|."
+            },
+            "QatlibQuantumInformation.Papers.InferredVarUR22.proposition4_prod_gWitness_bound": {
+              "coverage": "full",
+              "note": "Unconditional corrected Proposition 4."
+            },
+            "QatlibQuantumInformation.Papers.InferredVarUR22.printed_prop4_counterexample": {
+              "coverage": "full",
+              "note": "Refutes the printed denominator pairing in Eqs. (31)-(32)."
+            }
+          }
+        },
+        "c004": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.InferredVarUR22.example_pure_schmidt_state": {
+              "coverage": "full",
+              "note": "Exact pure Schmidt-state evaluation Eqs. (33)-(34)."
+            },
+            "QatlibQuantumInformation.Papers.InferredVarUR22.example_werner_state": {
+              "coverage": "full",
+              "note": "Exact Werner-state evaluation Eq. (35)."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "The paper derives exact two-qubit variance identities and bounds with no asymptotic scaling claims."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "The paper does not specify quantum circuits or gate implementations."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "The paper makes no query, gate, sample, or physical resource-cost claims."
+    }
+  }
+}

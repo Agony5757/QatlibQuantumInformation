@@ -1,0 +1,277 @@
+{
+  "id": "HighOrderEUR07",
+  "cite_key": "HighOrderEUR07",
+  "title": "A Tight High-Order Entropic Quantum Uncertainty Relation With Applications",
+  "authors": [
+    "Ivan B. Damgård",
+    "Serge Fehr",
+    "Renato Renner",
+    "Louis Salvail",
+    "Christian Schaffner"
+  ],
+  "year": "2007",
+  "arxiv_id": "quant-ph/0612014",
+  "venue": "CRYPTO 2007 (LNCS 4622, pp. 360-378; full version arXiv:quant-ph/0612014v2)",
+  "summary": "Derives a tight smooth min-entropy uncertainty relation for n-register measurements in independent uniformly random bases (Theorem 3.3 and BB84/six-state Corollary 3.4) from a general sequential Shannon-to-smooth-min-entropy conversion theorem (Theorem 3.1) proved via truncated log-likelihood martingales, Azuma's inequality (Lemma 2.3), and the analytic inversion bound Lemma A.1. Also establishes the smooth min-entropy chain rule (Lemma 2.1) and the Min-Entropy-Splitting Lemma (Lemma 4.2 and Corollary 4.3), which underpin the paper's cryptographic applications to bounded-quantum-storage OT, bit commitment, QKD, and quantum ciphers.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/quant-ph/0612014v2",
+    "version": "v2",
+    "sha256": "9f83371d3ab23a44c988b7eeb97bcbc29a7b59d74f43e2eb4dc03fc5a263536f"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. 2.2-2.3 & App. A.1, Lemmas 2.1, 2.3, A.1, pp. 5-6, 17-18",
+      "statement": "Smooth min-entropy satisfies the chain rule H_inf^(eps + eps')(X | Y) >= H_inf^eps(XY) - H_0(Y) - log_2(1/eps') (Lemma 2.1); bounded discrete martingale difference sequences (|R_i| <= c) obey Azuma's inequality Pr[sum_i R_i >= lam n] <= exp(-lam^2 n / (2 c^2)) (Lemma 2.3); and for 0 < x < 1/e with y = x log_2(1/x) < 1/4, x > y / (4 log_2(1/y)) (Lemma A.1).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. 3 & App. A.1, Theorem 3.1, pp. 6-7, 16-17",
+      "statement": "For any sequential distribution on Z^n (|Z| >= 2) whose conditional Shannon entropies satisfy H(Z_i | Z_{<i} = u) >= h >= 0, and any 0 < lam < 1/2, H_inf^eps(Z_1, ..., Z_n) >= (h - 2 lam) n with eps = exp(-lam^2 n / (32 (log_2(|Z|/lam))^2)).",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. 3, Theorem 3.3 & Corollary 3.4, pp. 7-8",
+      "statement": "For n d-dimensional registers measured independently in uniformly random bases from B with average entropic uncertainty bound h, H_inf^eps(X | Theta) >= (h - 2 lam) n with eps = exp(-lam^2 n / (32 (log_2(|B| d / lam))^2)) (Theorem 3.3), specializing to h = 1/2 (BB84, Corollary 3.4) and h = 2/3 (six-state).",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Sec. 4.1 & App. A.3, Lemma 4.2 & Corollary 4.3, pp. 8-9, 19",
+      "statement": "Min-Entropy-Splitting Lemma (Lemma 4.2): H_inf^eps(X_0 X_1) >= alpha implies existence of a binary C with H_inf^eps(X_{1-C}, C) >= alpha/2; conditionally (Corollary 4.3), H_inf^eps(X_0 X_1 | Z) >= alpha implies existence of C with H_inf^(eps + eps')(X_{1-C} | Z C) >= alpha/2 - 1 - log_2(1/eps').",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Sec. 4.3, 5, 6, 7 & App. A.2, A.4, B, pp. 9-16, 18-21",
+      "statement": "Cryptographic protocol security applications (non-interactive 1-2 OT secure against bounded-storage adversaries with q <= n/4 - 2l - Omega(n), composable bit commitment, one-way QKD tolerating H_bin(p) < h, and min-entropy key uncertainty of repeated quantum ciphers) plus the Haar-averaged harmonic bound h_d = (sum_{i=2}^d 1/i) / ln 2 (Proposition B.2).",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.lemma2_1_chain_rule",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves the smooth min-entropy chain rule Lemma 2.1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.lemma2_3_azuma",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves discrete finite-space Azuma's inequality Lemma 2.3 unconditionally."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.lemmaA1_inverse_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves the analytic inversion estimate Lemma A.1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem3_1_sequential_smooth_min_entropy",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves Theorem 3.1 completely from Azuma's inequality and Lemma A.1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem3_3_random_basis_eur",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves Theorem 3.3 random-basis smooth min-entropy uncertainty relation."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.corollary3_4_bb84_eur",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves Corollary 3.4 (BB84 specialization h = 1/2, |B| = 2, d = 2)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.six_state_eur",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves the six-state specialization (h = 2/3, |B| = 3, d = 2)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.lemma4_2_min_entropy_splitting",
+      "claims": [
+        "c004"
+      ],
+      "note": "Proves the Min-Entropy-Splitting Lemma (Lemma 4.2 / Appendix A.3)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.corollary4_3_cond_min_entropy_splitting",
+      "claims": [
+        "c004"
+      ],
+      "note": "Proves the conditional Min-Entropy-Splitting Corollary (Corollary 4.3)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.cosh_le_exp_half_sq",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary convexity, monotonicity, or sequential conditional probability lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.exp_le_linear_cosh_sinh",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary convexity, monotonicity, or sequential conditional probability lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.negMulLogb_mono_on",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary convexity, monotonicity, or sequential conditional probability lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.prod_stepCondProb_eq",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary convexity, monotonicity, or sequential conditional probability lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.stepCondProb_le_one",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary convexity, monotonicity, or sequential conditional probability lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.stepCondProb_nonneg",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary convexity, monotonicity, or sequential conditional probability lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.stepCondProb_sum_one",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Auxiliary convexity, monotonicity, or sequential conditional probability lemma."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "Elementary hyperbolic/convexity bounds for Azuma's inequality, monotonicity of -t log_2 t on [0, 1/e], and finite-sequence conditional probability chain-rule lemmas.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "errata": [],
+  "relations": [
+    {
+      "target": "ShannonEntropy",
+      "kind": "related",
+      "locator": "Sec. 3",
+      "note": "Reuses shannonEntropyBit and marginalRight from Concepts.ShannonEntropy."
+    }
+  ],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "1351d79f00c4a3044c61f1b83aa41d2577b7efb6",
+    "note": "Unconditionally proves the entire core entropic uncertainty relation and splitting machinery (Lemmas 2.1, 2.3, A.1, Theorem 3.1, Theorem 3.3, Corollary 3.4, six-state corollary, Lemma 4.2, Corollary 4.3). The downstream cryptographic protocol security proofs (Secs. 4.3-7) and Haar integral (Appendix B) remain outside the current formalization."
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "B",
+      "target": "Smooth min-entropy chain rule (Lemma 2.1), Azuma inequality (Lemma 2.3), analytic Lemma A.1, sequential conversion Theorem 3.1, random-basis EUR Theorem 3.3 & Corollary 3.4, Min-Entropy-Splitting Lemma 4.2 & Corollary 4.3, and cryptographic protocol security applications (Secs. 4.3-7, App. B).",
+      "boundary": "The entire core uncertainty-relation and min-entropy-splitting spine (c001-c004: Lemmas 2.1, 2.3, A.1, Theorems 3.1, 3.3, Corollary 3.4, six-state corollary, Lemma 4.2, Corollary 4.3) is formally proved without extra axioms; in Theorem 3.3 the sequential conditional Shannon entropy bound h is stated directly on the measurement distribution. The downstream cryptographic protocol applications (1-2 OT, bit commitment, QKD, quantum ciphers) and Haar integral Appendix B (c005) are not formalized.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.corollary3_4_bb84_eur",
+          "coverage": "full",
+          "note": "Corollary 3.4 BB84 EUR."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.corollary4_3_cond_min_entropy_splitting",
+          "coverage": "full",
+          "note": "Corollary 4.3 conditional splitting."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.lemma2_1_chain_rule",
+          "coverage": "full",
+          "note": "Lemma 2.1 chain rule."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.lemma2_3_azuma",
+          "coverage": "full",
+          "note": "Lemma 2.3 Azuma inequality."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.lemma4_2_min_entropy_splitting",
+          "coverage": "full",
+          "note": "Lemma 4.2 Min-Entropy-Splitting."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.lemmaA1_inverse_bound",
+          "coverage": "full",
+          "note": "Lemma A.1 analytic estimate."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.six_state_eur",
+          "coverage": "full",
+          "note": "Six-state EUR specialization."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem3_1_sequential_smooth_min_entropy",
+          "coverage": "full",
+          "note": "Full proof of Theorem 3.1."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem3_3_random_basis_eur",
+          "coverage": "full",
+          "note": "Theorem 3.3 random-basis EUR."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "A",
+      "target": "Exponential decay eps = exp(-Omega(n)) of the smoothing parameter for linear min-entropy rate (h - 2 lam) n in Theorems 3.1 and 3.3.",
+      "boundary": "Exact non-asymptotic exponential error formulas eps = exp(-lam^2 n / (32 (log_2(|Z|/lam))^2)) and eps = exp(-lam^2 n / (32 (log_2(|B| d / lam))^2)) are proved for all n, directly establishing the exact exponential-in-n scaling.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem3_1_sequential_smooth_min_entropy",
+          "coverage": "full",
+          "note": "Exact non-asymptotic exponential smoothing bound in n."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.HighOrderEUR07.theorem3_3_random_basis_eur",
+          "coverage": "full",
+          "note": "Exact non-asymptotic exponential smoothing bound for n registers."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper analyzes single-qubit measurements and information-theoretic cryptographic protocols without explicit quantum gate-level circuits."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Bounded-quantum-storage memory thresholds q <= n/4 - 2l for 1-2 OT and bit-flip noise tolerances (17% six-state QKD) in Secs. 4.3-6.",
+      "boundary": "The downstream bounded-storage cryptographic protocol memory and error-rate thresholds (c005) are not formalized."
+    }
+  }
+}

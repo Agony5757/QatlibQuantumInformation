@@ -1,4 +1,24 @@
 {
+  "AsympEUR15": {
+    "arxiv_id": "1412.7065",
+    "authors": [
+      "Radosław Adamczak",
+      "Rafał Latała",
+      "Zbigniew Puchała",
+      "Karol Życzkowski"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "doi": "10.1063/1.4944425",
+    "file": "metadata/papers/AsympEUR15.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.AsympEUR15.MajorizationEUR"
+    ],
+    "supplemental_results": 1,
+    "theorems": 11,
+    "title": "Asymptotic entropic uncertainty relations",
+    "year": "2016"
+  },
   "AxisymClone10": {
     "arxiv_id": "1007.0780",
     "authors": [
@@ -18,6 +38,22 @@
     "theorems": 44,
     "title": "Optimal cloning of qubits given by arbitrary axisymmetric distribution on Bloch sphere",
     "year": "2010"
+  },
+  "BiasedEUR23": {
+    "arxiv_id": "2305.09753",
+    "authors": [
+      "Walter O. Krawec"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "file": "metadata/papers/BiasedEUR23.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.BiasedEUR23.BiasedSamplingEUR"
+    ],
+    "supplemental_results": 1,
+    "theorems": 17,
+    "title": "Entropic Uncertainty for Biased Measurements",
+    "year": "2023"
   },
   "DiscordUpper12": {
     "arxiv_id": "1111.3837",
@@ -39,6 +75,45 @@
     "theorems": 28,
     "title": "Necessary and sufficient condition for saturating the upper bound of quantum discord",
     "year": "2012"
+  },
+  "HighOrderEUR07": {
+    "arxiv_id": "quant-ph/0612014",
+    "authors": [
+      "Ivan B. Damgård",
+      "Serge Fehr",
+      "Renato Renner",
+      "Louis Salvail",
+      "Christian Schaffner"
+    ],
+    "cited_by": [],
+    "claims": 5,
+    "file": "metadata/papers/HighOrderEUR07.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.HighOrderEUR07.HighOrderEUR"
+    ],
+    "supplemental_results": 1,
+    "theorems": 16,
+    "title": "A Tight High-Order Entropic Quantum Uncertainty Relation With Applications",
+    "year": "2007"
+  },
+  "InferredVarUR22": {
+    "arxiv_id": "1909.11486",
+    "authors": [
+      "Shrobona Bagchi",
+      "Chandan Datta",
+      "Pankaj Agrawal"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "doi": "10.1103/PhysRevA.106.022203",
+    "file": "metadata/papers/InferredVarUR22.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.InferredVarUR22.InferredVarianceUR"
+    ],
+    "supplemental_results": 1,
+    "theorems": 25,
+    "title": "Inferred-variance uncertainty relations in the presence of quantum entanglement",
+    "year": "2022"
   },
   "JointLocMeas11": {
     "arxiv_id": "1104.2096",
@@ -78,6 +153,25 @@
     "title": "Joint measurability, steering and entropic uncertainty",
     "year": "2015"
   },
+  "ParamMultiUR23": {
+    "arxiv_id": "2211.03301",
+    "authors": [
+      "Jing-Feng Wu",
+      "Qing-Hua Zhang",
+      "Shao-Ming Fei"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "doi": "10.1140/epjp/s13360-023-03873-x",
+    "file": "metadata/papers/ParamMultiUR23.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.ParamMultiUR23.ParameterizedSumUR"
+    ],
+    "supplemental_results": 1,
+    "theorems": 41,
+    "title": "Parameterized Multi-observable Sum Uncertainty Relations",
+    "year": "2023"
+  },
   "SkewInfoUR24": {
     "arxiv_id": "2402.03159",
     "authors": [
@@ -111,6 +205,24 @@
     "theorems": 12,
     "title": "On the Weak Point of the Stronger Uncertainty Relation",
     "year": "2025"
+  },
+  "SumURMUS26": {
+    "arxiv_id": "2407.16530",
+    "authors": [
+      "Yatindra Kumar",
+      "Yashraj Jha",
+      "Namrata Shukla"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "file": "metadata/papers/SumURMUS26.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.SumURMUS26.MinimumUncertaintyStates"
+    ],
+    "supplemental_results": 0,
+    "theorems": 11,
+    "title": "Minimum uncertainty states and squeezed states from sum uncertainty relation",
+    "year": "2026"
   },
   "SumUncertWeak26": {
     "arxiv_id": "2504.09122",
