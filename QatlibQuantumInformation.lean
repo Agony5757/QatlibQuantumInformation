@@ -11,10 +11,13 @@ public import QatlibQuantumInformation.Papers.AxisymClone10.CloningCircuit
 public import QatlibQuantumInformation.Papers.BiasedEUR23.BiasedSamplingEUR
 public import QatlibQuantumInformation.Papers.CoherentTUR25.CoherentIncoherentTUR
 public import QatlibQuantumInformation.Papers.CuriositiesUR20.UncertaintyCuriosities
+public import QatlibQuantumInformation.Papers.DFTUncert08.DFTUncertainty
 public import QatlibQuantumInformation.Papers.DiscordUpper12.QuantumDiscord
 public import QatlibQuantumInformation.Papers.DiscordUpper12.UpperBoundSaturation
 public import QatlibQuantumInformation.Papers.FineGrainEUR12.FineGrainedMemoryEUR
+public import QatlibQuantumInformation.Papers.GPTEUR20.GPTEntropicUR
 public import QatlibQuantumInformation.Papers.HighOrderEUR07.HighOrderEUR
+public import QatlibQuantumInformation.Papers.InfDimWSU25.InfiniteDimWSU
 public import QatlibQuantumInformation.Papers.InferredVarUR22.InferredVarianceUR
 public import QatlibQuantumInformation.Papers.JointLocMeas11.DistanceBounds
 public import QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge
@@ -29,6 +32,8 @@ public import QatlibQuantumInformation.Papers.SumURMUS26.MinimumUncertaintyState
 public import QatlibQuantumInformation.Papers.SumUncertWeak26.SumAndReverseUR
 public import QatlibQuantumInformation.Papers.ThermoFlowUR24.EnergyFlowUR
 public import QatlibQuantumInformation.Papers.TightSkewUR20.TightSkewUR
+public import QatlibQuantumInformation.Papers.TripartEUR20.TripartiteQMAEUR
+public import QatlibQuantumInformation.Papers.UnitaryUR18.UnitaryOverlapUR
 public import QatlibQuantumInformation.Papers.WYDInfoUR09.WYDUncertainty
 public import QatlibQuantumInformation.Papers.WignerPermSym16.OrbitCommutant
 public import QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint

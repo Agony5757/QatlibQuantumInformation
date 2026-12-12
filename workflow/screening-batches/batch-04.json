@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "batch": 4,
+  "field": "D08",
+  "ordinal_range": [
+    25,
+    32
+  ],
+  "tracking_csv_sha256": "ddbfc233346fe82935da6775695aec07377a7887bad9dc24d2e5b99a69eb8baf",
+  "short_plan_issue": "https://github.com/Agony5757/QatlibQuantumInformation/issues/10",
+  "records": [
+    {
+      "field_ordinal": 25,
+      "arxiv_id": "1905.01017",
+      "source_version": "1905.01017v1",
+      "qatlas_id": "qa_01m0qv81gxs77drvs4xrffh7f1",
+      "source_pdf_sha256": "676a92702d98e7f30dd70706042f5d44985f2cda4f5a1a51e8c6b2e1647c1e3a",
+      "title": "Entropic uncertainty in the background of expanding de Sitter space-time",
+      "disposition": "screened_out",
+      "reason": "Phenomenological numerical study of time evolution of existing Berta quantum-memory entropic uncertainty bounds for a qutrit-qubit coupled to a fluctuating scalar field in de Sitter space-time, with no original mathematical theorem."
+    },
+    {
+      "field_ordinal": 26,
+      "arxiv_id": "2005.02109",
+      "source_version": "2005.02109v2",
+      "qatlas_id": "qa_01m0qv9g2n4tgptsw29ve96s32",
+      "doi": "10.1103/PhysRevA.102.052227",
+      "source_pdf_sha256": "4db091581d83368f7a8212941230c01a160a78e526974f2484480f1bf455227a",
+      "title": "Tightening the tripartite quantum memory assisted entropic uncertainty relation",
+      "disposition": "admitted",
+      "paper_id": "TripartEUR20",
+      "reason": "Proves Theorem 1 tightening the Renes-Boileau/Berta tripartite quantum-memory-assisted entropic uncertainty relation with two nonnegative correction terms involving conditional entropy, Holevo quantities, and mutual information."
+    },
+    {
+      "field_ordinal": 27,
+      "arxiv_id": "0710.0723",
+      "source_version": "0710.0723v2",
+      "qatlas_id": "qa_01m0qtywx97b4vs2c2tp0c87xq",
+      "doi": "10.1103/PhysRevLett.100.190401",
+      "source_pdf_sha256": "a521a1f9c0e218d4e3ce3bfd6975801bfccf85752e890753ba973abb8f4acbd1",
+      "title": "Uncertainty Relation for the Discrete Fourier Transform",
+      "disposition": "admitted",
+      "paper_id": "DFTUncert08",
+      "reason": "Proves the Massar-Spindel uncertainty relation for unitary operators obeying Weyl commutation U V = e^{i phi} V U, constraining simultaneous localization in Discrete Fourier Transform mutually unbiased bases and characterizing minimum uncertainty states via Harper's equation."
+    },
+    {
+      "field_ordinal": 28,
+      "arxiv_id": "1903.01782",
+      "source_version": "1903.01782v2",
+      "qatlas_id": "qa_01m0qv7qe5et7jhc0gmh0x8661",
+      "doi": "10.1007/s11128-019-2530-0",
+      "source_pdf_sha256": "68977c0cc9d8b51718df6e9c84787b048cd2e51a4ee5ae940f3c6a22ee02aaf7",
+      "title": "Experimental investigation of the uncertainty relations with coherent light",
+      "disposition": "screened_out",
+      "reason": "Pure optical experimental test using polarized coherent light beams and Stokes parameters to verify previously published variance-based and direct-sum majorization uncertainty relations, with no original mathematical theorem."
+    },
+    {
+      "field_ordinal": 29,
+      "arxiv_id": "2006.13797",
+      "source_version": "2006.13797v1",
+      "qatlas_id": "qa_01m0qv9kv0trw86bsj2aqcwy63",
+      "source_pdf_sha256": "c23fcfe85b6ebc9c05dad773ada59650f51d21b618ae0a395a8232cb6ba83195",
+      "title": "Entropic uncertainty lower bound for a two-qubit system coupled to a spin chain with Dzyaloshinskii-Moriya interaction",
+      "disposition": "screened_out",
+      "reason": "Phenomenological numerical dynamics study of existing entropic uncertainty bounds (Berta/Adabi) for a two-qubit state coupled to a DM-interaction spin chain, with no original mathematical theorem."
+    },
+    {
+      "field_ordinal": 30,
+      "arxiv_id": "2305.09309",
+      "source_version": "2305.09309v3",
+      "qatlas_id": "qa_01m0qvecaksp4vp1xy16mya83n",
+      "doi": "10.1093/ptep/ptaf137",
+      "source_pdf_sha256": "36ae4945fb9fe1571531a854c48f854cfaff2c73c73827c47a6bb6354ccf27f1",
+      "title": "Extension of the Watanabe-Sagawa-Ueda uncertainty relation for measurement errors to infinite-dimensional systems",
+      "disposition": "admitted",
+      "paper_id": "InfDimWSU25",
+      "reason": "Develops pseudo-inverse forms of positive-semidefinite sesquilinear forms, proves generalized classical and quantum Cramer-Rao inequalities, and derives strengthened Watanabe-Sagawa-Ueda error-error uncertainty relations extending to infinite-dimensional Hilbert spaces."
+    },
+    {
+      "field_ordinal": 31,
+      "arxiv_id": "1711.08112",
+      "source_version": "1711.08112v3",
+      "qatlas_id": "qa_01m0qv6ctc8w9123f56bv5g8rv",
+      "doi": "10.1103/PhysRevLett.120.230402",
+      "source_pdf_sha256": "c4d29ea0ad28aabf48cfec3a34ec826b2ce944dfc1ab96396b70b1766d7c0644",
+      "title": "Strong unitary and overlap uncertainty relations: theory and experiment",
+      "disposition": "admitted",
+      "paper_id": "UnitaryUR18",
+      "reason": "Proves the Gram-matrix determinant strong unitary uncertainty relation det G(rho) >= 0 for arbitrary n unitaries, universal saturation by pure states in dimension d <= n, Bargmann-invariant geometric-phase form, tight overlap uncertainty relations for 3 and 4 pure states, and OTOC upper bounds."
+    },
+    {
+      "field_ordinal": 32,
+      "arxiv_id": "2006.05671",
+      "source_version": "2006.05671v1",
+      "qatlas_id": "qa_01m0qv9m17pmwnvb87pxv935c1",
+      "doi": "10.1088/1751-8121/ac0c5c",
+      "source_pdf_sha256": "e149bacddc7e36342fc6ab141b749ddb5eac1e125980ad42879407192703867d",
+      "title": "Entropic Uncertainty Relations in a Class of Generalized Probabilistic Theories",
+      "disposition": "admitted",
+      "paper_id": "GPTEUR20",
+      "reason": "Proves preparation and Buscemi-type measurement entropic uncertainty relations in a general class of Generalized Probabilistic Theories (GPTs) and explicitly evaluates them on regular polygon theories."
+    }
+  ]
+}

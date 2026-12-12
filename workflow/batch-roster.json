@@ -465,6 +465,116 @@
       "year": "2020",
       "locators": "Sec. 2-5, Eqs. (4)-(18) and PT-symmetric non-Hermitian analysis",
       "target": "非对易自伴算符（Pauli 与 Gell-Mann lambda_3, lambda_4, lambda_5）在对易子期望为零时的不确定关系退化（Eqs. 7-18）、无限深势阱粒子盒动量算符自伴扩张边界条件及 PT 对称量子力学中不确定关系的失效反例。"
+    },
+    {
+      "field": "D08",
+      "field_ordinal": 26,
+      "batch": 4,
+      "field_name": "不相容观测、联合可测性与不确定关系",
+      "paper_id": "TripartEUR20",
+      "arxiv_id": "2005.02109",
+      "source_version": "2005.02109v2",
+      "source_url": "https://arxiv.org/pdf/2005.02109v2",
+      "qatlas_id": "qa_01m0qv9g2n4tgptsw29ve96s32",
+      "doi": "10.1103/PhysRevA.102.052227",
+      "source_pdf_sha256": "4db091581d83368f7a8212941230c01a160a78e526974f2484480f1bf455227a",
+      "title": "Tightening the tripartite quantum memory assisted entropic uncertainty relation",
+      "authors": [
+        "H. Dolatkhah",
+        "S. Haseli",
+        "S. Salimi",
+        "A. S. Khorashad"
+      ],
+      "year": "2020",
+      "locators": "Sec. II-III, Theorem 1, Eqs. (7)-(20)",
+      "target": "三方量子记忆辅助熵不确定关系的紧化下界 Theorem 1（附加条件熵/Holevo 量/互信息非负修正项）、严格紧于 Renes-Boileau/Berta 下界及典型三方态解析验证。"
+    },
+    {
+      "field": "D08",
+      "field_ordinal": 27,
+      "batch": 4,
+      "field_name": "不相容观测、联合可测性与不确定关系",
+      "paper_id": "DFTUncert08",
+      "arxiv_id": "0710.0723",
+      "source_version": "0710.0723v2",
+      "source_url": "https://arxiv.org/pdf/0710.0723v2",
+      "qatlas_id": "qa_01m0qtywx97b4vs2c2tp0c87xq",
+      "doi": "10.1103/PhysRevLett.100.190401",
+      "source_pdf_sha256": "a521a1f9c0e218d4e3ce3bfd6975801bfccf85752e890753ba973abb8f4acbd1",
+      "title": "Uncertainty Relation for the Discrete Fourier Transform",
+      "authors": [
+        "Serge Massar",
+        "Philippe Spindel"
+      ],
+      "year": "2008",
+      "locators": "Sec. II-V, Theorems 1-3, Lemmas 1-4, Harper equation",
+      "target": "满足广义外尔对易关系 U V = e^{i phi} V U 的双酉算符不确定关系（离散傅里叶变换双无偏基局域化约束）、Pauli 2 维与连续变量极限及 Harper 方程最小不确定态。"
+    },
+    {
+      "field": "D08",
+      "field_ordinal": 30,
+      "batch": 4,
+      "field_name": "不相容观测、联合可测性与不确定关系",
+      "paper_id": "InfDimWSU25",
+      "arxiv_id": "2305.09309",
+      "source_version": "2305.09309v3",
+      "source_url": "https://arxiv.org/pdf/2305.09309v3",
+      "qatlas_id": "qa_01m0qvecaksp4vp1xy16mya83n",
+      "doi": "10.1093/ptep/ptaf137",
+      "source_pdf_sha256": "36ae4945fb9fe1571531a854c48f854cfaff2c73c73827c47a6bb6354ccf27f1",
+      "title": "Extension of the Watanabe-Sagawa-Ueda uncertainty relation for measurement errors to infinite-dimensional systems",
+      "authors": [
+        "Ryosuke Nogami"
+      ],
+      "year": "2025",
+      "locators": "Sec. 2-5, Theorems 2.1-5.2, pseudo-inverse forms & Cramer-Rao inequalities",
+      "target": "正半定双线性型的伪逆型理论、抽象经典与量子 Cramer-Rao 不等式（含无穷维希尔伯特空间）及更强的 Watanabe-Sagawa-Ueda 误差-误差不确定关系。"
+    },
+    {
+      "field": "D08",
+      "field_ordinal": 31,
+      "batch": 4,
+      "field_name": "不相容观测、联合可测性与不确定关系",
+      "paper_id": "UnitaryUR18",
+      "arxiv_id": "1711.08112",
+      "source_version": "1711.08112v3",
+      "source_url": "https://arxiv.org/pdf/1711.08112v3",
+      "qatlas_id": "qa_01m0qv6ctc8w9123f56bv5g8rv",
+      "doi": "10.1103/PhysRevLett.120.230402",
+      "source_pdf_sha256": "c4d29ea0ad28aabf48cfec3a34ec826b2ce944dfc1ab96396b70b1766d7c0644",
+      "title": "Strong unitary and overlap uncertainty relations: theory and experiment",
+      "authors": [
+        "Kok-Wei Bong",
+        "Nora Tischler",
+        "Raj B. Patel",
+        "Sabine Wollmann",
+        "Geoff J. Pryde",
+        "Michael J. W. Hall"
+      ],
+      "year": "2018",
+      "locators": "Eqs. (1)-(6), (10)-(12) & Supplemental Material Secs. I-II",
+      "target": "任意 n 个酉算符的 Gram 矩阵强不确定关系 det G(rho) >= 0、纯态与混合量子比特饱和刻画（含补充材料高维过度推广反例）、Bargmann 几何相位形式、3/4 纯态紧重叠不确定关系及 OTOC 上界。"
+    },
+    {
+      "field": "D08",
+      "field_ordinal": 32,
+      "batch": 4,
+      "field_name": "不相容观测、联合可测性与不确定关系",
+      "paper_id": "GPTEUR20",
+      "arxiv_id": "2006.05671",
+      "source_version": "2006.05671v1",
+      "source_url": "https://arxiv.org/pdf/2006.05671v1",
+      "qatlas_id": "qa_01m0qv9m17pmwnvb87pxv935c1",
+      "doi": "10.1088/1751-8121/ac0c5c",
+      "source_pdf_sha256": "e149bacddc7e36342fc6ab141b749ddb5eac1e125980ad42879407192703867d",
+      "title": "Entropic Uncertainty Relations in a Class of Generalized Probabilistic Theories",
+      "authors": [
+        "Ryo Takakura",
+        "Takayuki Miyadera"
+      ],
+      "year": "2020",
+      "locators": "Sec. 2-5, Theorems 1-5, regular polygon GPTs",
+      "target": "广义概率理论（GPT）中的制备熵不确定关系与 Buscemi 型测量熵不确定关系定理及其在正多边形 GPT 模型中的精确计算。"
     }
   ]
 }

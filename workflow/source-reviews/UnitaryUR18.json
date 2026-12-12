@@ -1,0 +1,129 @@
+{
+  "paper_id": "UnitaryUR18",
+  "source_sha256": "c4d29ea0ad28aabf48cfec3a34ec826b2ce944dfc1ab96396b70b1766d7c0644",
+  "library_commit": "ec2ec36350444e3267b71ad4cb85a0a70b1ae925",
+  "dimensions": {
+    "math": {
+      "target": "Gram-matrix strong unitary uncertainty relation for arbitrary n unitaries (Eqs. 1-2, 5, S.3-S.6, S.17-S.21), pure and mixed-state saturation characterization plus state-independent qubit bound (SM Sec. I.C-I.D), tight 3-state and 4-state overlap URs with geodesic saturation and trace-distance comparison (Eq. 6, SM Sec. II), and OTOC/commutator bounds (Eqs. 10-12).",
+      "boundary": "All main theoretical results of Bong et al. (2018) and SM Secs. I-II are proved completely in finite dimension, including a formal two-way disproof of the over-broad SM Sec. I.C mixed-state saturation claim (e001). Photonic experimental measurements (Figs. 2-3) are outside mathematical formalization scope.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.UnitaryUR18.vecGramMat_posSemidef": {
+              "coverage": "full",
+              "note": "Abstract Gram matrix PSD lemma."
+            },
+            "QatlibQuantumInformation.Papers.UnitaryUR18.gramMat_posSemidef": {
+              "coverage": "full",
+              "note": "Unitary Gram matrix G(rho) >= 0 (Eqs. S.3-S.4)."
+            },
+            "QatlibQuantumInformation.Papers.UnitaryUR18.unitaryUR_det_nonneg": {
+              "coverage": "full",
+              "note": "Main text Eq. (1): det G(rho) >= 0 for arbitrary n."
+            },
+            "QatlibQuantumInformation.Papers.UnitaryUR18.gramMat_phase_invariance": {
+              "coverage": "full",
+              "note": "Phase invariance Eqs. (S.18)-(S.19)."
+            },
+            "QatlibQuantumInformation.Papers.UnitaryUR18.unitaryUR_schur_ellipsoid": {
+              "coverage": "full",
+              "note": "Schur-complement ellipsoid bound Eq. (S.17)."
+            },
+            "QatlibQuantumInformation.Papers.UnitaryUR18.unitaryVar_bounds": {
+              "coverage": "full",
+              "note": "Unitary variance bounds 0 <= Delta U^2 <= 1."
+            },
+            "QatlibQuantumInformation.Papers.UnitaryUR18.unitaryUR_two": {
+              "coverage": "full",
+              "note": "Strong n = 2 unitary UR (Eqs. 2, S.5-S.6)."
+            },
+            "QatlibQuantumInformation.Papers.UnitaryUR18.unitaryUR_two_bargmann_cos": {
+              "coverage": "full",
+              "note": "Bargmann geometric-phase cosine form (Eqs. 5, S.21)."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.UnitaryUR18.gramMat_det_eq_zero_of_linear_dep": {
+              "coverage": "full",
+              "note": "Linear dependence implies det G = 0."
+            },
+            "QatlibQuantumInformation.Papers.UnitaryUR18.pureState_saturates_unitaryUR_of_card_le": {
+              "coverage": "full",
+              "note": "Universal pure-state saturation for d <= n."
+            },
+            "QatlibQuantumInformation.Papers.UnitaryUR18.qubit_invertible_saturates_n2_iff_commute": {
+              "coverage": "full",
+              "note": "Exact invertible-qubit n = 2 saturation iff commutation (Eqs. S.11-S.13)."
+            },
+            "QatlibQuantumInformation.Papers.UnitaryUR18.erratum_secIC_higher_dim_commuting_nonsaturating": {
+              "coverage": "full",
+              "note": "Counterexample (d = 3, n = 2) to SM Sec. I.C commuting => saturation claim (e001)."
+            },
+            "QatlibQuantumInformation.Papers.UnitaryUR18.erratum_secIC_n3_noncommuting_saturating": {
+              "coverage": "full",
+              "note": "Counterexample (d = 2, n = 3) to SM Sec. I.C saturation => commuting claim (e001)."
+            },
+            "QatlibQuantumInformation.Papers.UnitaryUR18.qubit_state_independent_ur": {
+              "coverage": "full",
+              "note": "Tight state-independent qubit bound Eqs. (S.14)-(S.16)."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.UnitaryUR18.overlap_uncertainty_relation_3": {
+              "coverage": "full",
+              "note": "Tight 3-state overlap UR (Eqs. 6, S.22)."
+            },
+            "QatlibQuantumInformation.Papers.UnitaryUR18.overlap_ur_3_geodesic_saturation": {
+              "coverage": "full",
+              "note": "Geodesic saturation (Eqs. S.29-S.31)."
+            },
+            "QatlibQuantumInformation.Papers.UnitaryUR18.overlap_ur_strictly_stronger_than_trace_distance": {
+              "coverage": "full",
+              "note": "Strict superiority over trace-distance triangle inequality (Eqs. S.32-S.33)."
+            },
+            "QatlibQuantumInformation.Papers.UnitaryUR18.overlap_uncertainty_relation_4": {
+              "coverage": "full",
+              "note": "Tight 4-state overlap UR (Eq. S.37)."
+            }
+          }
+        },
+        "c004": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.UnitaryUR18.unitary_overlap_cos_bound": {
+              "coverage": "full",
+              "note": "Cosine overlap bound."
+            },
+            "QatlibQuantumInformation.Papers.UnitaryUR18.otoc_upper_bound_and_commutator_lower_bound": {
+              "coverage": "full",
+              "note": "OTOC upper bound and commutator lower bound (Eqs. 10-12)."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "The paper establishes exact finite-dimensional algebraic and geometric inequalities without asymptotic scaling claims."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "The paper implements a photonic interferometer experiment rather than formal quantum circuit constructions."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "The paper does not analyze quantum algorithm or circuit resource costs."
+    }
+  }
+}

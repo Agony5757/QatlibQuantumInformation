@@ -1,0 +1,595 @@
+{
+  "id": "InfDimWSU25",
+  "cite_key": "InfDimWSU25",
+  "title": "Extension of the Watanabe-Sagawa-Ueda uncertainty relation for measurement errors to infinite-dimensional systems",
+  "authors": [
+    "Ryosuke Nogami"
+  ],
+  "year": "2025",
+  "arxiv_id": "2305.09309",
+  "doi": "10.1093/ptep/ptaf137",
+  "venue": "Progress of Theoretical and Experimental Physics 2025, ptaf137 (2025)",
+  "summary": "Formalizes the infinite-dimensional estimation-theoretic and uncertainty-relation framework of Nogami (2025) on arbitrary (possibly infinite-dimensional) real and complex vector spaces and Hilbert spaces: Section 2 pseudo-inverse forms J^+ of abstract positive-semidefinite real bilinear and complex sesquilinear forms (Cauchy-Schwarz Eq. 8, variational supremum and parallelogram law, Lemma 2.1 existence/polarization Eq. 13, Theorem 2.2 order reversal Eq. 14, and Sec. 2.2 Hilbert-space operator justification Eqs. 15-26), Section 3 infinite-dimensional classical Fisher information form and Classical Cramer-Rao inequality (Theorem 3.1 Eq. 37), Section 4 quantum SLD/RLD Fisher information forms, Quantum Cramer-Rao inequalities J^M <= J^S <= J^{R,R} (Theorem 4.1 Eq. 49) and SLD attainability (Theorem 4.3 Eq. 61), and Section 5 WSU measurement errors, SLD pseudo-inverse variance identity (Lemma 5.1 Eq. 67), nonnegativity on dense cores (Lemma 5.3 Eq. 85), soundness (Theorem 5.5 Eqs. 94-95), and the strengthened WSU error-error uncertainty relation (Theorem 5.6 Eqs. 105-108, explicitly making rigorous the complex-RLD hypothesis left implicit in the paper's proof).",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2305.09309v3",
+    "version": "v3",
+    "sha256": "36ae4945fb9fe1571531a854c48f854cfaff2c73c73827c47a6bb6354ccf27f1"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. 2, Lemma 2.1, Theorem 2.2, Eqs. (2)-(26), pp. 3-7",
+      "statement": "Every positive-semidefinite real bilinear or complex sesquilinear form J on an arbitrary vector space V admits a unique pseudo-inverse form J^+ on D(J^+) satisfying J^+(phi, phi) = J_tilde(phi) and polarization Eq. (13) (Lemma 2.1), reverses order J_1 <= J_2 => J_2^+ <= J_1^+ (Theorem 2.2), and agrees with ||A^{-1/2} y||^2 for bounded positive Hilbert-space operators (Sec. 2.2).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. 3-4, Theorems 3.1, 4.1 & 4.3, Lemma 4.2, Eqs. (36)-(61), pp. 8-15",
+      "statement": "For infinite-dimensional models of full-rank density operators, the classical Fisher information form obeys the classical Cramer-Rao inequality (J_theta^M)^+(d_theta f_bar, d_theta f_bar) <= Var_theta^M[f] (Theorem 3.1), the classical, SLD, and real RLD Fisher information forms satisfy J_theta^M <= J_theta^S <= J_theta^{R,R} (Theorem 4.1), and sup_M J_theta^M(xi, xi) = J_theta^S(xi, xi) (Theorem 4.3).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. 5, Lemmas 5.1-5.4, Theorems 5.5 & 5.6, Eqs. (62)-(111), pp. 15-22",
+      "statement": "For bounded and square-summable unbounded observables A, B in L_h^2(theta), (J_theta^S)^+(d_theta<A>, d_theta<A>) = sigma_theta(A)^2 (Lemma 5.1), the WSU measurement errors epsilon(A; theta, M) and epsilon_0(A; theta, M) are nonnegative (Lemma 5.3) and vanish when measured by A's own spectral measure (Theorem 5.5 soundness), and satisfy the strengthened error-error uncertainty relation epsilon(A) epsilon(B) >= |(J_theta^M)^+(dA, dB) - C_theta^S(A, B)|^2 + (1/4)|<[A, B]>_theta|^2 (Theorem 5.6).",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.cauchy_schwarz",
+      "claims": [
+        "c001"
+      ],
+      "note": "Cauchy-Schwarz inequality for real PSD bilinear forms."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.parallelogram",
+      "claims": [
+        "c001"
+      ],
+      "note": "Parallelogram identity for real PSD bilinear forms."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.eq_zero_of_null",
+      "claims": [
+        "c001"
+      ],
+      "note": "Null-space invariance Eq. (7) for real PSD forms."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.pseudoInvQuad_bddAbove",
+      "claims": [
+        "c001"
+      ],
+      "note": "Boundedness of the variational supremum on D(J^+)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.pseudoInvQuad_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Nonnegativity of J_tilde(phi) on D(J^+)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.pseudoInvQuad_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Upper bound characterization of J_tilde(phi)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.sq_le_pseudoInvQuad_mul",
+      "claims": [
+        "c001"
+      ],
+      "note": "Variational quadratic bound phi(x)^2 <= J_tilde(phi) J(x, x)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.pseudoInvQuad_eq_sSup_ratio",
+      "claims": [
+        "c001"
+      ],
+      "note": "Equivalence between the variational supremum and the ratio supremum Eq. (2)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.pseudoInvQuad_smul",
+      "claims": [
+        "c001"
+      ],
+      "note": "Quadratic scaling J_tilde(c phi) = c^2 J_tilde(phi)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.pseudoInvQuad_parallelogram",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact parallelogram law for J_tilde on D(J^+)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.lemma2_1_real_pseudoInv",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves Lemma 2.1 (real case): existence, symmetry, bilinearity, and diagonal identity of J^+."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.theorem2_2_real_order_reversal",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves Theorem 2.2 (real case, Eq. 14): J_1 <= J_2 implies J_2^+ <= J_1^+."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.ComplexPSDForm.cauchy_schwarz",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves Footnote 1 Eq. (8) Cauchy-Schwarz inequality for complex PSD sesquilinear forms."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.ComplexPSDForm.inPseudoInvDom_iff_real",
+      "claims": [
+        "c001"
+      ],
+      "note": "Equivalence of complex and real-part pseudo-inverse domains."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.ComplexPSDForm.pseudoInvQuad_eq_real",
+      "claims": [
+        "c001"
+      ],
+      "note": "Equality of complex and real-part variational suprema."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.ComplexPSDForm.lemma2_1_complex_pseudoInv",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves Lemma 2.1 (complex case, Eqs. 12-13): diagonal identity, Hermitian symmetry, and quadratic bound via complex polarization."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.ComplexPSDForm.theorem2_2_complex_order_reversal",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves Theorem 2.2 (complex case, Eq. 14): order reversal for complex PSD sesquilinear forms."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.section2_2_hilbert_factor_justification",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves Sec. 2.2 Hilbert-space justification Eqs. (15)-(26) for factored positive operators A = B^dagger B."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.ClassicalScoreModel.theorem3_1_classical_cramer_rao",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves Theorem 3.1 (infinite-dimensional Classical Cramer-Rao inequality Eq. 37)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.QuantumEstimationModel.theorem4_1_quantum_cramer_rao",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves Theorem 4.1 (Quantum Cramer-Rao inequalities J_theta^M <= J_theta^S <= J_theta^{R,R}, Eq. 49)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.QuantumEstimationModel.theorem4_3_sld_attainability",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves Theorem 4.3 (attainability sup_M J_theta^M(xi, xi) = J_theta^S(xi, xi), Eq. 61)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.QuantumEstimationModel.lemma5_1_sld_pseudoInv_eq_var",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves Lemma 5.1 Eq. (67): (J_theta^S)^+(d_theta<A>, d_theta<A>) = sigma_theta(A)^2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.QuantumEstimationModel.lemma5_3_wsu_error_nonneg",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves Lemma 5.3 Eqs. (85)-(87): nonnegativity of WSU measurement errors epsilon and epsilon_0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.QuantumEstimationModel.theorem5_5_wsu_soundness",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves Theorem 5.5 Eqs. (94)-(95): soundness epsilon(A; theta, E_A) = 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.QuantumEstimationModel.theorem5_6_strengthened_wsu_uncertainty",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves Theorem 5.6 Eqs. (105)-(108): strengthened infinite-dimensional WSU error-error uncertainty relation."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.QuantumEstimationModel.rldCov_re_eq_sldCov",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves Re C_theta(A, B) = C_theta^S(A, B) (Eq. 63)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.QuantumEstimationModel.rldCov_diag",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves C_theta(A, A) = sigma_theta(A)^2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.QuantumEstimationModel.obsDiff_eq_centered",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves d_theta<A> = d_theta<A'> via centering."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.QuantumEstimationModel.centered_orth_one",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves A' = A - <A> 1 is orthogonal to 1 in L_h^2(theta) (Eq. 74)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.ClassicalScoreModel.norm_one",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Structure projection for unit constant norm."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.ClassicalScoreModel.score_orth_one",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Structure projection for zero-mean score vectors."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.ComplexPSDForm.diag_eq_ofReal",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Helper identifying real diagonal entries of a complex PSD form."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.ComplexPSDForm.diag_im_zero",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Structure projection for vanishing imaginary part on diagonal."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.ComplexPSDForm.diag_re_nonneg",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Structure projection for nonnegative real part on diagonal."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.ComplexPSDForm.herm",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Structure projection for Hermitian symmetry."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.ComplexPSDForm.map_add_left",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Additivity in the first argument of a complex PSD form."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.ComplexPSDForm.map_add_right",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Structure projection for additivity in the second argument."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.ComplexPSDForm.map_smul_left",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Conjugate-linearity in the first argument of a complex PSD form."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.ComplexPSDForm.map_smul_right",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Structure projection for linearity in the second argument."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.ComplexPSDForm.map_zero_left",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Zero evaluation in the first argument."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.ComplexPSDForm.map_zero_right",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Zero evaluation in the second argument."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.QuantumEstimationModel.POVMContraction.gamma_contraction",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Structure projection for Kadison-Schwarz POVM contraction bound ||gamma f|| <= ||f||."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.QuantumEstimationModel.norm_oneS",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Structure projection for unit operator norm in L_h^2(theta)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.QuantumEstimationModel.sldMap_orth_one",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Structure projection for zero-trace SLD vectors."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.map_add_left",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Structure projection for additivity in the first argument."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.map_add_right",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Additivity in the second argument of a real PSD form."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.map_neg_left",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Negation in the first argument of a real PSD form."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.map_smul_left",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Structure projection for real scaling in the first argument."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.map_smul_right",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Real scaling in the second argument of a real PSD form."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.map_sub_left",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Subtraction in the first argument of a real PSD form."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.map_sub_right",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Subtraction in the second argument of a real PSD form."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.map_zero_left",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Zero evaluation in the first argument."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.map_zero_right",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Zero evaluation in the second argument."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.nonneg",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Structure projection for nonnegativity on diagonal."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.symm",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Structure projection for symmetry."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "Algebraic helper lemmas and structure projections for abstract real/complex PSD forms and infinite-dimensional classical/quantum estimation models.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "errata": [],
+  "relations": [
+    {
+      "target": "ObsVariance",
+      "kind": "related",
+      "locator": "Sec. 1",
+      "note": "Extends pure-state Robertson uncertainty relations to infinite-dimensional estimation-based measurement error uncertainty relations."
+    }
+  ],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ec2ec36350444e3267b71ad4cb85a0a70b1ae925",
+    "note": "Formally proves the abstract infinite-dimensional core of Nogami (2025): Lemma 2.1, Theorem 2.2, Sec. 2.2 Hilbert justification, Theorem 3.1 (classical Cramer-Rao), Theorem 4.1 (quantum Cramer-Rao), Theorem 4.3 (SLD attainability), Lemma 5.1, Lemma 5.3, Theorem 5.5 (soundness), and Theorem 5.6 (strengthened WSU error-error uncertainty relation) on arbitrary infinite-dimensional Hilbert spaces. Concrete operator-theoretic construction of trace-class operator spaces T_0(H), spectral integrals of unbounded self-adjoint operators (Lemma 4.2, Lemma 5.2, Lemma 5.4), and Kadison-Schwarz for POVM integral maps are encapsulated as explicit model hypotheses."
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "B",
+      "target": "Pseudo-inverse forms of PSD sesquilinear/bilinear forms (Sec. 2 Lemma 2.1, Theorem 2.2, Sec. 2.2), infinite-dimensional classical and quantum Cramer-Rao inequalities and SLD attainability (Secs. 3-4 Theorems 3.1, 4.1, 4.3), and infinite-dimensional WSU measurement errors, soundness, and strengthened error-error uncertainty relations (Sec. 5 Lemmas 5.1-5.4, Theorems 5.5-5.6).",
+      "boundary": "Section 2 pseudo-inverse theory (real and complex Lemma 2.1, Theorem 2.2, Sec. 2.2 Hilbert justification) is proved in full generality on arbitrary infinite-dimensional spaces. Sections 3-5 main theorems (Theorems 3.1, 4.1, 4.3, Lemmas 5.1 & 5.3, Theorems 5.5 & 5.6) are proved on abstract infinite-dimensional Hilbert estimation models, while concrete trace-class operator spaces T_0(H), spectral integrals of unbounded self-adjoint operators (Lemmas 4.2, 5.2, 5.4), and Kadison-Schwarz/complex-RLD dominance are encapsulated as explicit model hypotheses.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.ClassicalScoreModel.theorem3_1_classical_cramer_rao",
+          "coverage": "full",
+          "note": "Theorem 3.1 infinite-dimensional classical Cramer-Rao inequality Eq. (37)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.ComplexPSDForm.cauchy_schwarz",
+          "coverage": "full",
+          "note": "Complex Cauchy-Schwarz Eq. (8)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.ComplexPSDForm.inPseudoInvDom_iff_real",
+          "coverage": "full",
+          "note": "Real/complex domain equivalence."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.ComplexPSDForm.lemma2_1_complex_pseudoInv",
+          "coverage": "full",
+          "note": "Complex Lemma 2.1 via polarization Eq. (13)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.ComplexPSDForm.pseudoInvQuad_eq_real",
+          "coverage": "full",
+          "note": "Real/complex supremum equality."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.ComplexPSDForm.theorem2_2_complex_order_reversal",
+          "coverage": "full",
+          "note": "Complex Theorem 2.2 order reversal."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.QuantumEstimationModel.centered_orth_one",
+          "coverage": "full",
+          "note": "Orthogonality of A' to 1 in L_h^2(theta)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.QuantumEstimationModel.lemma5_1_sld_pseudoInv_eq_var",
+          "coverage": "full",
+          "note": "Lemma 5.1 Eq. (67) under dense SLD range Eq. (70)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.QuantumEstimationModel.lemma5_3_wsu_error_nonneg",
+          "coverage": "full",
+          "note": "Lemma 5.3 Eqs. (85)-(87) nonnegativity of WSU measurement errors."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.QuantumEstimationModel.obsDiff_eq_centered",
+          "coverage": "full",
+          "note": "Centering invariance of d_theta<A>."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.QuantumEstimationModel.rldCov_diag",
+          "coverage": "full",
+          "note": "C_theta(A, A) = sigma_theta(A)^2."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.QuantumEstimationModel.rldCov_re_eq_sldCov",
+          "coverage": "full",
+          "note": "Re C_theta(A, B) = C_theta^S(A, B)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.QuantumEstimationModel.theorem4_1_quantum_cramer_rao",
+          "coverage": "restricted",
+          "note": "Theorem 4.1 J^M <= J^S <= J^{R,R} Eq. (49) for abstract POVM contractions (Kadison-Schwarz contraction bound taken as model field)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.QuantumEstimationModel.theorem4_3_sld_attainability",
+          "coverage": "restricted",
+          "note": "Theorem 4.3 SLD attainability Eq. (61) assuming spectral-measure norm-preservation Lemma 4.2."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.QuantumEstimationModel.theorem5_5_wsu_soundness",
+          "coverage": "restricted",
+          "note": "Theorem 5.5 Eqs. (94)-(95) soundness under spectral-measure fixed-point hypothesis Eq. (103)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.QuantumEstimationModel.theorem5_6_strengthened_wsu_uncertainty",
+          "coverage": "restricted",
+          "note": "Theorem 5.6 Eqs. (105)-(108) strengthened WSU error-error uncertainty relation under explicit complex-RLD hypothesis completing the paper's proof."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.cauchy_schwarz",
+          "coverage": "full",
+          "note": "Real Cauchy-Schwarz inequality."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.eq_zero_of_null",
+          "coverage": "full",
+          "note": "Null-space invariance Eq. (7)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.lemma2_1_real_pseudoInv",
+          "coverage": "full",
+          "note": "Real Lemma 2.1."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.parallelogram",
+          "coverage": "full",
+          "note": "Real parallelogram law."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.pseudoInvQuad_bddAbove",
+          "coverage": "full",
+          "note": "Boundedness of variational supremum."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.pseudoInvQuad_eq_sSup_ratio",
+          "coverage": "full",
+          "note": "Equivalence with Eq. (2) ratio supremum."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.pseudoInvQuad_le",
+          "coverage": "full",
+          "note": "Upper bound characterization."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.pseudoInvQuad_nonneg",
+          "coverage": "full",
+          "note": "Nonnegativity of J_tilde."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.pseudoInvQuad_parallelogram",
+          "coverage": "full",
+          "note": "Parallelogram law for J_tilde."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.pseudoInvQuad_smul",
+          "coverage": "full",
+          "note": "Quadratic scaling."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.sq_le_pseudoInvQuad_mul",
+          "coverage": "full",
+          "note": "Variational quadratic inequality."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.theorem2_2_real_order_reversal",
+          "coverage": "full",
+          "note": "Real Theorem 2.2 order reversal."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.InfDimWSU25.section2_2_hilbert_factor_justification",
+          "coverage": "full",
+          "note": "Sec. 2.2 Hilbert-space factored operator justification Eqs. (15)-(26)."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper derives exact infinite-dimensional operator/form inequalities and leaves asymptotic MLE/sieve estimation rates as open discussion in Sec. 6.1."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper does not contain quantum circuits."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The paper does not analyze quantum algorithm or circuit resource costs."
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "paper_id": "TripartEUR20",
+  "source_sha256": "4db091581d83368f7a8212941230c01a160a78e526974f2484480f1bf455227a",
+  "library_commit": "ec2ec36350444e3267b71ad4cb85a0a70b1ae925",
+  "dimensions": {
+    "math": {
+      "target": "Tripartite quantum-memory-assisted entropic uncertainty relation Theorem 1 Eqs. (9)-(13), weak monotonicity Eq. (25), tightness condition Eq. (14), Ming et al. comparison Eqs. (7)-(8), and Sec. IV QSK/SSA consequences.",
+      "boundary": "Proves the unconditionally valid corrected Theorem 1 bound, the exact validity regime of printed Eq. (9) (delta >= 0 or pure states), weak monotonicity, Eqs. (10)-(12), Eq. (14), and Ming et al. comparison via Qatlib von Neumann entropy, and mechanically disproves printed Eq. (9)/(13), QSK Eq. (23), and Sec. IV.B SSA criterion on an explicit 3-qubit Pauli state (e001). Parameterized family case-study plots (Sec. III.A-C) are not separately instantiated.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.TripartEUR20.weak_monotonicity_half_nonneg": {
+              "coverage": "full",
+              "note": "Proves Eq. (25) weak monotonicity via Qatlib."
+            },
+            "QatlibQuantumInformation.Papers.TripartEUR20.pure_tripartite_sum_cond_eq_zero": {
+              "coverage": "full",
+              "note": "Proves S(A|B) + S(A|C) = 0 on pure tripartite states."
+            },
+            "QatlibQuantumInformation.Papers.TripartEUR20.qConditionalEnt_eq_marginal_sub_qMutualInfo": {
+              "coverage": "full",
+              "note": "Proves S(X|B) = S(X) - I(X:B)."
+            },
+            "QatlibQuantumInformation.Papers.TripartEUR20.half_cond_add_delta_eq": {
+              "coverage": "full",
+              "note": "Proves exact delta identity."
+            },
+            "QatlibQuantumInformation.Papers.TripartEUR20.eq10_eq11_eq12_tripartite_bounds": {
+              "coverage": "full",
+              "note": "Proves intermediate bounds Eqs. (10)-(12)."
+            },
+            "QatlibQuantumInformation.Papers.TripartEUR20.corrected_theorem1_tripartite_qma_eur": {
+              "coverage": "full",
+              "note": "Proves unconditionally valid corrected Theorem 1."
+            },
+            "QatlibQuantumInformation.Papers.TripartEUR20.printed_theorem1_valid_when_delta_nonneg_or_pure": {
+              "coverage": "full",
+              "note": "Proves exact validity region of printed Eq. (9)."
+            },
+            "QatlibQuantumInformation.Papers.TripartEUR20.counterexample_post_measurement_states_exact": {
+              "coverage": "full",
+              "note": "Exact post-measurement 3-qubit states for counterexample e001."
+            },
+            "QatlibQuantumInformation.Papers.TripartEUR20.erratum_printed_theorem1_qsk_and_ssa_counterexample": {
+              "coverage": "full",
+              "note": "Mechanically disproves printed Eq. (9)/(13), QSK bound Eq. (23), and Sec. IV.B SSA criterion on a 3-qubit state (e001)."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.TripartEUR20.eq14_tightness_criterion": {
+              "coverage": "full",
+              "note": "Proves Eq. (14) tightness characterization."
+            },
+            "QatlibQuantumInformation.Papers.TripartEUR20.ming_vs_eq12_difference": {
+              "coverage": "full",
+              "note": "Proves exact difference with Ming et al. Eqs. (7)-(8)."
+            }
+          }
+        },
+        "c003": {
+          "core": false,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.TripartEUR20.counterexample_post_measurement_states_exact": {
+              "coverage": "full",
+              "note": "Exact post-measurement 3-qubit states for counterexample e001."
+            },
+            "QatlibQuantumInformation.Papers.TripartEUR20.erratum_printed_theorem1_qsk_and_ssa_counterexample": {
+              "coverage": "full",
+              "note": "Mechanically disproves printed Eq. (9)/(13), QSK bound Eq. (23), and Sec. IV.B SSA criterion on a 3-qubit state (e001)."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "The paper studies finite-dimensional tripartite entropic inequalities without asymptotic scaling claims."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "The paper does not contain quantum circuits."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "The paper does not analyze quantum algorithm or circuit resource costs."
+    }
+  }
+}

@@ -1,20 +1,27 @@
 {
-  "base_metadata_commit": "9512a35f8cfd566015ac6a2fd8132f43fe795d73",
-  "candidate_library_commit": "66f4b75313cbcb222729c03e82202bb30b5322d6",
+  "base_metadata_commit": "032265c01e125b8aba6f230c4504e9e748c98416",
+  "candidate_library_commit": "ec2ec36350444e3267b71ad4cb85a0a70b1ae925",
   "retained_papers": {
     "AsympEUR15": "d17b804ea808b966c1bb9d3409301b02b8490435785b49b2c005296149e3ac5d",
     "AxisymClone10": "c979e451a0d6413b1abe3a818ce66c75ba26663dfb3266c984de4a9dd7a817d7",
     "BiasedEUR23": "9f561dca75f15b500bdf404f79ad92e496e9cfaad20928097e89a7312d7f5cb4",
+    "CoherentTUR25": "bbc5431b1d948952c6496305081153752acd9a4273608cd89e9fb56b51f2a1e4",
+    "CuriositiesUR20": "799e7322626ac8cfeb6617587fdd33fcfa70c0eb4fcf531891a3a6c0fa6ce521",
     "DiscordUpper12": "44f1a650011509c42dc3ce30858d5956235ccfd528d3ebce9f8511907cd76a15",
+    "FineGrainEUR12": "a4b7254c484beb5a778ddc602fe06350cf140b2b2d210ba2016feabe0ccc2ae3",
     "HighOrderEUR07": "931aa3e485d932c68eb0533e07af686d4685f96dd348c1ab344385ec456d8c0e",
     "InferredVarUR22": "f19dddee78a37a741bc48097a205fa79609ec979a2bcee4a3ae1f8019a50db87",
     "JointLocMeas11": "3db095c122f66fc7db913161b41c2308a9881459e207c85ccd9760f702cbc4e5",
     "JointMeasEUR15": "d1b14650dddfefa2cb25b48ed399e6f54ca6f8335c277301b030efc424d114f4",
     "ParamMultiUR23": "6f94b1554701f25ae3d4548bcbbf37e99ed2fddde94400c2c8de4c94b76f2dab",
+    "PseudoHermUR24": "427f8c47591e9b667070f2d6939a5e92cc5f9ce5ab66bd32782783eaa5d01b20",
     "SkewInfoUR24": "0688ec5fb6616fdda550dd9a94986021490ca49f2c3bed4b55e04178480830dd",
     "StrongerUR25": "25d85e1c44f31323e6fb98f16e1beed2b4da4070b69025069b396e997d41c843",
     "SumURMUS26": "7c8d5a5816d7196568addae19c0182b68d3c7844f0b6671a4d2a2a3f8dee5d7a",
     "SumUncertWeak26": "895f7597a78e3bf968fa65092e948de8c65ac2985c969a9ae8127caa7dac2694",
+    "ThermoFlowUR24": "c3cfec1b31655c8268ae7fa90bd3eb30c58c088a4e1320c1038f1c2add29bab7",
+    "TightSkewUR20": "2684475f514835cadb9e08f44d8d80f7d283295900443ab05ae05ab33bd47018",
+    "WYDInfoUR09": "0087a9ae34bec8d1db4455d6ca8dfc63a903f2be6aa8d3be2d9b83651ab9eace",
     "WignerPermSym16": "666ea4f427166aa00b3c3475cd50fa7999f07a0d987862aaa555a5137b32d6a4"
   }
 }
