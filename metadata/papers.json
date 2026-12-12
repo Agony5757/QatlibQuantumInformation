@@ -294,6 +294,26 @@
     "title": "A Tight High-Order Entropic Quantum Uncertainty Relation With Applications",
     "year": "2007"
   },
+  "IncompatGMS26": {
+    "arxiv_id": "2603.25345",
+    "authors": [
+      "Lucas E. A. Porto",
+      "Lucas Tendick",
+      "Daniel Cavalcanti",
+      "Roope Uola",
+      "Marco Túlio Quintino"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "file": "metadata/papers/IncompatGMS26.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.IncompatGMS26.IncompatibilityGMS"
+    ],
+    "supplemental_results": 0,
+    "theorems": 34,
+    "title": "Can every set of incompatible measurements lead to genuine multipartite steering?",
+    "year": "2026"
+  },
   "InfDimWSU25": {
     "arxiv_id": "2305.09309",
     "authors": [
@@ -470,6 +490,24 @@
     "title": "Experimental investigation of direct non-Hermitian measurement and uncertainty relation towards high-dimensional quantum domain",
     "year": "2024"
   },
+  "RevMultiUR23": {
+    "arxiv_id": "2308.13332",
+    "authors": [
+      "Xiao Zheng",
+      "Ai-Ling Ji",
+      "Guo-Feng Zhang"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "file": "metadata/papers/RevMultiUR23.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.RevMultiUR23.ReverseMultipleUR"
+    ],
+    "supplemental_results": 0,
+    "theorems": 24,
+    "title": "Stronger Reverse Uncertainty Relation for Multiple Incompatible Observables",
+    "year": "2023"
+  },
   "SkewInfoUR24": {
     "arxiv_id": "2402.03159",
     "authors": [
@@ -615,6 +653,24 @@
     "theorems": 11,
     "title": "Tightening the tripartite quantum memory assisted entropic uncertainty relation",
     "year": "2020"
+  },
+  "TripleCanonUR14": {
+    "arxiv_id": "1407.0083",
+    "authors": [
+      "Spiros Kechrimparis",
+      "Stefan Weigert"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "doi": "10.1103/PhysRevA.90.062118",
+    "file": "metadata/papers/TripleCanonUR14.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.TripleCanonUR14.TripleCanonicalUR"
+    ],
+    "supplemental_results": 0,
+    "theorems": 22,
+    "title": "Heisenberg Uncertainty Relation for Three Canonical Observables",
+    "year": "2014"
   },
   "UnitaryUR18": {
     "arxiv_id": "1711.08112",

@@ -553,6 +553,50 @@
           "rating_source": "paper_record"
         }
       ]
+    },
+    {
+      "id": "arxiv:1407.0083",
+      "aliases": [
+        "doi:10.1103/physreva.90.062118"
+      ],
+      "source_version": "1407.0083v2",
+      "source_sha256": "c31b5c57ef3ec549c74c9633fdf31c66df225335f8de4de0b7e4009209a24247",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/TripleCanonUR14.json",
+          "lean_commit": "e13a3db670715ffdec1e78d1df7e33d0f1d875af",
+          "rating_source": "paper_record"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2603.25345",
+      "aliases": [],
+      "source_version": "2603.25345v1",
+      "source_sha256": "6313b43ac43a938b90176ac0fd553294dd6ac5eb33922eb2c503a1e157231d32",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/IncompatGMS26.json",
+          "lean_commit": "e13a3db670715ffdec1e78d1df7e33d0f1d875af",
+          "rating_source": "paper_record"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2308.13332",
+      "aliases": [],
+      "source_version": "2308.13332v1",
+      "source_sha256": "795f46ba377bdc59f90b60ece335f45e6c26bf27e403ee0f922105c32547d72a",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/RevMultiUR23.json",
+          "lean_commit": "e13a3db670715ffdec1e78d1df7e33d0f1d875af",
+          "rating_source": "paper_record"
+        }
+      ]
     }
   ]
 }

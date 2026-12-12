@@ -1,0 +1,129 @@
+{
+  "paper_id": "IncompatGMS26",
+  "source_sha256": "6313b43ac43a938b90176ac0fd553294dd6ac5eb33922eb2c503a1e157231d32",
+  "library_commit": "e13a3db670715ffdec1e78d1df7e33d0f1d875af",
+  "dimensions": {
+    "math": {
+      "target": "End Matter Lemmas 1-4 (kernel inclusion, unitary right-invariance, full-Schmidt-rank positive linear left inverse, permutation-invariant factorized state is symmetric tensor power), Theorem 1 (one-sided DI equivalence Eq. 13 plus GHZ and W state instances), Theorem 2 (incompatibility of noisy Pauli X, Y at visibility 2^(-1/4), explicit 4x4 PSD decomposition Eqs. 14-16, and universal non-GMS for arbitrary states and k >= 2 untrusted parties), and Theorem 3 (Eq. 11 iff non-GMS Eq. 9 for all states).",
+      "boundary": "Formally proves all four End Matter Lemmas and Theorems 1-3 in full finite-dimensional generality, including explicit GHZ and W state families, explicit analytic 4x4 PSD verification of Eqs. (14)-(16), extra-measurement preservation for k >= 2 untrusted parties, and maximally entangled witness converse for Theorem 3. Numerical SDP visibility thresholds discussed qualitatively in the discussion are outside the analytic theorems.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.IncompatGMS26.lemma1_psd_sum_ker": {
+              "coverage": "full",
+              "note": "End Matter Lemma 1."
+            },
+            "QatlibQuantumInformation.Papers.IncompatGMS26.lemma2_psd_sum_unitary_right_inv": {
+              "coverage": "full",
+              "note": "End Matter Lemma 2."
+            },
+            "QatlibQuantumInformation.Papers.IncompatGMS26.lemma3_full_schmidt_positive_left_inverse": {
+              "coverage": "full",
+              "note": "End Matter Lemma 3."
+            },
+            "QatlibQuantumInformation.Papers.IncompatGMS26.lemma4_perm_invariant_product_is_tensor_power": {
+              "coverage": "full",
+              "note": "End Matter Lemma 4."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.IncompatGMS26.theorem1_one_sided_di_iff": {
+              "coverage": "full",
+              "note": "Theorem 1 general n-party equivalence."
+            },
+            "QatlibQuantumInformation.Papers.IncompatGMS26.theorem1_incompat_iff_gms": {
+              "coverage": "full",
+              "note": "Theorem 1 contrapositive form."
+            },
+            "QatlibQuantumInformation.Papers.IncompatGMS26.theorem1_ghz": {
+              "coverage": "full",
+              "note": "Explicit GHZ state instance for all m >= 2."
+            },
+            "QatlibQuantumInformation.Papers.IncompatGMS26.theorem1_w_state": {
+              "coverage": "full",
+              "note": "Explicit W state instance for all m >= 2."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.IncompatGMS26.theorem2_noisyPauli_incompatible": {
+              "coverage": "full",
+              "note": "Noisy Pauli X, Y incompatibility at eta = 2^(-1/4)."
+            },
+            "QatlibQuantumInformation.Papers.IncompatGMS26.thm2G_nonneg": {
+              "coverage": "full",
+              "note": "Positivity of Eq. (14) operators."
+            },
+            "QatlibQuantumInformation.Papers.IncompatGMS26.thm2H_nonneg": {
+              "coverage": "full",
+              "note": "Positivity of Eq. (15) operators."
+            },
+            "QatlibQuantumInformation.Papers.IncompatGMS26.thm2G_sum_b": {
+              "coverage": "full",
+              "note": "No-signaling marginal of Eq. (14)."
+            },
+            "QatlibQuantumInformation.Papers.IncompatGMS26.thm2H_sum_a": {
+              "coverage": "full",
+              "note": "No-signaling marginal of Eq. (15)."
+            },
+            "QatlibQuantumInformation.Papers.IncompatGMS26.theorem2_eq16_decomp": {
+              "coverage": "full",
+              "note": "Exact Eq. (16) operator decomposition."
+            },
+            "QatlibQuantumInformation.Papers.IncompatGMS26.theorem2_admits_eq10": {
+              "coverage": "full",
+              "note": "Eq. (10) decomposition witness."
+            },
+            "QatlibQuantumInformation.Papers.IncompatGMS26.theorem2_noisyPauli_no_gms": {
+              "coverage": "full",
+              "note": "Universal non-GMS for any tripartite or n-partite state."
+            },
+            "QatlibQuantumInformation.Papers.IncompatGMS26.extra_measurements_preserve_nonGMS": {
+              "coverage": "full",
+              "note": "Extension to arbitrary k >= 2 untrusted parties."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.IncompatGMS26.theorem3_two_sided_di_iff": {
+              "coverage": "full",
+              "note": "Theorem 3 exact equivalence between Eq. (11) and universal non-GMS Eq. (9)."
+            },
+            "QatlibQuantumInformation.Papers.IncompatGMS26.eq10_implies_eq11": {
+              "coverage": "full",
+              "note": "Inclusion Eq. (10) => Eq. (11)."
+            },
+            "QatlibQuantumInformation.Papers.IncompatGMS26.leftSteerOp_maxEntangled": {
+              "coverage": "full",
+              "note": "Maximally entangled state converse witness."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "The paper proves exact finite-dimensional and finite-party steering-incompatibility characterizations with no asymptotic limit claims."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "The paper contains no quantum gate circuit constructions."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "The paper does not analyze quantum circuit or algorithmic resource costs."
+    }
+  }
+}
