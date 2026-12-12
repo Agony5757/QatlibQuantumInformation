@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "batch": 5,
+  "field": "D08",
+  "ordinal_range": [
+    33,
+    40
+  ],
+  "tracking_csv_sha256": "ddbfc233346fe82935da6775695aec07377a7887bad9dc24d2e5b99a69eb8baf",
+  "short_plan_issue": "https://github.com/Agony5757/QatlibQuantumInformation/issues/12",
+  "records": [
+    {
+      "field_ordinal": 33,
+      "arxiv_id": "quant-ph/0511091",
+      "source_version": "quant-ph/0511091v3",
+      "qatlas_id": "qa_01m0qtxd83qc1fjha99nyy76pe",
+      "source_pdf_sha256": "b4832b96c86e6e4b975dd46ef72eb9195e65e24993726d2a936787bf677920f0",
+      "title": "Time-energy and time-entropy uncertainty relations in dissipative quantum dynamics",
+      "disposition": "admitted",
+      "paper_id": "DissTimeUR06",
+      "reason": "Proves exact Schrödinger-sharpened time-energy uncertainty relations, general unitary-dissipative time-energy and time-entropy speed limits via the operator inner product space, occupation probability rate bounds, and steepest-entropy-ascent orthogonal projection inequalities."
+    },
+    {
+      "field_ordinal": 34,
+      "arxiv_id": "1805.07772",
+      "source_version": "1805.07772v2",
+      "qatlas_id": "qa_01m0qv6x6zfcy98xjbjg1zncek",
+      "doi": "10.1103/PhysRevLett.122.100401",
+      "source_pdf_sha256": "de342cd6df0e675eb9ac8a5d3f3a7c39143587fe6594c38ef171110c041e93ee",
+      "title": "Entropic Energy-Time Uncertainty Relation",
+      "disposition": "admitted",
+      "paper_id": "TimeEnergyEUR19",
+      "reason": "Proves Rényi and von Neumann entropic energy-time uncertainty relations with quantum memory and relative entropy of asymmetry for general time-independent Hamiltonians, exact non-uniform von Neumann identity and saturation conditions, memory splitting, and multi-time quantum speed limit corollaries."
+    },
+    {
+      "field_ordinal": 35,
+      "arxiv_id": "2408.09082",
+      "source_version": "2408.09082v1",
+      "qatlas_id": "qa_01m0qvgnbp1da2naqr1qx4vvec",
+      "doi": "10.1007/s11128-024-04510-x",
+      "source_pdf_sha256": "0c21c69b67f393b38f907622239f2bd38c22f7b6c3014d93ffa938049b7ae19a",
+      "title": "The quantum uncertainty relations of quantum channels",
+      "disposition": "admitted",
+      "paper_id": "ChannelCohUR24",
+      "reason": "Proves qubit quantum channel uncertainty relations for relative entropy of coherence (Theorem 1 via Choi states and Lemma 1) and for unitary channels with l1-norm of coherence (Theorem 2 via spherical triangle sine inequality Lemma 2), with exact saturation conditions and channel examples."
+    },
+    {
+      "field_ordinal": 36,
+      "arxiv_id": "2508.10670",
+      "source_version": "2508.10670v1",
+      "qatlas_id": "qa_01m0qvjtntnsmvgd3xh14hyckv",
+      "source_pdf_sha256": "7c435d6f028551e99771ee17c4b6f5ff5dd8365a26033d7af72410c8442cdbdf",
+      "title": "Measurement Incompatibility Based In-equivalence Between Bell and Network Nonlocality",
+      "disposition": "admitted",
+      "paper_id": "NetIncompat25",
+      "reason": "Proves Theorems 1-7 characterizing measurement incompatibility requirements for linear and star n-local networks and full network nonlocality via Busch's compatibility criterion, BRGP/star inequalities, and parent-POVM local hidden variable decompositions."
+    },
+    {
+      "field_ordinal": 37,
+      "arxiv_id": "1809.01052",
+      "source_version": "1809.01052v2",
+      "qatlas_id": "qa_01m0qv782nf0rkyb9k23qkz2dz",
+      "doi": "10.1088/1751-8121/ab03f3",
+      "source_pdf_sha256": "9394c83358f9df0ca29700cc5f392a2be3291a311613ac9fe971a0bf3f9e0652",
+      "title": "Continuous-variable entropic uncertainty relations",
+      "disposition": "screened_out",
+      "reason": "Special-issue review article (Secs. 2-3); its new results in Secs. 4-5 are explicitly conditional on unproved global-minimum and concavity assumptions (Eq. (71)) or presented as open conjectures (Conjectures 1-4)."
+    },
+    {
+      "field_ordinal": 38,
+      "arxiv_id": "2307.13202",
+      "source_version": "2307.13202v1",
+      "qatlas_id": "qa_01m0qveqdxgaqvn6pwxaqy2qs1",
+      "doi": "10.1103/PhysRevA.108.012211",
+      "source_pdf_sha256": "2f9d1a8319c214f009b4fa30bcbca00ba00fdbab5a6f1f3e539bf10852fcb09e",
+      "title": "Entropic uncertainty relations with quantum memory in a multipartite scenario",
+      "disposition": "admitted",
+      "paper_id": "MultiQMAEUR23",
+      "reason": "Proves multipartite multi-measurement quantum-memory-assisted entropic uncertainty relations (Lemma 1 and Theorems 1-3) for m measurements partitioned across n quantum memories, MUB tightness comparisons, and Pauli specializations."
+    },
+    {
+      "field_ordinal": 39,
+      "arxiv_id": "0910.3473",
+      "source_version": "0910.3473v3",
+      "qatlas_id": "qa_01m0qv010x6tkrcdw56sz8dw21",
+      "doi": "10.1088/1751-8113/47/4/045302",
+      "source_pdf_sha256": "54c33532cb76007cfa4f13010f407ccb8ce5a9bf566f8117aabfd87d2ecc8b37",
+      "title": "Purity and Gaussianity bounded uncertainty relation",
+      "disposition": "screened_out",
+      "reason": "Relies on a numerical root-finding protocol (Eqs. (27)-(29)) and an empirical curve-fit approximation f_app(g, mu) (Eq. (34)) for g < 1 without rigorous analytic proof of global optimality or the approximate bound."
+    },
+    {
+      "field_ordinal": 40,
+      "arxiv_id": "1807.06818",
+      "source_version": "1807.06818v1",
+      "qatlas_id": "qa_01m0qv71zwydh42nt0fpc99gfs",
+      "doi": "10.1002/andp.201800080",
+      "source_pdf_sha256": "b3fc1c9e4a9d74185369cec7fd7a83116118a23b7af0317cc37039cf83411200",
+      "title": "Effects of Hawking radiation on the entropic uncertainty in a Schwarzschild space-time",
+      "disposition": "screened_out",
+      "reason": "Phenomenological curved-spacetime physical model numerically evaluating existing entropic uncertainty bounds under Hawking radiation in Schwarzschild space-time, with no original mathematical theorem."
+    }
+  ]
+}
