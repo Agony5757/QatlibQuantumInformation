@@ -1,0 +1,303 @@
+{
+  "id": "DFTUncert08",
+  "cite_key": "DFTUncert08",
+  "title": "Uncertainty Relation for the Discrete Fourier Transform",
+  "authors": [
+    "Serge Massar",
+    "Philippe Spindel"
+  ],
+  "year": "2008",
+  "arxiv_id": "0710.0723",
+  "doi": "10.1103/PhysRevLett.100.190401",
+  "venue": "Physical Review Letters 100, 190401 (2008)",
+  "summary": "Proves the Massar-Spindel uncertainty relation for any pair of unitary operators U, V on an arbitrary (finite- or infinite-dimensional) complex Hilbert space obeying the Weyl commutation relation U V = exp(i Phi) V U: Appendix B Lemma 1 Eq. (B8) for the sine/cosine operator commutator, Appendix B Lemma 2 Eq. (B15), Theorem 1 Eq. (19)/(B4) ((1 + 2 A) Delta U^2 Delta V^2 + A^2 (Delta U^2 + Delta V^2) >= A^2 with A = tan(Phi/2)) via Concepts.ObservableVariance.PureStateVariance, and the exact anticommuting Pauli/d=2 limit Delta U^2 + Delta V^2 >= 1 (Eq. 4). Also formalizes the explicit d x d DFT clock, shift, parity, and Harper Hamiltonian matrix algebra on ZMod d (Eqs. 5-12, C4-C6), basis eigenstate saturation, and proves both the corrected Appendix A Lemma 1 localization bound (Delta U^2 <= sin^2 delta + 4 epsilon <= delta^2 + 4 epsilon) and an explicit d = 2 counterexample disproving the printed bound Delta U^2 <= delta^2 + 2 epsilon (e001), alongside the sign/min-max typo in Theorems 2-3 & Eq. (C3) (e002).",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/0710.0723v2",
+    "version": "v2",
+    "sha256": "a521a1f9c0e218d4e3ce3bfd6975801bfccf85752e890753ba973abb8f4acbd1"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. IV-V & Appendix B, Theorem 1, Eqs. (4), (19), (B4)-(B17), pp. 3-5, 9-11",
+      "statement": "For any two unitary operators U, V on a complex Hilbert space obeying U V = exp(i Phi) V U with 0 <= Phi < pi and A = tan(Phi / 2), every normalized pure state satisfies (1 + 2 A) Delta U^2 Delta V^2 + A^2 (Delta U^2 + Delta V^2) >= A^2 (proved via Hermitian sine/cosine operators C_U, S_U, C_V, S_V, Appendix B Lemmas 1-2, and Robertson's inequality); in the anticommuting limit Phi = pi (U V = -V U), Delta U^2 + Delta V^2 >= 1.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. II, V & Appendix C, Eqs. (5)-(12), (20)-(21), (C4)-(C6), pp. 2, 4-5, 11-12",
+      "statement": "The d-dimensional DFT clock and shift unitaries U, V satisfy U V = exp(2 pi i / d) V U, computational basis states saturate Theorem 1 with (Delta U^2, Delta V^2) = (0, 1), and the parity involution P satisfies P^2 = 1, P^dagger = P, P U P = U^dagger, P V P = V^dagger, and commutes with the Harper Hamiltonian H(theta) = -cos(theta) C_U - sin(theta) C_V whose extreme eigenstates trace the exact minimum-uncertainty boundary (Theorems 2-3, with minor sign/min-max typos documented in e002).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Appendix A, Lemma 1, p. 7",
+      "statement": "States epsilon-localized in an angular window of half-width delta satisfy an explicit upper bound on the circular dispersion Delta U^2 in terms of delta and epsilon (printed bound delta^2 + 2 epsilon is false due to omitted negative tail cos(theta_j) = -1 outside the window and proof typo 1 - cos^2 delta = 2 sin^2(delta/2), repaired unconditionally to sin^2 delta + 4 epsilon <= delta^2 + 4 epsilon, see e001).",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DFTUncert08.cosOp_isSymmetric",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves C_U = (U + U^dagger)/2 is symmetric (Hermitian)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DFTUncert08.sinOp_isSymmetric",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves S_U = (U - U^dagger)/(2i) is symmetric (Hermitian)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DFTUncert08.cosOp_sq_add_sinOp_sq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves C_U^2 + S_U^2 = I (Eq. B5)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DFTUncert08.unitaryDisp_eq_sum_variances",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves exact dispersion decomposition Delta U^2 = Delta C_U^2 + Delta S_U^2 and 0 <= Delta U^2 <= 1 (Appendix B, p. 10)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DFTUncert08.lemmaB1_sin_commutator",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves Appendix B Lemma 1 Eq. (B8): [S_U, S_V] = -i tan(Phi/2) (C_U C_V + C_V C_U)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DFTUncert08.lemmaB2_cos_product_lower_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves Appendix B Lemma 2 Eq. (B15): Re <C_U psi, C_V psi> >= sqrt(1 - Delta U^2) sqrt(1 - Delta V^2) - Delta U Delta V."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DFTUncert08.theorem1_weyl_unitary_ur",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves Massar-Spindel Theorem 1 Eq. (19)/(B4) on any complex inner product space."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DFTUncert08.pauli_anticommuting_limit_eq4",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves the Phi = pi (U V = -V U) anticommuting limit Eq. (4): Delta U^2 + Delta V^2 >= 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DFTUncert08.dft_weyl_and_parity_relations",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves unitarity, Weyl commutation Eq. (8), parity involution, and [P, H(theta)] = 0 (Eqs. C4-C6) on ZMod d."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DFTUncert08.dft_basis_state_saturation",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves exact basis eigenstate saturation (Delta U^2, Delta V^2) = (0, 1) (Eqs. 11-12)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DFTUncert08.appendixA_lemma1_corrected",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves the unconditionally valid corrected Appendix A Lemma 1 bound Delta U^2 <= sin^2 delta + 4 epsilon <= delta^2 + 4 epsilon."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DFTUncert08.erratum_appendixA_lemma1_counterexample",
+      "claims": [
+        "c003"
+      ],
+      "note": "Explicit d = 2 quantum state witness disproving the printed Appendix A Lemma 1 bound delta^2 + 2 epsilon (e001)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DFTUncert08.IsUnitaryPair.adj",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Structure projection for formal adjoint of a bounded unitary pair."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DFTUncert08.IsUnitaryPair.left_inv",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Structure projection for left inverse U^dagger U = I."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DFTUncert08.IsUnitaryPair.right_inv",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Structure projection for right inverse U U^dagger = I."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "Bounded unitary operator pair abstraction IsUnitaryPair on arbitrary complex inner product spaces compatible with Concepts.ObservableVariance.PureStateVariance.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c003"
+      ],
+      "classification": "counterexample",
+      "summary": "Appendix A Lemma 1 (p. 7) claims that any state in U_delta(epsilon) (with probability at least 1 - epsilon in an angular interval of half-width delta) satisfies |<U>|^2 >= (1 - epsilon)^2 cos^2 delta >= cos^2 delta - 2 epsilon and hence Delta U^2 <= delta^2 + 2 epsilon (also printing the trigonometric typo 1 - cos^2 delta = 2 sin^2(delta/2) instead of sin^2 delta). Because cos(2 pi j / d) can equal -1 outside the window, the true unconditional bound is Delta U^2 <= sin^2 delta + 4 epsilon <= delta^2 + 4 epsilon. For d = 2, psi = (sqrt(3/4), sqrt(1/4)) with delta = 0 and epsilon = 1/4 satisfies |psi_0|^2 = 3/4 = 1 - epsilon yet <psi|U|psi> = 1/2, giving Delta U^2 = 3/4 > 1/2 = delta^2 + 2 epsilon.",
+      "source": {
+        "locator": "Appendix A, Lemma 1, p. 7 of arXiv:0710.0723v2",
+        "evidence_urls": [
+          "https://arxiv.org/abs/0710.0723v2"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Mechanically disproved on dftU 2 in erratum_appendixA_lemma1_counterexample and unconditionally repaired to sin^2 delta + 4 epsilon <= delta^2 + 4 epsilon in appendixA_lemma1_corrected."
+      },
+      "repair": {
+        "status": "unrepaired"
+      }
+    },
+    {
+      "id": "e002",
+      "claims": [
+        "c002"
+      ],
+      "classification": "typo",
+      "summary": "In Sec. V Theorems 2-3 and Appendix C Eq. (C3), the Harper Hamiltonian is defined as H(theta) = -cos(theta) C_U - sin(theta) C_V so maximizing cos(theta)<C_U> + sin(theta)<C_V> equals -h_min (with h_min < 0), whereas the text inconsistently mixes h_min and h_max signs.",
+      "source": {
+        "locator": "Sec. V Theorems 2-3 & Appendix C Eq. (C3), pp. 4-5, 11 of arXiv:0710.0723v2",
+        "evidence_urls": [
+          "https://arxiv.org/abs/0710.0723v2"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Direct inspection of Eq. (21) and Appendix C Eq. (C3) in arXiv:0710.0723v2."
+      },
+      "repair": {
+        "status": "unrepaired"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "target": "ObsVariance",
+      "kind": "related",
+      "locator": "Appendix B",
+      "note": "Reuses Heisenberg-Robertson uncertainty relation from Concepts.ObservableVariance.PureStateVariance."
+    },
+    {
+      "target": "UnitaryUR18",
+      "kind": "related",
+      "locator": "Sec. IV",
+      "note": "Both establish state-dependent uncertainty relations for unitary operators."
+    }
+  ],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ec2ec36350444e3267b71ad4cb85a0a70b1ae925",
+    "note": "Proves Theorem 1 Eq. (19) and Appendix B Lemmas 1-2 in full generality on arbitrary complex Hilbert spaces, the anticommuting Pauli limit Eq. (4), the explicit d x d DFT clock/shift/parity/Harper algebra and eigenstate saturation, and both the corrected Appendix A Lemma 1 bound and a formal d = 2 counterexample to the printed bound (e001). Spectral characterization of Harper ground states (Theorems 2-3) and the continuous-limit asymptotic expansion (Sec. VI) are not formalized."
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "B",
+      "target": "Massar-Spindel Theorem 1 Eq. (19) and Appendix B Lemmas 1-2 for Weyl-commuting unitaries, Pauli anticommuting limit Eq. (4), d x d DFT clock/shift/parity/Harper algebra and basis saturation (Eqs. 5-12, C4-C6), and Appendix A Lemma 1 localization bound.",
+      "boundary": "Theorem 1 Eq. (19), Appendix B Lemmas 1-2, and the Pauli limit Eq. (4) are proved on arbitrary complex Hilbert spaces; the d x d DFT algebra, parity symmetry, and basis saturation are proved completely; Appendix A Lemma 1 is both unconditionally repaired to sin^2 delta + 4 epsilon <= delta^2 + 4 epsilon and mechanically disproved in its printed delta^2 + 2 epsilon form (e001). Spectral Harper ground-state boundary Theorems 2-3 (which carry sign typo e002) and Sec. VI continuous-limit asymptotics are not formalized.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DFTUncert08.appendixA_lemma1_corrected",
+          "coverage": "full",
+          "note": "Unconditionally valid corrected Appendix A Lemma 1 bound Delta U^2 <= sin^2 delta + 4 epsilon <= delta^2 + 4 epsilon."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DFTUncert08.cosOp_isSymmetric",
+          "coverage": "full",
+          "note": "Symmetry of cosine operator C_U."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DFTUncert08.cosOp_sq_add_sinOp_sq",
+          "coverage": "full",
+          "note": "Identity C_U^2 + S_U^2 = I (Eq. B5)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DFTUncert08.dft_basis_state_saturation",
+          "coverage": "full",
+          "note": "Exact computational basis saturation Eqs. (11)-(12)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DFTUncert08.dft_weyl_and_parity_relations",
+          "coverage": "full",
+          "note": "Exact d x d DFT clock/shift unitarity, Weyl commutation Eq. (8), parity involution, and [P, H(theta)] = 0 (Eqs. C4-C6)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DFTUncert08.erratum_appendixA_lemma1_counterexample",
+          "coverage": "full",
+          "note": "Formal d = 2 counterexample disproving printed delta^2 + 2 epsilon bound (e001)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DFTUncert08.lemmaB1_sin_commutator",
+          "coverage": "full",
+          "note": "Appendix B Lemma 1 Eq. (B8)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DFTUncert08.lemmaB2_cos_product_lower_bound",
+          "coverage": "full",
+          "note": "Appendix B Lemma 2 Eq. (B15)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DFTUncert08.pauli_anticommuting_limit_eq4",
+          "coverage": "full",
+          "note": "Exact Phi = pi Pauli anticommuting limit Eq. (4)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DFTUncert08.sinOp_isSymmetric",
+          "coverage": "full",
+          "note": "Symmetry of sine operator S_U."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DFTUncert08.theorem1_weyl_unitary_ur",
+          "coverage": "full",
+          "note": "Full Massar-Spindel Theorem 1 Eq. (19)/(B4) on arbitrary complex Hilbert spaces."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DFTUncert08.unitaryDisp_eq_sum_variances",
+          "coverage": "full",
+          "note": "Dispersion decomposition Delta U^2 = Delta C_U^2 + Delta S_U^2."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper focuses on finite-d and exact operator uncertainty relations; the informal large-d discussion is illustrative rather than a formal asymptotic theorem."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper does not contain quantum circuits."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The paper does not analyze quantum algorithm or circuit resource costs."
+    }
+  }
+}

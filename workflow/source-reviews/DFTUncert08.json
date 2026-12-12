@@ -1,0 +1,91 @@
+{
+  "paper_id": "DFTUncert08",
+  "source_sha256": "a521a1f9c0e218d4e3ce3bfd6975801bfccf85752e890753ba973abb8f4acbd1",
+  "library_commit": "ec2ec36350444e3267b71ad4cb85a0a70b1ae925",
+  "dimensions": {
+    "math": {
+      "target": "Massar-Spindel Theorem 1 Eq. (19) and Appendix B Lemmas 1-2 for Weyl-commuting unitaries, Pauli anticommuting limit Eq. (4), d x d DFT clock/shift/parity/Harper algebra and basis saturation (Eqs. 5-12, C4-C6), and Appendix A Lemma 1 localization bound.",
+      "boundary": "Theorem 1 Eq. (19), Appendix B Lemmas 1-2, and the Pauli limit Eq. (4) are proved on arbitrary complex Hilbert spaces; the d x d DFT algebra, parity symmetry, and basis saturation are proved completely; Appendix A Lemma 1 is both unconditionally repaired to sin^2 delta + 4 epsilon <= delta^2 + 4 epsilon and mechanically disproved in its printed delta^2 + 2 epsilon form (e001). Spectral Harper ground-state boundary Theorems 2-3 (which carry sign typo e002) and Sec. VI continuous-limit asymptotics are not formalized.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.DFTUncert08.cosOp_isSymmetric": {
+              "coverage": "full",
+              "note": "Symmetry of cosine operator C_U."
+            },
+            "QatlibQuantumInformation.Papers.DFTUncert08.sinOp_isSymmetric": {
+              "coverage": "full",
+              "note": "Symmetry of sine operator S_U."
+            },
+            "QatlibQuantumInformation.Papers.DFTUncert08.cosOp_sq_add_sinOp_sq": {
+              "coverage": "full",
+              "note": "Identity C_U^2 + S_U^2 = I (Eq. B5)."
+            },
+            "QatlibQuantumInformation.Papers.DFTUncert08.unitaryDisp_eq_sum_variances": {
+              "coverage": "full",
+              "note": "Dispersion decomposition Delta U^2 = Delta C_U^2 + Delta S_U^2."
+            },
+            "QatlibQuantumInformation.Papers.DFTUncert08.lemmaB1_sin_commutator": {
+              "coverage": "full",
+              "note": "Appendix B Lemma 1 Eq. (B8)."
+            },
+            "QatlibQuantumInformation.Papers.DFTUncert08.lemmaB2_cos_product_lower_bound": {
+              "coverage": "full",
+              "note": "Appendix B Lemma 2 Eq. (B15)."
+            },
+            "QatlibQuantumInformation.Papers.DFTUncert08.theorem1_weyl_unitary_ur": {
+              "coverage": "full",
+              "note": "Full Massar-Spindel Theorem 1 Eq. (19)/(B4) on arbitrary complex Hilbert spaces."
+            },
+            "QatlibQuantumInformation.Papers.DFTUncert08.pauli_anticommuting_limit_eq4": {
+              "coverage": "full",
+              "note": "Exact Phi = pi Pauli anticommuting limit Eq. (4)."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.DFTUncert08.dft_weyl_and_parity_relations": {
+              "coverage": "full",
+              "note": "Exact d x d DFT clock/shift unitarity, Weyl commutation Eq. (8), parity involution, and [P, H(theta)] = 0 (Eqs. C4-C6)."
+            },
+            "QatlibQuantumInformation.Papers.DFTUncert08.dft_basis_state_saturation": {
+              "coverage": "full",
+              "note": "Exact computational basis saturation Eqs. (11)-(12)."
+            }
+          }
+        },
+        "c003": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.DFTUncert08.appendixA_lemma1_corrected": {
+              "coverage": "full",
+              "note": "Unconditionally valid corrected Appendix A Lemma 1 bound Delta U^2 <= sin^2 delta + 4 epsilon <= delta^2 + 4 epsilon."
+            },
+            "QatlibQuantumInformation.Papers.DFTUncert08.erratum_appendixA_lemma1_counterexample": {
+              "coverage": "full",
+              "note": "Formal d = 2 counterexample disproving printed delta^2 + 2 epsilon bound (e001)."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "The paper focuses on finite-d and exact operator uncertainty relations; the informal large-d discussion is illustrative rather than a formal asymptotic theorem."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "The paper does not contain quantum circuits."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "The paper does not analyze quantum algorithm or circuit resource costs."
+    }
+  }
+}

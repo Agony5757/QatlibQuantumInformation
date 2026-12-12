@@ -1,0 +1,159 @@
+{
+  "paper_id": "InfDimWSU25",
+  "source_sha256": "fbf814fdd48e07ef6029e6f6e6865927166a66ceed393be7438f33d170453c02",
+  "library_commit": "ec2ec36350444e3267b71ad4cb85a0a70b1ae925",
+  "dimensions": {
+    "math": {
+      "target": "Pseudo-inverse forms of PSD sesquilinear/bilinear forms (Sec. 2 Lemma 2.1, Theorem 2.2, Sec. 2.2), infinite-dimensional classical and quantum Cramer-Rao inequalities and SLD attainability (Secs. 3-4 Theorems 3.1, 4.1, 4.3), and infinite-dimensional WSU measurement errors, soundness, and strengthened error-error uncertainty relations (Sec. 5 Lemmas 5.1-5.4, Theorems 5.5-5.6).",
+      "boundary": "Section 2 pseudo-inverse theory (real and complex Lemma 2.1, Theorem 2.2, Sec. 2.2 Hilbert justification) is proved in full generality on arbitrary infinite-dimensional spaces. Sections 3-5 main theorems (Theorems 3.1, 4.1, 4.3, Lemmas 5.1 & 5.3, Theorems 5.5 & 5.6) are proved on abstract infinite-dimensional Hilbert estimation models, while concrete trace-class operator spaces T_0(H), spectral integrals of unbounded self-adjoint operators (Lemmas 4.2, 5.2, 5.4), and Kadison-Schwarz/complex-RLD dominance are encapsulated as explicit model hypotheses.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.cauchy_schwarz": {
+              "coverage": "full",
+              "note": "Real Cauchy-Schwarz inequality."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.parallelogram": {
+              "coverage": "full",
+              "note": "Real parallelogram law."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.eq_zero_of_null": {
+              "coverage": "full",
+              "note": "Null-space invariance Eq. (7)."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.pseudoInvQuad_bddAbove": {
+              "coverage": "full",
+              "note": "Boundedness of variational supremum."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.pseudoInvQuad_nonneg": {
+              "coverage": "full",
+              "note": "Nonnegativity of J_tilde."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.pseudoInvQuad_le": {
+              "coverage": "full",
+              "note": "Upper bound characterization."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.sq_le_pseudoInvQuad_mul": {
+              "coverage": "full",
+              "note": "Variational quadratic inequality."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.pseudoInvQuad_eq_sSup_ratio": {
+              "coverage": "full",
+              "note": "Equivalence with Eq. (2) ratio supremum."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.pseudoInvQuad_smul": {
+              "coverage": "full",
+              "note": "Quadratic scaling."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.pseudoInvQuad_parallelogram": {
+              "coverage": "full",
+              "note": "Parallelogram law for J_tilde."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.lemma2_1_real_pseudoInv": {
+              "coverage": "full",
+              "note": "Real Lemma 2.1."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.RealPSDForm.theorem2_2_real_order_reversal": {
+              "coverage": "full",
+              "note": "Real Theorem 2.2 order reversal."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.ComplexPSDForm.cauchy_schwarz": {
+              "coverage": "full",
+              "note": "Complex Cauchy-Schwarz Eq. (8)."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.ComplexPSDForm.inPseudoInvDom_iff_real": {
+              "coverage": "full",
+              "note": "Real/complex domain equivalence."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.ComplexPSDForm.pseudoInvQuad_eq_real": {
+              "coverage": "full",
+              "note": "Real/complex supremum equality."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.ComplexPSDForm.lemma2_1_complex_pseudoInv": {
+              "coverage": "full",
+              "note": "Complex Lemma 2.1 via polarization Eq. (13)."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.ComplexPSDForm.theorem2_2_complex_order_reversal": {
+              "coverage": "full",
+              "note": "Complex Theorem 2.2 order reversal."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.section2_2_hilbert_factor_justification": {
+              "coverage": "full",
+              "note": "Sec. 2.2 Hilbert-space factored operator justification Eqs. (15)-(26)."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.InfDimWSU25.ClassicalScoreModel.theorem3_1_classical_cramer_rao": {
+              "coverage": "full",
+              "note": "Theorem 3.1 infinite-dimensional classical Cramer-Rao inequality Eq. (37)."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.QuantumEstimationModel.theorem4_1_quantum_cramer_rao": {
+              "coverage": "restricted",
+              "note": "Theorem 4.1 J^M <= J^S <= J^{R,R} Eq. (49) for abstract POVM contractions (Kadison-Schwarz contraction bound taken as model field)."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.QuantumEstimationModel.theorem4_3_sld_attainability": {
+              "coverage": "restricted",
+              "note": "Theorem 4.3 SLD attainability Eq. (61) assuming spectral-measure norm-preservation Lemma 4.2."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.InfDimWSU25.QuantumEstimationModel.lemma5_1_sld_pseudoInv_eq_var": {
+              "coverage": "full",
+              "note": "Lemma 5.1 Eq. (67) under dense SLD range Eq. (70)."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.QuantumEstimationModel.lemma5_3_wsu_error_nonneg": {
+              "coverage": "full",
+              "note": "Lemma 5.3 Eqs. (85)-(87) nonnegativity of WSU measurement errors."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.QuantumEstimationModel.theorem5_5_wsu_soundness": {
+              "coverage": "restricted",
+              "note": "Theorem 5.5 Eqs. (94)-(95) soundness under spectral-measure fixed-point hypothesis Eq. (103)."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.QuantumEstimationModel.theorem5_6_strengthened_wsu_uncertainty": {
+              "coverage": "restricted",
+              "note": "Theorem 5.6 Eqs. (105)-(108) strengthened WSU error-error uncertainty relation under explicit complex-RLD hypothesis completing the paper's proof."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.QuantumEstimationModel.rldCov_re_eq_sldCov": {
+              "coverage": "full",
+              "note": "Re C_theta(A, B) = C_theta^S(A, B)."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.QuantumEstimationModel.rldCov_diag": {
+              "coverage": "full",
+              "note": "C_theta(A, A) = sigma_theta(A)^2."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.QuantumEstimationModel.obsDiff_eq_centered": {
+              "coverage": "full",
+              "note": "Centering invariance of d_theta<A>."
+            },
+            "QatlibQuantumInformation.Papers.InfDimWSU25.QuantumEstimationModel.centered_orth_one": {
+              "coverage": "full",
+              "note": "Orthogonality of A' to 1 in L_h^2(theta)."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "The paper derives exact infinite-dimensional operator/form inequalities and leaves asymptotic MLE/sieve estimation rates as open discussion in Sec. 6.1."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "The paper does not contain quantum circuits."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "The paper does not analyze quantum algorithm or circuit resource costs."
+    }
+  }
+}

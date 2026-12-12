@@ -319,6 +319,86 @@
           "rating_source": "paper_record"
         }
       ]
+    },
+    {
+      "id": "arxiv:2005.02109",
+      "aliases": [
+        "doi:10.1103/physreva.102.052227"
+      ],
+      "source_version": "2005.02109v2",
+      "source_sha256": "4db091581d83368f7a8212941230c01a160a78e526974f2484480f1bf455227a",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/TripartEUR20.json",
+          "lean_commit": "ec2ec36350444e3267b71ad4cb85a0a70b1ae925",
+          "rating_source": "paper_record"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:0710.0723",
+      "aliases": [
+        "doi:10.1103/physrevlett.100.190401"
+      ],
+      "source_version": "0710.0723v2",
+      "source_sha256": "a521a1f9c0e218d4e3ce3bfd6975801bfccf85752e890753ba973abb8f4acbd1",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/DFTUncert08.json",
+          "lean_commit": "ec2ec36350444e3267b71ad4cb85a0a70b1ae925",
+          "rating_source": "paper_record"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2305.09309",
+      "aliases": [
+        "doi:10.1093/ptep/ptaf137"
+      ],
+      "source_version": "2305.09309v3",
+      "source_sha256": "fbf814fdd48e07ef6029e6f6e6865927166a66ceed393be7438f33d170453c02",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/InfDimWSU25.json",
+          "lean_commit": "ec2ec36350444e3267b71ad4cb85a0a70b1ae925",
+          "rating_source": "paper_record"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:1711.08112",
+      "aliases": [
+        "doi:10.1103/physrevlett.120.230402"
+      ],
+      "source_version": "1711.08112v3",
+      "source_sha256": "c4d29ea0ad28aabf48cfec3a34ec826b2ce944dfc1ab96396b70b1766d7c0644",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/UnitaryUR18.json",
+          "lean_commit": "ec2ec36350444e3267b71ad4cb85a0a70b1ae925",
+          "rating_source": "paper_record"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2006.05671",
+      "aliases": [
+        "doi:10.1088/1751-8121/ac0c5c"
+      ],
+      "source_version": "2006.05671v1",
+      "source_sha256": "e149bacddc7e36342fc6ab141b749ddb5eac1e125980ad42879407192703867d",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/GPTEUR20.json",
+          "lean_commit": "ec2ec36350444e3267b71ad4cb85a0a70b1ae925",
+          "rating_source": "paper_record"
+        }
+      ]
     }
   ]
 }

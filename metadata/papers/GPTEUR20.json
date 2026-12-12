@@ -1,0 +1,448 @@
+{
+  "id": "GPTEUR20",
+  "cite_key": "GPTEUR20",
+  "title": "Entropic Uncertainty Relations in a Class of Generalized Probabilistic Theories",
+  "authors": [
+    "Ryo Takakura",
+    "Takayuki Miyadera"
+  ],
+  "year": "2020",
+  "arxiv_id": "2006.05671",
+  "doi": "10.1088/1751-8121/ac0c5c",
+  "venue": "Journal of Physics A: Mathematical and Theoretical 54, 315302 (2021)",
+  "summary": "Formalizes the complete theory of Takakura and Miyadera (2020) reusing Concepts.ShannonEntropy.ConditionalEntropy: the min-entropy vs. Shannon entropy bound and Landau-Pollak to entropic preparation uncertainty relation (PUR) Eq. (3.1.4) in nats and bits, its quantum Deutsch specialization Eqs. (3.1.5)-(3.1.6), the Buscemi-type entropic measurement uncertainty relation (MUR) Theorems 3.2.1 and 3.3.1 (Eq. 3.2.13) unified cleanly over all self-dual and weakly self-dual GPTs via Markov data processing, and the complete regular polygon theory family Omega_n (n >= 3) and disc Omega_infty in R^3 including self-duality (odd n and n = infty), weak self-duality via pi/n rotation (even n), exact eigenstate identities (Eq. 3.2.7), all four outcome-pair formulas of Tables 1-3, convex-hull lifting Eqs. (3.3.14)-(3.3.16), and exact tight orthogonal-measurement constants for n = 4 (mod 8) (Eq. 3.3.19), n = 0 (mod 8) (Eq. 3.3.20), and n = infty (Eq. 3.3.21).",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2006.05671v1",
+    "version": "v1",
+    "sha256": "e149bacddc7e36342fc6ab141b749ddb5eac1e125980ad42879407192703867d"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. 3.1, Eqs. (3.1.2)-(3.1.6), pp. 6-8",
+      "statement": "For any finite-outcome measurements in a GPT satisfying the Landau-Pollak-type bound max_x a_x(omega) + max_y b_y(omega) <= gamma, the Shannon entropies satisfy H(A(omega)) + H(B(omega)) >= -2 log(gamma / 2) via exp(-H(p)) <= max_x p(x) and AM-GM, recovering Deutsch's quantum bound 2 log(2 / (1 + c)) for rank-1 PVMs.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. 3.2-3.3, Theorems 3.2.1 & 3.3.1, Eqs. (3.2.7)-(3.2.13), pp. 8-11",
+      "statement": "In any transitive self-dual GPT (Theorem 3.2.1) and any weakly self-dual regular polygon GPT (Theorem 3.3.1), every state-space entropic PUR H(A(omega)) + H(B(omega)) >= Gamma implies the Buscemi-type entropic MUR N(M^A; A) + N(M^B; B) >= H(A|M) + H(B|M) >= Gamma for every approximate joint measurement M.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. 2.3 & Sec. 3.3, Tables 1-3, Eqs. (2.3.3)-(2.3.9), (3.3.14)-(3.3.21), pp. 5-6, 11-13",
+      "statement": "In the regular polygon theories Omega_n (n >= 3) and disc Omega_infty in R^3, the effect-state sums on pure vertices obey the closed-form trigonometric identities of Tables 1-3, lift to all mixed states by convexity, and for orthogonal binary measurements (theta_i - theta_j = pi / 2) achieve exact maxima gamma = 1 + r_n^2 / sqrt(2) when n = 4 (mod 8), gamma = 1 + 1 / sqrt(2) when n = 0 (mod 8), and gamma = 1 + 1 / sqrt(2) for n = infty.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.exp_neg_shannonEntropyNat_le_of_forall_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves exp(-H(p)) <= M for any probability distribution bounded above by M."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.landau_pollak_entropic_pur_nat",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves Eq. (3.1.4) Landau-Pollak to entropic PUR in nats."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.landau_pollak_entropic_pur_bit",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves Eq. (3.1.4) Landau-Pollak to entropic PUR in bits."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.quantum_landau_pollak_pair",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves quantum Landau-Pollak inequality Eq. (3.1.5) for unit vectors."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.quantum_deutsch_entropic_pur",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves Deutsch's entropic PUR Eq. (3.1.6)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.gptJointProb_marginalRight",
+      "claims": [
+        "c002"
+      ],
+      "note": "Computes marginal probability <u, m_xhat> of the GPT joint distribution Eq. (3.2.9)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.gptJointProb_nonneg",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves nonnegativity of the GPT joint probability distribution Eq. (3.2.9)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.gptEntropicNoiseNat_eq_sum_state_entropy",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves Eq. (3.2.11) identity expressing N(M; E) as weighted state entropy average."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.gptEntropicNoiseNat_marginalLeft_ge",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves classical data-processing inequality H(A|M^A) >= H(A|M) via condEntropyNat_ge_of_markov."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.gptEntropicNoiseNat_marginalRight_ge",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves classical data-processing inequality H(B|M^B) >= H(B|M) via condEntropyNat_ge_of_markov."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.theorem3_2_1_gpt_entropic_mur_nat",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves Theorems 3.2.1 and 3.3.1 (Eq. 3.2.13) in nats for self-dual and weakly self-dual GPTs."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.theorem3_2_1_gpt_entropic_mur_bit",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves Theorems 3.2.1 and 3.3.1 in bits."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.landau_pollak_gpt_entropic_pur_and_mur",
+      "claims": [
+        "c001",
+        "c002"
+      ],
+      "note": "Unified Landau-Pollak entropic PUR and MUR (Eqs. 3.1.4, 3.3.17, 3.3.18)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.polyRadius_sq",
+      "claims": [
+        "c003"
+      ],
+      "note": "Exact identity r_n^2 = 1 / cos(pi/n) for n >= 3 (Eq. 2.3.4)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.poly_even_weaklySelfDual_eigenstate",
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "note": "Proves weak self-duality via pi/n rotation and eigenstate identity Eq. (3.2.7) for even-sided polygons (Theorem 3.3.1)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.poly_odd_selfDual_eigenstate",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves self-duality and eigenstate identity for odd-sided polygons (Eq. 2.3.6)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.disc_selfDual_eigenstate",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves self-duality and eigenstate identity for the disc n = infty (Eq. 2.3.9)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.table1_even_polygon_sums",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves all four trigonometric identities in Table 1 (even n)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.table2_odd_polygon_sums",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves all four trigonometric identities in Table 2 (odd n)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.table3_disc_sums",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves all four trigonometric identities in Table 3 (disc n = infty)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.convex_hull_sum_effect_le",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves convex-hull lifting from pure vertices to arbitrary mixed states (Eqs. 3.3.14-3.3.16)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.eq3_3_19_mod8_eq4_gamma",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves exact orthogonal-measurement maximum Eq. (3.3.19) for n = 4 (mod 8)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.eq3_3_20_mod8_eq0_gamma",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves exact orthogonal-measurement maximum Eq. (3.3.20) for n = 0 (mod 8)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.eq3_3_21_disc_gamma",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves exact orthogonal-measurement maximum Eq. (3.3.21) for the disc n = infty."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.inner_vec3",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Euclidean inner product formula on R^3 = EuclideanSpace R (Fin 3)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.GPTMeasurement.effect_mem",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Structure projection for GPTMeasurement effect cone membership."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.GPTMeasurement.sum_eq_unit",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Structure projection for GPTMeasurement normalization sum = u."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.WeaklySelfDualGPT.coneIso_unit",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Structure projection for unit-preserving cone isomorphism."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.WeaklySelfDualGPT.effect_eq_zero_of_unit_inner_eq_zero",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Structure projection for faithful unit functional on effect cone."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.WeaklySelfDualGPT.effect_nonneg_on_state",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Structure projection for nonnegativity of effects on states."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.WeaklySelfDualGPT.normalize_effect_mem",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Structure projection for normalized effect-to-state map."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.WeaklySelfDualGPT.unit_inner_effect_nonneg",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Structure projection for nonnegativity of <u, e>."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.WeaklySelfDualGPT.unit_norm_sq",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Structure projection for <u, u> = 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.WeaklySelfDualGPT.unit_on_state",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Structure projection for <u, omega> = 1."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "WeaklySelfDualGPT and GPTMeasurement abstractions unifying self-dual GPTs (Theorem 3.2.1) and weakly self-dual even-sided regular polygon GPTs (Theorem 3.3.1), together with R^3 Euclidean inner-product helpers.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "errata": [],
+  "relations": [
+    {
+      "target": "ShannonEntropy",
+      "kind": "related",
+      "locator": "Sec. 3.1-3.2",
+      "note": "Reuses Shannon entropy, conditional entropy, and Markov data-processing inequality from Concepts.ShannonEntropy.ConditionalEntropy."
+    },
+    {
+      "target": "JointMeasEUR15",
+      "kind": "related",
+      "locator": "Sec. 3.2",
+      "note": "Generalizes Buscemi-type entropic measurement uncertainty relations to transitive self-dual and regular-polygon GPTs."
+    }
+  ],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ec2ec36350444e3267b71ad4cb85a0a70b1ae925",
+    "note": "Formally proves all main results of Takakura-Miyadera (2020): Sec. 3.1 Landau-Pollak entropic PUR and Deutsch quantum bound, Sec. 3.2-3.3 Theorems 3.2.1 and 3.3.1 via WeaklySelfDualGPT and Markov data processing, and Sec. 2.3/3.3 regular polygon realizations, Tables 1-3, convex-hull lifting, and exact orthogonal-measurement maxima Eqs. (3.3.19)-(3.3.21). Background citation Proposition 2.2.1 (from Takakura-Miyadera 2006.02092) and guessing-error asymptotic equivalence Eq. (3.2.12) (from Buscemi et al. 2014) are cited context rather than proved in the paper."
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "A",
+      "target": "Landau-Pollak entropic PUR (Sec. 3.1 Eqs. 3.1.2-3.1.6), Buscemi-type entropic MUR Theorems 3.2.1 and 3.3.1 (Sec. 3.2-3.3 Eq. 3.2.13) in self-dual and regular-polygon GPTs, and exact regular-polygon Tables 1-3, convex-hull lifting, and orthogonal-measurement constants Eqs. (3.3.19)-(3.3.21).",
+      "boundary": "All original theorems and concrete regular-polygon/disc calculations of Takakura-Miyadera (2020) are proved completely in Lean; cited external background results (Proposition 2.2.1 from Takakura-Miyadera 2006.02092 and Eq. 3.2.12 from Buscemi et al. 2014) are outside the paper's own proofs.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.convex_hull_sum_effect_le",
+          "coverage": "full",
+          "note": "Convex-hull lifting Eqs. (3.3.14)-(3.3.16)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.disc_selfDual_eigenstate",
+          "coverage": "full",
+          "note": "Disc self-duality and eigenstate identity."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.eq3_3_19_mod8_eq4_gamma",
+          "coverage": "full",
+          "note": "Exact tight constant Eq. (3.3.19) for n = 4 (mod 8)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.eq3_3_20_mod8_eq0_gamma",
+          "coverage": "full",
+          "note": "Exact tight constant Eq. (3.3.20) for n = 0 (mod 8)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.eq3_3_21_disc_gamma",
+          "coverage": "full",
+          "note": "Exact tight constant Eq. (3.3.21) for n = infty."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.exp_neg_shannonEntropyNat_le_of_forall_le",
+          "coverage": "full",
+          "note": "Proves exp(-H(p)) <= M."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.gptEntropicNoiseNat_eq_sum_state_entropy",
+          "coverage": "full",
+          "note": "Exact Eq. (3.2.11) identity."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.gptEntropicNoiseNat_marginalLeft_ge",
+          "coverage": "full",
+          "note": "Data processing H(A|M^A) >= H(A|M)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.gptEntropicNoiseNat_marginalRight_ge",
+          "coverage": "full",
+          "note": "Data processing H(B|M^B) >= H(B|M)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.gptJointProb_marginalRight",
+          "coverage": "full",
+          "note": "Marginal identity for Eq. (3.2.9)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.gptJointProb_nonneg",
+          "coverage": "full",
+          "note": "Nonnegativity of joint probabilities."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.landau_pollak_entropic_pur_bit",
+          "coverage": "full",
+          "note": "Proves Eq. (3.1.4) in bits."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.landau_pollak_entropic_pur_nat",
+          "coverage": "full",
+          "note": "Proves Eq. (3.1.4) in nats."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.landau_pollak_gpt_entropic_pur_and_mur",
+          "coverage": "full",
+          "note": "Combined Landau-Pollak entropic PUR and MUR."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.polyRadius_sq",
+          "coverage": "full",
+          "note": "Exact polygon radius Eq. (2.3.4)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.poly_even_weaklySelfDual_eigenstate",
+          "coverage": "full",
+          "note": "Even-sided polygon weak self-duality and eigenstate identity Eq. (3.2.7) (Theorem 3.3.1)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.poly_odd_selfDual_eigenstate",
+          "coverage": "full",
+          "note": "Odd-sided polygon self-duality and eigenstate identity."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.quantum_deutsch_entropic_pur",
+          "coverage": "full",
+          "note": "Proves Eq. (3.1.6) Deutsch entropic PUR."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.quantum_landau_pollak_pair",
+          "coverage": "full",
+          "note": "Proves Eq. (3.1.5) quantum Landau-Pollak bound."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.table1_even_polygon_sums",
+          "coverage": "full",
+          "note": "All four Table 1 identities."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.table2_odd_polygon_sums",
+          "coverage": "full",
+          "note": "All four Table 2 identities."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.table3_disc_sums",
+          "coverage": "full",
+          "note": "All four Table 3 identities."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.theorem3_2_1_gpt_entropic_mur_bit",
+          "coverage": "full",
+          "note": "Unified Theorem 3.2.1 & Theorem 3.3.1 in bits."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GPTEUR20.theorem3_2_1_gpt_entropic_mur_nat",
+          "coverage": "full",
+          "note": "Unified Theorem 3.2.1 & Theorem 3.3.1 (Eq. 3.2.13) in nats."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper proves exact finite-n and n = infty entropic inequalities without asymptotic rate claims."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper does not contain quantum circuits."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The paper does not analyze quantum algorithm or circuit resource costs."
+    }
+  }
+}

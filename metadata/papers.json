@@ -89,6 +89,24 @@
     "title": "Uncertainty relations: curiosities and inconsistencies",
     "year": "2020"
   },
+  "DFTUncert08": {
+    "arxiv_id": "0710.0723",
+    "authors": [
+      "Serge Massar",
+      "Philippe Spindel"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "doi": "10.1103/PhysRevLett.100.190401",
+    "file": "metadata/papers/DFTUncert08.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.DFTUncert08.DFTUncertainty"
+    ],
+    "supplemental_results": 1,
+    "theorems": 15,
+    "title": "Uncertainty Relation for the Discrete Fourier Transform",
+    "year": "2008"
+  },
   "DiscordUpper12": {
     "arxiv_id": "1111.3837",
     "authors": [
@@ -129,6 +147,24 @@
     "title": "Fine-grained lower limit of entropic uncertainty in the presence of quantum memory",
     "year": "2013"
   },
+  "GPTEUR20": {
+    "arxiv_id": "2006.05671",
+    "authors": [
+      "Ryo Takakura",
+      "Takayuki Miyadera"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "doi": "10.1088/1751-8121/ac0c5c",
+    "file": "metadata/papers/GPTEUR20.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.GPTEUR20.GPTEntropicUR"
+    ],
+    "supplemental_results": 1,
+    "theorems": 34,
+    "title": "Entropic Uncertainty Relations in a Class of Generalized Probabilistic Theories",
+    "year": "2020"
+  },
   "HighOrderEUR07": {
     "arxiv_id": "quant-ph/0612014",
     "authors": [
@@ -148,6 +184,23 @@
     "theorems": 16,
     "title": "A Tight High-Order Entropic Quantum Uncertainty Relation With Applications",
     "year": "2007"
+  },
+  "InfDimWSU25": {
+    "arxiv_id": "2305.09309",
+    "authors": [
+      "Ryosuke Nogami"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "doi": "10.1093/ptep/ptaf137",
+    "file": "metadata/papers/InfDimWSU25.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.InfDimWSU25.InfiniteDimWSU"
+    ],
+    "supplemental_results": 1,
+    "theorems": 55,
+    "title": "Extension of the Watanabe-Sagawa-Ueda uncertainty relation for measurement errors to infinite-dimensional systems",
+    "year": "2025"
   },
   "InferredVarUR22": {
     "arxiv_id": "1909.11486",
@@ -359,6 +412,48 @@
     "theorems": 21,
     "title": "Tighter uncertainty relations based on Wigner-Yanase skew information for observables and channels",
     "year": "2020"
+  },
+  "TripartEUR20": {
+    "arxiv_id": "2005.02109",
+    "authors": [
+      "H. Dolatkhah",
+      "S. Haseli",
+      "S. Salimi",
+      "A. S. Khorashad"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "doi": "10.1103/PhysRevA.102.052227",
+    "file": "metadata/papers/TripartEUR20.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.TripartEUR20.TripartiteQMAEUR"
+    ],
+    "supplemental_results": 0,
+    "theorems": 11,
+    "title": "Tightening the tripartite quantum memory assisted entropic uncertainty relation",
+    "year": "2020"
+  },
+  "UnitaryUR18": {
+    "arxiv_id": "1711.08112",
+    "authors": [
+      "Kok-Wei Bong",
+      "Nora Tischler",
+      "Raj B. Patel",
+      "Sabine Wollmann",
+      "Geoff J. Pryde",
+      "Michael J. W. Hall"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "doi": "10.1103/PhysRevLett.120.230402",
+    "file": "metadata/papers/UnitaryUR18.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.UnitaryUR18.UnitaryOverlapUR"
+    ],
+    "supplemental_results": 0,
+    "theorems": 20,
+    "title": "Strong unitary and overlap uncertainty relations: theory and experiment",
+    "year": "2018"
   },
   "WYDInfoUR09": {
     "arxiv_id": "0902.3729",
