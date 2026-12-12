@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "batch": 7,
+  "field": "D08",
+  "ordinal_range": [
+    49,
+    56
+  ],
+  "tracking_csv_sha256": "ddbfc233346fe82935da6775695aec07377a7887bad9dc24d2e5b99a69eb8baf",
+  "short_plan_issue": "https://github.com/Agony5757/QatlibQuantumInformation/issues/16",
+  "records": [
+    {
+      "field_ordinal": 49,
+      "arxiv_id": "1407.0083",
+      "source_version": "1407.0083v2",
+      "qatlas_id": "qa_01m0qv3erwjb1d7bkcr49ph251",
+      "doi": "10.1103/PhysRevA.90.062118",
+      "source_pdf_sha256": "c31b5c57ef3ec549c74c9633fdf31c66df225335f8de4de0b7e4009209a24247",
+      "title": "Heisenberg Uncertainty Relation for Three Canonical Observables",
+      "disposition": "admitted",
+      "paper_id": "TripleCanonUR14",
+      "reason": "Proves tight multiplicative (Eq. 5-6) and additive (Eq. 33) Heisenberg uncertainty relations for a Schrodinger triple (p, q, r = -q - p) of pairwise canonical observables, maximality (no 4 equi-commuting linear observables), threefold SL(2, Z) symmetry, and exact saturation by the squeezed state |Xi_0> with >10% vacuum undercut."
+    },
+    {
+      "field_ordinal": 50,
+      "arxiv_id": "2103.02514",
+      "source_version": "2103.02514v2",
+      "qatlas_id": "qa_01m0qvaqbw257x8vvkxk42zasa",
+      "doi": "10.1103/PhysRevA.103.052211",
+      "source_pdf_sha256": "db3e0f1e25e4cc5867d5f8e519b29d065ac308540a2cd496634bc96f4d6a3c35",
+      "title": "Heisenberg uncertainty relations for relativistic bosons",
+      "disposition": "screened_out",
+      "reason": "Relativistic quantum field PDE variational analysis whose general-mass eigenvalue equation (Eq. 12) has no analytic solution and is evaluated by numerical integration (Fig. 2), while its m=infinity and m=0 limits reproduce prior results from Refs. [2, 3]."
+    },
+    {
+      "field_ordinal": 51,
+      "arxiv_id": "quant-ph/0703118",
+      "source_version": "quant-ph/0703118v5",
+      "qatlas_id": "qa_01m0qtyjhaap9ggxsxtd6gsfzh",
+      "doi": "10.12743/quanta.v4i1.35",
+      "source_pdf_sha256": "0c09e86c98eb08e65a3f3bfe30cebb3ce800bcc2182bd6c114fa90480e7cd893",
+      "title": "Complementarity and the nature of uncertainty relations in Einstein-Bohr recoiling slit experiment",
+      "disposition": "screened_out",
+      "reason": "Interpretive physics analysis of the Einstein-Bohr recoiling double-slit gedanken experiment using heuristic order-of-magnitude estimates (Eqs. 22-25) and explicitly disclaiming rigorous width definitions and universal mathematical theorems (Sec. 3)."
+    },
+    {
+      "field_ordinal": 52,
+      "arxiv_id": "1511.04857",
+      "source_version": "1511.04857v2",
+      "qatlas_id": "qa_01m0qv4htx971c5e0p0hdf32m0",
+      "doi": "10.1103/RevModPhys.89.015002",
+      "source_pdf_sha256": "58d8129be02dfa2b58cb537e8073333799d2b7d094c931c029d2f0739e875891",
+      "title": "Entropic Uncertainty Relations and their Applications",
+      "disposition": "screened_out",
+      "reason": "Reviews of Modern Physics comprehensive review article surveying previously published entropic uncertainty relations and cryptographic applications rather than proving standalone new theorems."
+    },
+    {
+      "field_ordinal": 53,
+      "arxiv_id": "2603.25345",
+      "source_version": "2603.25345v1",
+      "qatlas_id": "qa_01m0qvmb3es3d4wtxma6xg8xjm",
+      "source_pdf_sha256": "6313b43ac43a938b90176ac0fd553294dd6ac5eb33922eb2c503a1e157231d32",
+      "title": "Can every set of incompatible measurements lead to genuine multipartite steering?",
+      "disposition": "admitted",
+      "paper_id": "IncompatGMS26",
+      "reason": "Proves Lemmas 1-4 and Theorems 1-3 characterizing measurement incompatibility vs. genuine multipartite steering: equivalence in 1-sided DI scenarios (Theorem 1), explicit incompatible noisy Pauli X/Y counterexample preventing k-sided (k > 1) GMS for any n-partite state (Theorem 2, Eqs. 14-16), and exact necessary and sufficient Eq. (11) characterization (Theorem 3)."
+    },
+    {
+      "field_ordinal": 54,
+      "arxiv_id": "2308.13332",
+      "source_version": "2308.13332v1",
+      "qatlas_id": "qa_01m0qvetat4fx77w24m1fkyram",
+      "source_pdf_sha256": "795f46ba377bdc59f90b60ece335f45e6c26bf27e403ee0f922105c32547d72a",
+      "title": "Stronger Reverse Uncertainty Relation for Multiple Incompatible Observables",
+      "disposition": "admitted",
+      "paper_id": "RevMultiUR23",
+      "reason": "Proves bilinear operator inner-product Cauchy-Schwarz (Eqs. 6-10), finite reverse uncertainty relations (Eqs. 14, 16, 17) fixing Mondal's divergence, purity lower bound (Sec. II.C), and unified auxiliary-operator recursive reverse uncertainty relations for N incompatible observables (Eqs. 4, 22-27)."
+    },
+    {
+      "field_ordinal": 55,
+      "arxiv_id": "1707.06044",
+      "source_version": "1707.06044v2",
+      "qatlas_id": "qa_01m0qv62jjccfyd1y7n8s56nc9",
+      "doi": "10.1103/PhysRevA.96.062123",
+      "source_pdf_sha256": "bd4929e8180b258cc83118216805ef1eb05f1bfe6223191c885066a9be89b655",
+      "title": "Experimental investigation of multi-observable uncertainty relations",
+      "disposition": "screened_out",
+      "reason": "Pure single-photon optical experimental test verifying seven previously published multi-observable uncertainty relations with no new mathematical theorem."
+    },
+    {
+      "field_ordinal": 56,
+      "arxiv_id": "2006.03387",
+      "source_version": "2006.03387v4",
+      "qatlas_id": "qa_01m0qv9mkrvnxmkksvhw9bhs47",
+      "doi": "10.1088/1475-7516/2020/10/047",
+      "source_pdf_sha256": "ca9e945d2b551072e9cbd5f97794306c188532ae13700fdae544877009205901",
+      "title": "Entropic uncertainty relation in Garfinkle-Horowitz-Strominger dilation black hole",
+      "disposition": "screened_out",
+      "reason": "Phenomenological curved-spacetime numerical study evaluating existing Berta quantum-memory entropic uncertainty and key-rate formulas for Dirac fields in a GHS dilaton black hole, with no new general mathematical theorem."
+    }
+  ]
+}

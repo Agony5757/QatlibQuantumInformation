@@ -788,6 +788,71 @@
       "year": "2015",
       "locators": "Eqs. (1)-(7), Qubit distance relations, Supplement 3-qubit Lund-Wiseman circuit",
       "target": "对易近似下 rms 误差与扰动的 Lüders 直接检验恒等式 Eqs. (5)-(6)、Wasserstein 2-距离下界、qubit 精确距离-误差关系与 Branciard 圆界加强，以及 Supplement 三比特 Lund-Wiseman 电路与 8-outcome POVM 完整解析推导。"
+    },
+    {
+      "field": "D08",
+      "field_ordinal": 49,
+      "batch": 7,
+      "field_name": "不相容观测、联合可测性与不确定关系",
+      "paper_id": "TripleCanonUR14",
+      "arxiv_id": "1407.0083",
+      "source_version": "1407.0083v2",
+      "source_url": "https://arxiv.org/pdf/1407.0083v2",
+      "qatlas_id": "qa_01m0qv3erwjb1d7bkcr49ph251",
+      "doi": "10.1103/PhysRevA.90.062118",
+      "source_pdf_sha256": "c31b5c57ef3ec549c74c9633fdf31c66df225335f8de4de0b7e4009209a24247",
+      "title": "Heisenberg Uncertainty Relation for Three Canonical Observables",
+      "authors": [
+        "Spiros Kechrimparis",
+        "Stefan Weigert"
+      ],
+      "year": "2014",
+      "locators": "Secs. I-VI, Eqs. (1)-(15), (24)-(33)",
+      "target": "三元正则观测量 (p, q, r=-q-p) 的乘法（Eqs. 5-6）与加法（Eq. 33）紧不确定关系全局证明、四元极大性、三重 SL(2, Z) 对称群、压缩态 |Xi_0> 饱和及真空态 >10% 比较。"
+    },
+    {
+      "field": "D08",
+      "field_ordinal": 53,
+      "batch": 7,
+      "field_name": "不相容观测、联合可测性与不确定关系",
+      "paper_id": "IncompatGMS26",
+      "arxiv_id": "2603.25345",
+      "source_version": "2603.25345v1",
+      "source_url": "https://arxiv.org/pdf/2603.25345v1",
+      "qatlas_id": "qa_01m0qvmb3es3d4wtxma6xg8xjm",
+      "source_pdf_sha256": "6313b43ac43a938b90176ac0fd553294dd6ac5eb33922eb2c503a1e157231d32",
+      "title": "Can every set of incompatible measurements lead to genuine multipartite steering?",
+      "authors": [
+        "Lucas E. A. Porto",
+        "Lucas Tendick",
+        "Daniel Cavalcanti",
+        "Roope Uola",
+        "Marco Túlio Quintino"
+      ],
+      "year": "2026",
+      "locators": "Theorems 1-3, End Matter Lemmas 1-4, Eqs. (7)-(16)",
+      "target": "证明单未标定方测量不相容等价于真多体导引（Theorem 1 & Lemmas 1-4）、双/多未标定方噪声 Pauli X/Y 不相容但永不导致真多体导引的显式 4x4 PSD 分解反例（Theorem 2, Eqs. 14-16）及双未标定方 Eq. (11) 充要刻画（Theorem 3）。"
+    },
+    {
+      "field": "D08",
+      "field_ordinal": 54,
+      "batch": 7,
+      "field_name": "不相容观测、联合可测性与不确定关系",
+      "paper_id": "RevMultiUR23",
+      "arxiv_id": "2308.13332",
+      "source_version": "2308.13332v1",
+      "source_url": "https://arxiv.org/pdf/2308.13332v1",
+      "qatlas_id": "qa_01m0qvetat4fx77w24m1fkyram",
+      "source_pdf_sha256": "795f46ba377bdc59f90b60ece335f45e6c26bf27e403ee0f922105c32547d72a",
+      "title": "Stronger Reverse Uncertainty Relation for Multiple Incompatible Observables",
+      "authors": [
+        "Xiao Zheng",
+        "Ai-Ling Ji",
+        "Guo-Feng Zhang"
+      ],
+      "year": "2023",
+      "locators": "Secs. II-III, Eqs. (4)-(27)",
+      "target": "有限维密度矩阵双线性算符内积 Cauchy-Schwarz（Eqs. 6-10）、修复 Mondal 发散的新反向不确定关系（Eqs. 14, 16, 17）、纯度下界估计及统一递归辅助算符多观测量反向不确定关系框架（Eqs. 4, 22-27）。"
     }
   ]
 }
