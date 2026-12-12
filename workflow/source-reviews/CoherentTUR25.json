@@ -1,0 +1,97 @@
+{
+  "paper_id": "CoherentTUR25",
+  "source_sha256": "e09c7d5f5fa6b4e793ef906c5aa06bff81c3967ce5f2ee167e4552f7daf0e69c",
+  "library_commit": "66f4b75313cbcb222729c03e82202bb30b5322d6",
+  "dimensions": {
+    "math": {
+      "target": "Coherent-incoherent correspondence for Lindblad dynamics under [L_m, H] = omega_m L_m (Eqs. 7, 9-11, 16-17, C1), transferred quantum TURs and Eq. (27) entropy-production bound, and the 3-level coherent-jump model (Eq. 29).",
+      "boundary": "Unconditionally proves all algebraic and matrix-exponential CIC theorems in finite dimension, Eq. (27) inversion, and the 3-level model CIC/jump-rate identities. Continuous-time quantum-jump measure-theoretic integration, classical Cramer-Rao/large-deviation derivations of the underlying classical TURs (Eqs. 20-26), and numerical steady-state plots are not formalized.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.CoherentTUR25.eq7_jump_unitary_comm": {
+              "coverage": "full",
+              "note": "Unconditional matrix-exponential proof of Eq. (7)."
+            },
+            "QatlibQuantumInformation.Papers.CoherentTUR25.commute_H_LdagL": {
+              "coverage": "full",
+              "note": "Exact commutation [H, L_m^dag L_m] = 0."
+            },
+            "QatlibQuantumInformation.Papers.CoherentTUR25.commute_H_decayOp": {
+              "coverage": "full",
+              "note": "Exact commutation [H, D] = 0."
+            },
+            "QatlibQuantumInformation.Papers.CoherentTUR25.eqC1_effNoJumpProp_factor": {
+              "coverage": "full",
+              "note": "Exact Appendix C Eq. (C1) factorization."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.CoherentTUR25.cic_trajOp_phase_relation": {
+              "coverage": "full",
+              "note": "Exact inductive trajectory-operator phase relation."
+            },
+            "QatlibQuantumInformation.Papers.CoherentTUR25.cic_trajectory_probability_and_moments": {
+              "coverage": "full",
+              "note": "Exact equality of trajectory probabilities and observable moments (Eqs. 9-10)."
+            },
+            "QatlibQuantumInformation.Papers.CoherentTUR25.cic_jump_rate_and_entropy_flux": {
+              "coverage": "full",
+              "note": "Exact equality of jump rates, dynamical activity, and entropy flux (Eqs. 11, 16-17)."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.CoherentTUR25.eq27_entropy_production_lower_bound": {
+              "coverage": "partial_support",
+              "note": "Proves exact algebraic inversion Eq. (27); underlying classical TUR derivations (Eqs. 20-26) are not re-proved."
+            }
+          }
+        },
+        "c004": {
+          "core": false,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.CoherentTUR25.threeLevel_coherent_model_cic_and_eq29": {
+              "coverage": "full",
+              "note": "Verifies all CIC conditions and Eq. (29) jump rates; numerical plots in Fig. 2 are outside scope."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Long-time steady-state TUR limits and large-deviation scaling in Sec. III.",
+      "boundary": "Only the exact algebraic inversion Eq. (27) is formalized; steady-state T -> infinity large-deviation limits are not formalized.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.CoherentTUR25.eq27_entropy_production_lower_bound": {
+              "coverage": "partial_support",
+              "note": "Exact finite-time/steady-state inversion inequality Eq. (27)."
+            }
+          }
+        }
+      }
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "The paper studies continuous-measurement Lindblad master equations and thermodynamic uncertainty relations without gate-level quantum circuits."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "The paper does not analyze quantum algorithm or circuit resource costs."
+    }
+  }
+}

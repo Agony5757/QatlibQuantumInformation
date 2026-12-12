@@ -1,0 +1,87 @@
+{
+  "paper_id": "FineGrainEUR12",
+  "source_sha256": "1468b3308744b71c32b3dce66e6874078b252fadb3be7bdbdea0e933ec0559f3",
+  "library_commit": "66f4b75313cbcb222729c03e82202bb30b5322d6",
+  "dimensions": {
+    "math": {
+      "target": "Fine-grained memory-assisted entropic uncertainty bound for two-qubit maximally-mixed-marginal states (Eqs. 4-10), Li et al. Bell-diagonal analysis, and strict dominance over Berta et al. on Werner states.",
+      "boundary": "All two-qubit Bell-diagonal, Li et al. experimental state, and Werner-state analytical theorems are unconditionally proved (with symmetry-aware correction e001 and physicality tetrahedron e002). General bipartite states beyond maximally mixed marginals and abstract Oppenheim-Wehner game derivations are not formalized.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.FineGrainEUR12.disagreeProj_eq_half_sub": {
+              "coverage": "full",
+              "note": "Exact disagreement projector formula."
+            },
+            "QatlibQuantumInformation.Papers.FineGrainEUR12.disagreeProb_maxMixedMarginalState": {
+              "coverage": "full",
+              "note": "Exact disagreement probability for maximally mixed marginals."
+            },
+            "QatlibQuantumInformation.Papers.FineGrainEUR12.fineGrained_bellDiag_optimal_lower_bound": {
+              "coverage": "full",
+              "note": "Exact symmetry-corrected optimal lower bound for Bell-diagonal states (e001)."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.FineGrainEUR12.fineGrained_bellDiag_optimal_lower_bound": {
+              "coverage": "full",
+              "note": "Exact symmetry-corrected optimal lower bound for Bell-diagonal states (e001)."
+            },
+            "QatlibQuantumInformation.Papers.FineGrainEUR12.bellDiag_li_experiment_analysis": {
+              "coverage": "full",
+              "note": "Exact Li et al. experimental state evaluation."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.FineGrainEUR12.werner_disagreeProb_isotropic": {
+              "coverage": "full",
+              "note": "Isotropic Werner disagreement probability."
+            },
+            "QatlibQuantumInformation.Papers.FineGrainEUR12.werner_fineGrained_dominates_berta": {
+              "coverage": "full",
+              "note": "Strict dominance over Berta bound across Werner states."
+            },
+            "QatlibQuantumInformation.Papers.FineGrainEUR12.qkd_key_rate_fineGrained_vs_berta": {
+              "coverage": "full",
+              "note": "QKD key-rate comparison inequality."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "The paper evaluates single-copy two-qubit entropic uncertainty bounds without asymptotic scaling derivations."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "The paper does not contain gate-level quantum circuits."
+    },
+    "resource": {
+      "target": "QKD secret key rate lower-bound comparison between fine-grained and Berta et al. entropic uncertainty bounds.",
+      "boundary": "Proves the exact QKD key-rate comparison inequality on Werner states in qkd_key_rate_fineGrained_vs_berta; full finite-key cryptographic security reductions are outside the paper and formalization.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.FineGrainEUR12.qkd_key_rate_fineGrained_vs_berta": {
+              "coverage": "full",
+              "note": "Direct comparison of QKD key-rate lower bounds."
+            }
+          }
+        }
+      }
+    }
+  }
+}

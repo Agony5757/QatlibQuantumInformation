@@ -55,6 +55,40 @@
     "title": "Entropic Uncertainty for Biased Measurements",
     "year": "2023"
   },
+  "CoherentTUR25": {
+    "arxiv_id": "2505.09973",
+    "authors": [
+      "Tomohiro Nishiyama",
+      "Yoshihiko Hasegawa"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "file": "metadata/papers/CoherentTUR25.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.CoherentTUR25.CoherentIncoherentTUR"
+    ],
+    "supplemental_results": 1,
+    "theorems": 11,
+    "title": "Quantum Thermodynamic Uncertainty Relations without Quantum Corrections: A Coherent-Incoherent Correspondence Approach",
+    "year": "2025"
+  },
+  "CuriositiesUR20": {
+    "arxiv_id": "2010.08339",
+    "authors": [
+      "Krzysztof Urbanowski"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "doi": "10.3390/sym12101640",
+    "file": "metadata/papers/CuriositiesUR20.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.CuriositiesUR20.UncertaintyCuriosities"
+    ],
+    "supplemental_results": 1,
+    "theorems": 21,
+    "title": "Uncertainty relations: curiosities and inconsistencies",
+    "year": "2020"
+  },
   "DiscordUpper12": {
     "arxiv_id": "1111.3837",
     "authors": [
@@ -75,6 +109,25 @@
     "theorems": 28,
     "title": "Necessary and sufficient condition for saturating the upper bound of quantum discord",
     "year": "2012"
+  },
+  "FineGrainEUR12": {
+    "arxiv_id": "1205.0138",
+    "authors": [
+      "Tanumoy Pramanik",
+      "Prasenjit Chowdhury",
+      "Archan S. Majumdar"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "doi": "10.1103/PhysRevLett.110.020402",
+    "file": "metadata/papers/FineGrainEUR12.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.FineGrainEUR12.FineGrainedMemoryEUR"
+    ],
+    "supplemental_results": 1,
+    "theorems": 10,
+    "title": "Fine-grained lower limit of entropic uncertainty in the presence of quantum memory",
+    "year": "2013"
   },
   "HighOrderEUR07": {
     "arxiv_id": "quant-ph/0612014",
@@ -172,6 +225,36 @@
     "title": "Parameterized Multi-observable Sum Uncertainty Relations",
     "year": "2023"
   },
+  "PseudoHermUR24": {
+    "arxiv_id": "2407.05332",
+    "authors": [
+      "Yi-Tao Wang",
+      "Zhao-An Wang",
+      "Zhi-Peng Li",
+      "Xiao-Dong Zeng",
+      "Jia-Ming Ren",
+      "Wei Liu",
+      "Yuan-Ze Yang",
+      "Nai-Jie Guo",
+      "Lin-Ke Xie",
+      "Jun-You Liu",
+      "Yu-Hang Ma",
+      "Jian-Shun Tang",
+      "Chengjie Zhang",
+      "Chuan-Feng Li",
+      "Guang-Can Guo"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "file": "metadata/papers/PseudoHermUR24.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.PseudoHermUR24.PseudoHermitianUR"
+    ],
+    "supplemental_results": 1,
+    "theorems": 10,
+    "title": "Experimental investigation of direct non-Hermitian measurement and uncertainty relation towards high-dimensional quantum domain",
+    "year": "2024"
+  },
   "SkewInfoUR24": {
     "arxiv_id": "2402.03159",
     "authors": [
@@ -239,6 +322,65 @@
     "theorems": 26,
     "title": "Closer look at some sum uncertainty relations and related relations: Their weak points",
     "year": "2026"
+  },
+  "ThermoFlowUR24": {
+    "arxiv_id": "2406.11974",
+    "authors": [
+      "Pratik Sathe",
+      "Luis Pedro García-Pintos",
+      "Francesco Caravelli"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "file": "metadata/papers/ThermoFlowUR24.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.ThermoFlowUR24.EnergyFlowUR"
+    ],
+    "supplemental_results": 1,
+    "theorems": 10,
+    "title": "Quantum Uncertainty Relations for Thermodynamic Energy Flows",
+    "year": "2026"
+  },
+  "TightSkewUR20": {
+    "arxiv_id": "2002.11884",
+    "authors": [
+      "Limei Zhang",
+      "Ting Gao",
+      "Fengli Yan"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "doi": "10.1016/j.physleta.2020.127029",
+    "file": "metadata/papers/TightSkewUR20.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.TightSkewUR20.TightSkewUR"
+    ],
+    "supplemental_results": 1,
+    "theorems": 21,
+    "title": "Tighter uncertainty relations based on Wigner-Yanase skew information for observables and channels",
+    "year": "2020"
+  },
+  "WYDInfoUR09": {
+    "arxiv_id": "0902.3729",
+    "authors": [
+      "Dafa Li",
+      "Xiangrong Li",
+      "Feng Wang",
+      "Hongtao Huang",
+      "Xinxin Li",
+      "Leong Chuan Kwek"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "doi": "10.1103/PhysRevA.79.052106",
+    "file": "metadata/papers/WYDInfoUR09.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.WYDInfoUR09.WYDUncertainty"
+    ],
+    "supplemental_results": 1,
+    "theorems": 31,
+    "title": "Uncertainty relation of mixed states by means of Wigner-Yanase-Dyson information",
+    "year": "2009"
   },
   "WignerPermSym16": {
     "arxiv_id": "1504.03773",

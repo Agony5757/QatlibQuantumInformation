@@ -1,0 +1,285 @@
+{
+  "id": "TightSkewUR20",
+  "cite_key": "TightSkewUR20",
+  "title": "Tighter uncertainty relations based on Wigner-Yanase skew information for observables and channels",
+  "authors": [
+    "Limei Zhang",
+    "Ting Gao",
+    "Fengli Yan"
+  ],
+  "year": "2020",
+  "arxiv_id": "2002.11884",
+  "doi": "10.1016/j.physleta.2020.127029",
+  "venue": "Physics Letters A (arXiv:2002.11884v1)",
+  "summary": "Establishes tighter Wigner-Yanase skew-information sum uncertainty relations for arbitrary finite collections of observables and quantum channels. Proves unconditionally Lemmas 1-3 (Eqs. 9-11), the Hilbert-space vector bound Eq. (13), Theorem 1 (Eq. 12) for n Hermitian observables together with exact saturation at n = 2 (Eq. 14) and zero-bound characterization, and Theorems 3-4 (Eqs. 26, 28) for arbitrary finite N quantum channels with Kraus operators together with exact saturation at N = 2.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2002.11884v1",
+    "version": "v1",
+    "sha256": "2827746501461eb2481943e4a76a66d2fa89cff7e781cda2b7971a249cc7f7ed"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. II, Lemmas 1-3 & Eqs. (9)-(11), (13), pp. 2-3",
+      "statement": "For any n vectors u_1, ..., u_n in a normed inner-product space, pairwise parallelogram/Cauchy-Schwarz inequalities yield Lemmas 1-3 and the combined vector sum bound sum_i ||u_i||^2 >= max(Eq. 9, Eq. 10, Eq. 11) (Eq. 13), which strengthens the Chen-Fei vector inequality.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. II, Theorem 1 & Eqs. (12), (14), pp. 3-4",
+      "statement": "For any density matrix rho and n Hermitian observables A_1, ..., A_n, the sum of Wigner-Yanase skew informations satisfies sum_i I(rho, A_i) >= max(LB_1, LB_2) (Eq. 12), which is strictly tighter than the Chen-Fei bound, saturates identically as an equality for n = 2 (Eq. 14), and has LB_1 = 0 iff all pairwise differences A_i - A_j commute with sqrt(rho).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. III, Theorems 3-4 & Eqs. (26), (28), pp. 5-7",
+      "statement": "For any density matrix rho and N quantum channels Phi_1, ..., Phi_N with Kraus decompositions, the sum of channel skew informations sum_t I(rho, Phi_t) satisfies both the generalized Chen-Fei channel bound (Theorem 3, Eq. 26) and the tighter pairwise-difference channel bound (Theorem 4, Eq. 28), with Theorem 4 saturating identically for N = 2.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TightSkewUR20.lemma1_pair_add_sq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves Lemma 1 (Eq. 9) for n vectors in a complex inner-product space."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TightSkewUR20.lemma2_pair_sub_sq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves Lemma 2 (Eq. 10) for n vectors in a complex inner-product space."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TightSkewUR20.lemma3_pair_sub_cauchy_schwarz",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves Lemma 3 (Eq. 11) via Cauchy-Schwarz on pairwise differences."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TightSkewUR20.eq13_vector_tight_sum_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves the combined vector sum bound Eq. (13)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TightSkewUR20.vector_chen_fei_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves the Chen-Fei vector baseline bound for direct comparison."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TightSkewUR20.theorem1_tight_skew_sum_ur",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves Theorem 1 (Eq. 12) for n Hermitian observables and arbitrary finite-dimensional MState."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TightSkewUR20.theorem1_two_obs_equality",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves exact saturation of Theorem 1 for n = 2 observables (Eq. 14)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TightSkewUR20.theorem1_lb1_eq_zero_iff",
+      "claims": [
+        "c002"
+      ],
+      "note": "Characterizes exact vanishing of LB_1 in Theorem 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TightSkewUR20.theorem3_channels_skew_ur",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves Theorem 3 (Eq. 26) for arbitrary finite N quantum channels with Kraus operators."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TightSkewUR20.theorem4_channels_tight_skew_ur",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves Theorem 4 (Eq. 28) tighter sum uncertainty relation for arbitrary finite N quantum channels."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TightSkewUR20.theorem4_two_channels_equality",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves exact saturation of Theorem 4 for N = 2 quantum channels."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TightSkewUR20.commVec_add",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Additivity of commutator vector map."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TightSkewUR20.commVec_sub",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Linearity under subtraction of commutator vector map."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TightSkewUR20.commVec_sum",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Finite-sum linearity of commutator vector map."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TightSkewUR20.norm_sum_sq_eq",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Real expansion of squared norm of finite vector sum."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TightSkewUR20.skewInfo_eq_half_norm_sq",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Hilbert-Schmidt norm identity I(rho, K) = (1/2) ||[sqrt(rho), K]||_HS^2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TightSkewUR20.skewInfo_eq_zero_iff_commute",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "I(rho, K) = 0 iff [sqrt(rho), K] = 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TightSkewUR20.skewInfo_hermitian_eq_neg_half_trace_sq",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Equivalence with original Wigner-Yanase formula -(1/2) Tr([sqrt(rho), A]^2) for Hermitian A."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TightSkewUR20.skewInfo_nonneg",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Nonnegativity of skew information."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TightSkewUR20.sum_prod_symm",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Symmetric double-sum reindexing identity."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TightSkewUR20.two_mul_card_orderedPairs",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Cardinality identity 2 |{(i,j) : i < j}| = n(n - 1)."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "Hilbert-Schmidt norm representation and basic properties of Wigner-Yanase skew information for arbitrary (including non-Hermitian Kraus) operators, plus finite-sum combinatorics.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "errata": [],
+  "relations": [
+    {
+      "target": "SkewInfoUR24",
+      "kind": "related",
+      "locator": "Sec. II",
+      "note": "Shares finite-dimensional Wigner-Yanase skew information framework for Hermitian observables."
+    }
+  ],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "66f4b75313cbcb222729c03e82202bb30b5322d6",
+    "note": "Unconditionally proves all main mathematical theorems of the paper in arbitrary finite dimension: Lemmas 1-3 (Eqs. 9-11), Eq. (13), Theorem 1 (Eq. 12) with n = 2 saturation (Eq. 14) and LB_1 vanishing characterization, and Theorems 3-4 (Eqs. 26, 28) for arbitrary finite N quantum channels with N = 2 saturation. Numerical illustrative plots (Examples 1-2) are not mechanized."
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "A",
+      "target": "Lemmas 1-3 (Eqs. 9-11), Eq. (13), Theorem 1 (Eq. 12) with n = 2 saturation (Eq. 14), and Theorems 3-4 (Eqs. 26, 28) for arbitrary finite N quantum channels.",
+      "boundary": "All general mathematical theorems in Secs. II-III are unconditionally proved in arbitrary finite dimension without extra hypotheses; only the illustrative numerical curve plots in Examples 1-2 are omitted.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TightSkewUR20.eq13_vector_tight_sum_bound",
+          "coverage": "full",
+          "note": "Exact Eq. (13) combined vector bound."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TightSkewUR20.lemma1_pair_add_sq",
+          "coverage": "full",
+          "note": "Exact Lemma 1 (Eq. 9)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TightSkewUR20.lemma2_pair_sub_sq",
+          "coverage": "full",
+          "note": "Exact Lemma 2 (Eq. 10)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TightSkewUR20.lemma3_pair_sub_cauchy_schwarz",
+          "coverage": "full",
+          "note": "Exact Lemma 3 (Eq. 11)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TightSkewUR20.theorem1_lb1_eq_zero_iff",
+          "coverage": "full",
+          "note": "Exact vanishing characterization of LB_1."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TightSkewUR20.theorem1_tight_skew_sum_ur",
+          "coverage": "full",
+          "note": "Exact Theorem 1 (Eq. 12) in arbitrary finite dimension."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TightSkewUR20.theorem1_two_obs_equality",
+          "coverage": "full",
+          "note": "Exact n = 2 saturation (Eq. 14)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TightSkewUR20.theorem3_channels_skew_ur",
+          "coverage": "full",
+          "note": "Exact Theorem 3 (Eq. 26) for arbitrary N quantum channels."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TightSkewUR20.theorem4_channels_tight_skew_ur",
+          "coverage": "full",
+          "note": "Exact Theorem 4 (Eq. 28) for arbitrary N quantum channels."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TightSkewUR20.theorem4_two_channels_equality",
+          "coverage": "full",
+          "note": "Exact N = 2 channel saturation."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TightSkewUR20.vector_chen_fei_bound",
+          "coverage": "full",
+          "note": "Chen-Fei vector baseline."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper establishes finite-n observable and finite-N channel inequalities without asymptotic scaling claims."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper studies observable and Kraus-channel skew information inequalities without gate-level quantum circuits."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The paper does not analyze quantum algorithm or circuit resource costs."
+    }
+  }
+}

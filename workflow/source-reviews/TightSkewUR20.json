@@ -1,0 +1,87 @@
+{
+  "paper_id": "TightSkewUR20",
+  "source_sha256": "2827746501461eb2481943e4a76a66d2fa89cff7e781cda2b7971a249cc7f7ed",
+  "library_commit": "66f4b75313cbcb222729c03e82202bb30b5322d6",
+  "dimensions": {
+    "math": {
+      "target": "Lemmas 1-3 (Eqs. 9-11), Eq. (13), Theorem 1 (Eq. 12) with n = 2 saturation (Eq. 14), and Theorems 3-4 (Eqs. 26, 28) for arbitrary finite N quantum channels.",
+      "boundary": "All general mathematical theorems in Secs. II-III are unconditionally proved in arbitrary finite dimension without extra hypotheses; only the illustrative numerical curve plots in Examples 1-2 are omitted.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.TightSkewUR20.lemma1_pair_add_sq": {
+              "coverage": "full",
+              "note": "Exact Lemma 1 (Eq. 9)."
+            },
+            "QatlibQuantumInformation.Papers.TightSkewUR20.lemma2_pair_sub_sq": {
+              "coverage": "full",
+              "note": "Exact Lemma 2 (Eq. 10)."
+            },
+            "QatlibQuantumInformation.Papers.TightSkewUR20.lemma3_pair_sub_cauchy_schwarz": {
+              "coverage": "full",
+              "note": "Exact Lemma 3 (Eq. 11)."
+            },
+            "QatlibQuantumInformation.Papers.TightSkewUR20.eq13_vector_tight_sum_bound": {
+              "coverage": "full",
+              "note": "Exact Eq. (13) combined vector bound."
+            },
+            "QatlibQuantumInformation.Papers.TightSkewUR20.vector_chen_fei_bound": {
+              "coverage": "full",
+              "note": "Chen-Fei vector baseline."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.TightSkewUR20.theorem1_tight_skew_sum_ur": {
+              "coverage": "full",
+              "note": "Exact Theorem 1 (Eq. 12) in arbitrary finite dimension."
+            },
+            "QatlibQuantumInformation.Papers.TightSkewUR20.theorem1_two_obs_equality": {
+              "coverage": "full",
+              "note": "Exact n = 2 saturation (Eq. 14)."
+            },
+            "QatlibQuantumInformation.Papers.TightSkewUR20.theorem1_lb1_eq_zero_iff": {
+              "coverage": "full",
+              "note": "Exact vanishing characterization of LB_1."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.TightSkewUR20.theorem3_channels_skew_ur": {
+              "coverage": "full",
+              "note": "Exact Theorem 3 (Eq. 26) for arbitrary N quantum channels."
+            },
+            "QatlibQuantumInformation.Papers.TightSkewUR20.theorem4_channels_tight_skew_ur": {
+              "coverage": "full",
+              "note": "Exact Theorem 4 (Eq. 28) for arbitrary N quantum channels."
+            },
+            "QatlibQuantumInformation.Papers.TightSkewUR20.theorem4_two_channels_equality": {
+              "coverage": "full",
+              "note": "Exact N = 2 channel saturation."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "The paper establishes finite-n observable and finite-N channel inequalities without asymptotic scaling claims."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "The paper studies observable and Kraus-channel skew information inequalities without gate-level quantum circuits."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "The paper does not analyze quantum algorithm or circuit resource costs."
+    }
+  }
+}

@@ -1,0 +1,408 @@
+{
+  "id": "WYDInfoUR09",
+  "cite_key": "WYDInfoUR09",
+  "title": "Uncertainty relation of mixed states by means of Wigner-Yanase-Dyson information",
+  "authors": [
+    "Dafa Li",
+    "Xiangrong Li",
+    "Feng Wang",
+    "Hongtao Huang",
+    "Xinxin Li",
+    "Leong Chuan Kwek"
+  ],
+  "year": "2009",
+  "arxiv_id": "0902.3729",
+  "doi": "10.1103/PhysRevA.79.052106",
+  "venue": "Physical Review A 79, 052106 (2009)",
+  "summary": "Analyzes mixed-state uncertainty relations based on Wigner-Yanase-Dyson (WYD) skew information I_alpha(rho, A) for alpha in (0, 1). Proves unconditionally the arbitrary-dimension spectral formulas for I_alpha and J_alpha (Appendix A Eqs. A5, A9, A13), basic properties (0 <= I_alpha <= V, centered invariance, vanishing on commuting observables), the Sec. 2 explicit 2x2 counterexample (alpha = 1/4) to Luo's Eq. (3), the unconditional Eqs. (8)-(10) for all 2-level states (qubits) and at alpha = 1/2 in arbitrary dimension (Luo's theorem), the conditional general-dimension theorem under eigenvalue dominance, and Appendix B product-state additivity. Critically, also discovers and formally proves a qutrit counterexample (e001) falsifying Appendix A.4 Eq. (A15) and the claimed unconditional Eqs. (8) and (10) in dimension >= 3 (rho = diag(0, 1/100, 99/100), alpha = 3/4).",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/0902.3729v1",
+    "version": "v1",
+    "sha256": "763bb3a9c6ea37dcede44d7752a40f377505e833c91260e999e30dd0a1ceafb9"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. 2, Eq. (3) & 2x2 counterexample, pp. 2-3",
+      "statement": "Wigner-Yanase-Dyson skew information I_alpha(rho, A) = -(1/2) Tr([rho^alpha, A][rho^(1-alpha), A]) is nonnegative, invariant under A -> A - <A>I, vanishes when [rho, A] = 0, satisfies I_alpha <= V(rho, A), and for alpha = 1/4 violates Luo's inequality I_alpha(rho, A) I_alpha(rho, B) >= (1/4)|<[A, B]>|^2 on an explicit 2x2 state and Pauli observables.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. 3 & Appendix A, Eqs. (A5), (A9), (A13), pp. 3-7",
+      "statement": "In an eigenbasis of rho with eigenvalues lambda_i, the WYD skew information I_alpha, anti-commutator counterpart J_alpha, and commutator norm admit the exact spectral expansions Eqs. (A5), (A9), and (A13) for arbitrary finite dimension.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. 3 & Appendix A.4, Eqs. (8)-(10), (A15), pp. 3-8",
+      "statement": "The paper claims unconditionally in arbitrary finite dimension that U_alpha(rho, A) U_alpha(rho, B) >= alpha(1-alpha)|<[A, B]>|^2 (Eq. 8), V(rho, A) V(rho, B) >= ... (Eq. 9), and I_alpha(rho, A) J_alpha(rho, B) + I_alpha(rho, B) J_alpha(rho, A) >= ... (Eq. 10) via the scalar inequality Eq. (A15). In fact Eq. (A15) and unconditional Eqs. (8),(10) hold unconditionally for all 2-level systems (qubits) and at alpha = 1/2 in arbitrary dimension, as well as under explicit dominance, but are FALSE in dimension >= 3 for general alpha != 1/2 (see erratum e001).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Appendix B, pp. 8-9",
+      "statement": "For product states rho_1 otimes rho_2 and additive local observables A otimes I + I otimes B, WYD skew information is additive: I_alpha(rho_1 otimes rho_2, A otimes I + I otimes B) = I_alpha(rho_1, A) + I_alpha(rho_2, B).",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.wydInfo_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves I_alpha(rho, A) >= 0 in arbitrary finite dimension."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.wydInfo_centered",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves I_alpha(rho, A - <A>I) = I_alpha(rho, A)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.wydInfo_eq_zero_of_commute",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves I_alpha(rho, A) = 0 when [rho, A] = 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.wydInfo_le_obsVar_and_uncertainty",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves I_alpha <= V and U_alpha = sqrt(V^2 - (V - I_alpha)^2) >= I_alpha."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.section2_counterexample_luo_eq3",
+      "claims": [
+        "c001"
+      ],
+      "note": "Explicit 2x2 counterexample at alpha = 1/4 falsifying Luo's Eq. (3) for WYD skew information."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.wydInfo_spectral",
+      "claims": [
+        "c002"
+      ],
+      "note": "Exact spectral formula Eq. (A5) for I_alpha."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.wydAntiInfo_spectral",
+      "claims": [
+        "c002"
+      ],
+      "note": "Exact spectral formula Eq. (A9) for J_alpha."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.wydAntiInfo_nonneg",
+      "claims": [
+        "c002"
+      ],
+      "note": "Nonnegativity of J_alpha."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.trace_stateRpow_comm_spectral",
+      "claims": [
+        "c002"
+      ],
+      "note": "Spectral commutator identity Eq. (A13)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.qubit_wyd_uncertainty_relations",
+      "claims": [
+        "c003"
+      ],
+      "note": "Unconditional proof of Eqs. (8)-(10) for arbitrary 2-level states and all alpha in (0, 1)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.luo_skew_ur_at_half",
+      "claims": [
+        "c003"
+      ],
+      "note": "Unconditional proof of Eqs. (8)-(10) in arbitrary finite dimension at alpha = 1/2 (Luo's theorem)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.wyd_uncertainty_relations_of_dominance",
+      "claims": [
+        "c003"
+      ],
+      "note": "Conditional proof of Eqs. (8)-(10) in arbitrary dimension when the scalar dominance hypothesis holds."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.eqA15_scalar_of_dominance",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves the scalar inequality Eq. (A15) under the exact valid dominance condition."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.qubit_rpow_diff_le_diff",
+      "claims": [
+        "c003"
+      ],
+      "note": "Scalar inequality verifying unconditional validity of Eq. (A15) in 2D."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.qutrit_counterexample_eq8_and_eq10",
+      "claims": [
+        "c003"
+      ],
+      "note": "Explicit qutrit counterexample falsifying Appendix A.4 Eq. (A15) and unconditional Eqs. (8) and (10) (erratum e001)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.appendixB_product_additivity",
+      "claims": [
+        "c004"
+      ],
+      "note": "Proves Appendix B additivity of I_alpha on product states and local sum observables."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.eigenBasisMat_isHermitian",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Spectral-calculus helper for eigenbasis representation of Hermitian observables."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.eigenBasisMat_symm",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Symmetry of squared eigenbasis matrix entries."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.norm_lAlpha_spectral",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Spectral expansion of ||L_alpha||^2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.stateEig_le_one",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Density-matrix eigenvalue bound lambda_i <= 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.stateEig_nonneg",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Density-matrix eigenvalue nonnegativity lambda_i >= 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.stateEig_sum_eq_one",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Density-matrix eigenvalue normalization sum lambda_i = 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.stateRpow_diagMState",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Spectral real power of a diagonal state."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.stateRpow_one",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "rho^1 = rho."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.stateRpow_zero",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "rho^0 = I."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.stateU_conjTranspose_mul",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Unitarity U^dag U = I of eigenbasis matrix."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.stateU_mul_conjTranspose",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Unitarity U U^dag = I of eigenbasis matrix."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.trace_herm_mul_self_spectral",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Spectral trace formula for A^2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.trace_rpow_herm_spectral",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Spectral trace formula for rho^r A."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.trace_stateRpow_mul_stateRpow_mul",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Spectral trace formula for rho^alpha A rho^(1-alpha) B."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.wyd_coeff_nonneg",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Nonnegativity of WYD spectral pair weights."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "Spectral real-power calculus stateRpow rho alpha for arbitrary finite-dimensional density matrices MState d and trace identities.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c003"
+      ],
+      "classification": "counterexample",
+      "summary": "Appendix A.4 Eq. (A15) invokes the invalid algebraic step a^2 - b^2 >= |a - b|^2 (which fails whenever |a| < |b|), rendering both Eq. (A15) and the claimed unconditional mixed-state uncertainty relations Eqs. (8) and (10) FALSE in dimension >= 3 for general alpha in (0, 1) \\ {1/2}. Explicitly, for rho = diag(0, 1/100, 99/100), alpha = 3/4, and Hermitian qutrit observables A, B coupling levels (0,1) and (1,2), Eq. (8) and Eq. (10) both fail strictly.",
+      "source": {
+        "locator": "Sec. 3 Eqs. (8), (10) and Appendix A.4 Eq. (A15), pp. 3, 7-8 of arXiv:0902.3729v1",
+        "evidence_urls": [
+          "https://arxiv.org/abs/0902.3729v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Formally proved in qutrit_counterexample_eq8_and_eq10 (rho = diag(0, 1/100, 99/100), alpha = 3/4), while unconditional validity for 2-level states and for alpha = 1/2 in arbitrary dimension is proved in qubit_wyd_uncertainty_relations and luo_skew_ur_at_half."
+      },
+      "repair": {
+        "status": "unrepaired"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "target": "TightSkewUR20",
+      "kind": "related",
+      "locator": "Sec. 2-3",
+      "note": "Specializes at alpha = 1/2 to Wigner-Yanase skew information."
+    }
+  ],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "66f4b75313cbcb222729c03e82202bb30b5322d6",
+    "note": "Formally proves all valid parts of the paper (Sec. 2 properties and 2x2 counterexample, Appendix A spectral expansions Eqs. A5/A9/A13, unconditional Eqs. 8-10 for all qubits and for alpha = 1/2 in arbitrary dimension, conditional general-dimension Eqs. 8-10 under dominance, and Appendix B product additivity) and formally refutes the invalid general-dimension claim in Eq. (A15) and Eqs. (8), (10) via an explicit qutrit counterexample (e001)."
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "WYD skew information properties, 2x2 counterexample to Luo's Eq. (3), spectral expansions (App. A), mixed-state uncertainty relations Eqs. (8)-(10), and product additivity (App. B).",
+      "boundary": "Claims c001, c002, and c004 are proved unconditionally in full generality. Claim c003 (Eqs. 8-10) is false as stated in dimension >= 3 (formally refuted by qutrit_counterexample_eq8_and_eq10, e001); all true regimes (2D arbitrary alpha, arbitrary dimension at alpha = 1/2, and general dimension under scalar dominance) are formally proved.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.appendixB_product_additivity",
+          "coverage": "full",
+          "note": "Exact Appendix B tensor-product additivity."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.eqA15_scalar_of_dominance",
+          "coverage": "restricted",
+          "note": "Scalar inequality Eq. (A15) under dominance."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.luo_skew_ur_at_half",
+          "coverage": "restricted",
+          "note": "Unconditional proof of Eqs. (8)-(10) in arbitrary dimension at alpha = 1/2."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.qubit_rpow_diff_le_diff",
+          "coverage": "restricted",
+          "note": "2D scalar inequality."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.qubit_wyd_uncertainty_relations",
+          "coverage": "restricted",
+          "note": "Unconditional proof of Eqs. (8)-(10) in 2D."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.qutrit_counterexample_eq8_and_eq10",
+          "coverage": "partial_support",
+          "note": "Formal refutation of the unconditional general-dimension claim in dimension >= 3 (e001)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.section2_counterexample_luo_eq3",
+          "coverage": "full",
+          "note": "Exact 2x2 counterexample at alpha = 1/4."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.trace_stateRpow_comm_spectral",
+          "coverage": "full",
+          "note": "Exact commutator spectral identity Eq. (A13)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.wydAntiInfo_nonneg",
+          "coverage": "full",
+          "note": "Nonnegativity of J_alpha."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.wydAntiInfo_spectral",
+          "coverage": "full",
+          "note": "Exact spectral formula Eq. (A9)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.wydInfo_centered",
+          "coverage": "full",
+          "note": "Shift invariance of I_alpha."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.wydInfo_eq_zero_of_commute",
+          "coverage": "full",
+          "note": "Vanishing on commuting observables."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.wydInfo_le_obsVar_and_uncertainty",
+          "coverage": "full",
+          "note": "Variance comparison I_alpha <= U_alpha <= V."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.wydInfo_nonneg",
+          "coverage": "full",
+          "note": "Nonnegativity of I_alpha."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.wydInfo_spectral",
+          "coverage": "full",
+          "note": "Exact spectral formula Eq. (A5)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.WYDInfoUR09.wyd_uncertainty_relations_of_dominance",
+          "coverage": "restricted",
+          "note": "General-dimension proof under explicit dominance hypothesis."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper deals exclusively with finite-dimensional mixed-state skew-information inequalities without asymptotic scaling claims."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper does not contain quantum circuits."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The paper does not analyze quantum algorithm or circuit resource costs."
+    }
+  }
+}

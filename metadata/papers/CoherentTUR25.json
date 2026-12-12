@@ -1,0 +1,221 @@
+{
+  "id": "CoherentTUR25",
+  "cite_key": "CoherentTUR25",
+  "title": "Quantum Thermodynamic Uncertainty Relations without Quantum Corrections: A Coherent-Incoherent Correspondence Approach",
+  "authors": [
+    "Tomohiro Nishiyama",
+    "Yoshihiko Hasegawa"
+  ],
+  "year": "2025",
+  "arxiv_id": "2505.09973",
+  "venue": "arXiv preprint arXiv:2505.09973v3",
+  "summary": "Introduces the coherent-incoherent correspondence (CIC) for continuous-measurement Lindblad dynamics satisfying [L_m, H] = omega_m L_m. Proves unconditionally the operator-exponential commutation law L_m U(t) = exp(-i omega_m t) U(t) L_m (Eq. 7), commutativity [H, L_m^dag L_m] = 0 and [H, D] = 0, exact effective no-jump propagator factorization exp(-i H_eff t) = U(t) exp(-D t/2) (Appendix C Eq. C1), trajectory-operator phase relation V_coh = exp(-i Phi) U(T) V_inc, exact identity of trajectory probabilities and all trajectory-observable moments between coherent and incoherent dynamics (Eqs. 9-10), identity of instantaneous jump-channel rates, dynamical activity, and environmental entropy flux (Eqs. 11, 16-17), the hyperbolic entropy-production lower bound (Eq. 27), and the 3-level coherent-jump model verification (Eqs. 28-29).",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2505.09973v3",
+    "version": "v3",
+    "sha256": "e09c7d5f5fa6b4e793ef906c5aa06bff81c3967ce5f2ee167e4552f7daf0e69c"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. II, Eqs. (6)-(8) & Appendix C Eq. (C1), pp. 2-3, 8",
+      "statement": "Under the eigenoperator condition [L_m, H] = omega_m L_m for Hermitian H and real omega_m, each jump operator satisfies L_m U(t) = exp(-i omega_m t) U(t) L_m (Eq. 7), [H, L_m^dag L_m] = 0, [H, D] = 0 where D = sum_m L_m^dag L_m, and the effective no-jump propagator factorizes exactly as exp(-i H_eff t) = U(t) exp(-D t / 2) (Eq. C1).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. II, Eqs. (9)-(11), (16)-(17), pp. 2-3",
+      "statement": "For any finite jump trajectory, the coherent Kraus trajectory operator differs from the incoherent trajectory operator by a scalar phase factor times U(T), so every trajectory probability, every counting-observable moment, every jump-channel rate Tr(L_m rho(t) L_m^dag), the instantaneous dynamical activity, and the environmental entropy flux coincide identically between the coherent and incoherent systems.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. III, Eqs. (20)-(27), pp. 4-5",
+      "statement": "Transferring classical finite-time and steady-state TURs via CIC yields quantum TURs without quantum correction terms, and inverting the hyperbolic TUR Var(N)/<N>^2 >= 1/sinh^2(y) with S_ep/2 = y tanh(y) yields the current-only entropy-production lower bound S_ep >= (2 / sqrt(R + 1)) arsinh(1 / sqrt(R)) (Eq. 27).",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Sec. IV, Eqs. (28)-(29) & Fig. 2, pp. 5-6",
+      "statement": "In the 3-level quantum thermal machine with coherent jump operator L_1 = sqrt(gamma_1)(|0><1| + |0><2|) and diagonal Hamiltonian H = diag(0, omega_E, omega_E), all four jump operators satisfy the CIC condition with omega_1 = omega_3 = omega_4 = omega_E and omega_2 = -omega_E, and the coherent jump rate depends explicitly on the off-diagonal coherence Re(rho_{12}) (Eq. 29).",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eq7_jump_unitary_comm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves Eq. (7) operator-exponential commutation law L_m U(t) = exp(-i omega_m t) U(t) L_m via power-series uniqueness."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.commute_H_LdagL",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves [H, L_m^dag L_m] = 0 from [L_m, H] = omega_m L_m and Hermiticity of H."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.commute_H_decayOp",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves [H, D] = 0 for the total decay operator D = sum_m L_m^dag L_m."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eqC1_effNoJumpProp_factor",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves Appendix C Eq. (C1) factorization exp(-i H_eff t) = U(t) exp(-D t / 2)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.cic_trajOp_phase_relation",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves by induction on finite jump lists that V_coh = exp(-i Phi) U(T) V_inc."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.cic_trajectory_probability_and_moments",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves identical trajectory probabilities and identical expectation values of all trajectory observables (Eqs. 9-10)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.cic_jump_rate_and_entropy_flux",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves identical jump-channel rates, dynamical activity, and environmental entropy flux (Eqs. 11, 16-17)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eq27_entropy_production_lower_bound",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves the closed-form hyperbolic entropy-production lower bound Eq. (27)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.threeLevel_coherent_model_cic_and_eq29",
+      "claims": [
+        "c004"
+      ],
+      "note": "Verifies the CIC eigenoperator conditions and exact coherent jump rates (Eq. 29) for the 3-level model."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.unitaryProp_isUnitary",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Proves unitarity U(t)^dag U(t) = 1 of the matrix-exponential propagator."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.unitaryProp_mul",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Proves semigroup composition U(t1) U(t2) = U(t1 + t2)."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "Unitarity and semigroup composition properties of the finite-dimensional matrix-exponential propagator U(t) = exp(-i H t).",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "66f4b75313cbcb222729c03e82202bb30b5322d6",
+    "note": "Unconditionally proves the finite-dimensional coherent-incoherent correspondence (Eq. 7, Eq. C1, trajectory-operator phase relation, exact equality of trajectory probabilities, observable moments, jump rates, dynamical activity, and entropy flux), the Eq. (27) hyperbolic entropy-production lower bound, and the 3-level coherent-jump model verification (Eq. 29). Continuous-time path-measure stochastic calculus and numerical steady-state simulations in Sec. IV are outside the formalization."
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Coherent-incoherent correspondence for Lindblad dynamics under [L_m, H] = omega_m L_m (Eqs. 7, 9-11, 16-17, C1), transferred quantum TURs and Eq. (27) entropy-production bound, and the 3-level coherent-jump model (Eq. 29).",
+      "boundary": "Unconditionally proves all algebraic and matrix-exponential CIC theorems in finite dimension, Eq. (27) inversion, and the 3-level model CIC/jump-rate identities. Continuous-time quantum-jump measure-theoretic integration, classical Cramer-Rao/large-deviation derivations of the underlying classical TURs (Eqs. 20-26), and numerical steady-state plots are not formalized.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.cic_jump_rate_and_entropy_flux",
+          "coverage": "full",
+          "note": "Exact equality of jump rates, dynamical activity, and entropy flux (Eqs. 11, 16-17)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.cic_trajOp_phase_relation",
+          "coverage": "full",
+          "note": "Exact inductive trajectory-operator phase relation."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.cic_trajectory_probability_and_moments",
+          "coverage": "full",
+          "note": "Exact equality of trajectory probabilities and observable moments (Eqs. 9-10)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.commute_H_LdagL",
+          "coverage": "full",
+          "note": "Exact commutation [H, L_m^dag L_m] = 0."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.commute_H_decayOp",
+          "coverage": "full",
+          "note": "Exact commutation [H, D] = 0."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eq27_entropy_production_lower_bound",
+          "coverage": "partial_support",
+          "note": "Proves exact algebraic inversion Eq. (27); underlying classical TUR derivations (Eqs. 20-26) are not re-proved."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eq7_jump_unitary_comm",
+          "coverage": "full",
+          "note": "Unconditional matrix-exponential proof of Eq. (7)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eqC1_effNoJumpProp_factor",
+          "coverage": "full",
+          "note": "Exact Appendix C Eq. (C1) factorization."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.threeLevel_coherent_model_cic_and_eq29",
+          "coverage": "full",
+          "note": "Verifies all CIC conditions and Eq. (29) jump rates; numerical plots in Fig. 2 are outside scope."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "Long-time steady-state TUR limits and large-deviation scaling in Sec. III.",
+      "boundary": "Only the exact algebraic inversion Eq. (27) is formalized; steady-state T -> infinity large-deviation limits are not formalized.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.CoherentTUR25.eq27_entropy_production_lower_bound",
+          "coverage": "partial_support",
+          "note": "Exact finite-time/steady-state inversion inequality Eq. (27)."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper studies continuous-measurement Lindblad master equations and thermodynamic uncertainty relations without gate-level quantum circuits."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The paper does not analyze quantum algorithm or circuit resource costs."
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "paper_id": "PseudoHermUR24",
+  "source_sha256": "0df4803aa7d5f5f85c718807877108cc11138ebe18d888612d5d5fc1a4af8a41",
+  "library_commit": "66f4b75313cbcb222729c03e82202bb30b5322d6",
+  "dimensions": {
+    "math": {
+      "target": "Pseudo-Hermitian Robertson-Schrodinger uncertainty relation Eq. (4), unbiased PH product decomposition, skewed projective resolution, and 3x3 positive/indefinite metric verifications Eqs. (5)-(6).",
+      "boundary": "All mathematical theorems and 3x3 analytical examples in the paper are unconditionally proved in arbitrary finite dimension; only the physical single-photon optical apparatus and experimental datasets are outside scope.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.PseudoHermUR24.etaExpect_real": {
+              "coverage": "full",
+              "note": "Exact reality of eta-expectation."
+            },
+            "QatlibQuantumInformation.Papers.PseudoHermUR24.etaVar_eq_expect_sq_sub_sq": {
+              "coverage": "full",
+              "note": "Exact variance identity Eq. (1)."
+            },
+            "QatlibQuantumInformation.Papers.PseudoHermUR24.pseudoHermitian_uncertainty_relation": {
+              "coverage": "full",
+              "note": "Full mixed-state proof of Eq. (4) for positive-semidefinite eta."
+            },
+            "QatlibQuantumInformation.Papers.PseudoHermUR24.commuting_observables_nonzero_covariance_counterexample": {
+              "coverage": "full",
+              "note": "Refutation of p. 2 commuting-covariance misstatement (e002)."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.PseudoHermUR24.pseudoHermitian_product_unbiased_decomp": {
+              "coverage": "full",
+              "note": "Exact unbiased PH decomposition of A B."
+            },
+            "QatlibQuantumInformation.Papers.PseudoHermUR24.skewed_projective_resolution": {
+              "coverage": "full",
+              "note": "Exact skewed projective resolution sum_k M_k = eta."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.PseudoHermUR24.eq5_positive_metric_system": {
+              "coverage": "full",
+              "note": "Exact 3x3 Eq. (5) verification."
+            },
+            "QatlibQuantumInformation.Papers.PseudoHermUR24.eq6_indefinite_metric_violation_and_negative_variance": {
+              "coverage": "full",
+              "note": "Exact 3x3 Eq. (6) violation and negative variance witness."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "The paper addresses finite-dimensional pseudo-Hermitian uncertainty relations and 3D examples without asymptotic scaling claims."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "The paper describes a photonic linear-optics table-top simulator rather than a formal gate-level quantum circuit family."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "The paper does not analyze quantum algorithm or circuit resource costs."
+    }
+  }
+}

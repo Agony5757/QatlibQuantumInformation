@@ -1,0 +1,97 @@
+{
+  "paper_id": "CuriositiesUR20",
+  "source_sha256": "0ca2765aefef78097a552f083b5f272b543bf196b842d71fd0bfa9b43a09d99d",
+  "library_commit": "66f4b75313cbcb222729c03e82202bb30b5322d6",
+  "dimensions": {
+    "math": {
+      "target": "Pauli and Gell-Mann trivial Robertson lower-bound loci (Sec. 2), particle-in-a-box momentum extension domain escape and modified position-operator boundary terms (Sec. 3), and Hamiltonian-dependence of PT-symmetric CPT observables (Sec. 4).",
+      "boundary": "Sec. 2 finite-dimensional Pauli/Gell-Mann theorems and Sec. 4 2x2 PT-symmetric counterexample are proved completely; Sec. 3 proves exact boundary-condition escape, pi phase shift, and boundary-term vanishing algebraically without constructing the full unbounded L^2 Sobolev operator domain.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.CuriositiesUR20.pauli_comm_xy": {
+              "coverage": "full",
+              "note": "Exact Pauli commutator."
+            },
+            "QatlibQuantumInformation.Papers.CuriositiesUR20.pauli_robertson_and_vanishing": {
+              "coverage": "full",
+              "note": "Full Pauli Robertson and vanishing-locus theorem."
+            },
+            "QatlibQuantumInformation.Papers.CuriositiesUR20.pauli_nontrivial_vanishing_witness": {
+              "coverage": "full",
+              "note": "Explicit non-eigenstate witness."
+            },
+            "QatlibQuantumInformation.Papers.CuriositiesUR20.pauli_sum_variance_lower_bound": {
+              "coverage": "full",
+              "note": "Nontrivial Pauli variance sum lower bound."
+            },
+            "QatlibQuantumInformation.Papers.CuriositiesUR20.gellMann_comm_34": {
+              "coverage": "full",
+              "note": "Exact Gell-Mann commutator."
+            },
+            "QatlibQuantumInformation.Papers.CuriositiesUR20.gellMann_robertson_and_vanishing": {
+              "coverage": "full",
+              "note": "Full Gell-Mann Robertson and vanishing-locus theorem (including boundary e001)."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.CuriositiesUR20.boxMomentumEigenfunc_in_domains": {
+              "coverage": "full",
+              "note": "Eigenfunctions satisfy quasi-periodic boundary domains."
+            },
+            "QatlibQuantumInformation.Papers.CuriositiesUR20.stdBox_posMul_escapes_domain": {
+              "coverage": "full",
+              "note": "Exact domain escape on [0, l]."
+            },
+            "QatlibQuantumInformation.Papers.CuriositiesUR20.symBox_posMul_shifts_phase": {
+              "coverage": "full",
+              "note": "Exact pi phase shift on [-l/2, l/2]."
+            }
+          }
+        },
+        "c003": {
+          "core": false,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.CuriositiesUR20.modifiedBoxCommutatorFactor_characterization": {
+              "coverage": "partial_support",
+              "note": "Proves exact vanishing condition of boundary correction factor 1 - l |phi(l/2)|^2 without L^2 integration by parts."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.CuriositiesUR20.metricExpect2_im_eq_zero_of_observable": {
+              "coverage": "full",
+              "note": "Reality of CPT expectation values."
+            },
+            "QatlibQuantumInformation.Papers.CuriositiesUR20.pt_symmetric_observable_hamiltonian_dependent": {
+              "coverage": "full",
+              "note": "Explicit 2x2 Hamiltonian-dependence counterexample."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "The paper analyzes finite-dimensional matrices, a bounded-interval box, and 2x2 PT-symmetric models without asymptotic scaling claims."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "The paper does not contain quantum circuits."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "The paper does not analyze quantum algorithm or circuit resource costs."
+    }
+  }
+}
