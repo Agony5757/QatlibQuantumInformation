@@ -1,0 +1,513 @@
+{
+  "id": "GenSchwarzUR26",
+  "cite_key": "GenSchwarzUR26",
+  "title": "Generalized Schwarz and Jensen inequalities and the resulting uncertainty relations and correlations",
+  "authors": [
+    "Krzysztof Apolinary Urbanowski"
+  ],
+  "year": "2026",
+  "arxiv_id": "2604.12410",
+  "venue": "arXiv:2604.12410v4 (2026)",
+  "summary": "Develops generalized multi-vector Cauchy-Schwarz, Buzano, 3-vector Gram/Lupu-Schwarz, and Jensen norm inequalities in complex inner product spaces, derives multi-observable Robertson-Schrodinger, Heisenberg-Robertson, and sum/variance uncertainty relations, proves Theorem 1 (no uncorrelated non-eigenstates in 2D), and establishes the quantum Pearson correlation matrix determinant bounds CM(2)/CM(3), Theorem 2 (equality of third-observable correlations in intelligent states), and Corollary 2 (transitivity of intelligent states).",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2604.12410v4",
+    "version": "v4",
+    "sha256": "a3926b8fc183acc1e01bc538d0005f913c4b07790b4484ec7b556edc76a4890a"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. II, Eqs. (8)-(21), pp. 2-3",
+      "statement": "In any complex inner product space, vectors satisfy the 3- and 4-vector multiplicative Cauchy-Schwarz bounds (Eqs. 8-9), Buzano's inequality and its weak form (Eqs. 10, 12), the 3-vector Gram / Lupu-Schwarz generalized Schwarz inequality and its weak form (Eqs. 11, 13), and Jensen's norm and squared-norm inequalities (Eqs. 17-21).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Secs. III-IV, Eqs. (23)-(43), pp. 4-6",
+      "statement": "Applying the generalized Schwarz, Buzano, and Jensen inequalities to centered observable vectors yields two-, three-, four-, and N-observable Robertson-Schrodinger, Heisenberg-Robertson, and sum/variance uncertainty relations (Eqs. 23-43, with exact HR constants 1/64 in Eq. 29 and 1/12 in Eq. 35) plus intelligent-state reductions (Eqs. 37-39).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. VI, Theorem 1 and Corollary 1, p. 7",
+      "statement": "In a two-dimensional complex Hilbert space, no normalized state vector that is not an eigenstate of either observable A or B can have zero quantum covariance C_phi(A, B) = 0.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Sec. VI, Eqs. (52)-(66), Theorem 2 and Corollary 2, pp. 7-12",
+      "statement": "The quantum Pearson correlation coefficient r_phi(A, B) satisfies 0 <= r_phi <= 1 and det CM(2) >= 0, det CM(3) >= 0 (Eqs. 52-63). If r_phi(A_1, A_2) = 1 then r_phi(A_1, A_3) = r_phi(A_2, A_3) (Theorem 2, Eqs. 64-65); hence r_phi(A_1, A_2) = r_phi(A_2, A_3) = 1 implies r_phi(A_1, A_3) = 1 (Corollary 2); and r_phi(A_1, A_2) = 0 implies r_phi(A_1, A_3)^2 + r_phi(A_2, A_3)^2 <= 1 (Eq. 66).",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.buzano_hr_eq32",
+      "claims": [
+        "c002"
+      ],
+      "note": "Eq. (32): Buzano 3-observable HR UR."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.buzano_inequality_eq10",
+      "claims": [
+        "c001"
+      ],
+      "note": "Eq. (10): Buzano's 3-vector inequality in complex inner product spaces."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.buzano_sr_eq30",
+      "claims": [
+        "c002"
+      ],
+      "note": "Eq. (30): Buzano 3-observable SR UR."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.buzano_sr_weak_eq31",
+      "claims": [
+        "c002"
+      ],
+      "note": "Eq. (31): weak Buzano 3-observable SR UR."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.buzano_weak_eq12",
+      "claims": [
+        "c001"
+      ],
+      "note": "Eq. (12): weaker Buzano inequality."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.centeredVec_sum_eq40",
+      "claims": [
+        "c002"
+      ],
+      "note": "Eq. (40): linearity of centered fluctuation vectors."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.corollary2_intelligent_transitivity",
+      "claims": [
+        "c004"
+      ],
+      "note": "Corollary 2: transitivity of intelligent-state unit Pearson correlation."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.covPure_eq_inner_sub_prod",
+      "claims": [
+        "c002"
+      ],
+      "note": "Pure-state Hermitian operator/covariance helper (covPure_eq_inner_sub_prod)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.cs_quad_product_eq9",
+      "claims": [
+        "c001"
+      ],
+      "note": "Eq. (9): 4-vector multiplicative Cauchy-Schwarz inequality."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.cs_triple_product_eq8",
+      "claims": [
+        "c001"
+      ],
+      "note": "Eq. (8): 3-vector multiplicative Cauchy-Schwarz inequality."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.det_corrMat2_eq_and_nonneg",
+      "claims": [
+        "c004"
+      ],
+      "note": "Eq. (62): exact formula and nonnegativity of det CM(2)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.det_corrMat3_eq_and_nonneg",
+      "claims": [
+        "c004"
+      ],
+      "note": "Eq. (63): exact formula and nonnegativity of det CM(3)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.generalized_schwarz_three_eq11",
+      "claims": [
+        "c001"
+      ],
+      "note": "Eq. (11): Lupu-Schwarz generalized 3-vector Schwarz inequality."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.generalized_schwarz_three_weak_eq13",
+      "claims": [
+        "c001"
+      ],
+      "note": "Eq. (13): weaker symmetric 3-vector Schwarz inequality."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.generalized_triangle_eq19",
+      "claims": [
+        "c001"
+      ],
+      "note": "Eq. (19): generalized N-vector triangle inequality."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.generalized_triple_hr_eq35_exact",
+      "claims": [
+        "c002"
+      ],
+      "note": "Eq. (35) with exact constant 1/12 = (1/3)(1/2)^2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.generalized_triple_sr_eq33",
+      "claims": [
+        "c002"
+      ],
+      "note": "Eq. (33): generalized 3-observable SR UR from Eq. (11)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.generalized_triple_sr_weak_eq34",
+      "claims": [
+        "c002"
+      ],
+      "note": "Eq. (34): weaker symmetric 3-observable SR UR."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.gram3_det_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "3-vector Gram determinant nonnegativity."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.half_norm_comm_le_norm_covPure",
+      "claims": [
+        "c002"
+      ],
+      "note": "Pure-state Hermitian operator/covariance helper (half_norm_comm_le_norm_covPure)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.heisenberg_robertson_eq25",
+      "claims": [
+        "c002"
+      ],
+      "note": "Eq. (25): 2-observable Heisenberg-Robertson UR."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.inner_applyHerm_left",
+      "claims": [
+        "c002"
+      ],
+      "note": "Pure-state Hermitian operator/covariance helper (inner_applyHerm_left)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.inner_applyHerm_self_real",
+      "claims": [
+        "c002"
+      ],
+      "note": "Pure-state Hermitian operator/covariance helper (inner_applyHerm_self_real)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.inner_self_centeredVec_eq_zero",
+      "claims": [
+        "c002"
+      ],
+      "note": "Pure-state Hermitian operator/covariance helper (inner_self_centeredVec_eq_zero)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.intelligent_buzano_eq37",
+      "claims": [
+        "c002"
+      ],
+      "note": "Eq. (37): intelligent-state Buzano variance lower bound."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.intelligent_cov_ratio_eq39",
+      "claims": [
+        "c002"
+      ],
+      "note": "Eqs. (38)-(39): intelligent-state covariance ratio identity."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.jensen_norm_eq17",
+      "claims": [
+        "c001"
+      ],
+      "note": "Eq. (17): Jensen inequality for vector norms."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.jensen_norm_sq_eq18",
+      "claims": [
+        "c001"
+      ],
+      "note": "Eq. (18): Jensen inequality for squared vector norms."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff_le_one_eq54",
+      "claims": [
+        "c004"
+      ],
+      "note": "Eq. (54): Pearson form of SR UR r_phi(A, B) <= 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff_nonneg",
+      "claims": [
+        "c004"
+      ],
+      "note": "Eq. (53): nonnegativity of quantum Pearson coefficient."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff_self",
+      "claims": [
+        "c004"
+      ],
+      "note": "Eq. (53): unit diagonal r_phi(A, A) = 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.pearsonCoeff_symm",
+      "claims": [
+        "c004"
+      ],
+      "note": "Eq. (53): symmetry of quantum Pearson coefficient."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.pearson_buzano_eq57",
+      "claims": [
+        "c004"
+      ],
+      "note": "Eq. (57): Pearson form of Buzano 3-observable UR."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.pearson_triple_eq59",
+      "claims": [
+        "c004"
+      ],
+      "note": "Eq. (59): Pearson form of 3-observable generalized Schwarz UR."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.quad_hr_eq29_exact",
+      "claims": [
+        "c002"
+      ],
+      "note": "Eq. (29) with exact constant 1/64 = (1/2)^6."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.quad_sr_eq28",
+      "claims": [
+        "c002"
+      ],
+      "note": "Eq. (28): 4-observable multiplicative SR UR."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.robertson_schrodinger_eq23",
+      "claims": [
+        "c002"
+      ],
+      "note": "Eq. (23): 2-observable Robertson-Schrodinger UR."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.second_triangle_eq21",
+      "claims": [
+        "c001"
+      ],
+      "note": "Eq. (21): triangle inequality of the second kind."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.sum_norm_sq_ge_avg_eq20",
+      "claims": [
+        "c001"
+      ],
+      "note": "Eq. (20): average squared-norm lower bound."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.sum_stdDev_ur_eq42",
+      "claims": [
+        "c002"
+      ],
+      "note": "Eq. (42): N-observable sum uncertainty relation."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.sum_var_ur_eq43",
+      "claims": [
+        "c002"
+      ],
+      "note": "Eq. (43): N-observable variance-sum uncertainty relation."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.theorem1_qubit_no_uncorrelated_non_eigenstate",
+      "claims": [
+        "c003"
+      ],
+      "note": "Theorem 1 & Corollary 1: 2D non-eigenstates cannot make A and B uncorrelated."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.theorem2_intelligent_state_equal_correlations",
+      "claims": [
+        "c004"
+      ],
+      "note": "Theorem 2 (Eqs. 64-65): r_phi(A1, A2) = 1 implies r_phi(A1, A3) = r_phi(A2, A3)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.triple_hr_eq27",
+      "claims": [
+        "c002"
+      ],
+      "note": "Eq. (27): 3-observable multiplicative HR UR."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.triple_sr_eq26",
+      "claims": [
+        "c002"
+      ],
+      "note": "Eq. (26): 3-observable multiplicative SR UR."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.two_abs_covPure_im_eq_norm_comm",
+      "claims": [
+        "c002"
+      ],
+      "note": "Pure-state Hermitian operator/covariance helper (two_abs_covPure_im_eq_norm_comm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.uncorrelated_pair_correlation_circle_eq66",
+      "claims": [
+        "c004"
+      ],
+      "note": "Eq. (66): correlation circle bound when r_phi(A1, A2) = 0."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [
+    {
+      "target": "StrongSchrod16",
+      "kind": "related",
+      "locator": "Sec. III-IV",
+      "note": "Both derive multi-observable generalizations of Schrodinger-Robertson and sum uncertainty relations in complex inner product spaces."
+    }
+  ],
+  "coverage_claims": {
+    "math": {
+      "rank": "A",
+      "target": "Complex inner-product generalizations of Cauchy-Schwarz, Buzano, Lupu-Schwarz/Gram-3, and Jensen inequalities (Eqs. 8-21), resulting multi-observable SR/HR and sum uncertainty relations (Eqs. 23-43), Theorem 1 & Corollary 1 (2D non-eigenstates are always correlated), quantum Pearson correlation matrix determinant bounds CM(2)/CM(3) (Eqs. 52-63), Theorem 2 (Eqs. 64-65), Corollary 2, and Eq. (66).",
+      "boundary": "Formally proves all abstract Hilbert-space inequalities in arbitrary complex inner product spaces and all observable/correlation theorems for arbitrary finite-dimensional Hermitian matrices on pure states, correcting the arithmetic constants 1/64 (Eq. 29) and 1/12 (Eq. 35). Feasible-region plots Figs. 1-2 are graphical illustrations of det CM(3) >= 0.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.buzano_inequality_eq10",
+          "coverage": "full",
+          "note": "Buzano inequality Eq. (10)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.buzano_sr_eq30",
+          "coverage": "full",
+          "note": "Eq. (30)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.corollary2_intelligent_transitivity",
+          "coverage": "full",
+          "note": "Corollary 2."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.cs_quad_product_eq9",
+          "coverage": "full",
+          "note": "Eq. (9)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.cs_triple_product_eq8",
+          "coverage": "full",
+          "note": "Eq. (8)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.det_corrMat2_eq_and_nonneg",
+          "coverage": "full",
+          "note": "Eq. (62)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.det_corrMat3_eq_and_nonneg",
+          "coverage": "full",
+          "note": "Eq. (63)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.generalized_schwarz_three_eq11",
+          "coverage": "full",
+          "note": "Lupu-Schwarz Eq. (11)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.generalized_triple_hr_eq35_exact",
+          "coverage": "full",
+          "note": "Exact Eq. (35)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.generalized_triple_sr_eq33",
+          "coverage": "full",
+          "note": "Eq. (33)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.jensen_norm_sq_eq18",
+          "coverage": "full",
+          "note": "Jensen squared-norm inequality Eq. (18)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.quad_hr_eq29_exact",
+          "coverage": "full",
+          "note": "Exact Eq. (29)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.robertson_schrodinger_eq23",
+          "coverage": "full",
+          "note": "Eq. (23)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.sum_stdDev_ur_eq42",
+          "coverage": "full",
+          "note": "Eq. (42)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.sum_var_ur_eq43",
+          "coverage": "full",
+          "note": "Eq. (43)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.theorem1_qubit_no_uncorrelated_non_eigenstate",
+          "coverage": "full",
+          "note": "Theorem 1 & Corollary 1."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.theorem2_intelligent_state_equal_correlations",
+          "coverage": "full",
+          "note": "Theorem 2 Eqs. (64)-(65)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.triple_sr_eq26",
+          "coverage": "full",
+          "note": "Eq. (26)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GenSchwarzUR26.uncorrelated_pair_correlation_circle_eq66",
+          "coverage": "full",
+          "note": "Eq. (66)."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No asymptotic limit claims appear in the paper."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "41fc59d6bc85c7114809e6ff43657a8bf2572bac"
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "id": "ControlRevUR25",
+  "cite_key": "ControlRevUR25",
+  "title": "Dynamic Investigation of the New Quantum-Control-Assisted Reverse uncertainty relation",
+  "authors": [
+    "Qiyi Li",
+    "Shaoqiang Ma",
+    "Sansheng Wang",
+    "Xiao Zheng",
+    "Guofeng Zhang"
+  ],
+  "year": "2025",
+  "arxiv_id": "2507.15619",
+  "venue": "arXiv:2507.15619v1 (2025)",
+  "summary": "Formulates and proves the general finite-dimensional quantum-control-assisted reverse uncertainty relation (Eq. 11) via steered bipartite conditional states, the quantum law of total expectation (Eqs. 12, 16), and the quantum law of total variance (Eq. 17), instantiates it with both two- and N-observable reverse uncertainty bounds from RevMultiUR23 (Eqs. 8-10), and verifies an explicit maximally entangled Bell-state witness strictly breaking the unconditional variance-sum bound.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2507.15619v1",
+    "version": "v1",
+    "sha256": "ec157e5105e6a6c5dabbb6aa27c9064c93f7c362195e966cde81dee2a60f0287"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. II, Eqs. (12), (16)-(17), pp. 2-3",
+      "statement": "For any bipartite quantum state rho on A x C, observable Q on A, and control POVM O on C, steered conditional expectations and variances satisfy the quantum law of total expectation (Eqs. 12, 16) and the quantum law of total variance V(Q_A) = E[V(Q_A | O_C)] + V(E[Q_A | O_C]) (Eq. 17).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. I-II, Eqs. (8)-(11), pp. 1-3",
+      "statement": "Any unconditional variance-sum reverse uncertainty upper bound U_tra on the reduced state rho_A yields a tighter quantum-control-assisted reverse uncertainty relation sum_k E[V(Q_k | O_k)] <= U_tra - sum_k V(E[Q_k | O_k]) (Eq. 11), instantiated with two- and N-observable bounds from RevMultiUR23 (Eqs. 8-10).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. II, pp. 2-3",
+      "statement": "Quantum entanglement with a control system can strictly break unconditional reverse uncertainty bounds: on the two-qubit maximally entangled Bell state |Phi+>, V(sigma_X) + V(sigma_Z) = 2 whereas matched Pauli control measurements reduce the average conditional variance sum to 0.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Secs. III-IV, pp. 4-9",
+      "statement": "Dynamical evolution of the quantum-control-assisted reverse uncertainty bound under specific noisy/open two-qubit channels (amplitude damping, depolarizing, phase damping) and optimization over control angles.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ControlRevUR25.bell_state_control_breaks_reverse_bound",
+      "claims": [
+        "c003"
+      ],
+      "note": "Explicit Bell-state witness showing unconditional variance sum 2 reduced to conditional variance sum 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ControlRevUR25.controlProb_mul_condExp",
+      "claims": [
+        "c001"
+      ],
+      "note": "Steered control probability/variance helper (controlProb_mul_condExp)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ControlRevUR25.controlProb_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Steered control probability/variance helper (controlProb_nonneg)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ControlRevUR25.controlProb_sum_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Steered control probability/variance helper (controlProb_sum_one)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ControlRevUR25.eq11_quantum_control_reverse_ur",
+      "claims": [
+        "c002"
+      ],
+      "note": "Eq. (11): general multi-observable quantum-control-assisted reverse uncertainty relation."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ControlRevUR25.eq11_with_revMultiUR23_multi",
+      "claims": [
+        "c002"
+      ],
+      "note": "Eqs. (10)-(11): N-observable quantum-control reverse UR instantiated with RevMultiUR23."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ControlRevUR25.eq11_with_revMultiUR23_pair",
+      "claims": [
+        "c002"
+      ],
+      "note": "Eqs. (8)-(9), (11): two-observable quantum-control reverse UR instantiated with RevMultiUR23."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ControlRevUR25.eq12_law_of_total_expectation",
+      "claims": [
+        "c001"
+      ],
+      "note": "Eqs. (12), (16): quantum law of total expectation over steered control outcomes."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ControlRevUR25.eq17_law_of_total_variance",
+      "claims": [
+        "c001"
+      ],
+      "note": "Eq. (17): quantum law of total variance decomposition."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ControlRevUR25.varOfCondExp_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Steered control probability/variance helper (varOfCondExp_nonneg)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ControlRevUR25.variance_eq_expVal_sq_sub_sq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Steered control probability/variance helper (variance_eq_expVal_sq_sub_sq)."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [
+    {
+      "target": "RevMultiUR23",
+      "kind": "extends",
+      "locator": "Secs. I-II, Eqs. (8)-(11)",
+      "note": "Tightens the two- and multi-observable reverse uncertainty relations of RevMultiUR23 by subtracting the variance of control-steered conditional expectations."
+    }
+  ],
+  "coverage_claims": {
+    "math": {
+      "rank": "B",
+      "target": "Quantum law of total expectation (Eqs. 12, 16) and total variance (Eq. 17) on steered bipartite states, general quantum-control-assisted reverse uncertainty relation Eq. (11) instantiated with RevMultiUR23 two- and N-observable bounds (Eqs. 8-10), explicit entanglement witness breaking the unconditional reverse bound, and open-system noisy channel dynamical evaluations (Secs. III-IV).",
+      "boundary": "Formally proves the entire finite-dimensional analytical framework (Eqs. 8-17) for arbitrary bipartite density matrices, control POVMs, and observables, together with the maximally entangled Bell-state witness. Specific time-dependent open-system master-equation channel trajectories and numerical angle-optimization curves in Secs. III-IV (claim c004) are not formalized.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ControlRevUR25.bell_state_control_breaks_reverse_bound",
+          "coverage": "full",
+          "note": "Bell-state witness reducing conditional variance sum to 0."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ControlRevUR25.eq11_quantum_control_reverse_ur",
+          "coverage": "full",
+          "note": "General Eq. (11)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ControlRevUR25.eq11_with_revMultiUR23_multi",
+          "coverage": "full",
+          "note": "Multi-observable instantiation Eqs. (10)-(11)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ControlRevUR25.eq11_with_revMultiUR23_pair",
+          "coverage": "full",
+          "note": "Two-observable instantiation Eqs. (8)-(9), (11)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ControlRevUR25.eq12_law_of_total_expectation",
+          "coverage": "full",
+          "note": "Quantum law of total expectation Eqs. (12), (16)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ControlRevUR25.eq17_law_of_total_variance",
+          "coverage": "full",
+          "note": "Quantum law of total variance Eq. (17)."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No asymptotic scaling theorem is claimed in the paper."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No quantum gate circuit construction is claimed in the paper."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "No quantum resource or complexity cost theorem is claimed in the paper."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "41fc59d6bc85c7114809e6ff43657a8bf2572bac"
+  }
+}

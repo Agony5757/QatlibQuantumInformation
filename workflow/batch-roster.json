@@ -853,6 +853,110 @@
       "year": "2023",
       "locators": "Secs. II-III, Eqs. (4)-(27)",
       "target": "有限维密度矩阵双线性算符内积 Cauchy-Schwarz（Eqs. 6-10）、修复 Mondal 发散的新反向不确定关系（Eqs. 14, 16, 17）、纯度下界估计及统一递归辅助算符多观测量反向不确定关系框架（Eqs. 4, 22-27）。"
+    },
+    {
+      "field": "D08",
+      "field_ordinal": 58,
+      "batch": 8,
+      "field_name": "不相容观测、联合可测性与不确定关系",
+      "paper_id": "TrivialEUR23",
+      "arxiv_id": "2208.00242",
+      "source_version": "2208.00242v5",
+      "source_url": "https://arxiv.org/pdf/2208.00242v5",
+      "qatlas_id": "qa_01m0qvd1b6gz40tpqqe5gacthc",
+      "source_pdf_sha256": "c3e23daf93630a16fa930ef23ae753ed86019b690f99f5cdc11ee48fd0894dc7",
+      "title": "Trivializing Entropic Uncertainty Relations via Quantum Walks",
+      "authors": [
+        "Minu J. Bae"
+      ],
+      "year": "2023",
+      "locators": "Secs. 2-3, Theorem 3, Corollary 3.1, Eqs. (29), (34)-(47)",
+      "target": "证明一般秩 >= 2 投影算符平方根重叠阻塞定理、量子行走三分支投影 POVM 的 Gram 矩阵特征值 {1, 1 - lambda_0^(b)}（Eqs. 34-45）、Theorem 3（Eq. 29 c(W,Z)=1）及 Corollary 3.1 任意高维量子记忆熵不确定关系平凡化（Eqs. 46-47）。"
+    },
+    {
+      "field": "D08",
+      "field_ordinal": 60,
+      "batch": 8,
+      "field_name": "不相容观测、联合可测性与不确定关系",
+      "paper_id": "StabilizerEUR12",
+      "arxiv_id": "1103.2316",
+      "source_version": "1103.2316v2",
+      "source_url": "https://arxiv.org/pdf/1103.2316v2",
+      "qatlas_id": "qa_01m0qv0w4ay4fct8dh2z3y1vx7",
+      "doi": "10.1063/1.3678200",
+      "source_pdf_sha256": "4a61621adb628184f8640a17c9169abee375a4a9f0839da056f21e5b46a64f30",
+      "title": "Entropic uncertainty relations and the stabilizer formalism",
+      "authors": [
+        "Sönke Niekamp",
+        "Matthias Kleinmann",
+        "Otfried Gühne"
+      ],
+      "year": "2012",
+      "locators": "Secs. III-V, Lemmas 1, 4-5, 7-9, Theorems 2, 6, 10, Appendices A-B",
+      "target": "具体构造 n-qubit Pauli 群与稳定子群，证明 Lemma 1、Appendix A / Theorem 2（任意一对稳定子基使 Maassen-Uffink 紧取等）、Lemmas 4-5 与 Theorem 6（一般凹熵紧界）、Lemma 7（Tsallis 熵凹凸区间 Eqs. 13-16）、Hall 婚姻定理与 Lemmas 8-9 / Theorem 10（稳定子对称差紧界）及 Appendix B 图态递推 Eq. (B5)、奇数 n 不可能极大强与偶数完全图 Eq. (B6)。"
+    },
+    {
+      "field": "D08",
+      "field_ordinal": 61,
+      "batch": 8,
+      "field_name": "不相容观测、联合可测性与不确定关系",
+      "paper_id": "ControlRevUR25",
+      "arxiv_id": "2507.15619",
+      "source_version": "2507.15619v1",
+      "source_url": "https://arxiv.org/pdf/2507.15619v1",
+      "qatlas_id": "qa_01m0qvjmjvbnbmb05mxxacyzdk",
+      "source_pdf_sha256": "ec157e5105e6a6c5dabbb6aa27c9064c93f7c362195e966cde81dee2a60f0287",
+      "title": "Dynamic Investigation of the New Quantum-Control-Assisted Reverse uncertainty relation",
+      "authors": [
+        "Qiyi Li",
+        "Shaoqiang Ma",
+        "Sansheng Wang",
+        "Xiao Zheng",
+        "Guofeng Zhang"
+      ],
+      "year": "2025",
+      "locators": "Secs. I-II, Eqs. (8)-(17)",
+      "target": "建立两体导引态上的量子全期望定律（Eqs. 12, 16）与量子全方差分解（Eq. 17）、一般多观测量量子控制辅助反向不确定关系（Eq. 11）、对接 RevMultiUR23 双/多观测量反向界（Eqs. 8-10）及 Bell 态严格破界显式 witness。"
+    },
+    {
+      "field": "D08",
+      "field_ordinal": 63,
+      "batch": 8,
+      "field_name": "不相容观测、联合可测性与不确定关系",
+      "paper_id": "StrongSchrod16",
+      "arxiv_id": "1504.01137",
+      "source_version": "1504.01137v3",
+      "source_url": "https://arxiv.org/pdf/1504.01137v3",
+      "qatlas_id": "qa_01m0qv421jy79kk04cmpzr7nry",
+      "doi": "10.1016/j.physleta.2016.06.054",
+      "source_pdf_sha256": "a8f2e4c9ac173fa33c1c6b436837ce6d2c4510beff370b962a9fdc9fbddd3627",
+      "title": "Stronger Schrödinger-like Uncertainty Relations",
+      "authors": [
+        "Qiu-Cheng Song",
+        "Cong-Feng Qiao"
+      ],
+      "year": "2016",
+      "locators": "Secs. 1-4, Eqs. (9)-(26), (34)",
+      "target": "在复内积空间与有限维 Hermitian 矩阵上证明变分不等式 Eqs. (12)-(14)、和式与积式加强类 Schrödinger 不确定关系（Eqs. 9-11, 17-21）、三观测量加强加法界（Eqs. 23, 34）对 TripleCanonUR14 的严格加强（Eq. 24）及补齐转置项后的对称界 Eq. (26)。"
+    },
+    {
+      "field": "D08",
+      "field_ordinal": 64,
+      "batch": 8,
+      "field_name": "不相容观测、联合可测性与不确定关系",
+      "paper_id": "GenSchwarzUR26",
+      "arxiv_id": "2604.12410",
+      "source_version": "2604.12410v4",
+      "source_url": "https://arxiv.org/pdf/2604.12410v4",
+      "qatlas_id": "qa_01m0qvmfcth5cfemwhac2aqkyw",
+      "source_pdf_sha256": "a3926b8fc183acc1e01bc538d0005f913c4b07790b4484ec7b556edc76a4890a",
+      "title": "Generalized Schwarz and Jensen inequalities and the resulting uncertainty relations and correlations",
+      "authors": [
+        "Krzysztof Apolinary Urbanowski"
+      ],
+      "year": "2026",
+      "locators": "Secs. II-VI, Theorems 1-2, Corollaries 1-2, Eqs. (8)-(66)",
+      "target": "证明复内积空间 Buzano 不等式（Eq. 10）、3-向量 Gram 行列式与广义 Schwarz 不等式（Eqs. 11, 13）、Jensen 范数/平方范数不等式（Eqs. 17-21）、多观测量 SR/HR 与和式不确定关系（含 Eqs. 29/35 精确常数 1/64 与 1/12 修正）、Theorem 1（二维态空间非本征态永不无关联）、量子 Pearson 相关矩阵 CM(2)/CM(3) 行列式非负、Theorem 2（r_12=1 推 r_13=r_23）及 Corollary 2 传递性。"
     }
   ]
 }

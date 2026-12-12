@@ -1,0 +1,71 @@
+{
+  "paper_id": "TrivialEUR23",
+  "source_sha256": "c3e23daf93630a16fa930ef23ae753ed86019b690f99f5cdc11ee48fd0894dc7",
+  "library_commit": "41fc59d6bc85c7114809e6ff43657a8bf2572bac",
+  "dimensions": {
+    "math": {
+      "target": "Projector square-root identities and general rank >= 2 obstruction (Sec. 2), exact Gram-matrix spectrum {1, 1 - lambda_0^(b)} for quantum-walk projective POVMs (Eqs. 34-45), Theorem 3 (c(W, Z) = 1, Eq. 29), and Corollary 3.1 (trivial quantum-memory EUR bound -log_2 c = 0, Eqs. 46-47).",
+      "boundary": "Formally proves all analytic theorems and spectral calculations in Secs. 2-3 for arbitrary finite graph/walk parameters; qualitative discussion of alternative multi-step numerical walks in Sec. 4 contains no additional formal theorem statements.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.TrivialEUR23.proj_nonneg_and_sqrt": {
+              "coverage": "full",
+              "note": "PSD and sqrt(P)=P for orthogonal projectors."
+            },
+            "QatlibQuantumInformation.Papers.TrivialEUR23.qwProj_idem_and_sqrt": {
+              "coverage": "full",
+              "note": "Idempotence and sqrt(P)=P for quantum-walk projectors."
+            },
+            "QatlibQuantumInformation.Papers.TrivialEUR23.rankOneComp_proj_opNormSq_eq_one": {
+              "coverage": "full",
+              "note": "General rank >= 2 projector obstruction."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.TrivialEUR23.eq34_36_A_gram_and_opNormSq": {
+              "coverage": "full",
+              "note": "A-block Gram matrix and operator-norm-squared Eqs. (34)-(36)."
+            },
+            "QatlibQuantumInformation.Papers.TrivialEUR23.eq39_45_B_gram_eigenvalues_and_opNormSq": {
+              "coverage": "full",
+              "note": "B-block Gram spectrum and operator-norm-squared Eqs. (39)-(45)."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.TrivialEUR23.theorem3_povm_overlap_eq_one": {
+              "coverage": "full",
+              "note": "Theorem 3 (Eq. 29): c(W, Z) = 1."
+            },
+            "QatlibQuantumInformation.Papers.TrivialEUR23.corollary3_1_trivial_eur_bound": {
+              "coverage": "full",
+              "note": "Corollary 3.1 (Eqs. 46-47): trivial EUR lower bound."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "The paper establishes exact finite-dimensional overlap identities with no asymptotic scaling claims."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "The paper defines abstract quantum-walk projective POVMs without gate-level circuit synthesis theorems."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "The paper makes no circuit-resource or gate-count claims."
+    }
+  }
+}

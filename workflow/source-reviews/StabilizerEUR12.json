@@ -1,0 +1,127 @@
+{
+  "paper_id": "StabilizerEUR12",
+  "source_sha256": "4a61621adb628184f8640a17c9169abee375a4a9f0839da056f21e5b46a64f30",
+  "library_commit": "41fc59d6bc85c7114809e6ff43657a8bf2572bac",
+  "dimensions": {
+    "math": {
+      "target": "Lemma 1 and Theorem 2 / Appendix A (Maassen-Uffink tightness for any pair of n-qubit stabilizer bases), Lemmas 4-5 and Theorem 6 (tight EUR for concave-in-squared-expectation entropies), Lemma 7 (concavity/convexity regimes of binary Tsallis entropy Eqs. 13-16), Hall's marriage theorem and Lemmas 8-9 / Theorem 10 (tight EUR for the symmetric difference of two stabilizer groups), and Appendix B (graph-state overlap recurrence Eq. B5, odd-n non-maximality, even-n complete graph maximal strength Eq. B6).",
+      "boundary": "Formally proves all original theorems and lemmas of the paper across arbitrary qubit number n >= 0 and family size L. Note that Theorem 6 explicitly requires S_tilde(0) >= 0 (satisfied by all nonnegative entropies) in addition to concavity and S_tilde(1) = 0; Theorem 2 is proved directly via the self-contained Appendix A route without relying on the cited external MUB Theorem 3 of Bandyopadhyay et al., and the cited external min-entropy bound Eq. (17) of Mandayam et al. (whose proof is omitted in the source) is outside the original proof scope.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.StabilizerEUR12.lemma1_maassen_uffink_tight_two_valued": {
+              "coverage": "full",
+              "note": "Lemma 1 (Eqs. 8-9)."
+            },
+            "QatlibQuantumInformation.Papers.StabilizerEUR12.appendixA_stabProj_overlap_eqA2": {
+              "coverage": "full",
+              "note": "Appendix A Eq. (A2) exact overlap formula."
+            },
+            "QatlibQuantumInformation.Papers.StabilizerEUR12.theorem2_stabilizer_maassen_uffink_tight": {
+              "coverage": "full",
+              "note": "Theorem 2 stabilizer Maassen-Uffink tightness."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.StabilizerEUR12.lemma4_meta_ur_eq10": {
+              "coverage": "full",
+              "note": "Lemma 4 Eq. (10)."
+            },
+            "QatlibQuantumInformation.Papers.StabilizerEUR12.lemma5_state_realizability": {
+              "coverage": "full",
+              "note": "Lemma 5 Bloch-ball realizability."
+            },
+            "QatlibQuantumInformation.Papers.StabilizerEUR12.theorem6_concave_eur_eq12": {
+              "coverage": "full",
+              "note": "Theorem 6 Eq. (12) lower bound."
+            },
+            "QatlibQuantumInformation.Papers.StabilizerEUR12.theorem6_concave_eur_tight": {
+              "coverage": "full",
+              "note": "Theorem 6 Eq. (12) tightness."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.StabilizerEUR12.lemma7_tsallis_concavity_eq13_16": {
+              "coverage": "full",
+              "note": "Lemma 7 concavity/convexity regimes Eqs. (13)-(16)."
+            },
+            "QatlibQuantumInformation.Papers.StabilizerEUR12.tsallisOfSq_two": {
+              "coverage": "full",
+              "note": "Linearity at q = 2."
+            },
+            "QatlibQuantumInformation.Papers.StabilizerEUR12.tsallisOfSq_three": {
+              "coverage": "full",
+              "note": "Linearity at q = 3."
+            },
+            "QatlibQuantumInformation.Papers.StabilizerEUR12.theorem6_tsallis_eur": {
+              "coverage": "full",
+              "note": "Tight Tsallis EUR via Theorem 6."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.StabilizerEUR12.marriage_theorem_finset": {
+              "coverage": "full",
+              "note": "Hall's marriage theorem."
+            },
+            "QatlibQuantumInformation.Papers.StabilizerEUR12.lemma8_anticomm_half": {
+              "coverage": "full",
+              "note": "Lemma 8 half-anticommutation."
+            },
+            "QatlibQuantumInformation.Papers.StabilizerEUR12.lemma9_symmetric_diff_matching": {
+              "coverage": "full",
+              "note": "Lemma 9 anticommuting matching."
+            },
+            "QatlibQuantumInformation.Papers.StabilizerEUR12.theorem10_stabilizing_operators_eur_eq19": {
+              "coverage": "full",
+              "note": "Theorem 10 Eqs. (19)-(21) bound and tightness."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.StabilizerEUR12.appendixB_recurrence_eqB5": {
+              "coverage": "full",
+              "note": "Appendix B Eq. (B5) recurrence."
+            },
+            "QatlibQuantumInformation.Papers.StabilizerEUR12.appendixB_odd_never_maximally_strong": {
+              "coverage": "full",
+              "note": "Appendix B odd-n non-maximality."
+            },
+            "QatlibQuantumInformation.Papers.StabilizerEUR12.appendixB_complete_graph_even_eqB6": {
+              "coverage": "full",
+              "note": "Appendix B Eq. (B6) even complete graph K_{2m}."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "The paper derives exact finite-qubit bounds with no asymptotic limit theorems."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "Graph states are specified algebraically via adjacency matrices and stabilizer groups without circuit compilation theorems."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "The paper makes no quantum resource or gate-count claims."
+    }
+  }
+}

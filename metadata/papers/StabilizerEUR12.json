@@ -1,0 +1,638 @@
+{
+  "id": "StabilizerEUR12",
+  "cite_key": "StabilizerEUR12",
+  "title": "Entropic uncertainty relations and the stabilizer formalism",
+  "authors": [
+    "Sönke Niekamp",
+    "Matthias Kleinmann",
+    "Otfried Gühne"
+  ],
+  "year": "2012",
+  "arxiv_id": "1103.2316",
+  "doi": "10.1063/1.3678200",
+  "venue": "Journal of Mathematical Physics 53, 012202 (2012); arXiv:1103.2316v2",
+  "summary": "Develops a concrete n-qubit Pauli and stabilizer formalism to prove tightness of the Maassen-Uffink entropic uncertainty relation for any pair of stabilizer bases (Lemma 1, Appendix A Eq. A2, Theorem 2), generalizes Wehner-Winter's anticommuting EUR to arbitrary concave-in-squared-expectation entropies (Lemmas 4-5, Theorem 6) with complete second-derivative classification of binary Tsallis entropy (Lemma 7, Eqs. 13-16), proves Hall's marriage theorem and the tight EUR for the symmetric difference of two stabilizer groups (Lemmas 8-9, Theorem 10), and establishes the graph-state overlap recurrence, odd-n impossibility, and even-n complete-graph maximal strength (Appendix B, Eqs. B5-B6).",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/1103.2316v2",
+    "version": "v2",
+    "sha256": "4a61621adb628184f8640a17c9169abee375a4a9f0839da056f21e5b46a64f30"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. III & Appendix A, Lemma 1, Theorem 2, Eqs. (6), (8)-(9), (A1)-(A2), pp. 3, 7",
+      "statement": "If two orthonormal bases have overlaps in {0, r}, then Maassen-Uffink Eq. (6) is tight for every basis state (Lemma 1). For any two n-qubit stabilizer groups S, T, the projector overlap Tr(rho_S rho_T) lies in {0, |S cap T| / 2^n} independently of basis sign flips (Appendix A, Eq. A2), so Maassen-Uffink is tight for any pair of stabilizer bases (Theorem 2).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. IV, Lemmas 4-5 and Theorem 6, Eqs. (10)-(12), p. 4",
+      "statement": "Pairwise anticommuting dichotomic +/-1 observables satisfy sum <A_k>^2 <= 1 (Lemma 4, Eq. 10) with converse Bloch-ball realizability (Lemma 5), and for any entropy S_tilde concave in <A>^2 with S_tilde(1) = 0 and S_tilde(0) >= 0, min_rho (1/L) sum S_tilde(<A_k>^2) = ((L-1)/L) S_tilde(0) tightly (Theorem 6, Eq. 12).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. IV, Lemma 7, Eqs. (13)-(16), pp. 4-5",
+      "statement": "The binary Tsallis entropy S_tilde_q^T(x) is linear at q = 2 and q = 3, concave on [0, 1] for 1 < q <= 2 and 3 <= q, and convex on [0, 1] for 2 < q < 3, yielding tight Tsallis entropic uncertainty relations via Theorem 6.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Sec. V, Lemmas 8-9, Marriage Theorem, and Theorem 10, Eqs. (19)-(21), pp. 6-7",
+      "statement": "Any Pauli operator anticommuting with one element of an n-qubit stabilizer group S anticommutes with exactly half of S (Lemma 8). By Hall's marriage theorem, the symmetric difference M = (S \\ T) cup (T \\ S) partitions into anticommuting pairs (Lemma 9), yielding the tight bound (1/|M|) sum_{A in M} S(A|rho) >= (1/2) S_0 attained by stabilizer basis states (Theorem 10, Eq. 19).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Appendix B, Eqs. (B3)-(B6), pp. 7-8",
+      "statement": "The overlap R_n(y, A) between the empty-graph basis and graph state |G_A> satisfies the exact recurrence Eq. (B5); for odd n, R_n(y, A) is never +/- 2^(-n/2) so graph-state Maassen-Uffink bounds are never maximally strong; for even n = 2m, the complete graph K_{2m} achieves |R_{2m}(y, K_{2m})| = 2^(-m) for all y (Eq. B6).",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup.card_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concrete n-qubit Pauli/stabilizer algebra lemma (StabilizerGroup.card_eq)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup.comm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concrete n-qubit Pauli/stabilizer algebra lemma (StabilizerGroup.comm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup.mul_compat",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concrete n-qubit Pauli/stabilizer algebra lemma (StabilizerGroup.mul_compat)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup.sign_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concrete n-qubit Pauli/stabilizer algebra lemma (StabilizerGroup.sign_zero)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup.xor_mem",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concrete n-qubit Pauli/stabilizer algebra lemma (StabilizerGroup.xor_mem)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerGroup.zero_mem",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concrete n-qubit Pauli/stabilizer algebra lemma (StabilizerGroup.zero_mem)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.appendixA_stabProj_overlap_eqA2",
+      "claims": [
+        "c001"
+      ],
+      "note": "Appendix A Eq. (A2): exact stabilizer projector overlap in {0, |S cap T| / 2^n}."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.appendixB_complete_graph_even_eqB6",
+      "claims": [
+        "c005"
+      ],
+      "note": "Appendix B Eq. (B6): even-qubit complete graph K_{2m} achieves |R_{2m}| = 2^(-m)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.appendixB_odd_never_maximally_strong",
+      "claims": [
+        "c005"
+      ],
+      "note": "Appendix B: odd-qubit graph-state bases never achieve maximal Maassen-Uffink strength."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.appendixB_recurrence_eqB5",
+      "claims": [
+        "c005"
+      ],
+      "note": "Appendix B Eq. (B5): graph-state basis overlap recurrence."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.exists_anticomm_of_not_mem",
+      "claims": [
+        "c004"
+      ],
+      "note": "Maximality of n-qubit stabilizer groups via rank-1 projector sandwich."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.hasDerivAt_deriv_tsallisOfSq",
+      "claims": [
+        "c003"
+      ],
+      "note": "Second derivative of binary Tsallis entropy Eq. (14)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.hasDerivAt_tsallisAuxF",
+      "claims": [
+        "c003"
+      ],
+      "note": "Exact derivative f_q'(y) in Eq. (16)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.hasDerivAt_tsallisOfSq",
+      "claims": [
+        "c003"
+      ],
+      "note": "First derivative of binary Tsallis entropy."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.lemma1_maassen_uffink_average_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Lemma 1 Maassen-Uffink average entropy equality -log_2(r)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.lemma1_maassen_uffink_tight_two_valued",
+      "claims": [
+        "c001"
+      ],
+      "note": "Lemma 1 (Eqs. 8-9): base-2 Shannon entropy equals -log_2(c) for {0, c}-valued distributions."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.lemma4_meta_ur_eq10",
+      "claims": [
+        "c002"
+      ],
+      "note": "Lemma 4 (Eq. 10): meta-uncertainty relation and variance sum bound."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.lemma5_state_realizability",
+      "claims": [
+        "c002"
+      ],
+      "note": "Lemma 5: converse Bloch-ball state realizability."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.lemma7_tsallis_concavity_eq13_16",
+      "claims": [
+        "c003"
+      ],
+      "note": "Lemma 7 (Eqs. 13-16): concavity of binary Tsallis entropy for 1<q<=2, 3<=q and convexity for 2<q<3."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.lemma8_anticomm_half",
+      "claims": [
+        "c004"
+      ],
+      "note": "Lemma 8: half-anticommutation in n-qubit stabilizer groups."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.lemma9_symmetric_diff_matching",
+      "claims": [
+        "c004"
+      ],
+      "note": "Lemma 9: perfect anticommuting matching of symmetric difference M."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.marriage_theorem_finset",
+      "claims": [
+        "c004"
+      ],
+      "note": "Hall's marriage theorem for finite bipartite graphs."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.pauli1_comm_sign",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concrete n-qubit Pauli/stabilizer algebra lemma (pauli1_comm_sign)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.pauli1_herm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concrete n-qubit Pauli/stabilizer algebra lemma (pauli1_herm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.pauli1_mul",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concrete n-qubit Pauli/stabilizer algebra lemma (pauli1_mul)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.pauli1_trace",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concrete n-qubit Pauli/stabilizer algebra lemma (pauli1_trace)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.pauli1_trace_mul",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concrete n-qubit Pauli/stabilizer algebra lemma (pauli1_trace_mul)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.pauliComm1_comm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concrete n-qubit Pauli/stabilizer algebra lemma (pauliComm1_comm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.pauliComm1_xor_left",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concrete n-qubit Pauli/stabilizer algebra lemma (pauliComm1_xor_left)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat_comm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concrete n-qubit Pauli/stabilizer algebra lemma (pauliStrMat_comm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat_herm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concrete n-qubit Pauli/stabilizer algebra lemma (pauliStrMat_herm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat_mul",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concrete n-qubit Pauli/stabilizer algebra lemma (pauliStrMat_mul)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat_sq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concrete n-qubit Pauli/stabilizer algebra lemma (pauliStrMat_sq)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat_trace",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concrete n-qubit Pauli/stabilizer algebra lemma (pauliStrMat_trace)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat_trace_mul",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concrete n-qubit Pauli/stabilizer algebra lemma (pauliStrMat_trace_mul)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrMat_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concrete n-qubit Pauli/stabilizer algebra lemma (pauliStrMat_zero)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor_assoc",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concrete n-qubit Pauli/stabilizer algebra lemma (pauliStrXor_assoc)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor_comm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concrete n-qubit Pauli/stabilizer algebra lemma (pauliStrXor_comm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor_self",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concrete n-qubit Pauli/stabilizer algebra lemma (pauliStrXor_self)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor_zero_left",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concrete n-qubit Pauli/stabilizer algebra lemma (pauliStrXor_zero_left)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.pauliStrXor_zero_right",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concrete n-qubit Pauli/stabilizer algebra lemma (pauliStrXor_zero_right)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.pauliXor_assoc",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concrete n-qubit Pauli/stabilizer algebra lemma (pauliXor_assoc)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.pauliXor_comm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concrete n-qubit Pauli/stabilizer algebra lemma (pauliXor_comm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.pauliXor_self",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concrete n-qubit Pauli/stabilizer algebra lemma (pauliXor_self)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.pauliXor_zero_left",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concrete n-qubit Pauli/stabilizer algebra lemma (pauliXor_zero_left)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.pauliXor_zero_right",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concrete n-qubit Pauli/stabilizer algebra lemma (pauliXor_zero_right)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.sign_xor_hom",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concrete n-qubit Pauli/stabilizer algebra lemma (sign_xor_hom)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.stabProj_herm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concrete n-qubit Pauli/stabilizer algebra lemma (stabProj_herm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.stabProj_sq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concrete n-qubit Pauli/stabilizer algebra lemma (stabProj_sq)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.stabProj_trace",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concrete n-qubit Pauli/stabilizer algebra lemma (stabProj_trace)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.sympInner_comm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concrete n-qubit Pauli/stabilizer algebra lemma (sympInner_comm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.sympInner_xor_left",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concrete n-qubit Pauli/stabilizer algebra lemma (sympInner_xor_left)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.sympInner_xor_right",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concrete n-qubit Pauli/stabilizer algebra lemma (sympInner_xor_right)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.theorem10_stabilizing_operators_eur_eq19",
+      "claims": [
+        "c004"
+      ],
+      "note": "Theorem 10 (Eqs. 19-21): tight EUR for symmetric difference of two stabilizer groups."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.theorem2_stabilizer_maassen_uffink_tight",
+      "claims": [
+        "c001"
+      ],
+      "note": "Theorem 2: tightness of Maassen-Uffink for any pair of n-qubit stabilizer bases."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.theorem6_concave_eur_eq12",
+      "claims": [
+        "c002"
+      ],
+      "note": "Theorem 6 (Eq. 12): general concave-in-squared-expectation EUR."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.theorem6_concave_eur_tight",
+      "claims": [
+        "c002"
+      ],
+      "note": "Theorem 6 tightness witness attaining ((L-1)/L) S_0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.theorem6_tsallis_eur",
+      "claims": [
+        "c003"
+      ],
+      "note": "Tight Tsallis EUR for anticommuting dichotomic observables."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.tsallisAuxF_sign",
+      "claims": [
+        "c003"
+      ],
+      "note": "Sign classification of auxiliary function f_q(y) Eq. (15)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.tsallisOfSq_one",
+      "claims": [
+        "c003"
+      ],
+      "note": "S_tilde_q^T(1) = 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.tsallisOfSq_three",
+      "claims": [
+        "c003"
+      ],
+      "note": "Exact linearity S_tilde_3^T(x) = (3/8)(1-x) at q = 3."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.tsallisOfSq_two",
+      "claims": [
+        "c003"
+      ],
+      "note": "Exact linearity S_tilde_2^T(x) = (1-x)/2 at q = 2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.tsallisOfSq_zero",
+      "claims": [
+        "c003"
+      ],
+      "note": "S_tilde_q^T(0) = (1 - 2^(1-q)) / (q - 1)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.tsallisOfSq_zero_nonneg",
+      "claims": [
+        "c003"
+      ],
+      "note": "Nonnegativity of S_tilde_q^T(0) for q > 1."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [
+    {
+      "target": "AntiCommEUR08",
+      "kind": "extends",
+      "locator": "Sec. IV, Theorem 6",
+      "note": "Generalizes Wehner-Winter's Shannon-entropy EUR for pairwise anticommuting observables to arbitrary concave-in-squared-expectation entropies including Tsallis entropy."
+    }
+  ],
+  "coverage_claims": {
+    "math": {
+      "rank": "A",
+      "target": "Lemma 1 and Theorem 2 / Appendix A (Maassen-Uffink tightness for any pair of n-qubit stabilizer bases), Lemmas 4-5 and Theorem 6 (tight EUR for concave-in-squared-expectation entropies), Lemma 7 (concavity/convexity regimes of binary Tsallis entropy Eqs. 13-16), Hall's marriage theorem and Lemmas 8-9 / Theorem 10 (tight EUR for the symmetric difference of two stabilizer groups), and Appendix B (graph-state overlap recurrence Eq. B5, odd-n non-maximality, even-n complete graph maximal strength Eq. B6).",
+      "boundary": "Formally proves all original theorems and lemmas of the paper across arbitrary qubit number n >= 0 and family size L. Note that Theorem 6 explicitly requires S_tilde(0) >= 0 (satisfied by all nonnegative entropies) in addition to concavity and S_tilde(1) = 0; Theorem 2 is proved directly via the self-contained Appendix A route without relying on the cited external MUB Theorem 3 of Bandyopadhyay et al., and the cited external min-entropy bound Eq. (17) of Mandayam et al. (whose proof is omitted in the source) is outside the original proof scope.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.appendixA_stabProj_overlap_eqA2",
+          "coverage": "full",
+          "note": "Appendix A Eq. (A2) exact overlap formula."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.appendixB_complete_graph_even_eqB6",
+          "coverage": "full",
+          "note": "Appendix B Eq. (B6) even complete graph K_{2m}."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.appendixB_odd_never_maximally_strong",
+          "coverage": "full",
+          "note": "Appendix B odd-n non-maximality."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.appendixB_recurrence_eqB5",
+          "coverage": "full",
+          "note": "Appendix B Eq. (B5) recurrence."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.lemma1_maassen_uffink_tight_two_valued",
+          "coverage": "full",
+          "note": "Lemma 1 (Eqs. 8-9)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.lemma4_meta_ur_eq10",
+          "coverage": "full",
+          "note": "Lemma 4 Eq. (10)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.lemma5_state_realizability",
+          "coverage": "full",
+          "note": "Lemma 5 Bloch-ball realizability."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.lemma7_tsallis_concavity_eq13_16",
+          "coverage": "full",
+          "note": "Lemma 7 concavity/convexity regimes Eqs. (13)-(16)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.lemma8_anticomm_half",
+          "coverage": "full",
+          "note": "Lemma 8 half-anticommutation."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.lemma9_symmetric_diff_matching",
+          "coverage": "full",
+          "note": "Lemma 9 anticommuting matching."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.marriage_theorem_finset",
+          "coverage": "full",
+          "note": "Hall's marriage theorem."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.theorem10_stabilizing_operators_eur_eq19",
+          "coverage": "full",
+          "note": "Theorem 10 Eqs. (19)-(21) bound and tightness."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.theorem2_stabilizer_maassen_uffink_tight",
+          "coverage": "full",
+          "note": "Theorem 2 stabilizer Maassen-Uffink tightness."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.theorem6_concave_eur_eq12",
+          "coverage": "full",
+          "note": "Theorem 6 Eq. (12) lower bound."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.theorem6_concave_eur_tight",
+          "coverage": "full",
+          "note": "Theorem 6 Eq. (12) tightness."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.theorem6_tsallis_eur",
+          "coverage": "full",
+          "note": "Tight Tsallis EUR via Theorem 6."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.tsallisOfSq_three",
+          "coverage": "full",
+          "note": "Linearity at q = 3."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StabilizerEUR12.tsallisOfSq_two",
+          "coverage": "full",
+          "note": "Linearity at q = 2."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper derives exact finite-qubit bounds with no asymptotic limit theorems."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "Graph states are specified algebraically via adjacency matrices and stabilizer groups without circuit compilation theorems."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The paper makes no quantum resource or gate-count claims."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "41fc59d6bc85c7114809e6ff43657a8bf2572bac"
+  }
+}

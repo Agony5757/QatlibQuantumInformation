@@ -14,6 +14,7 @@ public import QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink
 public import QatlibQuantumInformation.Papers.BiasedEUR23.BiasedSamplingEUR
 public import QatlibQuantumInformation.Papers.ChannelCohUR24.ChannelCoherenceUR
 public import QatlibQuantumInformation.Papers.CoherentTUR25.CoherentIncoherentTUR
+public import QatlibQuantumInformation.Papers.ControlRevUR25.ControlReverseUR
 public import QatlibQuantumInformation.Papers.CuriositiesUR20.UncertaintyCuriosities
 public import QatlibQuantumInformation.Papers.DFTUncert08.DFTUncertainty
 public import QatlibQuantumInformation.Papers.DirectTestMUR15.DirectMeasurementUR
@@ -22,6 +23,7 @@ public import QatlibQuantumInformation.Papers.DiscordUpper12.UpperBoundSaturatio
 public import QatlibQuantumInformation.Papers.DissTimeUR06.DissipativeTimeEnergyUR
 public import QatlibQuantumInformation.Papers.FineGrainEUR12.FineGrainedMemoryEUR
 public import QatlibQuantumInformation.Papers.GPTEUR20.GPTEntropicUR
+public import QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR
 public import QatlibQuantumInformation.Papers.HighOrderEUR07.HighOrderEUR
 public import QatlibQuantumInformation.Papers.IncompatGMS26.IncompatibilityGMS
 public import QatlibQuantumInformation.Papers.InfDimWSU25.InfiniteDimWSU
@@ -38,6 +40,8 @@ public import QatlibQuantumInformation.Papers.PseudoHermUR24.PseudoHermitianUR
 public import QatlibQuantumInformation.Papers.RevMultiUR23.ReverseMultipleUR
 public import QatlibQuantumInformation.Papers.SkewInfoUR24.MixedUncertaintyEqualities
 public import QatlibQuantumInformation.Papers.SkewInfoUR24.StateIndependentBounds
+public import QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR
+public import QatlibQuantumInformation.Papers.StrongSchrod16.StrongerSchrodingerUR
 public import QatlibQuantumInformation.Papers.StrongerUR25.WeakPoint
 public import QatlibQuantumInformation.Papers.SumURMUS26.MinimumUncertaintyStates
 public import QatlibQuantumInformation.Papers.SumUncertWeak26.SumAndReverseUR
@@ -46,6 +50,7 @@ public import QatlibQuantumInformation.Papers.TightSkewUR20.TightSkewUR
 public import QatlibQuantumInformation.Papers.TimeEnergyEUR19.EntropicEnergyTimeUR
 public import QatlibQuantumInformation.Papers.TripartEUR20.TripartiteQMAEUR
 public import QatlibQuantumInformation.Papers.TripleCanonUR14.TripleCanonicalUR
+public import QatlibQuantumInformation.Papers.TrivialEUR23.TrivialOverlapEUR
 public import QatlibQuantumInformation.Papers.UnitaryUR18.UnitaryOverlapUR
 public import QatlibQuantumInformation.Papers.WYDInfoUR09.WYDUncertainty
 public import QatlibQuantumInformation.Papers.WignerPermSym16.OrbitCommutant

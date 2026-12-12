@@ -597,6 +597,80 @@
           "rating_source": "paper_record"
         }
       ]
+    },
+    {
+      "id": "arxiv:2208.00242",
+      "aliases": [],
+      "source_version": "2208.00242v5",
+      "source_sha256": "c3e23daf93630a16fa930ef23ae753ed86019b690f99f5cdc11ee48fd0894dc7",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/TrivialEUR23.json",
+          "lean_commit": "41fc59d6bc85c7114809e6ff43657a8bf2572bac",
+          "rating_source": "paper_record"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:1103.2316",
+      "aliases": [
+        "doi:10.1063/1.3678200"
+      ],
+      "source_version": "1103.2316v2",
+      "source_sha256": "4a61621adb628184f8640a17c9169abee375a4a9f0839da056f21e5b46a64f30",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/StabilizerEUR12.json",
+          "lean_commit": "41fc59d6bc85c7114809e6ff43657a8bf2572bac",
+          "rating_source": "paper_record"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2507.15619",
+      "aliases": [],
+      "source_version": "2507.15619v1",
+      "source_sha256": "ec157e5105e6a6c5dabbb6aa27c9064c93f7c362195e966cde81dee2a60f0287",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/ControlRevUR25.json",
+          "lean_commit": "41fc59d6bc85c7114809e6ff43657a8bf2572bac",
+          "rating_source": "paper_record"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:1504.01137",
+      "aliases": [
+        "doi:10.1016/j.physleta.2016.06.054"
+      ],
+      "source_version": "1504.01137v3",
+      "source_sha256": "a8f2e4c9ac173fa33c1c6b436837ce6d2c4510beff370b962a9fdc9fbddd3627",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/StrongSchrod16.json",
+          "lean_commit": "41fc59d6bc85c7114809e6ff43657a8bf2572bac",
+          "rating_source": "paper_record"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2604.12410",
+      "aliases": [],
+      "source_version": "2604.12410v4",
+      "source_sha256": "a3926b8fc183acc1e01bc538d0005f913c4b07790b4484ec7b556edc76a4890a",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/GenSchwarzUR26.json",
+          "lean_commit": "41fc59d6bc85c7114809e6ff43657a8bf2572bac",
+          "rating_source": "paper_record"
+        }
+      ]
     }
   ]
 }

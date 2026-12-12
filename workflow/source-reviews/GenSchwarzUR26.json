@@ -1,0 +1,125 @@
+{
+  "paper_id": "GenSchwarzUR26",
+  "source_sha256": "a3926b8fc183acc1e01bc538d0005f913c4b07790b4484ec7b556edc76a4890a",
+  "library_commit": "41fc59d6bc85c7114809e6ff43657a8bf2572bac",
+  "dimensions": {
+    "math": {
+      "target": "Complex inner-product generalizations of Cauchy-Schwarz, Buzano, Lupu-Schwarz/Gram-3, and Jensen inequalities (Eqs. 8-21), resulting multi-observable SR/HR and sum uncertainty relations (Eqs. 23-43), Theorem 1 & Corollary 1 (2D non-eigenstates are always correlated), quantum Pearson correlation matrix determinant bounds CM(2)/CM(3) (Eqs. 52-63), Theorem 2 (Eqs. 64-65), Corollary 2, and Eq. (66).",
+      "boundary": "Formally proves all abstract Hilbert-space inequalities in arbitrary complex inner product spaces and all observable/correlation theorems for arbitrary finite-dimensional Hermitian matrices on pure states, correcting the arithmetic constants 1/64 (Eq. 29) and 1/12 (Eq. 35). Feasible-region plots Figs. 1-2 are graphical illustrations of det CM(3) >= 0.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.GenSchwarzUR26.cs_triple_product_eq8": {
+              "coverage": "full",
+              "note": "Eq. (8)."
+            },
+            "QatlibQuantumInformation.Papers.GenSchwarzUR26.cs_quad_product_eq9": {
+              "coverage": "full",
+              "note": "Eq. (9)."
+            },
+            "QatlibQuantumInformation.Papers.GenSchwarzUR26.buzano_inequality_eq10": {
+              "coverage": "full",
+              "note": "Buzano inequality Eq. (10)."
+            },
+            "QatlibQuantumInformation.Papers.GenSchwarzUR26.generalized_schwarz_three_eq11": {
+              "coverage": "full",
+              "note": "Lupu-Schwarz Eq. (11)."
+            },
+            "QatlibQuantumInformation.Papers.GenSchwarzUR26.jensen_norm_sq_eq18": {
+              "coverage": "full",
+              "note": "Jensen squared-norm inequality Eq. (18)."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.GenSchwarzUR26.robertson_schrodinger_eq23": {
+              "coverage": "full",
+              "note": "Eq. (23)."
+            },
+            "QatlibQuantumInformation.Papers.GenSchwarzUR26.triple_sr_eq26": {
+              "coverage": "full",
+              "note": "Eq. (26)."
+            },
+            "QatlibQuantumInformation.Papers.GenSchwarzUR26.quad_hr_eq29_exact": {
+              "coverage": "full",
+              "note": "Exact Eq. (29)."
+            },
+            "QatlibQuantumInformation.Papers.GenSchwarzUR26.buzano_sr_eq30": {
+              "coverage": "full",
+              "note": "Eq. (30)."
+            },
+            "QatlibQuantumInformation.Papers.GenSchwarzUR26.generalized_triple_sr_eq33": {
+              "coverage": "full",
+              "note": "Eq. (33)."
+            },
+            "QatlibQuantumInformation.Papers.GenSchwarzUR26.generalized_triple_hr_eq35_exact": {
+              "coverage": "full",
+              "note": "Exact Eq. (35)."
+            },
+            "QatlibQuantumInformation.Papers.GenSchwarzUR26.sum_stdDev_ur_eq42": {
+              "coverage": "full",
+              "note": "Eq. (42)."
+            },
+            "QatlibQuantumInformation.Papers.GenSchwarzUR26.sum_var_ur_eq43": {
+              "coverage": "full",
+              "note": "Eq. (43)."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.GenSchwarzUR26.theorem1_qubit_no_uncorrelated_non_eigenstate": {
+              "coverage": "full",
+              "note": "Theorem 1 & Corollary 1."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.GenSchwarzUR26.det_corrMat2_eq_and_nonneg": {
+              "coverage": "full",
+              "note": "Eq. (62)."
+            },
+            "QatlibQuantumInformation.Papers.GenSchwarzUR26.det_corrMat3_eq_and_nonneg": {
+              "coverage": "full",
+              "note": "Eq. (63)."
+            },
+            "QatlibQuantumInformation.Papers.GenSchwarzUR26.theorem2_intelligent_state_equal_correlations": {
+              "coverage": "full",
+              "note": "Theorem 2 Eqs. (64)-(65)."
+            },
+            "QatlibQuantumInformation.Papers.GenSchwarzUR26.corollary2_intelligent_transitivity": {
+              "coverage": "full",
+              "note": "Corollary 2."
+            },
+            "QatlibQuantumInformation.Papers.GenSchwarzUR26.uncorrelated_pair_correlation_circle_eq66": {
+              "coverage": "full",
+              "note": "Eq. (66)."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "No asymptotic limit claims appear in the paper."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  }
+}

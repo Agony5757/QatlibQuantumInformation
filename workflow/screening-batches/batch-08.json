@@ -1,0 +1,99 @@
+{
+  "batch": 8,
+  "field": "D08",
+  "field_name": "不相容观测、联合可测性与不确定关系",
+  "ordinal_range": [57, 64],
+  "short_term_plan_issue": 18,
+  "screened_at_main": "c382281ff4f24a9f9349b400825be3abfacbcb47",
+  "entries": [
+    {
+      "field_ordinal": 57,
+      "arxiv_id": "0907.3704",
+      "source_version": "0907.3704v1",
+      "qatlas_id": "qa_01m0qtzwhm25k3z5e1e8jda20e",
+      "doi": "10.1088/1367-2630/12/2/025009",
+      "title": "Entropic uncertainty relations - A survey",
+      "source_pdf_sha256": "247bb7412c987218434798419016d8df651a9bbdd5520f329bd52e6a5e5bfdac",
+      "decision": "screened_out",
+      "reason": "综述/评述论文（Wehner & Winter NJP survey；原文摘要明确陈述 'In this note we review known results and open questions'，附录 A 定理亦明示为既有 Azarchs/Wu-Yu-Mølmer 结果复述）。"
+    },
+    {
+      "field_ordinal": 58,
+      "arxiv_id": "2208.00242",
+      "source_version": "2208.00242v5",
+      "qatlas_id": "qa_01m0qvd1b6gz40tpqqe5gacthc",
+      "title": "The Trivial Bound of Entropic Uncertainty Relations",
+      "source_pdf_sha256": "c3e23daf93630a16fa930ef23ae753ed86019b690f99f5cdc11ee48fd0894dc7",
+      "decision": "admitted",
+      "paper_id": "TrivialEUR23",
+      "reason": "严格证明量子行走循环态 POVM 对 W={|w0><w0|, I-|w0><w0|} 与 Z={I_C ⊗ |j><j|} 的最大算符范数重叠恒为 c(W,Z)=1（Theorem 3, Eqs. 29-45），导致标准光滑最小/最大熵不确定关系退化为平凡零下界（Corollary 3.1, Eqs. 46-49）。"
+    },
+    {
+      "field_ordinal": 59,
+      "arxiv_id": "2006.04358",
+      "source_version": "2006.04358v1",
+      "qatlas_id": "qa_01m0qv9kv6zt0yq0cm331z0vrj",
+      "title": "Quantum correlations and quantum-memory-assisted entropic uncertainty relation in a quantum dot system",
+      "source_pdf_sha256": "891e24e70ade29f8d7ba7d75440ca06c6f109697c2319c7512449d2fa8b667bf",
+      "decision": "screened_out",
+      "reason": "纯物理模型数值绘图论文：对双电子量子点热态数值绘制既有 Berta QMA-EUR 界、concurrence 与 quantum discord 随温度与磁场变化曲线，无新数学定理。"
+    },
+    {
+      "field_ordinal": 60,
+      "arxiv_id": "1103.2316",
+      "source_version": "1103.2316v2",
+      "qatlas_id": "qa_01m0qv0w4ay4fct8dh2z3y1vx7",
+      "doi": "10.1063/1.3678200",
+      "title": "Entropic uncertainty relations and the stabilizer formalism",
+      "source_pdf_sha256": "4a61621adb628184f8640a17c9169abee375a4a9f0839da056f21e5b46a64f30",
+      "decision": "admitted",
+      "paper_id": "StabilizerEUR12",
+      "reason": "严格证明 Lemma 1、Theorem 2（任意一对稳定子基的 Maassen-Uffink EUR 紧且由任意基态取等，含 Bandyopadhyay Theorem 3 与 Appendix A 直接证明）、Lemma 4-5、Theorem 6、Lemma 7（Tsallis 熵凹/凸区间分界）及 Appendix B 图态重叠递推与偶/奇比特极大强度定理。"
+    },
+    {
+      "field_ordinal": 61,
+      "arxiv_id": "2507.15619",
+      "source_version": "2507.15619v1",
+      "qatlas_id": "qa_01m0qvjmjvbnbmb05mxxacyzdk",
+      "title": "Dynamic Investigation of the New Quantum-Control-Assisted Reverse uncertainty relation",
+      "source_pdf_sha256": "ec157e5105e6a6c5dabbb6aa27c9064c93f7c362195e966cde81dee2a60f0287",
+      "decision": "admitted",
+      "paper_id": "ControlRevUR25",
+      "reason": "Sec. II Eqs. (11)-(17) 严格证明双体量子全期望定律与全方差分解 V(Q_A)=E[V(Q_A|O_C)]+V(E[Q_A|O_C])，并结合既有反向不确定关系（如 RevMultiUR23）导出量子控制辅助反向不确定关系与纠缠破界见证。"
+    },
+    {
+      "field_ordinal": 62,
+      "arxiv_id": "quant-ph/0105049",
+      "source_version": "quant-ph/0105049v3",
+      "qatlas_id": "qa_01m0qtt4djgc8kj9t2xp6vnkfa",
+      "doi": "10.1007/978-3-540-73473-4_3",
+      "title": "The Time-Energy Uncertainty Relation",
+      "source_pdf_sha256": "7b5c445540d0aaa32f3bc3d1556558c77c5d47db50c9b32f6ad490e640f74777",
+      "decision": "screened_out",
+      "reason": "专著综述章节（Monograph *Time in Quantum Mechanics* Ch. 3；原文明确陈述 'we will survey the various formulations of a time energy uncertainty relation'）。"
+    },
+    {
+      "field_ordinal": 63,
+      "arxiv_id": "1504.01137",
+      "source_version": "1504.01137v3",
+      "qatlas_id": "qa_01m0qv421jy79kk04cmpzr7nry",
+      "doi": "10.1016/j.physleta.2016.06.054",
+      "title": "Stronger Schrödinger-like Uncertainty Relations",
+      "source_pdf_sha256": "a8f2e4c9ac173fa33c1c6b436837ce6d2c4510beff370b962a9fdc9fbddd3627",
+      "decision": "admitted",
+      "paper_id": "StrongSchrod16",
+      "reason": "严格证明加强版类 Schrödinger 和式与积式不确定关系 Eqs. (9)-(21)（严格强于 Maccone-Pati 与 Schrödinger 界），以及三观测量加法不确定关系 Eqs. (23)-(34)（严格强于 Kechrimparis-Weigert TripleCanonUR14 与对称化界 Eq. 26）。"
+    },
+    {
+      "field_ordinal": 64,
+      "arxiv_id": "2604.12410",
+      "source_version": "2604.12410v4",
+      "qatlas_id": "qa_01m0qvmfcth5cfemwhac2aqkyw",
+      "title": "Generalized Schwarz and Jensen inequalities and the resulting uncertainty relations and correlations",
+      "source_pdf_sha256": "a3926b8fc183acc1e01bc538d0005f913c4b07790b4484ec7b556edc76a4890a",
+      "decision": "admitted",
+      "paper_id": "GenSchwarzUR26",
+      "reason": "严格证明广义 Schwarz/Gram 行列式不等式与 Jensen 和式不确定关系、三维量子 Pearson 相关矩阵非负行列式 Eqs. (59)/(63)、Theorem 1（二维空间非本征态下非对易观测量必有非零关联）、Theorem 2（智能态关联相等定理）与 Corollary 2（智能态传递性）。"
+    }
+  ]
+}

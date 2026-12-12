@@ -1,0 +1,73 @@
+{
+  "paper_id": "ControlRevUR25",
+  "source_sha256": "ec157e5105e6a6c5dabbb6aa27c9064c93f7c362195e966cde81dee2a60f0287",
+  "library_commit": "41fc59d6bc85c7114809e6ff43657a8bf2572bac",
+  "dimensions": {
+    "math": {
+      "target": "Quantum law of total expectation (Eqs. 12, 16) and total variance (Eq. 17) on steered bipartite states, general quantum-control-assisted reverse uncertainty relation Eq. (11) instantiated with RevMultiUR23 two- and N-observable bounds (Eqs. 8-10), explicit entanglement witness breaking the unconditional reverse bound, and open-system noisy channel dynamical evaluations (Secs. III-IV).",
+      "boundary": "Formally proves the entire finite-dimensional analytical framework (Eqs. 8-17) for arbitrary bipartite density matrices, control POVMs, and observables, together with the maximally entangled Bell-state witness. Specific time-dependent open-system master-equation channel trajectories and numerical angle-optimization curves in Secs. III-IV (claim c004) are not formalized.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.ControlRevUR25.eq12_law_of_total_expectation": {
+              "coverage": "full",
+              "note": "Quantum law of total expectation Eqs. (12), (16)."
+            },
+            "QatlibQuantumInformation.Papers.ControlRevUR25.eq17_law_of_total_variance": {
+              "coverage": "full",
+              "note": "Quantum law of total variance Eq. (17)."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.ControlRevUR25.eq11_quantum_control_reverse_ur": {
+              "coverage": "full",
+              "note": "General Eq. (11)."
+            },
+            "QatlibQuantumInformation.Papers.ControlRevUR25.eq11_with_revMultiUR23_pair": {
+              "coverage": "full",
+              "note": "Two-observable instantiation Eqs. (8)-(9), (11)."
+            },
+            "QatlibQuantumInformation.Papers.ControlRevUR25.eq11_with_revMultiUR23_multi": {
+              "coverage": "full",
+              "note": "Multi-observable instantiation Eqs. (10)-(11)."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.ControlRevUR25.bell_state_control_breaks_reverse_bound": {
+              "coverage": "full",
+              "note": "Bell-state witness reducing conditional variance sum to 0."
+            }
+          }
+        },
+        "c004": {
+          "core": false,
+          "extent": "open",
+          "evidence": {},
+          "gap": "Time-dependent open-system channel simulations and numerical control-angle plots in Secs. III-IV are not formalized."
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "No asymptotic scaling theorem is claimed in the paper."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "No quantum gate circuit construction is claimed in the paper."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No quantum resource or complexity cost theorem is claimed in the paper."
+    }
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "id": "TrivialEUR23",
+  "cite_key": "TrivialEUR23",
+  "title": "Trivializing Entropic Uncertainty Relations via Quantum Walks",
+  "authors": [
+    "Minu J. Bae"
+  ],
+  "year": "2023",
+  "arxiv_id": "2208.00242",
+  "venue": "arXiv:2208.00242v5 (2023)",
+  "summary": "Constructs finite-dimensional projective quantum-walk POVMs (W, Z) whose complementarity parameter c(W, Z) equals 1 in arbitrarily large Hilbert spaces, thereby trivializing the Berta-style quantum-memory entropic uncertainty bound (-log_2 c = 0). Formally proves the general rank >= 2 projector obstruction, the exact Gram-matrix eigenvalue calculations Eqs. (34)-(45), Theorem 3 (Eq. 29), and Corollary 3.1 (Eqs. 46-47).",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2208.00242v5",
+    "version": "v5",
+    "sha256": "c3e23daf93630a16fa930ef23ae753ed86019b690f99f5cdc11ee48fd0894dc7"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. 2, Eqs. (20)-(29), pp. 3-5",
+      "statement": "Orthogonal projectors P satisfy P >= 0 and sqrt(P) = P; for any projective POVM containing a projector of rank at least 2 paired with a rank-1 projective measurement whose support overlaps the projector's image, the square-root overlap norm hits 1.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. 3, Eqs. (34)-(45), pp. 5-8",
+      "statement": "For the 3-branch discrete-time quantum-walk projective POVM (W, Z), the Gram matrices of the overlap blocks have exact spectrum {1, 1 - lambda_0^(b)}, yielding operator-norm-squared 1 for the maximal overlap block.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. 3, Theorem 3 and Corollary 3.1, Eqs. (29), (46)-(47), pp. 5-8",
+      "statement": "The POVM incompatibility parameter satisfies c(W, Z) = 1 (Theorem 3, Eq. 29), trivializing the quantum-memory entropic uncertainty lower bound -log_2 c(W, Z) = 0 in arbitrarily high finite dimension (Corollary 3.1, Eqs. 46-47).",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TrivialEUR23.corollary3_1_trivial_eur_bound",
+      "claims": [
+        "c003"
+      ],
+      "note": "Corollary 3.1 (Eqs. 46-47): trivialization of the quantum-memory EUR bound -log_2 c = 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TrivialEUR23.eq34_36_A_gram_and_opNormSq",
+      "claims": [
+        "c002"
+      ],
+      "note": "Gram matrix and operator-norm-squared evaluation for A-block Eqs. (34)-(36)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TrivialEUR23.eq39_45_B_gram_eigenvalues_and_opNormSq",
+      "claims": [
+        "c002"
+      ],
+      "note": "Exact Gram eigenvalues {1, 1 - lambda_0^(b)} and norm bound Eqs. (39)-(45)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TrivialEUR23.ketInner_self",
+      "claims": [
+        "c001"
+      ],
+      "note": "Supporting projector/norm helper (ketInner_self)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TrivialEUR23.opNormSq_eq_of_bounds",
+      "claims": [
+        "c001"
+      ],
+      "note": "Supporting projector/norm helper (opNormSq_eq_of_bounds)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TrivialEUR23.posProb_props",
+      "claims": [
+        "c001"
+      ],
+      "note": "Supporting projector/norm helper (posProb_props)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TrivialEUR23.proj_nonneg_and_sqrt",
+      "claims": [
+        "c001"
+      ],
+      "note": "Orthogonal projectors are PSD and satisfy sqrt(P) = P."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TrivialEUR23.proj_vecNormSq_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Supporting projector/norm helper (proj_vecNormSq_le)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TrivialEUR23.qwProj_idem_and_sqrt",
+      "claims": [
+        "c001"
+      ],
+      "note": "Quantum-walk POVM elements are idempotent projectors satisfying sqrt(P) = P."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TrivialEUR23.rankOneComp_proj_opNormSq_eq_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "General rank >= 2 projector obstruction forcing operator-norm-squared 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TrivialEUR23.theorem3_povm_overlap_eq_one",
+      "claims": [
+        "c003"
+      ],
+      "note": "Theorem 3 (Eq. 29): c(W, Z) = 1 for the quantum-walk POVM pair."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TrivialEUR23.vecNormSq_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Supporting projector/norm helper (vecNormSq_nonneg)."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [
+    {
+      "target": "UnitaryUR18",
+      "kind": "related",
+      "locator": "Sec. 2",
+      "note": "Both analyze overlap parameters c governing Maassen-Uffink and quantum-memory entropic uncertainty bounds."
+    }
+  ],
+  "coverage_claims": {
+    "math": {
+      "rank": "A",
+      "target": "Projector square-root identities and general rank >= 2 obstruction (Sec. 2), exact Gram-matrix spectrum {1, 1 - lambda_0^(b)} for quantum-walk projective POVMs (Eqs. 34-45), Theorem 3 (c(W, Z) = 1, Eq. 29), and Corollary 3.1 (trivial quantum-memory EUR bound -log_2 c = 0, Eqs. 46-47).",
+      "boundary": "Formally proves all analytic theorems and spectral calculations in Secs. 2-3 for arbitrary finite graph/walk parameters; qualitative discussion of alternative multi-step numerical walks in Sec. 4 contains no additional formal theorem statements.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TrivialEUR23.corollary3_1_trivial_eur_bound",
+          "coverage": "full",
+          "note": "Corollary 3.1 (Eqs. 46-47): trivial EUR lower bound."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TrivialEUR23.eq34_36_A_gram_and_opNormSq",
+          "coverage": "full",
+          "note": "A-block Gram matrix and operator-norm-squared Eqs. (34)-(36)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TrivialEUR23.eq39_45_B_gram_eigenvalues_and_opNormSq",
+          "coverage": "full",
+          "note": "B-block Gram spectrum and operator-norm-squared Eqs. (39)-(45)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TrivialEUR23.proj_nonneg_and_sqrt",
+          "coverage": "full",
+          "note": "PSD and sqrt(P)=P for orthogonal projectors."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TrivialEUR23.qwProj_idem_and_sqrt",
+          "coverage": "full",
+          "note": "Idempotence and sqrt(P)=P for quantum-walk projectors."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TrivialEUR23.rankOneComp_proj_opNormSq_eq_one",
+          "coverage": "full",
+          "note": "General rank >= 2 projector obstruction."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TrivialEUR23.theorem3_povm_overlap_eq_one",
+          "coverage": "full",
+          "note": "Theorem 3 (Eq. 29): c(W, Z) = 1."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper establishes exact finite-dimensional overlap identities with no asymptotic scaling claims."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper defines abstract quantum-walk projective POVMs without gate-level circuit synthesis theorems."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The paper makes no circuit-resource or gate-count claims."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "41fc59d6bc85c7114809e6ff43657a8bf2572bac"
+  }
+}

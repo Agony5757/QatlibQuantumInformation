@@ -147,6 +147,26 @@
     "title": "Quantum Thermodynamic Uncertainty Relations without Quantum Corrections: A Coherent-Incoherent Correspondence Approach",
     "year": "2025"
   },
+  "ControlRevUR25": {
+    "arxiv_id": "2507.15619",
+    "authors": [
+      "Qiyi Li",
+      "Shaoqiang Ma",
+      "Sansheng Wang",
+      "Xiao Zheng",
+      "Guofeng Zhang"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "file": "metadata/papers/ControlRevUR25.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.ControlRevUR25.ControlReverseUR"
+    ],
+    "supplemental_results": 0,
+    "theorems": 11,
+    "title": "Dynamic Investigation of the New Quantum-Control-Assisted Reverse uncertainty relation",
+    "year": "2025"
+  },
   "CuriositiesUR20": {
     "arxiv_id": "2010.08339",
     "authors": [
@@ -273,6 +293,22 @@
     "theorems": 34,
     "title": "Entropic Uncertainty Relations in a Class of Generalized Probabilistic Theories",
     "year": "2020"
+  },
+  "GenSchwarzUR26": {
+    "arxiv_id": "2604.12410",
+    "authors": [
+      "Krzysztof Apolinary Urbanowski"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "file": "metadata/papers/GenSchwarzUR26.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR"
+    ],
+    "supplemental_results": 0,
+    "theorems": 47,
+    "title": "Generalized Schwarz and Jensen inequalities and the resulting uncertainty relations and correlations",
+    "year": "2026"
   },
   "HighOrderEUR07": {
     "arxiv_id": "quant-ph/0612014",
@@ -525,6 +561,43 @@
     "title": "State-dependent and state-independent uncertainty relations for skew information and standard deviation",
     "year": "2024"
   },
+  "StabilizerEUR12": {
+    "arxiv_id": "1103.2316",
+    "authors": [
+      "Sönke Niekamp",
+      "Matthias Kleinmann",
+      "Otfried Gühne"
+    ],
+    "cited_by": [],
+    "claims": 5,
+    "doi": "10.1063/1.3678200",
+    "file": "metadata/papers/StabilizerEUR12.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR"
+    ],
+    "supplemental_results": 0,
+    "theorems": 64,
+    "title": "Entropic uncertainty relations and the stabilizer formalism",
+    "year": "2012"
+  },
+  "StrongSchrod16": {
+    "arxiv_id": "1504.01137",
+    "authors": [
+      "Qiu-Cheng Song",
+      "Cong-Feng Qiao"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "doi": "10.1016/j.physleta.2016.06.054",
+    "file": "metadata/papers/StrongSchrod16.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.StrongSchrod16.StrongerSchrodingerUR"
+    ],
+    "supplemental_results": 0,
+    "theorems": 14,
+    "title": "Stronger Schrödinger-like Uncertainty Relations",
+    "year": "2016"
+  },
   "StrongerUR25": {
     "arxiv_id": "2503.09201",
     "authors": [
@@ -671,6 +744,22 @@
     "theorems": 22,
     "title": "Heisenberg Uncertainty Relation for Three Canonical Observables",
     "year": "2014"
+  },
+  "TrivialEUR23": {
+    "arxiv_id": "2208.00242",
+    "authors": [
+      "Minu J. Bae"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "file": "metadata/papers/TrivialEUR23.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.TrivialEUR23.TrivialOverlapEUR"
+    ],
+    "supplemental_results": 0,
+    "theorems": 12,
+    "title": "Trivializing Entropic Uncertainty Relations via Quantum Walks",
+    "year": "2023"
   },
   "UnitaryUR18": {
     "arxiv_id": "1711.08112",
