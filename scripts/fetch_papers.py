@@ -87,7 +87,7 @@ def fetch(paper, directory):
     if matches(target, expected):
         print(f"verified existing {edition} {expected}")
         return False
-    max_attempts = 5
+    max_attempts = 6
     for attempt in range(max_attempts):
         with TemporaryDirectory(dir=directory) as tmp:
             try:
@@ -95,7 +95,7 @@ def fetch(paper, directory):
             except subprocess.CalledProcessError:
                 if attempt + 1 >= max_attempts:
                     raise
-                delay = 5 * (2 ** attempt)
+                delay = 10 * (2 ** attempt)
                 print(
                     f"retrying {edition} in {delay}s (attempt {attempt + 2}/{max_attempts})",
                     file=sys.stderr,
@@ -146,7 +146,7 @@ def main():
             for idx, paper in enumerate(papers):
                 downloaded = fetch(paper, args.download)
                 if downloaded and idx + 1 < len(papers):
-                    time.sleep(1.5)
+                    time.sleep(3.2)
     except (OSError, ValueError, TypeError, KeyError, subprocess.CalledProcessError) as error:
         parser.exit(1, f"Paper retrieval failed: {error}\n")
 
