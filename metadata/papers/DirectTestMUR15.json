@@ -1,0 +1,251 @@
+{
+  "id": "DirectTestMUR15",
+  "cite_key": "DirectTestMUR15",
+  "title": "Direct tests of measurement uncertainty relations: what it takes",
+  "authors": [
+    "Paul Busch",
+    "Neil Stevens"
+  ],
+  "year": "2015",
+  "arxiv_id": "1407.7752",
+  "doi": "10.1103/PhysRevLett.114.070402",
+  "venue": "Physical Review Letters 114, 070402 (2015); arXiv:1407.7752v2",
+  "summary": "Formulates direct operational tests of measurement uncertainty relations for both value-deviation (Ozawa) and distribution-distance (Wasserstein-2) error measures, and analyzes the 3-qubit Lund-Wiseman weak-measurement circuit in the Supplement. Formally proves: direct Lueders measurement error and sequential disturbance identities for commuting approximators (Eqs. 5-6), the general Wasserstein 2-distance lower bound Delta_2(A, C) <= eps(A) and exact two-outcome formula W_2^2 = 4|p - q|, the exact qubit worst-case distance Delta(A, C)^2 = 2||a - c||, state-independent error-distance relations eps_W^2 = d_W^2 = 2 - 2 a.c and Vienna/Toronto experimental specializations, Branciard's circle-bound strengthening d_Z + d_X >= 2 - sqrt(2), and the full Supplement 3-qubit Lund-Wiseman unitary circuit (8x8 unitarity, exact 8-outcome probabilities, and state-independent weak-vs-strong disturbance equivalence Eq. 7).",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/1407.7752v2",
+    "version": "v2",
+    "sha256": "3d92175816554068c5c9f57f3e95882f6ed5663d56f878a2509d5bd76cae27bb"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Main text, Eqs. (5)-(6), p. 2",
+      "statement": "When a sharp PVM A commutes with a discrete POVM C, the sequential Lueders joint probability forms a valid coupling of the marginals of A and C whose mean-squared value deviation equals Ozawa's error eps(A, C, rho)^2 = Tr(rho (C - A)^2) (Eq. 5); the analogous identity holds for sequential disturbance eta(B, rho)^2 (Eq. 6).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Main text, pp. 3-4 (Wasserstein 2-distance and qubit error-distance relations)",
+      "statement": "For commuting A and C, the Wasserstein 2-distance between outcome distributions lower-bounds the RMS value deviation (W_2^2 <= eps^2), reduces for +-1 binary distributions to W_2^2 = 4|p - q|, gives worst-case qubit distance Delta(A, C)^2 = 2||a - c||, and satisfies the exact state-independent error-distance relations eps_W^2 = d_W^2 = 2(1 - a.c) with Branciard circle strengthening d_Z + d_X >= 2 - sqrt(2).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Supplemental Material, pp. 6-8, Fig. S1 and Eq. (7) (3-qubit Lund-Wiseman circuit)",
+      "statement": "The 3-qubit Lund-Wiseman weak-measurement quantum circuit U = U_approxZ * U_weakX on (system, probe, meter) is an 8x8 unitary whose 8 computational-basis readout probabilities p(k, l, n) satisfy the exact closed-form expression of Supplement p. 8, yield the state-independent operational disturbance 4 P(Z_p=+1, X_f=-1) + 4 P(Z_p=-1, X_f=+1) = 2 - 2 sin(2 theta)(2 gamma^2 - 1), match the strong-measurement disturbance 2(cos theta - sin theta)^2 at gamma = 1, and reconstruct the exact same eta(X)^2 = 2(cos theta - sin theta)^2 for every weak coupling 2 gamma^2 - 1 != 0 via Eq. (7).",
+      "aspects": [
+        "circuit"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DirectTestMUR15.eq5_direct_lueders_error",
+      "claims": [
+        "c001"
+      ],
+      "note": "Eq. (5): direct Lueders coupling and exact equality with Ozawa RMS error for commuting A and C."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DirectTestMUR15.eq6_direct_sequential_disturbance",
+      "claims": [
+        "c001"
+      ],
+      "note": "Eq. (6): direct sequential Lueders disturbance identity."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DirectTestMUR15.commuting_rms_ge_wasserstein",
+      "claims": [
+        "c002"
+      ],
+      "note": "Wasserstein 2-distance lower bound by commuting RMS error."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DirectTestMUR15.two_outcome_wasserstein_sq",
+      "claims": [
+        "c002"
+      ],
+      "note": "Exact two-outcome Wasserstein 2-distance squared W_2^2 = 4|p - q|."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DirectTestMUR15.qubit_worst_case_distance_sq",
+      "claims": [
+        "c002"
+      ],
+      "note": "Exact worst-case qubit Wasserstein distance Delta(A, C)^2 = 2||a - c||."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DirectTestMUR15.qubit_error_distance_relations",
+      "claims": [
+        "c002"
+      ],
+      "note": "State-independent qubit error-distance relations and Vienna/Toronto specializations."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DirectTestMUR15.branciard_circle_implies_linear_bound",
+      "claims": [
+        "c002"
+      ],
+      "note": "Branciard circle bound strengthening d_Z + d_X >= 2 - sqrt(2)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DirectTestMUR15.lwWeakXUnitary_mem_unitaryGroup",
+      "claims": [
+        "c003"
+      ],
+      "note": "Unitarity of the 3-qubit weak-X controlled interaction gate."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DirectTestMUR15.lwApproxZUnitary_mem_unitaryGroup",
+      "claims": [
+        "c003"
+      ],
+      "note": "Unitarity of the 3-qubit approximate-Z measurement interaction gate."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DirectTestMUR15.lundWisemanCircuit_mem_unitaryGroup",
+      "claims": [
+        "c003"
+      ],
+      "note": "Unitarity of the full 3-qubit Lund-Wiseman circuit U = U_approxZ * U_weakX."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DirectTestMUR15.supplement_eight_outcome_prob",
+      "claims": [
+        "c003"
+      ],
+      "note": "Exact closed-form probabilities for all 8 computational-basis circuit outcomes (Supplement p. 8)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DirectTestMUR15.supplement_weak_vs_strong_disturbance",
+      "claims": [
+        "c003"
+      ],
+      "note": "Exact weak-vs-strong state-independent disturbance equivalence (Supplement Eq. 7)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DirectTestMUR15.DiscretePOVM.nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "POVM/PVM structure field supporting direct Lueders error and disturbance theorems."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DirectTestMUR15.DiscretePOVM.sum_eq_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "POVM/PVM structure field supporting direct Lueders error and disturbance theorems."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DirectTestMUR15.SharpPVM.idem",
+      "claims": [
+        "c001"
+      ],
+      "note": "POVM/PVM structure field supporting direct Lueders error and disturbance theorems."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [
+    {
+      "target": "JointLocMeas11",
+      "kind": "related",
+      "locator": "Main text p. 3",
+      "note": "Both analyze Busch-Heinonen-Lahti distribution-distance measurement uncertainty measures."
+    }
+  ],
+  "coverage_claims": {
+    "math": {
+      "rank": "A",
+      "target": "Direct Lueders error and disturbance identities for commuting observables (Eqs. 5-6), Wasserstein 2-distance lower bound and two-outcome exact formula, qubit worst-case distance Delta^2 = 2||a - c||, state-independent error-distance relations (Vienna/Toronto specializations), and Branciard circle bound strengthening.",
+      "boundary": "Formally proves Eqs. (5)-(6) in arbitrary finite-dimensional Hilbert spaces, proves the Wasserstein 2-distance coupling lower bound and exact +-1 binary formula, proves the exact qubit worst-case distance and state-independent error-distance relations, and proves Branciard's circle strengthening. Experimental data-analysis commentary on specific photonic/neutron implementations is outside the mathematical claim scope.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DirectTestMUR15.branciard_circle_implies_linear_bound",
+          "coverage": "full",
+          "note": "Branciard circle bound implies d_Z + d_X >= 2 - sqrt(2)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DirectTestMUR15.commuting_rms_ge_wasserstein",
+          "coverage": "full",
+          "note": "Wasserstein 2-distance <= RMS error for commuting A, C."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DirectTestMUR15.eq5_direct_lueders_error",
+          "coverage": "full",
+          "note": "Eq. (5) direct Lueders error identity."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DirectTestMUR15.eq6_direct_sequential_disturbance",
+          "coverage": "full",
+          "note": "Eq. (6) direct sequential disturbance identity."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DirectTestMUR15.qubit_error_distance_relations",
+          "coverage": "full",
+          "note": "State-independent qubit error-distance relations."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DirectTestMUR15.qubit_worst_case_distance_sq",
+          "coverage": "full",
+          "note": "Exact qubit worst-case distance Delta(A, C)^2 = 2||a - c||."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DirectTestMUR15.two_outcome_wasserstein_sq",
+          "coverage": "full",
+          "note": "Exact two-outcome Wasserstein 2-distance squared."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper derives exact finite-dimensional error/disturbance relations without asymptotic scaling claims."
+    },
+    "circuit": {
+      "rank": "A",
+      "target": "Supplemental Material 3-qubit Lund-Wiseman weak-measurement quantum circuit (8x8 unitary construction, exact 8-outcome output probabilities, and weak-vs-strong disturbance equivalence Eq. 7).",
+      "boundary": "Formally constructs both 3-qubit interaction unitaries and their composite circuit in Matrix.unitaryGroup (Fin 2 x Fin 2 x Fin 2) C, proves unitarity of every gate and the full circuit, proves exact closed-form probabilities for all 8 computational-basis outcomes for arbitrary pure qubit inputs, and proves exact state-independent equivalence between the weak-valued Lund-Wiseman reconstruction and strong-measurement disturbance (Eq. 7).",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DirectTestMUR15.lundWisemanCircuit_mem_unitaryGroup",
+          "coverage": "full",
+          "note": "Unitarity of full 3-qubit Lund-Wiseman circuit."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DirectTestMUR15.lwApproxZUnitary_mem_unitaryGroup",
+          "coverage": "full",
+          "note": "Unitarity of approximate-Z 3-qubit gate."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DirectTestMUR15.lwWeakXUnitary_mem_unitaryGroup",
+          "coverage": "full",
+          "note": "Unitarity of weak-X 3-qubit gate."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DirectTestMUR15.supplement_eight_outcome_prob",
+          "coverage": "full",
+          "note": "Exact 8-outcome circuit probabilities (Supplement p. 8)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DirectTestMUR15.supplement_weak_vs_strong_disturbance",
+          "coverage": "full",
+          "note": "Exact weak-vs-strong disturbance equivalence (Supplement Eq. 7)."
+        }
+      ]
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The paper analyzes a fixed 3-qubit test circuit without asymptotic gate/resource cost bounds."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "1d89e2897b5b47421886f4f093eea8f3363956d7"
+  }
+}

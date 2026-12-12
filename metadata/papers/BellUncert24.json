@@ -1,0 +1,408 @@
+{
+  "id": "BellUncert24",
+  "cite_key": "BellUncert24",
+  "title": "Statistical link between Bell nonlocality and uncertainty relations",
+  "authors": [
+    "Li-Yi Hsu"
+  ],
+  "year": "2024",
+  "arxiv_id": "2305.13006",
+  "venue": "arXiv:2305.13006v3 (2024)",
+  "summary": "Uses the Aharonov-Vaidman identity to establish statistical upper bounds linking Bell nonlocality to local joint measurement uncertainties. Formally proves the Aharonov-Vaidman operator identity and commuting-observable correlator form (Eqs. 1-2, Footnote [38]), the CHSH covariance-uncertainty upper bound (Eqs. 3, 9-10), a global algebraic proof of the Tsirelson bound 2*sqrt(2) repairing the paper's local Hessian argument (Eq. 6), an explicit two-qubit Bell-state saturation witness (Eq. 7), the Pearson-correlation CHSH bound (Eq. 8), the chained Bell inequality covariance-uncertainty bound and classical local bound 2n - 2 (Eq. 11), and the recursive Mermin-Klyshko inequality uncertainty bound and classical bound 2^(n-1) (Eq. 12).",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2305.13006v3",
+    "version": "v3",
+    "sha256": "ae6e80b82c6cb16f4d05bcf5ebce3696d8da07598e4c6a5ac602f4bf37be1c94"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. II, Eqs. (1)-(2) and Footnote [38], p. 2",
+      "statement": "For any Hermitian observable A and pure state |psi>, A|psi> = <A>|psi> + Delta(A)|psi_perp> (Aharonov-Vaidman identity Eq. 1), and for commuting observables A, B the covariance satisfies <AB> - <A><B> = Delta(A) Delta(B) Re<psi_A_perp | psi_B_perp> (Eq. 2), with real inner product <psi_A_perp | psi_B_perp> (Footnote [38]).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. II, Eqs. (3), (6)-(10), pp. 2-4",
+      "statement": "For dichotomic observables (A_i^2 = B_j^2 = I) with [A_i, B_j] = 0, the CHSH covariance satisfies |C_CHSH| <= sqrt(2) * sqrt(Var(A_0) + Var(A_1)) * sqrt(Var(B_0) + Var(B_1)) (Eqs. 3, 9-10), implies the Tsirelson bound |<CHSH>| <= 2*sqrt(2) globally (Eq. 6) saturated by a two-qubit Bell state with zero local means (Eq. 7), and yields the Pearson correlation CHSH bound (Eq. 8).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. III, Eq. (11), p. 4",
+      "statement": "For the n-setting chained Bell inequality (n >= 2), the quantum covariance satisfies the joint-uncertainty upper bound from Aharonov-Vaidman decomposition while classical local hidden variable assignments satisfy |I_n| <= 2n - 2 (Eq. 11).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Sec. III, Eq. (12), p. 4",
+      "statement": "For the n-party recursive Mermin-Klyshko Bell operator M_n, the Aharonov-Vaidman uncertainty bound inductively yields |<M_n>| <= 2^((n+1)/2) (Eq. 12) while classical local deterministic assignments satisfy |M_n| <= 2^(n-1).",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.BellUncert24.aharonov_vaidman_identity",
+      "claims": [
+        "c001"
+      ],
+      "note": "Aharonov-Vaidman identity Eq. (1) in arbitrary finite dimension."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.BellUncert24.av_correlator_identity",
+      "claims": [
+        "c001"
+      ],
+      "note": "Commuting-observable covariance identity Eq. (2) and real inner product Footnote [38]."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.BellUncert24.chsh_cov_le_joint_uncertainty",
+      "claims": [
+        "c002"
+      ],
+      "note": "CHSH covariance-joint-uncertainty upper bound Eqs. (3), (9)-(10)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.BellUncert24.global_chsh_tsirelson_algebraic",
+      "claims": [
+        "c002"
+      ],
+      "note": "Global algebraic inequality repairing local Hessian maximization for Eq. (6)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.BellUncert24.chsh_tsirelson_bound",
+      "claims": [
+        "c002"
+      ],
+      "note": "Tsirelson bound |<CHSH>| <= 2*sqrt(2) derived from covariance-uncertainty bound (Eq. 6)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.BellUncert24.chsh_tsirelson_witness",
+      "claims": [
+        "c002"
+      ],
+      "note": "Explicit two-qubit Bell-state witness saturating 2*sqrt(2) with unit local variances (Eq. 7)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.BellUncert24.pearson_chsh_bound",
+      "claims": [
+        "c002"
+      ],
+      "note": "Pearson correlation CHSH bound (Eq. 8)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.BellUncert24.chainedBell_cov_le_uncertainty",
+      "claims": [
+        "c003"
+      ],
+      "note": "Chained Bell covariance-uncertainty upper bound (Eq. 11)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.BellUncert24.chainedBellLocal_bound",
+      "claims": [
+        "c003"
+      ],
+      "note": "Classical local bound 2n - 2 for the n-setting chained Bell expression (Eq. 11)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.BellUncert24.merminKlyshko_recursive_tsirelson_bound",
+      "claims": [
+        "c004"
+      ],
+      "note": "Recursive Mermin-Klyshko uncertainty bound (Eq. 12)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.BellUncert24.merminKlyshko_eq12_power",
+      "claims": [
+        "c004"
+      ],
+      "note": "Closed-form 2^((n+1)/2) Mermin-Klyshko bound (Eq. 12)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.BellUncert24.merminKlyshko_local_bound",
+      "claims": [
+        "c004"
+      ],
+      "note": "Classical local bound 2^(n-1) for Mermin-Klyshko operator (Eq. 12)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.BellUncert24.abs_expVal_le_one_of_sq_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary ket inner-product, norm, and variance lemma supporting Aharonov-Vaidman and Bell-uncertainty derivations."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.BellUncert24.abs_re_ketInner_le_mul_norm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary ket inner-product, norm, and variance lemma supporting Aharonov-Vaidman and Bell-uncertainty derivations."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.BellUncert24.centeredOp_isHermitian",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary ket inner-product, norm, and variance lemma supporting Aharonov-Vaidman and Bell-uncertainty derivations."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.BellUncert24.ketInner_add_right",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary ket inner-product, norm, and variance lemma supporting Aharonov-Vaidman and Bell-uncertainty derivations."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.BellUncert24.ketInner_conj_symm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary ket inner-product, norm, and variance lemma supporting Aharonov-Vaidman and Bell-uncertainty derivations."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.BellUncert24.ketInner_hermitian_eq_ofReal",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary ket inner-product, norm, and variance lemma supporting Aharonov-Vaidman and Bell-uncertainty derivations."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.BellUncert24.ketInner_ket_centeredVec",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary ket inner-product, norm, and variance lemma supporting Aharonov-Vaidman and Bell-uncertainty derivations."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.BellUncert24.ketInner_ket_self",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary ket inner-product, norm, and variance lemma supporting Aharonov-Vaidman and Bell-uncertainty derivations."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.BellUncert24.ketInner_self",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary ket inner-product, norm, and variance lemma supporting Aharonov-Vaidman and Bell-uncertainty derivations."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.BellUncert24.ketInner_smul_left",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary ket inner-product, norm, and variance lemma supporting Aharonov-Vaidman and Bell-uncertainty derivations."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.BellUncert24.ketInner_smul_right",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary ket inner-product, norm, and variance lemma supporting Aharonov-Vaidman and Bell-uncertainty derivations."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.BellUncert24.ketInner_sub_right",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary ket inner-product, norm, and variance lemma supporting Aharonov-Vaidman and Bell-uncertainty derivations."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.BellUncert24.ketNormSq_add_add_sub",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary ket inner-product, norm, and variance lemma supporting Aharonov-Vaidman and Bell-uncertainty derivations."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.BellUncert24.ketNormSq_add_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary ket inner-product, norm, and variance lemma supporting Aharonov-Vaidman and Bell-uncertainty derivations."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.BellUncert24.ketNormSq_ket",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary ket inner-product, norm, and variance lemma supporting Aharonov-Vaidman and Bell-uncertainty derivations."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.BellUncert24.ketNormSq_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary ket inner-product, norm, and variance lemma supporting Aharonov-Vaidman and Bell-uncertainty derivations."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.BellUncert24.ketNormSq_sub_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary ket inner-product, norm, and variance lemma supporting Aharonov-Vaidman and Bell-uncertainty derivations."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.BellUncert24.ketNorm_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary ket inner-product, norm, and variance lemma supporting Aharonov-Vaidman and Bell-uncertainty derivations."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.BellUncert24.ketNorm_sq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary ket inner-product, norm, and variance lemma supporting Aharonov-Vaidman and Bell-uncertainty derivations."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.BellUncert24.re_ketInner_le_mul_norm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary ket inner-product, norm, and variance lemma supporting Aharonov-Vaidman and Bell-uncertainty derivations."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.BellUncert24.rmsStd_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary ket inner-product, norm, and variance lemma supporting Aharonov-Vaidman and Bell-uncertainty derivations."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.BellUncert24.rmsStd_sq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary ket inner-product, norm, and variance lemma supporting Aharonov-Vaidman and Bell-uncertainty derivations."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.BellUncert24.stdDev_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary ket inner-product, norm, and variance lemma supporting Aharonov-Vaidman and Bell-uncertainty derivations."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.BellUncert24.stdDev_sq_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary ket inner-product, norm, and variance lemma supporting Aharonov-Vaidman and Bell-uncertainty derivations."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.BellUncert24.stdDev_sq_of_sq_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Auxiliary ket inner-product, norm, and variance lemma supporting Aharonov-Vaidman and Bell-uncertainty derivations."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [
+    {
+      "target": "JointMeasEUR15",
+      "kind": "related",
+      "locator": "Sec. II",
+      "note": "Both connect quantum nonlocality/steering to local uncertainty bounds."
+    }
+  ],
+  "coverage_claims": {
+    "math": {
+      "rank": "A",
+      "target": "Aharonov-Vaidman covariance decomposition (Eqs. 1-2, Footnote [38]), CHSH covariance-uncertainty bound, global Tsirelson bound and saturation witness, Pearson CHSH bound (Eqs. 3, 6-10), chained Bell uncertainty and local bounds (Eq. 11), and recursive Mermin-Klyshko bounds (Eq. 12).",
+      "boundary": "Formally proves all main statistical inequalities in arbitrary finite-dimensional Hilbert spaces for pure states with commuting dichotomic Hermitian observables, replaces the paper's local Hessian check for Eq. (6) with a complete global algebraic proof, and constructs an explicit 2-qubit saturation witness (Eq. 7). Mixed-state extensions discussed qualitatively in the conclusion are outside the pure-state Aharonov-Vaidman setting.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.BellUncert24.aharonov_vaidman_identity",
+          "coverage": "full",
+          "note": "Aharonov-Vaidman identity Eq. (1)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.BellUncert24.av_correlator_identity",
+          "coverage": "full",
+          "note": "Commuting-observable correlator decomposition Eq. (2) and Footnote [38]."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.BellUncert24.chainedBellLocal_bound",
+          "coverage": "full",
+          "note": "Classical local bound 2n - 2 (Eq. 11)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.BellUncert24.chainedBell_cov_le_uncertainty",
+          "coverage": "full",
+          "note": "Chained Bell covariance-uncertainty bound (Eq. 11)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.BellUncert24.chsh_cov_le_joint_uncertainty",
+          "coverage": "full",
+          "note": "CHSH covariance-joint-uncertainty bound Eqs. (3), (9)-(10)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.BellUncert24.chsh_tsirelson_bound",
+          "coverage": "full",
+          "note": "Tsirelson bound 2*sqrt(2) (Eq. 6)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.BellUncert24.chsh_tsirelson_witness",
+          "coverage": "full",
+          "note": "Two-qubit Bell-state saturation witness (Eq. 7)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.BellUncert24.global_chsh_tsirelson_algebraic",
+          "coverage": "full",
+          "note": "Global algebraic Tsirelson optimization inequality."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.BellUncert24.merminKlyshko_eq12_power",
+          "coverage": "full",
+          "note": "Closed-form 2^((n+1)/2) Mermin-Klyshko bound (Eq. 12)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.BellUncert24.merminKlyshko_local_bound",
+          "coverage": "full",
+          "note": "Classical local bound 2^(n-1) (Eq. 12)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.BellUncert24.merminKlyshko_recursive_tsirelson_bound",
+          "coverage": "full",
+          "note": "Recursive Mermin-Klyshko uncertainty bound (Eq. 12)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.BellUncert24.pearson_chsh_bound",
+          "coverage": "full",
+          "note": "Pearson correlation CHSH bound (Eq. 8)."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper derives exact finite-n Bell-uncertainty bounds without asymptotic limit claims."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper contains no quantum gate circuit constructions."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The paper does not analyze quantum circuit or algorithmic resource costs."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "1d89e2897b5b47421886f4f093eea8f3363956d7"
+  }
+}

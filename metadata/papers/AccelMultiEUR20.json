@@ -1,0 +1,239 @@
+{
+  "id": "AccelMultiEUR20",
+  "cite_key": "AccelMultiEUR20",
+  "title": "Multiple uncertainty relation for accelerated quantum information",
+  "authors": [
+    "Chen Qian",
+    "Ya-Dong Wu",
+    "Jia-Wei Ji",
+    "Yunlong Xiao",
+    "Barry C. Sanders"
+  ],
+  "year": "2020",
+  "arxiv_id": "2004.09736",
+  "doi": "10.1103/PhysRevD.102.096009",
+  "venue": "Physical Review D 102, 096009 (2020); arXiv:2004.09736v5",
+  "summary": "Establishes a Holevo-quantity entropic uncertainty relation for N incompatible measurements in the presence of N quantum memories and proves invariance of the uncertainty-bound gap under local acceleration channels. Formally proves from Qatlib von Neumann entropy S_vN via block-diagonal unitary diagonalization the classical-quantum Joint Entropy Theorem (Appendix A Eq. A3), the conditional entropy identity H(M_i | B_i) = H(M_i) - chi(M_i : B_i) (Eq. A7), the general (N+1)-partite Holevo multiple-memory EUR (Eq. 28 / Eq. A8) and tripartite specialization (Eq. 29), exact invariance of the gap LHS - RHS under arbitrary local CPTP memory channels (including relativistic Unruh/cavity acceleration channels), and the exact 4x4 minimal polynomial and constant 1-bit gap of the accelerated fermionic cavity W-state example (Sec. IV Eqs. 32, 34a-b, 35).",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2004.09736v5",
+    "version": "v5",
+    "sha256": "51b4934c2bb3550a01542fea3fd84b38b62035d7fb91b4de801d19b16db0b970"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Appendix A, Eqs. (A1)-(A8), pp. 8-9",
+      "statement": "For a classical-quantum post-measurement state rho_{M_i B_i} = sum_k p_k |k><k| otimes rho_k, von Neumann entropy satisfies the Joint Entropy Theorem S(rho_{M_i B_i}) = H(p) + sum_k p_k S(rho_k) (Eq. A3), yielding S(M_i | B_i) = H(M_i) - chi(M_i : B_i) (Eq. A7) and sum_i S(M_i | B_i) = sum_i H(M_i) - sum_i chi(M_i : B_i) (Eq. A8).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. III, Eqs. (28)-(29), pp. 5-6",
+      "statement": "Given any state-independent entropic uncertainty lower bound B <= sum_{i=1}^N H(M_i), the N-measurement quantum-memory entropic uncertainty relation satisfies sum_{i=1}^N S(M_i | B_i) >= B - sum_{i=1}^N chi(M_i : B_i) (Eq. 28), specializing for N = 2 (tripartite A B C) to S(M_1 | B) + S(M_2 | C) >= B_2 - chi(M_1 : B) - chi(M_2 : C) (Eq. 29).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. III-IV, Eqs. (28)-(35), pp. 6-8",
+      "statement": "The uncertainty-bound gap sum_i S(M_i | B_i) - (B - sum_i chi(M_i : B_i)) equals sum_i H(M_i) - B and is strictly invariant under arbitrary local CPTP channels acting on the memory subsystems B_i (including relativistic acceleration channels); in the Sec. IV accelerated fermionic cavity W-state with Pauli X and Y measurements on Alice, the post-measurement 4x4 state rho_{sigma_X C} satisfies the exact minimal polynomial and the uncertainty-bound gap remains identically 1 bit for all accelerations.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AccelMultiEUR20.Sᵥₙ_cqState",
+      "claims": [
+        "c001"
+      ],
+      "note": "First-principles proof of the Joint Entropy Theorem S(sum p_k |k><k| otimes rho_k) = H(p) + sum p_k S(rho_k) (App. A Eq. A3)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AccelMultiEUR20.cqState_traceLeft_mat",
+      "claims": [
+        "c001"
+      ],
+      "note": "Partial trace of a classical-quantum state recovers the average memory state."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AccelMultiEUR20.condEntropyBits_eq_shannon_sub_holevo",
+      "claims": [
+        "c001"
+      ],
+      "note": "Conditional entropy identity S(M_i | B_i) = H(M_i) - chi(M_i : B_i) (App. A Eq. A7)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AccelMultiEUR20.eqA8_total_condEntropy",
+      "claims": [
+        "c001"
+      ],
+      "note": "Summed conditional entropy identity across N measurements and N memories (App. A Eq. A8)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AccelMultiEUR20.theorem_eq28_multiple_qma_eur",
+      "claims": [
+        "c002"
+      ],
+      "note": "General (N+1)-partite Holevo multiple-memory EUR (Eq. 28)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AccelMultiEUR20.theorem_eq29_tripartite_holevo_eur",
+      "claims": [
+        "c002"
+      ],
+      "note": "Tripartite two-measurement Holevo EUR specialization (Eq. 29)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AccelMultiEUR20.uncertainty_bound_gap_eq",
+      "claims": [
+        "c003"
+      ],
+      "note": "Exact identity showing LHS - RHS = sum_i H(M_i) - B independently of memory states."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AccelMultiEUR20.local_memory_channels_preserve_gap",
+      "claims": [
+        "c003"
+      ],
+      "note": "Arbitrary local CPTP channels on memory subsystems strictly preserve the uncertainty-bound gap."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AccelMultiEUR20.wState_pauliXY_constant_gap",
+      "claims": [
+        "c003"
+      ],
+      "note": "Sec. IV accelerated cavity W-state Pauli X/Y uncertainty-bound gap equals 1 bit for all accelerations."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AccelMultiEUR20.rhoSigmaXCMat_isHermitian",
+      "claims": [
+        "c003"
+      ],
+      "note": "Hermiticity of the explicit 4x4 post-measurement state rho_{sigma_X C} (Eq. 34a)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AccelMultiEUR20.rhoSigmaXCMat_trace",
+      "claims": [
+        "c003"
+      ],
+      "note": "Unit trace of rho_{sigma_X C} (Eq. 34a)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AccelMultiEUR20.rhoSigmaXCMat_partialTraceLeft",
+      "claims": [
+        "c003"
+      ],
+      "note": "Reduced Bob/Charlie state from partial trace of rho_{sigma_X C} (Eq. 34b)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AccelMultiEUR20.rhoSigmaXC_minimal_poly",
+      "claims": [
+        "c003"
+      ],
+      "note": "Exact degree-2/3 minimal polynomial factorizing eigenvalues of 4x4 rho_{sigma_X C}."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.AccelMultiEUR20.rhoSigmaXC_eigenvalue_vieta",
+      "claims": [
+        "c003"
+      ],
+      "note": "Vieta relations for the exact eigenvalues of rho_{sigma_X C} (Sec. IV Eq. 35)."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [
+    {
+      "target": "MultiQMAEUR23",
+      "kind": "related",
+      "locator": "Sec. III",
+      "note": "Both establish multipartite quantum-memory entropic uncertainty relations."
+    }
+  ],
+  "coverage_claims": {
+    "math": {
+      "rank": "A",
+      "target": "Classical-quantum Joint Entropy Theorem and conditional entropy Holevo decomposition (Appendix A Eqs. A3, A7, A8), general (N+1)-partite and tripartite Holevo-quantity multiple-memory EURs (Eqs. 28-29), local CPTP memory-channel invariance of the uncertainty-bound gap, and the Sec. IV accelerated fermionic cavity W-state matrix spectrum and constant 1-bit gap (Eqs. 32, 34a-b, 35).",
+      "boundary": "Formally proves the Joint Entropy Theorem S_vN_cqState directly from Qatlib's spectral von Neumann entropy Sᵥₙ for arbitrary finite dimensions, derives Eqs. A7, A8, 28, 29, proves strict invariance of the uncertainty-bound gap under arbitrary local CPTPMap memory channels, and verifies the exact 4x4 post-measurement matrix Hermiticity, trace, partial trace, minimal polynomial, Vieta relations, and constant 1-bit gap of the Sec. IV W-state example. Relativistic Bogoliubov field-mode derivation of the single-mode Unruh channel parameters (Sec. II) is treated via its resulting CPTP channel abstraction.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.AccelMultiEUR20.Sᵥₙ_cqState",
+          "coverage": "full",
+          "note": "First-principles Joint Entropy Theorem Eq. (A3)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.AccelMultiEUR20.condEntropyBits_eq_shannon_sub_holevo",
+          "coverage": "full",
+          "note": "Conditional entropy Holevo identity Eq. (A7)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.AccelMultiEUR20.cqState_traceLeft_mat",
+          "coverage": "full",
+          "note": "Reduced memory state of a cq-state."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.AccelMultiEUR20.eqA8_total_condEntropy",
+          "coverage": "full",
+          "note": "Total conditional entropy identity Eq. (A8)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.AccelMultiEUR20.local_memory_channels_preserve_gap",
+          "coverage": "full",
+          "note": "Exact invariance under arbitrary local CPTP memory channels."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.AccelMultiEUR20.rhoSigmaXC_eigenvalue_vieta",
+          "coverage": "full",
+          "note": "Exact Vieta eigenvalue identities for rho_{sigma_X C}."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.AccelMultiEUR20.rhoSigmaXC_minimal_poly",
+          "coverage": "full",
+          "note": "Exact minimal polynomial of 4x4 rho_{sigma_X C}."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.AccelMultiEUR20.theorem_eq28_multiple_qma_eur",
+          "coverage": "full",
+          "note": "General (N+1)-partite Holevo EUR Eq. (28)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.AccelMultiEUR20.theorem_eq29_tripartite_holevo_eur",
+          "coverage": "full",
+          "note": "Tripartite Holevo EUR Eq. (29)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.AccelMultiEUR20.uncertainty_bound_gap_eq",
+          "coverage": "full",
+          "note": "Memory-independent gap formula LHS - RHS = sum_i H(M_i) - B."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.AccelMultiEUR20.wState_pauliXY_constant_gap",
+          "coverage": "full",
+          "note": "Sec. IV accelerated cavity W-state constant 1-bit gap."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper analyzes finite-N multipartite EURs and finite-acceleration cavity dynamics without asymptotic scaling theorems."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper does not contain quantum gate circuit constructions."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The paper does not analyze quantum circuit or algorithmic resource costs."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "1d89e2897b5b47421886f4f093eea8f3363956d7"
+  }
+}

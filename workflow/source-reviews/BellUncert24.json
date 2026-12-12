@@ -1,0 +1,97 @@
+{
+  "paper_id": "BellUncert24",
+  "source_sha256": "ae6e80b82c6cb16f4d05bcf5ebce3696d8da07598e4c6a5ac602f4bf37be1c94",
+  "library_commit": "1d89e2897b5b47421886f4f093eea8f3363956d7",
+  "dimensions": {
+    "math": {
+      "target": "Aharonov-Vaidman covariance decomposition (Eqs. 1-2, Footnote [38]), CHSH covariance-uncertainty bound, global Tsirelson bound and saturation witness, Pearson CHSH bound (Eqs. 3, 6-10), chained Bell uncertainty and local bounds (Eq. 11), and recursive Mermin-Klyshko bounds (Eq. 12).",
+      "boundary": "Formally proves all main statistical inequalities in arbitrary finite-dimensional Hilbert spaces for pure states with commuting dichotomic Hermitian observables, replaces the paper's local Hessian check for Eq. (6) with a complete global algebraic proof, and constructs an explicit 2-qubit saturation witness (Eq. 7). Mixed-state extensions discussed qualitatively in the conclusion are outside the pure-state Aharonov-Vaidman setting.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.BellUncert24.aharonov_vaidman_identity": {
+              "coverage": "full",
+              "note": "Aharonov-Vaidman identity Eq. (1)."
+            },
+            "QatlibQuantumInformation.Papers.BellUncert24.av_correlator_identity": {
+              "coverage": "full",
+              "note": "Commuting-observable correlator decomposition Eq. (2) and Footnote [38]."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.BellUncert24.chsh_cov_le_joint_uncertainty": {
+              "coverage": "full",
+              "note": "CHSH covariance-joint-uncertainty bound Eqs. (3), (9)-(10)."
+            },
+            "QatlibQuantumInformation.Papers.BellUncert24.global_chsh_tsirelson_algebraic": {
+              "coverage": "full",
+              "note": "Global algebraic Tsirelson optimization inequality."
+            },
+            "QatlibQuantumInformation.Papers.BellUncert24.chsh_tsirelson_bound": {
+              "coverage": "full",
+              "note": "Tsirelson bound 2*sqrt(2) (Eq. 6)."
+            },
+            "QatlibQuantumInformation.Papers.BellUncert24.chsh_tsirelson_witness": {
+              "coverage": "full",
+              "note": "Two-qubit Bell-state saturation witness (Eq. 7)."
+            },
+            "QatlibQuantumInformation.Papers.BellUncert24.pearson_chsh_bound": {
+              "coverage": "full",
+              "note": "Pearson correlation CHSH bound (Eq. 8)."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.BellUncert24.chainedBell_cov_le_uncertainty": {
+              "coverage": "full",
+              "note": "Chained Bell covariance-uncertainty bound (Eq. 11)."
+            },
+            "QatlibQuantumInformation.Papers.BellUncert24.chainedBellLocal_bound": {
+              "coverage": "full",
+              "note": "Classical local bound 2n - 2 (Eq. 11)."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.BellUncert24.merminKlyshko_recursive_tsirelson_bound": {
+              "coverage": "full",
+              "note": "Recursive Mermin-Klyshko uncertainty bound (Eq. 12)."
+            },
+            "QatlibQuantumInformation.Papers.BellUncert24.merminKlyshko_eq12_power": {
+              "coverage": "full",
+              "note": "Closed-form 2^((n+1)/2) Mermin-Klyshko bound (Eq. 12)."
+            },
+            "QatlibQuantumInformation.Papers.BellUncert24.merminKlyshko_local_bound": {
+              "coverage": "full",
+              "note": "Classical local bound 2^(n-1) (Eq. 12)."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "The paper derives exact finite-n Bell-uncertainty bounds without asymptotic limit claims."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "The paper contains no quantum gate circuit constructions."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "The paper does not analyze quantum circuit or algorithmic resource costs."
+    }
+  }
+}

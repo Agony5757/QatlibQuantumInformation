@@ -682,6 +682,112 @@
       "year": "2023",
       "locators": "Secs. II-III, Lemma 1, Theorems 1-3, Eqs. (9)-(29)",
       "target": "多方多测量量子记忆辅助熵不确定关系：m 个测量按 n 个量子记忆划分的 SCB 界（Lemma 1）、互信息与 Holevo 量加强界（Theorems 1-2）、MUB 严格紧致比较、统一提升框架（Theorem 3）及 Pauli 测量特化。"
+    },
+    {
+      "field": "D08",
+      "field_ordinal": 41,
+      "batch": 6,
+      "field_name": "不相容观测、联合可测性与不确定关系",
+      "paper_id": "BellUncert24",
+      "arxiv_id": "2305.13006",
+      "source_version": "2305.13006v3",
+      "source_url": "https://arxiv.org/pdf/2305.13006v3",
+      "qatlas_id": "qa_01m0qvece14kwase4kv1ab6501",
+      "source_pdf_sha256": "ae6e80b82c6cb16f4d05bcf5ebce3696d8da07598e4c6a5ac602f4bf37be1c94",
+      "title": "Statistical link between Bell nonlocality and uncertainty relations",
+      "authors": [
+        "Li-Yi Hsu"
+      ],
+      "year": "2024",
+      "locators": "Eqs. (1)-(12), Lemma 1",
+      "target": "基于 Aharonov-Vaidman 恒等式建立 CHSH、Chained Bell 与 Mermin-Klyshko 递推 Bell 不等式和局域联合方差不确定度之间的统计上界与 Tsirelson 界及等号条件。"
+    },
+    {
+      "field": "D08",
+      "field_ordinal": 42,
+      "batch": 6,
+      "field_name": "不相容观测、联合可测性与不确定关系",
+      "paper_id": "AccelMultiEUR20",
+      "arxiv_id": "2004.09736",
+      "source_version": "2004.09736v5",
+      "source_url": "https://arxiv.org/pdf/2004.09736v5",
+      "qatlas_id": "qa_01m0qv9c77wv7hh46j6xc2db17",
+      "doi": "10.1103/PhysRevD.102.096009",
+      "source_pdf_sha256": "51b4934c2bb3550a01542fea3fd84b38b62035d7fb91b4de801d19b16db0b970",
+      "title": "Multiple uncertainty relation for accelerated quantum information",
+      "authors": [
+        "Chen Qian",
+        "Ya-Dong Wu",
+        "Jia-Wei Ji",
+        "Yunlong Xiao",
+        "Barry C. Sanders"
+      ],
+      "year": "2020",
+      "locators": "Secs. III-IV, Eqs. (28)-(29), Appendix A Eqs. (A1)-(A9)",
+      "target": "一般 (N+1) 体 Holevo 多量子记忆熵不确定关系 Eq. (28) 与三体特化 Eq. (29)，及局域费米腔 Bogoliubov 通道下不确定度与下界差值的加速无关不变性。"
+    },
+    {
+      "field": "D08",
+      "field_ordinal": 44,
+      "batch": 6,
+      "field_name": "不相容观测、联合可测性与不确定关系",
+      "paper_id": "MargSurgJM20",
+      "arxiv_id": "2003.00785",
+      "source_version": "2003.00785v2",
+      "source_url": "https://arxiv.org/pdf/2003.00785v2",
+      "qatlas_id": "qa_01m0qv98w73h5q3cdqdy8fycxr",
+      "doi": "10.1103/PhysRevResearch.2.043147",
+      "source_pdf_sha256": "86181d5a440182d3cd73f47de16a69b0e43b3a5361975a79a723cd51219ec32e",
+      "title": "Joint measurability structures realizable with qubit measurements: incompatibility via marginal surgery",
+      "authors": [
+        "Nikola Andrejic",
+        "Ravi Kunjwal"
+      ],
+      "year": "2020",
+      "locators": "Secs. II-IV, Props. 1-3, Theorems 5, 7, 8, Lemma 2, Corollaries 7-8",
+      "target": "qubit 二元 POVM 几何等价命题、任意 N 个一般/共面二元 qubit POVM 联合可测充分条件与显式 2N-outcome 父 POVM（Theorems 7-8）、平面正多边形充要条件（Theorem 5）及任意 N>=3 的 qubit N-Specker 场景实现（Corollaries 7-8）。"
+    },
+    {
+      "field": "D08",
+      "field_ordinal": 45,
+      "batch": 6,
+      "field_name": "不相容观测、联合可测性与不确定关系",
+      "paper_id": "AntiCommEUR08",
+      "arxiv_id": "0710.1185",
+      "source_version": "0710.1185v2",
+      "source_url": "https://arxiv.org/pdf/0710.1185v2",
+      "qatlas_id": "qa_01m0qtyxdwpnfhn01mbymd1wkz",
+      "doi": "10.1063/1.2943685",
+      "source_pdf_sha256": "94d77da16579a76a7607c50f05fefadca76910eb5b2568b49361fb98e2296a7d",
+      "title": "Higher entropic uncertainty relations for anti-commuting observables",
+      "authors": [
+        "Stephanie Wehner",
+        "Andreas Winter"
+      ],
+      "year": "2008",
+      "locators": "Eqs. (1)-(3), Lemmas 1-2, Theorems 3-4, H_infty bound",
+      "target": "Clifford 反对易二值观测量族（含 Jordan-Wigner 显式构造）的高维 Bloch 球界（Lemmas 1-2）、碰撞熵最优不确定关系与大 K 渐近（Theorem 3）、Shannon 熵最优不确定关系 1-1/K（Theorem 4）及最小熵 H_infty 界。"
+    },
+    {
+      "field": "D08",
+      "field_ordinal": 46,
+      "batch": 6,
+      "field_name": "不相容观测、联合可测性与不确定关系",
+      "paper_id": "DirectTestMUR15",
+      "arxiv_id": "1407.7752",
+      "source_version": "1407.7752v2",
+      "source_url": "https://arxiv.org/pdf/1407.7752v2",
+      "qatlas_id": "qa_01m0qv3fd37r3p3na6es1b9j46",
+      "doi": "10.1103/PhysRevLett.114.070402",
+      "source_pdf_sha256": "3d92175816554068c5c9f57f3e95882f6ed5663d56f878a2509d5bd76cae27bb",
+      "title": "Direct tests of measurement uncertainty relations: what it takes",
+      "authors": [
+        "Paul Busch",
+        "Neil Stevens"
+      ],
+      "year": "2015",
+      "locators": "Eqs. (1)-(7), Qubit distance relations, Supplement 3-qubit Lund-Wiseman circuit",
+      "target": "对易近似下 rms 误差与扰动的 Lüders 直接检验恒等式 Eqs. (5)-(6)、Wasserstein 2-距离下界、qubit 精确距离-误差关系与 Branciard 圆界加强，以及 Supplement 三比特 Lund-Wiseman 电路与 8-outcome POVM 完整解析推导。"
     }
   ]
 }

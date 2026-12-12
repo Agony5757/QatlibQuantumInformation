@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "batch": 6,
+  "field": "D08",
+  "ordinal_range": [
+    41,
+    48
+  ],
+  "tracking_csv_sha256": "ddbfc233346fe82935da6775695aec07377a7887bad9dc24d2e5b99a69eb8baf",
+  "short_plan_issue": "https://github.com/Agony5757/QatlibQuantumInformation/issues/14",
+  "records": [
+    {
+      "field_ordinal": 41,
+      "arxiv_id": "2305.13006",
+      "source_version": "2305.13006v3",
+      "qatlas_id": "qa_01m0qvece14kwase4kv1ab6501",
+      "source_pdf_sha256": "ae6e80b82c6cb16f4d05bcf5ebce3696d8da07598e4c6a5ac602f4bf37be1c94",
+      "title": "Statistical link between Bell nonlocality and uncertainty relations",
+      "disposition": "admitted",
+      "paper_id": "BellUncert24",
+      "reason": "Uses the Aharonov-Vaidman identity to prove statistical upper bounds linking CHSH, chained Bell, and recursive Mermin-Klyshko Bell inequalities to joint local variance uncertainties and recovers Tsirelson bounds and saturation conditions."
+    },
+    {
+      "field_ordinal": 42,
+      "arxiv_id": "2004.09736",
+      "source_version": "2004.09736v5",
+      "qatlas_id": "qa_01m0qv9c77wv7hh46j6xc2db17",
+      "doi": "10.1103/PhysRevD.102.096009",
+      "source_pdf_sha256": "51b4934c2bb3550a01542fea3fd84b38b62035d7fb91b4de801d19b16db0b970",
+      "title": "Multiple uncertainty relation for accelerated quantum information",
+      "disposition": "admitted",
+      "paper_id": "AccelMultiEUR20",
+      "reason": "Proves a general (N+1)-partite Holevo-quantity entropic uncertainty lower bound (Eq. 28, Appendix A Eqs. A1-A9), its tripartite specialization (Eq. 29), and acceleration-invariance of the uncertainty-bound gap for localized fermionic cavity modes."
+    },
+    {
+      "field_ordinal": 43,
+      "arxiv_id": "1706.09377",
+      "source_version": "1706.09377v1",
+      "qatlas_id": "qa_01m0qv5zth0s81nvrydv12t6gm",
+      "source_pdf_sha256": "b0fb7dcd2297ab9ff67daecea8218d1a620d8a13d9a8b318ae2c02b2dc6a65eb",
+      "title": "Quantum Entanglement and Generalized Uncertainty Relations",
+      "disposition": "screened_out",
+      "reason": "Unpublished short preprint containing pervasive elementary algebraic errors (factorizing two-particle expectation values for arbitrary entangled states in Eq. 8, equating <X^2> = <X>^2 for separable states in Eq. 15, and asserting doubled collective variance Eq. 17 universally), invalidating its claimed halving of Ozawa/Fujikawa bounds."
+    },
+    {
+      "field_ordinal": 44,
+      "arxiv_id": "2003.00785",
+      "source_version": "2003.00785v2",
+      "qatlas_id": "qa_01m0qv98w73h5q3cdqdy8fycxr",
+      "doi": "10.1103/PhysRevResearch.2.043147",
+      "source_pdf_sha256": "86181d5a440182d3cd73f47de16a69b0e43b3a5361975a79a723cd51219ec32e",
+      "title": "Joint measurability structures realizable with qubit measurements: incompatibility via marginal surgery",
+      "disposition": "admitted",
+      "paper_id": "MargSurgJM20",
+      "reason": "Proves geometric equivalence propositions (Props. 1-3), explicit joint POVM constructions and marginal surgery for planar symmetric POVMs (Theorem 5, Lemma 2, Corollaries 7-8 realizing N-Specker scenarios for all N >= 3 on a qubit), and general sufficient joint measurability conditions for coplanar and arbitrary N binary qubit POVMs (Theorems 7-8)."
+    },
+    {
+      "field_ordinal": 45,
+      "arxiv_id": "0710.1185",
+      "source_version": "0710.1185v2",
+      "qatlas_id": "qa_01m0qtyxdwpnfhn01mbymd1wkz",
+      "doi": "10.1063/1.2943685",
+      "source_pdf_sha256": "94d77da16579a76a7607c50f05fefadca76910eb5b2568b49361fb98e2296a7d",
+      "title": "Higher entropic uncertainty relations for anti-commuting observables",
+      "disposition": "admitted",
+      "paper_id": "AntiCommEUR08",
+      "reason": "Proves Clifford-algebra Bloch-ball generalization (Lemmas 1-2 with Jordan-Wigner representation), optimal collision-entropy uncertainty relation and large-K asymptotics (Theorem 3), optimal Shannon-entropy uncertainty relation 1 - 1/K (Theorem 4), and min-entropy bound for K <= 2n+1 anti-commuting binary observables."
+    },
+    {
+      "field_ordinal": 46,
+      "arxiv_id": "1407.7752",
+      "source_version": "1407.7752v2",
+      "qatlas_id": "qa_01m0qv3fd37r3p3na6es1b9j46",
+      "doi": "10.1103/PhysRevLett.114.070402",
+      "source_pdf_sha256": "3d92175816554068c5c9f57f3e95882f6ed5663d56f878a2509d5bd76cae27bb",
+      "title": "Direct tests of measurement uncertainty relations: what it takes",
+      "disposition": "admitted",
+      "paper_id": "DirectTestMUR15",
+      "reason": "Proves direct Luders-measurement error and disturbance identities for commuting approximators (Eqs. 5-6), Wasserstein 2-distance lower bound Delta_2(A,C) <= eps(A), exact qubit distance-error identities and Branciard circle strengthening, and the complete 3-qubit Lund-Wiseman circuit and 8-outcome POVM analysis in the Supplement."
+    },
+    {
+      "field_ordinal": 47,
+      "arxiv_id": "2308.13334",
+      "source_version": "2308.13334v1",
+      "qatlas_id": "qa_01m0qvetby4f4tqn3mj5vek3jq",
+      "source_pdf_sha256": "32049ddcd152d81658140b45ab23bc2112ae304647b46339b79ebdd1943197f5",
+      "title": "Dynamics Investigation of the quantum-control-assisted multipartite uncertainty relation in Heisenberg model with Dzyaloshinski-Moriya interaction",
+      "disposition": "screened_out",
+      "reason": "Numerical dynamical study evaluating Zheng's existing 2021 conditional variance uncertainty relation on a two-qubit Heisenberg spin model with Dzyaloshinski-Moriya interaction, with no original mathematical theorem."
+    },
+    {
+      "field_ordinal": 48,
+      "arxiv_id": "2508.12214",
+      "source_version": "2508.12214v1",
+      "qatlas_id": "qa_01m0qvjw0e2y5h4wmvpmd68vjk",
+      "doi": "10.1103/PhysRevLett.132.070203",
+      "source_pdf_sha256": "7095e3f6e60412fb678972b22e7e7cd33282802414a6d4e1eb29a5653d707554",
+      "title": "Experimental investigation of uncertainty relations for non-Hermitian operators",
+      "disposition": "screened_out",
+      "reason": "Experimental photonic implementation using a Sagnac ring interferometer with photon loss to test existing non-Hermitian uncertainty relations for single-qubit states, with no new general mathematical theorem."
+    }
+  ]
+}

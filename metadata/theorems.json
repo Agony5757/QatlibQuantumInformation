@@ -650,6 +650,678 @@
     "statement": "theorem shannonEntropyNat_nonneg : ∀ {X : Type u_1} [inst : Fintype X] {p : X → ℝ},\n  (∀ (x : X), 0 ≤ p x) → (∀ (x : X), p x ≤ 1) → 0 ≤ QatlibQuantumInformation.Concepts.ShannonEntropy.shannonEntropyNat p",
     "statement_sha256": "13b34e12301ca3393d16b83b4972dcb95bdc0c65015c6feb87543b722107b23e"
   },
+  "QatlibQuantumInformation.Papers.AccelMultiEUR20.Sᵥₙ_cqState": {
+    "file": "QatlibQuantumInformation/Papers/AccelMultiEUR20/AcceleratedMultipleEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AccelMultiEUR20.AcceleratedMultipleEUR",
+    "note": "**Joint Entropy Theorem (Appendix A, Eq. A3 of Qian et al. 2020; Nielsen–Chuang Thm. 11.8)**:\nFor any finite probability distribution `p` and quantum states `σ : d₁ → MState d₂`,\n`Sᵥₙ(∑ j, p_j |j⟩⟨j| ⊗ σ_j) = H_nat(p) + ∑ j, p_j Sᵥₙ(σ_j)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AccelMultiEUR20"
+      }
+    ],
+    "statement": "theorem Sᵥₙ_cqState : ∀ {d₁ d₂ : Type} [inst : Fintype d₁] [inst_1 : DecidableEq d₁] [inst_2 : Fintype d₂] [inst_3 : DecidableEq d₂]\n  (p : ProbDistribution d₁) (σ : d₁ → MState d₂),\n  Sᵥₙ (QatlibQuantumInformation.Papers.AccelMultiEUR20.cqState p σ) =\n    QatlibQuantumInformation.Papers.AccelMultiEUR20.shannonNat p + ∑ j, ↑(p j) * Sᵥₙ (σ j)",
+    "statement_sha256": "855eb1d75498e5d9fad7c8c73d051c5d78a44564db8be4568995b1b30c309c04"
+  },
+  "QatlibQuantumInformation.Papers.AccelMultiEUR20.condEntropyBits_eq_shannon_sub_holevo": {
+    "file": "QatlibQuantumInformation/Papers/AccelMultiEUR20/AcceleratedMultipleEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AccelMultiEUR20.AcceleratedMultipleEUR",
+    "note": "**Appendix A Eq. (A7) Identity**:\n`H(M | E) = H(M) - J(E | M)` (in bits).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AccelMultiEUR20"
+      }
+    ],
+    "statement": "theorem condEntropyBits_eq_shannon_sub_holevo : ∀ {d₁ d₂ : Type} [inst : Fintype d₁] [inst_1 : DecidableEq d₁] [inst_2 : Fintype d₂] [inst_3 : DecidableEq d₂]\n  (p : ProbDistribution d₁) (σ : d₁ → MState d₂),\n  QatlibQuantumInformation.Papers.AccelMultiEUR20.condEntropyBits p σ =\n    QatlibQuantumInformation.Papers.AccelMultiEUR20.shannonBits p -\n      QatlibQuantumInformation.Papers.AccelMultiEUR20.holevoBits p σ",
+    "statement_sha256": "3261565d6b03fb4e573519efd88b3841a10c51b5799689c4f7903c98db9b8ab3"
+  },
+  "QatlibQuantumInformation.Papers.AccelMultiEUR20.cqState_traceLeft_mat": {
+    "file": "QatlibQuantumInformation/Papers/AccelMultiEUR20/AcceleratedMultipleEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AccelMultiEUR20.AcceleratedMultipleEUR",
+    "note": "The reduced memory state of `cqState p σ` is the ensemble average `∑ j, p_j σ_j`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AccelMultiEUR20"
+      }
+    ],
+    "statement": "theorem cqState_traceLeft_mat : ∀ {d₁ d₂ : Type} [inst : Fintype d₁] [inst_1 : DecidableEq d₁] [inst_2 : Fintype d₂] [inst_3 : DecidableEq d₂]\n  (p : ProbDistribution d₁) (σ : d₁ → MState d₂),\n  ↑↑(QatlibQuantumInformation.Papers.AccelMultiEUR20.cqState p σ).traceLeft = ∑ j, ↑↑(p j) • ↑↑(σ j)",
+    "statement_sha256": "0e909058fd28672e218986ffecd1a5e21827806137e920f13e144a07b12212bd"
+  },
+  "QatlibQuantumInformation.Papers.AccelMultiEUR20.eqA8_total_condEntropy": {
+    "file": "QatlibQuantumInformation/Papers/AccelMultiEUR20/AcceleratedMultipleEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AccelMultiEUR20.AcceleratedMultipleEUR",
+    "note": "**Appendix A Eq. (A8)**: Exact sum identity for `N` quantum memories:\n`∑ i, H(M_i | E_i) = ∑ i, H(M_i) - ∑ i, J(E_i | M_i)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AccelMultiEUR20"
+      }
+    ],
+    "statement": "theorem eqA8_total_condEntropy : ∀ {N : ℕ} {dA : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA]\n  (sc : QatlibQuantumInformation.Papers.AccelMultiEUR20.MultipartiteMemoryScenario N dA),\n  ∑ i, QatlibQuantumInformation.Papers.AccelMultiEUR20.condEntropyBits (sc.p i) (sc.σ i) =\n    ∑ i, QatlibQuantumInformation.Papers.AccelMultiEUR20.shannonBits (sc.p i) -\n      ∑ i, QatlibQuantumInformation.Papers.AccelMultiEUR20.holevoBits (sc.p i) (sc.σ i)",
+    "statement_sha256": "43326f7137f2ae1af3554229dd3471ce072675c2259b5334c7836ae827af868e"
+  },
+  "QatlibQuantumInformation.Papers.AccelMultiEUR20.local_memory_channels_preserve_gap": {
+    "file": "QatlibQuantumInformation/Papers/AccelMultiEUR20/AcceleratedMultipleEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AccelMultiEUR20.AcceleratedMultipleEUR",
+    "note": "theorem local_memory_channels_preserve_gap : ∀ {N : ℕ} {dA : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA]\n  (sc : QatlibQuantumInformation.Papers.AccelMultiEUR20.MultipartiteMemoryScenario N dA) (dE' : Fin N → Type)\n  [inst_2 : (i : Fin N) → Fintype (dE' i)] [inst_3 : (i : Fin N) → DecidableEq (dE' i)]\n  (Λ : (i : Fin N) → CPTPMap (sc.dE i) (dE' i) ℂ) (B : ℝ),\n  have sc' :=\n    { dE := dE', fintypeE := inferInstance, decEqE := inferInstance, p := sc.p, σ := fun i j => (Λ i) (sc.σ i j) };\n  ∑ i, QatlibQuantumInformation.Papers.AccelMultiEUR20.condEntropyBits (sc'.p i) (sc'.σ i) -\n      (B - ∑ i, QatlibQuantumInformation.Papers.AccelMultiEUR20.holevoBits (sc'.p i) (sc'.σ i)) =\n    ∑ i, QatlibQuantumInformation.Papers.AccelMultiEUR20.condEntropyBits (sc.p i) (sc.σ i) -\n      (B - ∑ i, QatlibQuantumInformation.Papers.AccelMultiEUR20.holevoBits (sc.p i) (sc.σ i))",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "AccelMultiEUR20"
+      }
+    ],
+    "statement": "theorem local_memory_channels_preserve_gap : ∀ {N : ℕ} {dA : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA]\n  (sc : QatlibQuantumInformation.Papers.AccelMultiEUR20.MultipartiteMemoryScenario N dA) (dE' : Fin N → Type)\n  [inst_2 : (i : Fin N) → Fintype (dE' i)] [inst_3 : (i : Fin N) → DecidableEq (dE' i)]\n  (Λ : (i : Fin N) → CPTPMap (sc.dE i) (dE' i) ℂ) (B : ℝ),\n  have sc' :=\n    { dE := dE', fintypeE := inferInstance, decEqE := inferInstance, p := sc.p, σ := fun i j => (Λ i) (sc.σ i j) };\n  ∑ i, QatlibQuantumInformation.Papers.AccelMultiEUR20.condEntropyBits (sc'.p i) (sc'.σ i) -\n      (B - ∑ i, QatlibQuantumInformation.Papers.AccelMultiEUR20.holevoBits (sc'.p i) (sc'.σ i)) =\n    ∑ i, QatlibQuantumInformation.Papers.AccelMultiEUR20.condEntropyBits (sc.p i) (sc.σ i) -\n      (B - ∑ i, QatlibQuantumInformation.Papers.AccelMultiEUR20.holevoBits (sc.p i) (sc.σ i))",
+    "statement_sha256": "acf8af33c51be725b2831a2f2355c65487a0c6fb7087263745ee8d0def8c4ceb"
+  },
+  "QatlibQuantumInformation.Papers.AccelMultiEUR20.rhoSigmaXCMat_isHermitian": {
+    "file": "QatlibQuantumInformation/Papers/AccelMultiEUR20/AcceleratedMultipleEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AccelMultiEUR20.AcceleratedMultipleEUR",
+    "note": "theorem rhoSigmaXCMat_isHermitian : ∀ (fbar : ℝ) (F : ℂ), (QatlibQuantumInformation.Papers.AccelMultiEUR20.rhoSigmaXCMat fbar F).IsHermitian",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "AccelMultiEUR20"
+      }
+    ],
+    "statement": "theorem rhoSigmaXCMat_isHermitian : ∀ (fbar : ℝ) (F : ℂ), (QatlibQuantumInformation.Papers.AccelMultiEUR20.rhoSigmaXCMat fbar F).IsHermitian",
+    "statement_sha256": "a141d02a296cdc37fbfaaaf2c9148eb3af88f96b0abc31a1043e901f0e855792"
+  },
+  "QatlibQuantumInformation.Papers.AccelMultiEUR20.rhoSigmaXCMat_partialTraceLeft": {
+    "file": "QatlibQuantumInformation/Papers/AccelMultiEUR20/AcceleratedMultipleEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AccelMultiEUR20.AcceleratedMultipleEUR",
+    "note": "Partial trace over Alice of `ρ_{σ_x C}` yields `ρ_C = diag((2 - f̄)/3, (1 + f̄)/3)` (Eq. 35).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "AccelMultiEUR20"
+      }
+    ],
+    "statement": "theorem rhoSigmaXCMat_partialTraceLeft : ∀ (fbar : ℝ) (F : ℂ),\n  (fun a b => ∑ i, QatlibQuantumInformation.Papers.AccelMultiEUR20.rhoSigmaXCMat fbar F (i, a) (i, b)) =\n    Matrix.diagonal ![↑((2 - fbar) / 3), ↑((1 + fbar) / 3)]",
+    "statement_sha256": "75b0f5a04c97e01f6c11b2f6913b6b7a1451a265cd774864b4835dda8b143a56"
+  },
+  "QatlibQuantumInformation.Papers.AccelMultiEUR20.rhoSigmaXCMat_trace": {
+    "file": "QatlibQuantumInformation/Papers/AccelMultiEUR20/AcceleratedMultipleEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AccelMultiEUR20.AcceleratedMultipleEUR",
+    "note": "theorem rhoSigmaXCMat_trace : ∀ (fbar : ℝ) (F : ℂ), (QatlibQuantumInformation.Papers.AccelMultiEUR20.rhoSigmaXCMat fbar F).trace = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "AccelMultiEUR20"
+      }
+    ],
+    "statement": "theorem rhoSigmaXCMat_trace : ∀ (fbar : ℝ) (F : ℂ), (QatlibQuantumInformation.Papers.AccelMultiEUR20.rhoSigmaXCMat fbar F).trace = 1",
+    "statement_sha256": "f4caf53833ff94ad9e82aca9833d6fae51a6bf4b81e4273bc89d6aeb817863a3"
+  },
+  "QatlibQuantumInformation.Papers.AccelMultiEUR20.rhoSigmaXC_eigenvalue_vieta": {
+    "file": "QatlibQuantumInformation/Papers/AccelMultiEUR20/AcceleratedMultipleEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AccelMultiEUR20.AcceleratedMultipleEUR",
+    "note": "**Exact spectral characteristic equation for Eq. (32) / Eqs. (34a–b)**:\nThe two decoupled 2×2 blocks of `ρ_{σ_x C}` each have trace `1/2` and determinant\n`((2 - f̄)(1 + f̄) - ‖F‖²)/36`, matching `λ_low + λ_high = 1/2` and\n`λ_low · λ_high = ((2 - f̄)(1 + f̄) - ‖F‖²)/36` (and `ρ_{σ_x C} ≥ 0` iff `‖F‖² ≤ (2 - f̄)(1 + f̄)`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "AccelMultiEUR20"
+      }
+    ],
+    "statement": "theorem rhoSigmaXC_eigenvalue_vieta : ∀ (fbar : ℝ) (F : ℂ),\n  QatlibQuantumInformation.Papers.AccelMultiEUR20.wStateEigLow fbar F +\n        QatlibQuantumInformation.Papers.AccelMultiEUR20.wStateEigHigh fbar F =\n      1 / 2 ∧\n    QatlibQuantumInformation.Papers.AccelMultiEUR20.wStateEigLow fbar F *\n          QatlibQuantumInformation.Papers.AccelMultiEUR20.wStateEigHigh fbar F =\n        ((2 - fbar) * (1 + fbar) - ‖F‖ ^ 2) / 36 ∧\n      (0 ≤ QatlibQuantumInformation.Papers.AccelMultiEUR20.wStateEigLow fbar F ↔ ‖F‖ ^ 2 ≤ (2 - fbar) * (1 + fbar))",
+    "statement_sha256": "981b7c44c9f162ba1d822fe819283179756f19deeb3fa72107ae8bae9e83d503"
+  },
+  "QatlibQuantumInformation.Papers.AccelMultiEUR20.rhoSigmaXC_minimal_poly": {
+    "file": "QatlibQuantumInformation/Papers/AccelMultiEUR20/AcceleratedMultipleEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AccelMultiEUR20.AcceleratedMultipleEUR",
+    "note": "Minimal polynomial factorization `(ρ_{σ_x C} - λ_low I)(ρ_{σ_x C} - λ_high I) = 0`\nproving that every eigenvalue of Eq. (32) belongs to `{λ_low, λ_high}` (Eqs. 34a–b).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "AccelMultiEUR20"
+      }
+    ],
+    "statement": "theorem rhoSigmaXC_minimal_poly : ∀ (fbar : ℝ) (F : ℂ),\n  (QatlibQuantumInformation.Papers.AccelMultiEUR20.rhoSigmaXCMat fbar F -\n        ↑(QatlibQuantumInformation.Papers.AccelMultiEUR20.wStateEigLow fbar F) • 1) *\n      (QatlibQuantumInformation.Papers.AccelMultiEUR20.rhoSigmaXCMat fbar F -\n        ↑(QatlibQuantumInformation.Papers.AccelMultiEUR20.wStateEigHigh fbar F) • 1) =\n    0",
+    "statement_sha256": "7984a650f3f0a91be3eb8da7e86151d18325cf926ab2fdfe43d9d92f448d2fc6"
+  },
+  "QatlibQuantumInformation.Papers.AccelMultiEUR20.theorem_eq28_multiple_qma_eur": {
+    "file": "QatlibQuantumInformation/Papers/AccelMultiEUR20/AcceleratedMultipleEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AccelMultiEUR20.AcceleratedMultipleEUR",
+    "note": "**Main Theorem (Sec. III Eq. 28 of Qian et al. 2020)**:\nFor any `(N + 1)`-partite scenario and any state-independent entropic lower bound\n`∑_{i=1}^N H(M_i) ≥ B` (Eq. A9), the multipartite conditional uncertainty obeys\n`∑_{i=1}^N H(M_i | E_i) ≥ B - ∑_{i=1}^N J(E_i | M_i)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "AccelMultiEUR20"
+      }
+    ],
+    "statement": "theorem theorem_eq28_multiple_qma_eur : ∀ {N : ℕ} {dA : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA]\n  (sc : QatlibQuantumInformation.Papers.AccelMultiEUR20.MultipartiteMemoryScenario N dA) {B : ℝ},\n  B ≤ ∑ i, QatlibQuantumInformation.Papers.AccelMultiEUR20.shannonBits (sc.p i) →\n    B - ∑ i, QatlibQuantumInformation.Papers.AccelMultiEUR20.holevoBits (sc.p i) (sc.σ i) ≤\n      ∑ i, QatlibQuantumInformation.Papers.AccelMultiEUR20.condEntropyBits (sc.p i) (sc.σ i)",
+    "statement_sha256": "0fe2f38a8aad51e68b1e8d4d8822086ec1e548fcac668068b9e209f12c8c4be9"
+  },
+  "QatlibQuantumInformation.Papers.AccelMultiEUR20.theorem_eq29_tripartite_holevo_eur": {
+    "file": "QatlibQuantumInformation/Papers/AccelMultiEUR20/AcceleratedMultipleEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AccelMultiEUR20.AcceleratedMultipleEUR",
+    "note": "**Tripartite Specialization (Sec. III Eq. 29 of Qian et al. 2020)**:\nFor `N = 2` memories `B, C` and two observables with Maassen–Uffink bound `log₂(1/c) ≤ H(M₁) + H(M₂)`,\n`H(M₁ | B) + H(M₂ | C) ≥ log₂(1/c) - J(B | M₁) - J(C | M₂)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "AccelMultiEUR20"
+      }
+    ],
+    "statement": "theorem theorem_eq29_tripartite_holevo_eur : ∀ {dA dB dC : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  [inst_4 : Fintype dC] [inst_5 : DecidableEq dC] (p₁ p₂ : ProbDistribution dA) (σB : dA → MState dB)\n  (σC : dA → MState dC) {c : ℝ},\n  -Real.logb 2 c ≤\n      QatlibQuantumInformation.Papers.AccelMultiEUR20.shannonBits p₁ +\n        QatlibQuantumInformation.Papers.AccelMultiEUR20.shannonBits p₂ →\n    -Real.logb 2 c - QatlibQuantumInformation.Papers.AccelMultiEUR20.holevoBits p₁ σB -\n        QatlibQuantumInformation.Papers.AccelMultiEUR20.holevoBits p₂ σC ≤\n      QatlibQuantumInformation.Papers.AccelMultiEUR20.condEntropyBits p₁ σB +\n        QatlibQuantumInformation.Papers.AccelMultiEUR20.condEntropyBits p₂ σC",
+    "statement_sha256": "d0b2ba99424b430842f28850cd64bc0a127816ebe36bc3ec0211b5149b71f506"
+  },
+  "QatlibQuantumInformation.Papers.AccelMultiEUR20.uncertainty_bound_gap_eq": {
+    "file": "QatlibQuantumInformation/Papers/AccelMultiEUR20/AcceleratedMultipleEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AccelMultiEUR20.AcceleratedMultipleEUR",
+    "note": "**Gap Formula & Acceleration-Invariance Theorem (Secs. I, III, IV of Qian et al. 2020)**:\nThe difference between the joint conditional uncertainty `∑ H(M_i | E_i)` and the Holevo lower\nbound `B - ∑ J(E_i | M_i)` equals `(∑ H(M_i)) - B` identically. Consequently, applying ANY local\nquantum channels `Λ_i : CPTPMap (dE i) (dE' i)` (including relativistic Bogoliubov acceleration\nchannels on the memories) leaves the uncertainty–bound gap strictly invariant.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "AccelMultiEUR20"
+      }
+    ],
+    "statement": "theorem uncertainty_bound_gap_eq : ∀ {N : ℕ} {dA : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA]\n  (sc : QatlibQuantumInformation.Papers.AccelMultiEUR20.MultipartiteMemoryScenario N dA) (B : ℝ),\n  ∑ i, QatlibQuantumInformation.Papers.AccelMultiEUR20.condEntropyBits (sc.p i) (sc.σ i) -\n      (B - ∑ i, QatlibQuantumInformation.Papers.AccelMultiEUR20.holevoBits (sc.p i) (sc.σ i)) =\n    ∑ i, QatlibQuantumInformation.Papers.AccelMultiEUR20.shannonBits (sc.p i) - B",
+    "statement_sha256": "22db04ed83a4943662aacd180a437cf8267d3d693f3ecade5e5791ce2b66197c"
+  },
+  "QatlibQuantumInformation.Papers.AccelMultiEUR20.wState_pauliXY_constant_gap": {
+    "file": "QatlibQuantumInformation/Papers/AccelMultiEUR20/AcceleratedMultipleEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AccelMultiEUR20.AcceleratedMultipleEUR",
+    "note": "**W-state Pauli-X and Pauli-Y outcome distributions & exact 1-bit constant gap (Sec. IV)**:\nFor Alice's W-state reduced density matrix `diag(2/3, 1/3)`, both `σ_x` and `σ_y` measurements\nyield the uniform distribution `(1/2, 1/2)` with `H(σ_x) = H(σ_y) = 1` bit. With Maassen–Uffink\noverlap `c = 1/2` (`-log₂ c = 1`), the uncertainty–bound gap for Eq. (29) is identically `1` bit,\nindependent of Bob's and Charlie's accelerations `(u_b, u_c)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "AccelMultiEUR20"
+      }
+    ],
+    "statement": "theorem wState_pauliXY_constant_gap : have pUnif :=\n  ProbDistribution.mk' (fun x => 1 / 2) ⋯\n    QatlibQuantumInformation.Papers.AccelMultiEUR20.wState_pauliXY_constant_gap._proof_2;\nQatlibQuantumInformation.Papers.AccelMultiEUR20.shannonBits pUnif = 1 ∧\n  QatlibQuantumInformation.Papers.AccelMultiEUR20.shannonBits pUnif +\n        QatlibQuantumInformation.Papers.AccelMultiEUR20.shannonBits pUnif -\n      -Real.logb 2 (1 / 2) =\n    1",
+    "statement_sha256": "9a33a5576c71e4350f67cb1b59bebfeaa071b2118b4a75a8cb6a489685de5c31"
+  },
+  "QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommFamily.anticomm": {
+    "file": "QatlibQuantumInformation/Papers/AntiCommEUR08/AntiCommutingEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommutingEUR",
+    "note": "theorem anticomm : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {K : ℕ}\n  (self : QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommFamily d K) (i j : Fin K),\n  i ≠ j → ↑(self.op i) * ↑(self.op j) + ↑(self.op j) * ↑(self.op i) = 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AntiCommEUR08"
+      }
+    ],
+    "statement": "theorem anticomm : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {K : ℕ}\n  (self : QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommFamily d K) (i j : Fin K),\n  i ≠ j → ↑(self.op i) * ↑(self.op j) + ↑(self.op j) * ↑(self.op i) = 0",
+    "statement_sha256": "f3a633dc295b0d803b672aa907f28f615235526fd6c9dba31c1283ba7a9ba4ea"
+  },
+  "QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommFamily.op_sq": {
+    "file": "QatlibQuantumInformation/Papers/AntiCommEUR08/AntiCommutingEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommutingEUR",
+    "note": "theorem op_sq : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {K : ℕ}\n  (self : QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommFamily d K) (j : Fin K), ↑(self.op j) * ↑(self.op j) = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AntiCommEUR08"
+      }
+    ],
+    "statement": "theorem op_sq : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {K : ℕ}\n  (self : QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommFamily d K) (j : Fin K), ↑(self.op j) * ↑(self.op j) = 1",
+    "statement_sha256": "0f62ed7b247e99220e3043b171304fa278a25669cb1fad92f391f1d006b1253d"
+  },
+  "QatlibQuantumInformation.Papers.AntiCommEUR08.abs_bias_le_one": {
+    "file": "QatlibQuantumInformation/Papers/AntiCommEUR08/AntiCommutingEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommutingEUR",
+    "note": "Every bias `g_j = Tr(ρ Γ_j)` lies in `[-1, 1]`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AntiCommEUR08"
+      }
+    ],
+    "statement": "theorem abs_bias_le_one : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {K : ℕ}\n  (Γ : QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommFamily d K) (ρ : MState d) (j : Fin K),\n  |QatlibQuantumInformation.Papers.AntiCommEUR08.bias Γ ρ j| ≤ 1",
+    "statement_sha256": "3ca8aecd32b919a853c341a097e32ff95ff4dfd6744239a07bc72e328767cd3a"
+  },
+  "QatlibQuantumInformation.Papers.AntiCommEUR08.bias_projectState": {
+    "file": "QatlibQuantumInformation/Papers/AntiCommEUR08/AntiCommutingEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommutingEUR",
+    "note": "theorem bias_projectState : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {K : ℕ} [inst_2 : Nonempty d]\n  (Γ : QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommFamily d K) (hK : 2 ≤ K) (ρ : MState d) (j : Fin K),\n  QatlibQuantumInformation.Papers.AntiCommEUR08.bias Γ\n      (QatlibQuantumInformation.Papers.AntiCommEUR08.projectState Γ hK ρ) j =\n    QatlibQuantumInformation.Papers.AntiCommEUR08.bias Γ ρ j",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AntiCommEUR08"
+      }
+    ],
+    "statement": "theorem bias_projectState : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {K : ℕ} [inst_2 : Nonempty d]\n  (Γ : QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommFamily d K) (hK : 2 ≤ K) (ρ : MState d) (j : Fin K),\n  QatlibQuantumInformation.Papers.AntiCommEUR08.bias Γ\n      (QatlibQuantumInformation.Papers.AntiCommEUR08.projectState Γ hK ρ) j =\n    QatlibQuantumInformation.Papers.AntiCommEUR08.bias Γ ρ j",
+    "statement_sha256": "87cfd6de4af5c8c3d1192ff5caeba60210eb20178bcb6907e29f0b9a264b8b03"
+  },
+  "QatlibQuantumInformation.Papers.AntiCommEUR08.bias_stateOfBias": {
+    "file": "QatlibQuantumInformation/Papers/AntiCommEUR08/AntiCommutingEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommutingEUR",
+    "note": "The state `σ(g)` reproduces every prescribed bias: `Tr(σ(g) Γ_j) = g_j`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AntiCommEUR08"
+      }
+    ],
+    "statement": "theorem bias_stateOfBias : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {K : ℕ} [inst_2 : Nonempty d]\n  (Γ : QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommFamily d K) (hK : 2 ≤ K) (g : Fin K → ℝ)\n  (hg : ∑ j, g j ^ 2 ≤ 1) (j : Fin K),\n  QatlibQuantumInformation.Papers.AntiCommEUR08.bias Γ\n      (QatlibQuantumInformation.Papers.AntiCommEUR08.stateOfBias Γ hK g hg) j =\n    g j",
+    "statement_sha256": "b0f0ff5a00535a44e046ff2b38f052d7db9a265a923ea7ebcf0447906adac4ed"
+  },
+  "QatlibQuantumInformation.Papers.AntiCommEUR08.card_qubitSpace": {
+    "file": "QatlibQuantumInformation/Papers/AntiCommEUR08/AntiCommutingEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommutingEUR",
+    "note": "theorem card_qubitSpace : ∀ (n : ℕ), Fintype.card (QatlibQuantumInformation.Papers.AntiCommEUR08.QubitSpace n) = 2 ^ n",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AntiCommEUR08"
+      }
+    ],
+    "statement": "theorem card_qubitSpace : ∀ (n : ℕ), Fintype.card (QatlibQuantumInformation.Papers.AntiCommEUR08.QubitSpace n) = 2 ^ n",
+    "statement_sha256": "7eb167998d49d4112beeb88cb13e008328bdc84366da81a02bbd6787ad5963f9"
+  },
+  "QatlibQuantumInformation.Papers.AntiCommEUR08.collisionEntropy_eq_bias": {
+    "file": "QatlibQuantumInformation/Papers/AntiCommEUR08/AntiCommutingEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommutingEUR",
+    "note": "theorem collisionEntropy_eq_bias : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {K : ℕ}\n  (Γ : QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommFamily d K) (ρ : MState d) (j : Fin K),\n  QatlibQuantumInformation.Papers.AntiCommEUR08.collisionEntropy Γ ρ j =\n    1 - Real.logb 2 (1 + QatlibQuantumInformation.Papers.AntiCommEUR08.bias Γ ρ j ^ 2)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AntiCommEUR08"
+      }
+    ],
+    "statement": "theorem collisionEntropy_eq_bias : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {K : ℕ}\n  (Γ : QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommFamily d K) (ρ : MState d) (j : Fin K),\n  QatlibQuantumInformation.Papers.AntiCommEUR08.collisionEntropy Γ ρ j =\n    1 - Real.logb 2 (1 + QatlibQuantumInformation.Papers.AntiCommEUR08.bias Γ ρ j ^ 2)",
+    "statement_sha256": "9cf8974fbc317bdbcbc334d28d28e6f00e24f63518944946c5602dd3aec003dd"
+  },
+  "QatlibQuantumInformation.Papers.AntiCommEUR08.concaveOn_shannonOfSq": {
+    "file": "QatlibQuantumInformation/Papers/AntiCommEUR08/AntiCommutingEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommutingEUR",
+    "note": "**Appendix Lemma (Wehner–Winter 2008)**: `f(t) = H_bin((1 + √t)/2)` is concave on `[0, 1]`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "AntiCommEUR08"
+      }
+    ],
+    "statement": "theorem concaveOn_shannonOfSq : ConcaveOn ℝ (Set.Icc 0 1) QatlibQuantumInformation.Papers.AntiCommEUR08.shannonOfSq",
+    "statement_sha256": "4414f79b16f85509720e3ef63c28f86ec3bded23baaa7668f19c60317f6070cc"
+  },
+  "QatlibQuantumInformation.Papers.AntiCommEUR08.eigProj_add": {
+    "file": "QatlibQuantumInformation/Papers/AntiCommEUR08/AntiCommutingEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommutingEUR",
+    "note": "theorem eigProj_add : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {K : ℕ}\n  (Γ : QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommFamily d K) (j : Fin K),\n  QatlibQuantumInformation.Papers.AntiCommEUR08.eigProj Γ j false +\n      QatlibQuantumInformation.Papers.AntiCommEUR08.eigProj Γ j true =\n    1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AntiCommEUR08"
+      }
+    ],
+    "statement": "theorem eigProj_add : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {K : ℕ}\n  (Γ : QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommFamily d K) (j : Fin K),\n  QatlibQuantumInformation.Papers.AntiCommEUR08.eigProj Γ j false +\n      QatlibQuantumInformation.Papers.AntiCommEUR08.eigProj Γ j true =\n    1",
+    "statement_sha256": "997762250d11d82d98fafaf727d922bb1478af847200b9c97a9c0730fe7f3eb1"
+  },
+  "QatlibQuantumInformation.Papers.AntiCommEUR08.eigProj_posSemidef": {
+    "file": "QatlibQuantumInformation/Papers/AntiCommEUR08/AntiCommutingEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommutingEUR",
+    "note": "theorem eigProj_posSemidef : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {K : ℕ}\n  (Γ : QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommFamily d K) (j : Fin K) (b : Bool),\n  (↑(QatlibQuantumInformation.Papers.AntiCommEUR08.eigProj Γ j b)).PosSemidef",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AntiCommEUR08"
+      }
+    ],
+    "statement": "theorem eigProj_posSemidef : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {K : ℕ}\n  (Γ : QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommFamily d K) (j : Fin K) (b : Bool),\n  (↑(QatlibQuantumInformation.Papers.AntiCommEUR08.eigProj Γ j b)).PosSemidef",
+    "statement_sha256": "71cd2cf3415b79ef98416bfdb22fa276f4e7f66e3813b760b9b1bfde15b0acf5"
+  },
+  "QatlibQuantumInformation.Papers.AntiCommEUR08.eigProj_sq": {
+    "file": "QatlibQuantumInformation/Papers/AntiCommEUR08/AntiCommutingEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommutingEUR",
+    "note": "theorem eigProj_sq : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {K : ℕ}\n  (Γ : QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommFamily d K) (j : Fin K) (b : Bool),\n  ↑(QatlibQuantumInformation.Papers.AntiCommEUR08.eigProj Γ j b) *\n      ↑(QatlibQuantumInformation.Papers.AntiCommEUR08.eigProj Γ j b) =\n    ↑(QatlibQuantumInformation.Papers.AntiCommEUR08.eigProj Γ j b)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AntiCommEUR08"
+      }
+    ],
+    "statement": "theorem eigProj_sq : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {K : ℕ}\n  (Γ : QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommFamily d K) (j : Fin K) (b : Bool),\n  ↑(QatlibQuantumInformation.Papers.AntiCommEUR08.eigProj Γ j b) *\n      ↑(QatlibQuantumInformation.Papers.AntiCommEUR08.eigProj Γ j b) =\n    ↑(QatlibQuantumInformation.Papers.AntiCommEUR08.eigProj Γ j b)",
+    "statement_sha256": "5129032089f9c26da07b8eefd4143128d298b59351eca3f41b10d0f66edf3dd2"
+  },
+  "QatlibQuantumInformation.Papers.AntiCommEUR08.instNonemptyQubitSpace": {
+    "file": "QatlibQuantumInformation/Papers/AntiCommEUR08/AntiCommutingEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommutingEUR",
+    "note": "theorem instNonemptyQubitSpace : ∀ (n : ℕ), Nonempty (QatlibQuantumInformation.Papers.AntiCommEUR08.QubitSpace n)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AntiCommEUR08"
+      }
+    ],
+    "statement": "theorem instNonemptyQubitSpace : ∀ (n : ℕ), Nonempty (QatlibQuantumInformation.Papers.AntiCommEUR08.QubitSpace n)",
+    "statement_sha256": "afaedf8bd835f8abd31c0ed0ad6c9b7b656703a75adcf9812fa7091774b569d1"
+  },
+  "QatlibQuantumInformation.Papers.AntiCommEUR08.linearComb_sq": {
+    "file": "QatlibQuantumInformation/Papers/AntiCommEUR08/AntiCommutingEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommutingEUR",
+    "note": "Key Clifford-algebra identity: `(∑ g_j Γ_j)² = (∑ g_j²) I`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AntiCommEUR08"
+      }
+    ],
+    "statement": "theorem linearComb_sq : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {K : ℕ}\n  (Γ : QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommFamily d K) (g : Fin K → ℝ),\n  ↑(QatlibQuantumInformation.Papers.AntiCommEUR08.linearComb Γ g) *\n      ↑(QatlibQuantumInformation.Papers.AntiCommEUR08.linearComb Γ g) =\n    ↑(∑ j, g j ^ 2) • 1",
+    "statement_sha256": "3c5a4afb8122470b39035a7c7b14bac1693627ce28b385113cdf9dab2eeedb33"
+  },
+  "QatlibQuantumInformation.Papers.AntiCommEUR08.measProb_eq_bias": {
+    "file": "QatlibQuantumInformation/Papers/AntiCommEUR08/AntiCommutingEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommutingEUR",
+    "note": "theorem measProb_eq_bias : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {K : ℕ}\n  (Γ : QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommFamily d K) (ρ : MState d) (j : Fin K) (b : Bool),\n  QatlibQuantumInformation.Papers.AntiCommEUR08.measProb Γ ρ j b =\n    (1 + (if b = true then -1 else 1) * QatlibQuantumInformation.Papers.AntiCommEUR08.bias Γ ρ j) / 2",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AntiCommEUR08"
+      }
+    ],
+    "statement": "theorem measProb_eq_bias : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {K : ℕ}\n  (Γ : QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommFamily d K) (ρ : MState d) (j : Fin K) (b : Bool),\n  QatlibQuantumInformation.Papers.AntiCommEUR08.measProb Γ ρ j b =\n    (1 + (if b = true then -1 else 1) * QatlibQuantumInformation.Papers.AntiCommEUR08.bias Γ ρ j) / 2",
+    "statement_sha256": "7fff15eac8311ac5ec36c5f2141992cdb4e9772239dd3d8ee7a394e15621b5d3"
+  },
+  "QatlibQuantumInformation.Papers.AntiCommEUR08.minEntropy_eq_bias": {
+    "file": "QatlibQuantumInformation/Papers/AntiCommEUR08/AntiCommutingEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommutingEUR",
+    "note": "theorem minEntropy_eq_bias : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {K : ℕ}\n  (Γ : QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommFamily d K) (ρ : MState d) (j : Fin K),\n  QatlibQuantumInformation.Papers.AntiCommEUR08.minEntropy Γ ρ j =\n    1 - Real.logb 2 (1 + |QatlibQuantumInformation.Papers.AntiCommEUR08.bias Γ ρ j|)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AntiCommEUR08"
+      }
+    ],
+    "statement": "theorem minEntropy_eq_bias : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {K : ℕ}\n  (Γ : QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommFamily d K) (ρ : MState d) (j : Fin K),\n  QatlibQuantumInformation.Papers.AntiCommEUR08.minEntropy Γ ρ j =\n    1 - Real.logb 2 (1 + |QatlibQuantumInformation.Papers.AntiCommEUR08.bias Γ ρ j|)",
+    "statement_sha256": "d7e74756725555921f972b1bde436c0ee56e4d523531e6294a9a8674cf0ee8a5"
+  },
+  "QatlibQuantumInformation.Papers.AntiCommEUR08.min_entropy_tight": {
+    "file": "QatlibQuantumInformation/Papers/AntiCommEUR08/AntiCommutingEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommutingEUR",
+    "note": "**Min-entropy `H_∞` Tightness**: Attained at the uniform-bias state `g_j = 1 / √K`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "AntiCommEUR08"
+      }
+    ],
+    "statement": "theorem min_entropy_tight : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {K : ℕ} [Nonempty d]\n  (Γ : QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommFamily d K),\n  2 ≤ K →\n    ∃ ρ, 1 / ↑K * ∑ j, QatlibQuantumInformation.Papers.AntiCommEUR08.minEntropy Γ ρ j = 1 - Real.logb 2 (1 + 1 / √↑K)",
+    "statement_sha256": "546e25928968f979aaf196e6382e02b7a9ffabf17070bc34f0e91adff1f29dc8"
+  },
+  "QatlibQuantumInformation.Papers.AntiCommEUR08.min_entropy_ur": {
+    "file": "QatlibQuantumInformation/Papers/AntiCommEUR08/AntiCommutingEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommutingEUR",
+    "note": "**Min-entropy `H_∞` EUR (Wehner–Winter 2008, p. 4)**:\n`(1/K) ∑ H_∞(Γ_j | ρ) ≥ 1 - log₂(1 + 1 / √K)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "AntiCommEUR08"
+      }
+    ],
+    "statement": "theorem min_entropy_ur : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {K : ℕ}\n  (Γ : QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommFamily d K),\n  0 < K →\n    ∀ (ρ : MState d),\n      1 - Real.logb 2 (1 + 1 / √↑K) ≤ 1 / ↑K * ∑ j, QatlibQuantumInformation.Papers.AntiCommEUR08.minEntropy Γ ρ j",
+    "statement_sha256": "104d4d64c69a1035ab98ce29d12673cde5a47d4035bb3fef0b3b80d231975817"
+  },
+  "QatlibQuantumInformation.Papers.AntiCommEUR08.one_add_linearComb_posSemidef": {
+    "file": "QatlibQuantumInformation/Papers/AntiCommEUR08/AntiCommutingEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommutingEUR",
+    "note": "**Lemma 1 (Converse direction)**: If `∑ g_j² ≤ 1`, then `I + ∑ g_j Γ_j` is positive semidefinite.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AntiCommEUR08"
+      }
+    ],
+    "statement": "theorem one_add_linearComb_posSemidef : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {K : ℕ}\n  (Γ : QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommFamily d K) (g : Fin K → ℝ),\n  ∑ j, g j ^ 2 ≤ 1 → (↑(1 + QatlibQuantumInformation.Papers.AntiCommEUR08.linearComb Γ g)).PosSemidef",
+    "statement_sha256": "193b02bd6444375158d83fb7bf6dc7c2b76a6750acf0d8ae6ba869abdfe39391"
+  },
+  "QatlibQuantumInformation.Papers.AntiCommEUR08.shannonOfSq_ge_linear": {
+    "file": "QatlibQuantumInformation/Papers/AntiCommEUR08/AntiCommutingEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommutingEUR",
+    "note": "Linear lower bound implied by concavity of `shannonOfSq`: `H_bin((1 + √t)/2) ≥ (1 - t) ln 2`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "AntiCommEUR08"
+      }
+    ],
+    "statement": "theorem shannonOfSq_ge_linear : ∀ {t : ℝ}, 0 ≤ t → t ≤ 1 → (1 - t) * Real.log 2 ≤ QatlibQuantumInformation.Papers.AntiCommEUR08.shannonOfSq t",
+    "statement_sha256": "61735152555bfe68ba57a07954630dd74fc34b48d5affd8d03d0c9df720a4d68"
+  },
+  "QatlibQuantumInformation.Papers.AntiCommEUR08.sum_sq_bias_le_one": {
+    "file": "QatlibQuantumInformation/Papers/AntiCommEUR08/AntiCommutingEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommutingEUR",
+    "note": "**Lemma 2 (Wehner–Winter 2008)**: For any quantum state `ρ` and any `K` pairwise\nanti-commuting binary observables `Γ`, `∑ j, (Tr(ρ Γ_j))² ≤ 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AntiCommEUR08"
+      }
+    ],
+    "statement": "theorem sum_sq_bias_le_one : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {K : ℕ}\n  (Γ : QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommFamily d K) (ρ : MState d),\n  ∑ j, QatlibQuantumInformation.Papers.AntiCommEUR08.bias Γ ρ j ^ 2 ≤ 1",
+    "statement_sha256": "4ba3c809ef9e05f16d7d76dc2e68705f5eab430b0350199fafba759aa2d77990"
+  },
+  "QatlibQuantumInformation.Papers.AntiCommEUR08.theorem3_collision_entropy_asymptotic_bounds": {
+    "file": "QatlibQuantumInformation/Papers/AntiCommEUR08/AntiCommutingEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommutingEUR",
+    "note": "**Theorem 3 (Large-`K` Asymptotics)**: Explicit two-sided finite-`K` bounds\n`1 - (log₂ e) / K ≤ 1 - log₂(1 + 1/K) ≤ 1 - (log₂ e) / (K + 1)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "AntiCommEUR08"
+      }
+    ],
+    "statement": "theorem theorem3_collision_entropy_asymptotic_bounds : ∀ (K : ℕ),\n  0 < K →\n    1 - 1 / Real.log 2 / ↑K ≤ 1 - Real.logb 2 (1 + 1 / ↑K) ∧\n      1 - Real.logb 2 (1 + 1 / ↑K) ≤ 1 - 1 / Real.log 2 / (↑K + 1)",
+    "statement_sha256": "15241ffbd9a62fdbaf9567a1840f0a0e62dd77a4b8f5003924a95f44eea1732b"
+  },
+  "QatlibQuantumInformation.Papers.AntiCommEUR08.theorem3_collision_entropy_asymptotic_tendsto": {
+    "file": "QatlibQuantumInformation/Papers/AntiCommEUR08/AntiCommutingEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommutingEUR",
+    "note": "**Theorem 3 (Asymptotic limit)**: `K · log₂(1 + 1/K) → log₂ e = 1 / ln 2` as `K → ∞`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "AntiCommEUR08"
+      }
+    ],
+    "statement": "theorem theorem3_collision_entropy_asymptotic_tendsto : Filter.Tendsto (fun K => ↑K * (1 - (1 - Real.logb 2 (1 + 1 / ↑K)))) Filter.atTop (nhds (1 / Real.log 2))",
+    "statement_sha256": "244b3e04c94e1dc8f62fb8870b9adb6da187bba2c19accdb06ab846312d23bda"
+  },
+  "QatlibQuantumInformation.Papers.AntiCommEUR08.theorem3_collision_entropy_tight": {
+    "file": "QatlibQuantumInformation/Papers/AntiCommEUR08/AntiCommutingEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommutingEUR",
+    "note": "**Theorem 3 (Tightness)**: For `K ≥ 2`, the uniform-bias state `g_j = 1 / √K` achieves\nexact equality `(1/K) ∑ H₂(Γ_j | ρ) = 1 - log₂(1 + 1/K)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "AntiCommEUR08"
+      }
+    ],
+    "statement": "theorem theorem3_collision_entropy_tight : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {K : ℕ} [Nonempty d]\n  (Γ : QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommFamily d K),\n  2 ≤ K →\n    ∃ ρ,\n      1 / ↑K * ∑ j, QatlibQuantumInformation.Papers.AntiCommEUR08.collisionEntropy Γ ρ j = 1 - Real.logb 2 (1 + 1 / ↑K)",
+    "statement_sha256": "022b6929d6914bef15608b491da8bad02bf9799b559bebc49bf983b4e237de37"
+  },
+  "QatlibQuantumInformation.Papers.AntiCommEUR08.theorem3_collision_entropy_ur": {
+    "file": "QatlibQuantumInformation/Papers/AntiCommEUR08/AntiCommutingEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommutingEUR",
+    "note": "**Theorem 3 (Wehner–Winter 2008, Collision Entropy EUR)**:\nFor any state `ρ` and any `K ≥ 1` pairwise anti-commuting binary observables `Γ`,\n`(1/K) ∑ H₂(Γ_j | ρ) ≥ 1 - log₂(1 + 1/K)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "AntiCommEUR08"
+      }
+    ],
+    "statement": "theorem theorem3_collision_entropy_ur : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {K : ℕ}\n  (Γ : QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommFamily d K),\n  0 < K →\n    ∀ (ρ : MState d),\n      1 - Real.logb 2 (1 + 1 / ↑K) ≤ 1 / ↑K * ∑ j, QatlibQuantumInformation.Papers.AntiCommEUR08.collisionEntropy Γ ρ j",
+    "statement_sha256": "0a8b31d77623181b25154de4ce67db6b39a906cbd6957c65f501c864482cc701"
+  },
+  "QatlibQuantumInformation.Papers.AntiCommEUR08.theorem4_shannon_entropy_tight": {
+    "file": "QatlibQuantumInformation/Papers/AntiCommEUR08/AntiCommutingEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommutingEUR",
+    "note": "**Theorem 4 (Tightness)**: For `K ≥ 2`, choosing `g₀ = 1` and `g_j = 0` (`j ≠ 0`) constructs\na valid quantum state achieving exact equality `(1/K) ∑ H(Γ_j | ρ) = 1 - 1/K`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "AntiCommEUR08"
+      }
+    ],
+    "statement": "theorem theorem4_shannon_entropy_tight : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {K : ℕ} [Nonempty d]\n  (Γ : QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommFamily d K),\n  2 ≤ K → ∃ ρ, 1 / ↑K * ∑ j, QatlibQuantumInformation.Papers.AntiCommEUR08.shannonEntropy Γ ρ j = 1 - 1 / ↑K",
+    "statement_sha256": "feeacdcf615d48eac62432e1e93114194615ec31a7c6c3d6d45c94d1a13d466a"
+  },
+  "QatlibQuantumInformation.Papers.AntiCommEUR08.theorem4_shannon_entropy_ur": {
+    "file": "QatlibQuantumInformation/Papers/AntiCommEUR08/AntiCommutingEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommutingEUR",
+    "note": "**Theorem 4 (Wehner–Winter 2008, Optimal Shannon-Entropy EUR)**:\nFor any state `ρ` and any `K ≥ 1` pairwise anti-commuting binary observables `Γ`,\n`(1/K) ∑ H(Γ_j | ρ) ≥ 1 - 1/K`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "AntiCommEUR08"
+      }
+    ],
+    "statement": "theorem theorem4_shannon_entropy_ur : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {K : ℕ}\n  (Γ : QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommFamily d K),\n  0 < K →\n    ∀ (ρ : MState d), 1 - 1 / ↑K ≤ 1 / ↑K * ∑ j, QatlibQuantumInformation.Papers.AntiCommEUR08.shannonEntropy Γ ρ j",
+    "statement_sha256": "38e0653bff3c1d5506596ad0dbdd3b5395837b583a22fba9ae8280aae9bb34b8"
+  },
+  "QatlibQuantumInformation.Papers.AntiCommEUR08.trace_op_eq_zero": {
+    "file": "QatlibQuantumInformation/Papers/AntiCommEUR08/AntiCommutingEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommutingEUR",
+    "note": "When `K ≥ 2`, every anti-commuting involution `Γ_j` is traceless (`Tr(Γ_j) = 0`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AntiCommEUR08"
+      }
+    ],
+    "statement": "theorem trace_op_eq_zero : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {K : ℕ}\n  (Γ : QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommFamily d K), 2 ≤ K → ∀ (j : Fin K), (↑(Γ.op j)).trace = 0",
+    "statement_sha256": "6c189db828f3d28774fe00235ff1aaedcee8a655acf0de9521a7eff2cdd938e6"
+  },
+  "QatlibQuantumInformation.Papers.AntiCommEUR08.trace_op_mul_op_eq_zero": {
+    "file": "QatlibQuantumInformation/Papers/AntiCommEUR08/AntiCommutingEUR.lean",
+    "module": "QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommutingEUR",
+    "note": "Distinct anti-commuting observables are Hilbert–Schmidt orthogonal (`Tr(Γ_i Γ_j) = 0`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "AntiCommEUR08"
+      }
+    ],
+    "statement": "theorem trace_op_mul_op_eq_zero : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {K : ℕ}\n  (Γ : QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommFamily d K) {i j : Fin K},\n  i ≠ j → (↑(Γ.op i) * ↑(Γ.op j)).trace = 0",
+    "statement_sha256": "75da0f247493b50dfccb44e2f3e891dc68144c7ed492d94556183ab63a065e09"
+  },
   "QatlibQuantumInformation.Papers.AsympEUR15.abel_summation_prefix": {
     "file": "QatlibQuantumInformation/Papers/AsympEUR15/MajorizationEUR.lean",
     "module": "QatlibQuantumInformation.Papers.AsympEUR15.MajorizationEUR",
@@ -1523,6 +2195,598 @@
     ],
     "statement": "theorem universal_cloner_optimal_fidelity : (∀ (αp αm : ℝ), QatlibQuantumInformation.Papers.AxisymClone10.avgFidelity 0 0 αp αm ≤ 5 / 6) ∧\n  QatlibQuantumInformation.Papers.AxisymClone10.avgFidelity 0 0\n      (QatlibQuantumInformation.Papers.AxisymClone10.optimalAlphaPlus 0 0)\n      (QatlibQuantumInformation.Papers.AxisymClone10.optimalAlphaMinus 0 0) =\n    5 / 6",
     "statement_sha256": "d575c87d9fff6c48d1feb9ea57ab605689d003cbed171a274ab1002379bf7d59"
+  },
+  "QatlibQuantumInformation.Papers.BellUncert24.abs_expVal_le_one_of_sq_one": {
+    "file": "QatlibQuantumInformation/Papers/BellUncert24/BellUncertaintyLink.lean",
+    "module": "QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink",
+    "note": "theorem abs_expVal_le_one_of_sq_one : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {A : Matrix d d ℂ},\n  A.IsHermitian → A * A = 1 → ∀ (ψ : Ket d), |QatlibQuantumInformation.Papers.BellUncert24.expVal A ψ| ≤ 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BellUncert24"
+      }
+    ],
+    "statement": "theorem abs_expVal_le_one_of_sq_one : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {A : Matrix d d ℂ},\n  A.IsHermitian → A * A = 1 → ∀ (ψ : Ket d), |QatlibQuantumInformation.Papers.BellUncert24.expVal A ψ| ≤ 1",
+    "statement_sha256": "d6731ffb8799798a1d9aabd3838639932c29af3c169574b1596aecba274230c5"
+  },
+  "QatlibQuantumInformation.Papers.BellUncert24.abs_re_ketInner_le_mul_norm": {
+    "file": "QatlibQuantumInformation/Papers/BellUncert24/BellUncertaintyLink.lean",
+    "module": "QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink",
+    "note": "theorem abs_re_ketInner_le_mul_norm : ∀ {d : Type} [inst : Fintype d] (u v : d → ℂ),\n  |(QatlibQuantumInformation.Papers.BellUncert24.ketInner u v).re| ≤\n    QatlibQuantumInformation.Papers.BellUncert24.ketNorm u * QatlibQuantumInformation.Papers.BellUncert24.ketNorm v",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BellUncert24"
+      }
+    ],
+    "statement": "theorem abs_re_ketInner_le_mul_norm : ∀ {d : Type} [inst : Fintype d] (u v : d → ℂ),\n  |(QatlibQuantumInformation.Papers.BellUncert24.ketInner u v).re| ≤\n    QatlibQuantumInformation.Papers.BellUncert24.ketNorm u * QatlibQuantumInformation.Papers.BellUncert24.ketNorm v",
+    "statement_sha256": "cb3bc107767ca3611bbba39651750391723c31f9e73159dd009ab230879b4bd0"
+  },
+  "QatlibQuantumInformation.Papers.BellUncert24.aharonov_vaidman_identity": {
+    "file": "QatlibQuantumInformation/Papers/BellUncert24/BellUncertaintyLink.lean",
+    "module": "QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink",
+    "note": "**Aharonov–Vaidman identity (Eq. 1 of Hsu 2024)**:\n`A |ψ⟩ = ⟨A⟩ |ψ⟩ + ΔA |ψ_A^⊥⟩`, with `⟨ψ | ψ_A^⊥⟩ = 0` and (when `ΔA > 0`) `‖ψ_A^⊥‖ = 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BellUncert24"
+      }
+    ],
+    "statement": "theorem aharonov_vaidman_identity : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {A : Matrix d d ℂ},\n  A.IsHermitian →\n    ∀ (ψ : Ket d),\n      A.mulVec ⇑ψ =\n          ↑(QatlibQuantumInformation.Papers.BellUncert24.expVal A ψ) • ⇑ψ +\n            ↑(QatlibQuantumInformation.Papers.BellUncert24.stdDev A ψ) •\n              QatlibQuantumInformation.Papers.BellUncert24.avPerp A ψ ∧\n        QatlibQuantumInformation.Papers.BellUncert24.ketInner (⇑ψ)\n              (QatlibQuantumInformation.Papers.BellUncert24.avPerp A ψ) =\n            0 ∧\n          (0 < QatlibQuantumInformation.Papers.BellUncert24.stdDev A ψ →\n            QatlibQuantumInformation.Papers.BellUncert24.ketNorm\n                (QatlibQuantumInformation.Papers.BellUncert24.avPerp A ψ) =\n              1)",
+    "statement_sha256": "67c19a694025a4353ff341f9bab33414d7bddd8ee187e95f072b363208033b87"
+  },
+  "QatlibQuantumInformation.Papers.BellUncert24.av_correlator_identity": {
+    "file": "QatlibQuantumInformation/Papers/BellUncert24/BellUncertaintyLink.lean",
+    "module": "QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink",
+    "note": "**Composite correlator identity (Eq. 2 & Footnote [38] of Hsu 2024)**:\nFor commuting Hermitian observables `A, B`, `⟨AB⟩ - ⟨A⟩⟨B⟩ = ⟨Ãψ | B̃ψ⟩ = ΔA · ΔB · ⟨ψ_A^⊥ | ψ_B^⊥⟩`\nand `⟨Ãψ | B̃ψ⟩` is purely real.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BellUncert24"
+      }
+    ],
+    "statement": "theorem av_correlator_identity : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {A B : Matrix d d ℂ},\n  A.IsHermitian →\n    B.IsHermitian →\n      A * B = B * A →\n        ∀ (ψ : Ket d),\n          QatlibQuantumInformation.Papers.BellUncert24.expVal (A * B) ψ -\n                QatlibQuantumInformation.Papers.BellUncert24.expVal A ψ *\n                  QatlibQuantumInformation.Papers.BellUncert24.expVal B ψ =\n              (QatlibQuantumInformation.Papers.BellUncert24.ketInner\n                  (QatlibQuantumInformation.Papers.BellUncert24.centeredVec A ψ)\n                  (QatlibQuantumInformation.Papers.BellUncert24.centeredVec B ψ)).re ∧\n            (QatlibQuantumInformation.Papers.BellUncert24.ketInner\n                    (QatlibQuantumInformation.Papers.BellUncert24.centeredVec A ψ)\n                    (QatlibQuantumInformation.Papers.BellUncert24.centeredVec B ψ)).im =\n                0 ∧\n              QatlibQuantumInformation.Papers.BellUncert24.expVal (A * B) ψ =\n                QatlibQuantumInformation.Papers.BellUncert24.expVal A ψ *\n                    QatlibQuantumInformation.Papers.BellUncert24.expVal B ψ +\n                  QatlibQuantumInformation.Papers.BellUncert24.stdDev A ψ *\n                      QatlibQuantumInformation.Papers.BellUncert24.stdDev B ψ *\n                    (QatlibQuantumInformation.Papers.BellUncert24.ketInner\n                        (QatlibQuantumInformation.Papers.BellUncert24.avPerp A ψ)\n                        (QatlibQuantumInformation.Papers.BellUncert24.avPerp B ψ)).re",
+    "statement_sha256": "fd9ae0495a81333e6bd811abd2231617fff5a413ee678c23cc3d8750fe609160"
+  },
+  "QatlibQuantumInformation.Papers.BellUncert24.centeredOp_isHermitian": {
+    "file": "QatlibQuantumInformation/Papers/BellUncert24/BellUncertaintyLink.lean",
+    "module": "QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink",
+    "note": "theorem centeredOp_isHermitian : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {A : Matrix d d ℂ},\n  A.IsHermitian → ∀ (ψ : Ket d), (QatlibQuantumInformation.Papers.BellUncert24.centeredOp A ψ).IsHermitian",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BellUncert24"
+      }
+    ],
+    "statement": "theorem centeredOp_isHermitian : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {A : Matrix d d ℂ},\n  A.IsHermitian → ∀ (ψ : Ket d), (QatlibQuantumInformation.Papers.BellUncert24.centeredOp A ψ).IsHermitian",
+    "statement_sha256": "198e9d0db40359bae7b95aaf849629624e99233ea28940e4b01a186367865cfd"
+  },
+  "QatlibQuantumInformation.Papers.BellUncert24.chainedBellLocal_bound": {
+    "file": "QatlibQuantumInformation/Papers/BellUncert24/BellUncertaintyLink.lean",
+    "module": "QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink",
+    "note": "**Classical Chained Bell local bound (Hsu 2024, p. 8)**:\nFor any `n ≥ 2` and any `a_k, b_k ∈ [-1, 1]`, `|⟨c-Bell⟩_L| ≤ 2n - 2`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "BellUncert24"
+      }
+    ],
+    "statement": "theorem chainedBellLocal_bound : ∀ {n : ℕ} (hn : 2 ≤ n) (a b : Fin n → ℝ),\n  (∀ (k : Fin n), |a k| ≤ 1) →\n    (∀ (k : Fin n), |b k| ≤ 1) → |QatlibQuantumInformation.Papers.BellUncert24.chainedBellLocal hn a b| ≤ 2 * ↑n - 2",
+    "statement_sha256": "bbf1e42eb9b73ebbf5f7045d3bc6a3e6f7a4ede5c3ea68c1782925d8ec1844cf"
+  },
+  "QatlibQuantumInformation.Papers.BellUncert24.chainedBell_cov_le_uncertainty": {
+    "file": "QatlibQuantumInformation/Papers/BellUncert24/BellUncertaintyLink.lean",
+    "module": "QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink",
+    "note": "**Chained Bell Covariance–Uncertainty Link (Eq. 11 of Hsu 2024)**:\nFor any `n ≥ 2` and commuting Hermitian observables `A, B : Fin n → Matrix d d ℂ`,\n`|⟨c-Bell⟩ - ⟨c-Bell⟩_L| ≤ √2 · ΔA_{rms,n} · √(ΔB_{rms,n}² + ∑_{j=0}^{n-1} ΔB_j ΔB_{j+1} cos λ_j)`\n`≤ √2 · ΔA_{rms,n} · √(ΔB_{rms,n}² + ∑_{j=0}^{n-1} ΔB_j ΔB_{j+1})`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "BellUncert24"
+      }
+    ],
+    "statement": "theorem chainedBell_cov_le_uncertainty : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {n : ℕ} (hn : 2 ≤ n) (A B : Fin n → Matrix d d ℂ),\n  (∀ (k : Fin n), (A k).IsHermitian) →\n    (∀ (k : Fin n), (B k).IsHermitian) →\n      (∀ (j k : Fin n), A j * B k = B k * A j) →\n        ∀ (ψ : Ket d),\n          have cross := fun k =>\n            if _h : ↑k = 0 then\n              -(QatlibQuantumInformation.Papers.BellUncert24.ketInner\n                    (QatlibQuantumInformation.Papers.BellUncert24.centeredVec (B ⟨0, ⋯⟩) ψ)\n                    (QatlibQuantumInformation.Papers.BellUncert24.centeredVec (B ⟨n - 1, ⋯⟩) ψ)).re\n            else\n              (QatlibQuantumInformation.Papers.BellUncert24.ketInner\n                  (QatlibQuantumInformation.Papers.BellUncert24.centeredVec (B ⟨↑k - 1, ⋯⟩) ψ)\n                  (QatlibQuantumInformation.Papers.BellUncert24.centeredVec (B k) ψ)).re;\n          have crossAbs := fun k =>\n            if _h : ↑k = 0 then\n              QatlibQuantumInformation.Papers.BellUncert24.stdDev (B ⟨0, ⋯⟩) ψ *\n                QatlibQuantumInformation.Papers.BellUncert24.stdDev (B ⟨n - 1, ⋯⟩) ψ\n            else\n              QatlibQuantumInformation.Papers.BellUncert24.stdDev (B ⟨↑k - 1, ⋯⟩) ψ *\n                QatlibQuantumInformation.Papers.BellUncert24.stdDev (B k) ψ;\n          |QatlibQuantumInformation.Papers.BellUncert24.chainedBellVal hn A B ψ -\n                  QatlibQuantumInformation.Papers.BellUncert24.chainedBellLocal hn\n                    (fun k => QatlibQuantumInformation.Papers.BellUncert24.expVal (A k) ψ) fun k =>\n                    QatlibQuantumInformation.Papers.BellUncert24.expVal (B k) ψ| ≤\n              √2 * QatlibQuantumInformation.Papers.BellUncert24.rmsStd A ψ *\n                √(QatlibQuantumInformation.Papers.BellUncert24.rmsStd B ψ ^ 2 + ∑ k, cross k) ∧\n            √2 * QatlibQuantumInformation.Papers.BellUncert24.rmsStd A ψ *\n                √(QatlibQuantumInformation.Papers.BellUncert24.rmsStd B ψ ^ 2 + ∑ k, cross k) ≤\n              √2 * QatlibQuantumInformation.Papers.BellUncert24.rmsStd A ψ *\n                √(QatlibQuantumInformation.Papers.BellUncert24.rmsStd B ψ ^ 2 + ∑ k, crossAbs k)",
+    "statement_sha256": "e0823109e7c508db39a1516a0fc3cc3919b29f6590a01400cb600ba3e19d51fe"
+  },
+  "QatlibQuantumInformation.Papers.BellUncert24.chsh_cov_le_joint_uncertainty": {
+    "file": "QatlibQuantumInformation/Papers/BellUncert24/BellUncertaintyLink.lean",
+    "module": "QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink",
+    "note": "**CHSH Covariance–Uncertainty Link (Eqs. 3, 9, 10 of Hsu 2024)**:\nFor arbitrary finite-dimensional commuting Hermitian observables `A₀, A₁` and `B₀, B₁`,\n`|⟨CHSH⟩ - ⟨CHSH⟩_L| ≤ √2 · √(ΔA₀² + ΔA₁²) · √(ΔB₀² + ΔB₁²)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "BellUncert24"
+      }
+    ],
+    "statement": "theorem chsh_cov_le_joint_uncertainty : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {A₀ A₁ B₀ B₁ : Matrix d d ℂ},\n  A₀.IsHermitian →\n    A₁.IsHermitian →\n      B₀.IsHermitian →\n        B₁.IsHermitian →\n          A₀ * B₀ = B₀ * A₀ →\n            A₀ * B₁ = B₁ * A₀ →\n              A₁ * B₀ = B₀ * A₁ →\n                A₁ * B₁ = B₁ * A₁ →\n                  ∀ (ψ : Ket d),\n                    |QatlibQuantumInformation.Papers.BellUncert24.chshVal A₀ A₁ B₀ B₁ ψ -\n                          QatlibQuantumInformation.Papers.BellUncert24.chshLocal A₀ A₁ B₀ B₁ ψ| ≤\n                      √2 *\n                          √(QatlibQuantumInformation.Papers.BellUncert24.stdDev A₀ ψ ^ 2 +\n                              QatlibQuantumInformation.Papers.BellUncert24.stdDev A₁ ψ ^ 2) *\n                        √(QatlibQuantumInformation.Papers.BellUncert24.stdDev B₀ ψ ^ 2 +\n                            QatlibQuantumInformation.Papers.BellUncert24.stdDev B₁ ψ ^ 2)",
+    "statement_sha256": "09f1c95c64ab1f6a3b555c373ec6a20e5631ca6220a3e1e2704ec565c2365a3b"
+  },
+  "QatlibQuantumInformation.Papers.BellUncert24.chsh_tsirelson_bound": {
+    "file": "QatlibQuantumInformation/Papers/BellUncert24/BellUncertaintyLink.lean",
+    "module": "QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink",
+    "note": "**CHSH Tsirelson Bound from Variance Link (Eq. 6 of Hsu 2024)**:\nFor any commuting dichotomic Hermitian observables `A₀, A₁, B₀, B₁` (`A_x² = B_y² = I`),\n`|⟨CHSH⟩| ≤ |⟨CHSH⟩_L| + √2 ΔA_{rms,2} ΔB_{rms,2} ≤ 2√2`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "BellUncert24"
+      }
+    ],
+    "statement": "theorem chsh_tsirelson_bound : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {A₀ A₁ B₀ B₁ : Matrix d d ℂ},\n  A₀.IsHermitian →\n    A₁.IsHermitian →\n      B₀.IsHermitian →\n        B₁.IsHermitian →\n          A₀ * A₀ = 1 →\n            A₁ * A₁ = 1 →\n              B₀ * B₀ = 1 →\n                B₁ * B₁ = 1 →\n                  A₀ * B₀ = B₀ * A₀ →\n                    A₀ * B₁ = B₁ * A₀ →\n                      A₁ * B₀ = B₀ * A₁ →\n                        A₁ * B₁ = B₁ * A₁ →\n                          ∀ (ψ : Ket d), |QatlibQuantumInformation.Papers.BellUncert24.chshVal A₀ A₁ B₀ B₁ ψ| ≤ 2 * √2",
+    "statement_sha256": "bb1de288caca5e1e5af1f9cbaddd466bad4c3bde2e9bd0851b1ca8488109042d"
+  },
+  "QatlibQuantumInformation.Papers.BellUncert24.chsh_tsirelson_witness": {
+    "file": "QatlibQuantumInformation/Papers/BellUncert24/BellUncertaintyLink.lean",
+    "module": "QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink",
+    "note": "**Explicit two-qubit Tsirelson saturation witness (Eq. 7 of Hsu 2024)**:\nOn `|Φ⁺⟩ = (|00⟩ + |11⟩)/√2` with `B₀ = I ⊗ σ_z`, `B₁ = I ⊗ σ_x`,\n`A₀ = ((σ_z + σ_x)/√2) ⊗ I`, `A₁ = ((σ_z - σ_x)/√2) ⊗ I`, we have\n`⟨CHSH⟩ = 2√2` and `⟨CHSH⟩_L = 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "BellUncert24"
+      }
+    ],
+    "statement": "theorem chsh_tsirelson_witness : ∃ A₀ A₁ B₀ B₁ ψ,\n  A₀.IsHermitian ∧\n    A₁.IsHermitian ∧\n      B₀.IsHermitian ∧\n        B₁.IsHermitian ∧\n          A₀ * A₀ = 1 ∧\n            A₁ * A₁ = 1 ∧\n              B₀ * B₀ = 1 ∧\n                B₁ * B₁ = 1 ∧\n                  A₀ * B₀ = B₀ * A₀ ∧\n                    A₀ * B₁ = B₁ * A₀ ∧\n                      A₁ * B₀ = B₀ * A₁ ∧\n                        A₁ * B₁ = B₁ * A₁ ∧\n                          QatlibQuantumInformation.Papers.BellUncert24.chshVal A₀ A₁ B₀ B₁ ψ = 2 * √2 ∧\n                            QatlibQuantumInformation.Papers.BellUncert24.chshLocal A₀ A₁ B₀ B₁ ψ = 0",
+    "statement_sha256": "8a14c467257b4c55c51bb3d4f5e722139b34b91056f0c05631673d2bd341f693"
+  },
+  "QatlibQuantumInformation.Papers.BellUncert24.global_chsh_tsirelson_algebraic": {
+    "file": "QatlibQuantumInformation/Papers/BellUncert24/BellUncertaintyLink.lean",
+    "module": "QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink",
+    "note": "**Global algebraic Tsirelson inequality (strengthening Hsu 2024, Eq. 6)**:\nFor all `a₀, a₁, b₀, b₁ ∈ [-1, 1]`,\n`|a₀(b₀ + b₁) + a₁(b₀ - b₁)| + √2 √(2 - a₀² - a₁²) √(2 - b₀² - b₁²) ≤ 2√2`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "BellUncert24"
+      }
+    ],
+    "statement": "theorem global_chsh_tsirelson_algebraic : ∀ {a₀ a₁ b₀ b₁ : ℝ},\n  |a₀| ≤ 1 →\n    |a₁| ≤ 1 →\n      |b₀| ≤ 1 →\n        |b₁| ≤ 1 → |a₀ * (b₀ + b₁) + a₁ * (b₀ - b₁)| + √2 * √(2 - a₀ ^ 2 - a₁ ^ 2) * √(2 - b₀ ^ 2 - b₁ ^ 2) ≤ 2 * √2",
+    "statement_sha256": "babbee016a194dc878dc1e5e6f90eb127596501318878f55eef4c4d6dd266541"
+  },
+  "QatlibQuantumInformation.Papers.BellUncert24.ketInner_add_right": {
+    "file": "QatlibQuantumInformation/Papers/BellUncert24/BellUncertaintyLink.lean",
+    "module": "QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink",
+    "note": "theorem ketInner_add_right : ∀ {d : Type} [inst : Fintype d] (u v w : d → ℂ),\n  QatlibQuantumInformation.Papers.BellUncert24.ketInner u (v + w) =\n    QatlibQuantumInformation.Papers.BellUncert24.ketInner u v +\n      QatlibQuantumInformation.Papers.BellUncert24.ketInner u w",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BellUncert24"
+      }
+    ],
+    "statement": "theorem ketInner_add_right : ∀ {d : Type} [inst : Fintype d] (u v w : d → ℂ),\n  QatlibQuantumInformation.Papers.BellUncert24.ketInner u (v + w) =\n    QatlibQuantumInformation.Papers.BellUncert24.ketInner u v +\n      QatlibQuantumInformation.Papers.BellUncert24.ketInner u w",
+    "statement_sha256": "8787a28a8fe47a1df7f465c692b9a4f0d709d67ee2fe49ea4ee367d383728e3d"
+  },
+  "QatlibQuantumInformation.Papers.BellUncert24.ketInner_conj_symm": {
+    "file": "QatlibQuantumInformation/Papers/BellUncert24/BellUncertaintyLink.lean",
+    "module": "QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink",
+    "note": "theorem ketInner_conj_symm : ∀ {d : Type} [inst : Fintype d] (u v : d → ℂ),\n  star (QatlibQuantumInformation.Papers.BellUncert24.ketInner u v) =\n    QatlibQuantumInformation.Papers.BellUncert24.ketInner v u",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BellUncert24"
+      }
+    ],
+    "statement": "theorem ketInner_conj_symm : ∀ {d : Type} [inst : Fintype d] (u v : d → ℂ),\n  star (QatlibQuantumInformation.Papers.BellUncert24.ketInner u v) =\n    QatlibQuantumInformation.Papers.BellUncert24.ketInner v u",
+    "statement_sha256": "70dda557cb01702dcf364cc4b5e982c6953f86e935940174a271843f6dc9fbea"
+  },
+  "QatlibQuantumInformation.Papers.BellUncert24.ketInner_hermitian_eq_ofReal": {
+    "file": "QatlibQuantumInformation/Papers/BellUncert24/BellUncertaintyLink.lean",
+    "module": "QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink",
+    "note": "theorem ketInner_hermitian_eq_ofReal : ∀ {d : Type} [inst : Fintype d] {A : Matrix d d ℂ},\n  A.IsHermitian →\n    ∀ (ψ : Ket d),\n      QatlibQuantumInformation.Papers.BellUncert24.ketInner (⇑ψ) (A.mulVec ⇑ψ) =\n        ↑(QatlibQuantumInformation.Papers.BellUncert24.expVal A ψ)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BellUncert24"
+      }
+    ],
+    "statement": "theorem ketInner_hermitian_eq_ofReal : ∀ {d : Type} [inst : Fintype d] {A : Matrix d d ℂ},\n  A.IsHermitian →\n    ∀ (ψ : Ket d),\n      QatlibQuantumInformation.Papers.BellUncert24.ketInner (⇑ψ) (A.mulVec ⇑ψ) =\n        ↑(QatlibQuantumInformation.Papers.BellUncert24.expVal A ψ)",
+    "statement_sha256": "f040ec8af10a2329d3daab5e31d69fd0344a04ceb69734373d91dd9bfb3daece"
+  },
+  "QatlibQuantumInformation.Papers.BellUncert24.ketInner_ket_centeredVec": {
+    "file": "QatlibQuantumInformation/Papers/BellUncert24/BellUncertaintyLink.lean",
+    "module": "QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink",
+    "note": "theorem ketInner_ket_centeredVec : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {A : Matrix d d ℂ},\n  A.IsHermitian →\n    ∀ (ψ : Ket d),\n      QatlibQuantumInformation.Papers.BellUncert24.ketInner (⇑ψ)\n          (QatlibQuantumInformation.Papers.BellUncert24.centeredVec A ψ) =\n        0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BellUncert24"
+      }
+    ],
+    "statement": "theorem ketInner_ket_centeredVec : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {A : Matrix d d ℂ},\n  A.IsHermitian →\n    ∀ (ψ : Ket d),\n      QatlibQuantumInformation.Papers.BellUncert24.ketInner (⇑ψ)\n          (QatlibQuantumInformation.Papers.BellUncert24.centeredVec A ψ) =\n        0",
+    "statement_sha256": "53234f9742f3735ce704366e5cd517001aeec9dcb9f8a2decfed7c10f37cf746"
+  },
+  "QatlibQuantumInformation.Papers.BellUncert24.ketInner_ket_self": {
+    "file": "QatlibQuantumInformation/Papers/BellUncert24/BellUncertaintyLink.lean",
+    "module": "QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink",
+    "note": "theorem ketInner_ket_self : ∀ {d : Type} [inst : Fintype d] (ψ : Ket d), QatlibQuantumInformation.Papers.BellUncert24.ketInner ⇑ψ ⇑ψ = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BellUncert24"
+      }
+    ],
+    "statement": "theorem ketInner_ket_self : ∀ {d : Type} [inst : Fintype d] (ψ : Ket d), QatlibQuantumInformation.Papers.BellUncert24.ketInner ⇑ψ ⇑ψ = 1",
+    "statement_sha256": "505540507a868b295e2db27b16acc201c80f8868383efa398f5959cfddd99f5a"
+  },
+  "QatlibQuantumInformation.Papers.BellUncert24.ketInner_self": {
+    "file": "QatlibQuantumInformation/Papers/BellUncert24/BellUncertaintyLink.lean",
+    "module": "QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink",
+    "note": "theorem ketInner_self : ∀ {d : Type} [inst : Fintype d] (u : d → ℂ),\n  QatlibQuantumInformation.Papers.BellUncert24.ketInner u u =\n    ↑(QatlibQuantumInformation.Papers.BellUncert24.ketNormSq u)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BellUncert24"
+      }
+    ],
+    "statement": "theorem ketInner_self : ∀ {d : Type} [inst : Fintype d] (u : d → ℂ),\n  QatlibQuantumInformation.Papers.BellUncert24.ketInner u u =\n    ↑(QatlibQuantumInformation.Papers.BellUncert24.ketNormSq u)",
+    "statement_sha256": "5ecae94b95df311bbafcc24728fe3117ac4842b4e049a1acee4e690f21b92063"
+  },
+  "QatlibQuantumInformation.Papers.BellUncert24.ketInner_smul_left": {
+    "file": "QatlibQuantumInformation/Papers/BellUncert24/BellUncertaintyLink.lean",
+    "module": "QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink",
+    "note": "theorem ketInner_smul_left : ∀ {d : Type} [inst : Fintype d] (c : ℂ) (u v : d → ℂ),\n  QatlibQuantumInformation.Papers.BellUncert24.ketInner (c • u) v =\n    star c * QatlibQuantumInformation.Papers.BellUncert24.ketInner u v",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BellUncert24"
+      }
+    ],
+    "statement": "theorem ketInner_smul_left : ∀ {d : Type} [inst : Fintype d] (c : ℂ) (u v : d → ℂ),\n  QatlibQuantumInformation.Papers.BellUncert24.ketInner (c • u) v =\n    star c * QatlibQuantumInformation.Papers.BellUncert24.ketInner u v",
+    "statement_sha256": "aa5ba8110586006a2a8ef6b8ae38c2b497aaa387498f8763aa45ff9c391f7c1b"
+  },
+  "QatlibQuantumInformation.Papers.BellUncert24.ketInner_smul_right": {
+    "file": "QatlibQuantumInformation/Papers/BellUncert24/BellUncertaintyLink.lean",
+    "module": "QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink",
+    "note": "theorem ketInner_smul_right : ∀ {d : Type} [inst : Fintype d] (c : ℂ) (u v : d → ℂ),\n  QatlibQuantumInformation.Papers.BellUncert24.ketInner u (c • v) =\n    c * QatlibQuantumInformation.Papers.BellUncert24.ketInner u v",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BellUncert24"
+      }
+    ],
+    "statement": "theorem ketInner_smul_right : ∀ {d : Type} [inst : Fintype d] (c : ℂ) (u v : d → ℂ),\n  QatlibQuantumInformation.Papers.BellUncert24.ketInner u (c • v) =\n    c * QatlibQuantumInformation.Papers.BellUncert24.ketInner u v",
+    "statement_sha256": "f5e3132397a973a7e6382e5b199a24081afa45c11eda0734cae43e34e6d9e854"
+  },
+  "QatlibQuantumInformation.Papers.BellUncert24.ketInner_sub_right": {
+    "file": "QatlibQuantumInformation/Papers/BellUncert24/BellUncertaintyLink.lean",
+    "module": "QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink",
+    "note": "theorem ketInner_sub_right : ∀ {d : Type} [inst : Fintype d] (u v w : d → ℂ),\n  QatlibQuantumInformation.Papers.BellUncert24.ketInner u (v - w) =\n    QatlibQuantumInformation.Papers.BellUncert24.ketInner u v -\n      QatlibQuantumInformation.Papers.BellUncert24.ketInner u w",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BellUncert24"
+      }
+    ],
+    "statement": "theorem ketInner_sub_right : ∀ {d : Type} [inst : Fintype d] (u v w : d → ℂ),\n  QatlibQuantumInformation.Papers.BellUncert24.ketInner u (v - w) =\n    QatlibQuantumInformation.Papers.BellUncert24.ketInner u v -\n      QatlibQuantumInformation.Papers.BellUncert24.ketInner u w",
+    "statement_sha256": "c60d4a878ed6f32c15eaad17c1c5dcdb86c8f2568d8a148eab71dd31bbc845b0"
+  },
+  "QatlibQuantumInformation.Papers.BellUncert24.ketNormSq_add_add_sub": {
+    "file": "QatlibQuantumInformation/Papers/BellUncert24/BellUncertaintyLink.lean",
+    "module": "QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink",
+    "note": "Parallelogram identity for `ketNormSq`: `‖v + w‖² + ‖v - w‖² = 2 (‖v‖² + ‖w‖²)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BellUncert24"
+      }
+    ],
+    "statement": "theorem ketNormSq_add_add_sub : ∀ {d : Type} [inst : Fintype d] (v w : d → ℂ),\n  QatlibQuantumInformation.Papers.BellUncert24.ketNormSq (v + w) +\n      QatlibQuantumInformation.Papers.BellUncert24.ketNormSq (v - w) =\n    2 *\n      (QatlibQuantumInformation.Papers.BellUncert24.ketNormSq v +\n        QatlibQuantumInformation.Papers.BellUncert24.ketNormSq w)",
+    "statement_sha256": "9b976e11dac82279939a1f8ddc241bb4e04bb21d3320369cf296fdebba742c9c"
+  },
+  "QatlibQuantumInformation.Papers.BellUncert24.ketNormSq_add_eq": {
+    "file": "QatlibQuantumInformation/Papers/BellUncert24/BellUncertaintyLink.lean",
+    "module": "QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink",
+    "note": "Polarization expansion of `‖v ± w‖²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BellUncert24"
+      }
+    ],
+    "statement": "theorem ketNormSq_add_eq : ∀ {d : Type} [inst : Fintype d] (v w : d → ℂ),\n  QatlibQuantumInformation.Papers.BellUncert24.ketNormSq (v + w) =\n    QatlibQuantumInformation.Papers.BellUncert24.ketNormSq v +\n        QatlibQuantumInformation.Papers.BellUncert24.ketNormSq w +\n      2 * (QatlibQuantumInformation.Papers.BellUncert24.ketInner v w).re",
+    "statement_sha256": "73aabc0df2db028a18c2f575b3c26045c9a446ab18b764026e32a6fadbb647be"
+  },
+  "QatlibQuantumInformation.Papers.BellUncert24.ketNormSq_ket": {
+    "file": "QatlibQuantumInformation/Papers/BellUncert24/BellUncertaintyLink.lean",
+    "module": "QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink",
+    "note": "theorem ketNormSq_ket : ∀ {d : Type} [inst : Fintype d] (ψ : Ket d), QatlibQuantumInformation.Papers.BellUncert24.ketNormSq ⇑ψ = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BellUncert24"
+      }
+    ],
+    "statement": "theorem ketNormSq_ket : ∀ {d : Type} [inst : Fintype d] (ψ : Ket d), QatlibQuantumInformation.Papers.BellUncert24.ketNormSq ⇑ψ = 1",
+    "statement_sha256": "29582da90890229c2e9548a7cb3f9cb73a71644705f5cd7c95f54db5d96cf656"
+  },
+  "QatlibQuantumInformation.Papers.BellUncert24.ketNormSq_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/BellUncert24/BellUncertaintyLink.lean",
+    "module": "QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink",
+    "note": "theorem ketNormSq_nonneg : ∀ {d : Type} [inst : Fintype d] (u : d → ℂ), 0 ≤ QatlibQuantumInformation.Papers.BellUncert24.ketNormSq u",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BellUncert24"
+      }
+    ],
+    "statement": "theorem ketNormSq_nonneg : ∀ {d : Type} [inst : Fintype d] (u : d → ℂ), 0 ≤ QatlibQuantumInformation.Papers.BellUncert24.ketNormSq u",
+    "statement_sha256": "2a5b8f9d64fa21f38b6da71b63bbc83f162e6142224bbf0829b4a39703f2faa6"
+  },
+  "QatlibQuantumInformation.Papers.BellUncert24.ketNormSq_sub_eq": {
+    "file": "QatlibQuantumInformation/Papers/BellUncert24/BellUncertaintyLink.lean",
+    "module": "QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink",
+    "note": "theorem ketNormSq_sub_eq : ∀ {d : Type} [inst : Fintype d] (v w : d → ℂ),\n  QatlibQuantumInformation.Papers.BellUncert24.ketNormSq (v - w) =\n    QatlibQuantumInformation.Papers.BellUncert24.ketNormSq v +\n        QatlibQuantumInformation.Papers.BellUncert24.ketNormSq w -\n      2 * (QatlibQuantumInformation.Papers.BellUncert24.ketInner v w).re",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BellUncert24"
+      }
+    ],
+    "statement": "theorem ketNormSq_sub_eq : ∀ {d : Type} [inst : Fintype d] (v w : d → ℂ),\n  QatlibQuantumInformation.Papers.BellUncert24.ketNormSq (v - w) =\n    QatlibQuantumInformation.Papers.BellUncert24.ketNormSq v +\n        QatlibQuantumInformation.Papers.BellUncert24.ketNormSq w -\n      2 * (QatlibQuantumInformation.Papers.BellUncert24.ketInner v w).re",
+    "statement_sha256": "fdf629915c9b0ee5c2c72952b1a9215d5046fee63ca3eea780bf15ec8dff5d02"
+  },
+  "QatlibQuantumInformation.Papers.BellUncert24.ketNorm_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/BellUncert24/BellUncertaintyLink.lean",
+    "module": "QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink",
+    "note": "theorem ketNorm_nonneg : ∀ {d : Type} [inst : Fintype d] (u : d → ℂ), 0 ≤ QatlibQuantumInformation.Papers.BellUncert24.ketNorm u",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BellUncert24"
+      }
+    ],
+    "statement": "theorem ketNorm_nonneg : ∀ {d : Type} [inst : Fintype d] (u : d → ℂ), 0 ≤ QatlibQuantumInformation.Papers.BellUncert24.ketNorm u",
+    "statement_sha256": "aba9889d0bed7a54ec2990e17e00f4bad90d6bcfc154e0ce266c313aa50c337b"
+  },
+  "QatlibQuantumInformation.Papers.BellUncert24.ketNorm_sq": {
+    "file": "QatlibQuantumInformation/Papers/BellUncert24/BellUncertaintyLink.lean",
+    "module": "QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink",
+    "note": "theorem ketNorm_sq : ∀ {d : Type} [inst : Fintype d] (u : d → ℂ),\n  QatlibQuantumInformation.Papers.BellUncert24.ketNorm u ^ 2 = QatlibQuantumInformation.Papers.BellUncert24.ketNormSq u",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BellUncert24"
+      }
+    ],
+    "statement": "theorem ketNorm_sq : ∀ {d : Type} [inst : Fintype d] (u : d → ℂ),\n  QatlibQuantumInformation.Papers.BellUncert24.ketNorm u ^ 2 = QatlibQuantumInformation.Papers.BellUncert24.ketNormSq u",
+    "statement_sha256": "de1c43c973d2aab200563e277b16e7601ef7c6abf4b6a8413ed604640bcbe3a3"
+  },
+  "QatlibQuantumInformation.Papers.BellUncert24.merminKlyshko_eq12_power": {
+    "file": "QatlibQuantumInformation/Papers/BellUncert24/BellUncertaintyLink.lean",
+    "module": "QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink",
+    "note": "**Mermin–Klyshko power-law bound (Eq. 12 of Hsu 2024)**:\nSubstituting `R_k = 2^{3(k-1)}` and `R_{n-k} = 2^{3(n-k-1)}` yields `|⟨B_n⟩| ≤ 2^{3(n-1)/2}`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "BellUncert24"
+      }
+    ],
+    "statement": "theorem merminKlyshko_eq12_power : ∀ {d : Type} [inst : Fintype d] [DecidableEq d] {k m : ℕ},\n  1 ≤ k →\n    1 ≤ m →\n      ∀ {Bk Bk' Bm Bm' : Matrix d d ℂ},\n        Bk.IsHermitian →\n          Bk'.IsHermitian →\n            Bm.IsHermitian →\n              Bm'.IsHermitian →\n                Bk * Bm = Bm * Bk →\n                  Bk * Bm' = Bm' * Bk →\n                    Bk' * Bm = Bm * Bk' →\n                      Bk' * Bm' = Bm' * Bk' →\n                        ∀ (ψ : Ket d),\n                          QatlibQuantumInformation.Papers.BellUncert24.expVal (Bk * Bk) ψ ≤ 2 ^ (3 * (k - 1)) →\n                            QatlibQuantumInformation.Papers.BellUncert24.expVal (Bk' * Bk') ψ ≤ 2 ^ (3 * (k - 1)) →\n                              QatlibQuantumInformation.Papers.BellUncert24.expVal (Bm * Bm) ψ ≤ 2 ^ (3 * (m - 1)) →\n                                QatlibQuantumInformation.Papers.BellUncert24.expVal (Bm' * Bm') ψ ≤ 2 ^ (3 * (m - 1)) →\n                                  |QatlibQuantumInformation.Papers.BellUncert24.chshVal Bk Bk' Bm Bm' ψ| ≤\n                                    √(2 ^ (3 * (k + m - 1)))",
+    "statement_sha256": "53e27e24401c0cd4219e64adf83979b5e029288ed149a3d85d7ea71b9e9e9b8d"
+  },
+  "QatlibQuantumInformation.Papers.BellUncert24.merminKlyshko_local_bound": {
+    "file": "QatlibQuantumInformation/Papers/BellUncert24/BellUncertaintyLink.lean",
+    "module": "QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink",
+    "note": "**Classical Mermin–Klyshko local bound (Hsu 2024, p. 9)**:\nIf `|a₀|, |a₁| ≤ 2^{k-1}` and `|b₀|, |b₁| ≤ 2^{m-1}`, then\n`|a₀(b₀ + b₁) + a₁(b₀ - b₁)| ≤ 2^{k + m - 1}`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "BellUncert24"
+      }
+    ],
+    "statement": "theorem merminKlyshko_local_bound : ∀ {k m : ℕ},\n  1 ≤ k →\n    1 ≤ m →\n      ∀ {a₀ a₁ b₀ b₁ : ℝ},\n        |a₀| ≤ 2 ^ (k - 1) →\n          |a₁| ≤ 2 ^ (k - 1) →\n            |b₀| ≤ 2 ^ (m - 1) → |b₁| ≤ 2 ^ (m - 1) → |a₀ * (b₀ + b₁) + a₁ * (b₀ - b₁)| ≤ 2 ^ (k + m - 1)",
+    "statement_sha256": "84930b7f722de189a2d609676b7c627c0c9a913464ca2b8f2ccf41b7770287b8"
+  },
+  "QatlibQuantumInformation.Papers.BellUncert24.merminKlyshko_recursive_tsirelson_bound": {
+    "file": "QatlibQuantumInformation/Papers/BellUncert24/BellUncertaintyLink.lean",
+    "module": "QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink",
+    "note": "**Recursive Mermin–Klyshko Bell operator statistical bound (Hsu 2024, Eq. 12)**:\nFor a recursive split `B_n = B_k (B_{n-k} + B'_{n-k}) + B'_k (B_{n-k} - B'_{n-k})` with commuting\nsub-party operators, `|⟨B_n⟩ - ⟨B_n⟩_L| ≤ √2 · B_{rms}^{(k)} · B_{rms}^{(n-k)}`, and whenever\n`⟨B_k²⟩, ⟨B_k'²⟩ ≤ R_k` and `⟨B_{n-k}²⟩, ⟨B_{n-k}'²⟩ ≤ R_{n-k}`,\n`|⟨B_n⟩| ≤ 2√2 √(R_k R_{n-k})` (specializing to `2^{3(n-1)/2}` for `R_m = 2^{3(m-1)}`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "BellUncert24"
+      }
+    ],
+    "statement": "theorem merminKlyshko_recursive_tsirelson_bound : ∀ {d : Type} [inst : Fintype d] [DecidableEq d] {Bk Bk' Bnk Bnk' : Matrix d d ℂ},\n  Bk.IsHermitian →\n    Bk'.IsHermitian →\n      Bnk.IsHermitian →\n        Bnk'.IsHermitian →\n          Bk * Bnk = Bnk * Bk →\n            Bk * Bnk' = Bnk' * Bk →\n              Bk' * Bnk = Bnk * Bk' →\n                Bk' * Bnk' = Bnk' * Bk' →\n                  ∀ (ψ : Ket d) {Rk Rnk : ℝ},\n                    0 ≤ Rk →\n                      0 ≤ Rnk →\n                        QatlibQuantumInformation.Papers.BellUncert24.expVal (Bk * Bk) ψ ≤ Rk →\n                          QatlibQuantumInformation.Papers.BellUncert24.expVal (Bk' * Bk') ψ ≤ Rk →\n                            QatlibQuantumInformation.Papers.BellUncert24.expVal (Bnk * Bnk) ψ ≤ Rnk →\n                              QatlibQuantumInformation.Papers.BellUncert24.expVal (Bnk' * Bnk') ψ ≤ Rnk →\n                                |QatlibQuantumInformation.Papers.BellUncert24.chshVal Bk Bk' Bnk Bnk' ψ| ≤\n                                  2 * √2 * √(Rk * Rnk)",
+    "statement_sha256": "e539340496ff1b455d727827c7e4b3f65f0cfb59a141af4ecbcc7b56db179592"
+  },
+  "QatlibQuantumInformation.Papers.BellUncert24.pearson_chsh_bound": {
+    "file": "QatlibQuantumInformation/Papers/BellUncert24/BellUncertaintyLink.lean",
+    "module": "QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink",
+    "note": "**Pearson CHSH inequality (Eq. 8 of Hsu 2024)**:\nFor commuting Hermitian observables with positive standard deviations,\n`|r_CHSH| ≤ √(2 + 2 cos λ_B) + √(2 - 2 cos λ_B) ≤ 2√2`, where `cos λ_B = Re ⟨ψ_{B₀}^⊥ | ψ_{B₁}^⊥⟩`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "BellUncert24"
+      }
+    ],
+    "statement": "theorem pearson_chsh_bound : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {A₀ A₁ B₀ B₁ : Matrix d d ℂ} (ψ : Ket d),\n  A₀.IsHermitian →\n    A₁.IsHermitian →\n      B₀.IsHermitian →\n        B₁.IsHermitian →\n          0 < QatlibQuantumInformation.Papers.BellUncert24.stdDev A₀ ψ →\n            0 < QatlibQuantumInformation.Papers.BellUncert24.stdDev A₁ ψ →\n              0 < QatlibQuantumInformation.Papers.BellUncert24.stdDev B₀ ψ →\n                0 < QatlibQuantumInformation.Papers.BellUncert24.stdDev B₁ ψ →\n                  A₀ * B₀ = B₀ * A₀ →\n                    A₀ * B₁ = B₁ * A₀ →\n                      A₁ * B₀ = B₀ * A₁ →\n                        A₁ * B₁ = B₁ * A₁ →\n                          have r := fun X Y =>\n                            (QatlibQuantumInformation.Papers.BellUncert24.expVal (X * Y) ψ -\n                                QatlibQuantumInformation.Papers.BellUncert24.expVal X ψ *\n                                  QatlibQuantumInformation.Papers.BellUncert24.expVal Y ψ) /\n                              (QatlibQuantumInformation.Papers.BellUncert24.stdDev X ψ *\n                                QatlibQuantumInformation.Papers.BellUncert24.stdDev Y ψ);\n                          have cB :=\n                            (QatlibQuantumInformation.Papers.BellUncert24.ketInner\n                                (QatlibQuantumInformation.Papers.BellUncert24.avPerp B₀ ψ)\n                                (QatlibQuantumInformation.Papers.BellUncert24.avPerp B₁ ψ)).re;\n                          |r A₀ B₀ + r A₀ B₁ + r A₁ B₀ - r A₁ B₁| ≤ √(2 + 2 * cB) + √(2 - 2 * cB) ∧\n                            √(2 + 2 * cB) + √(2 - 2 * cB) ≤ 2 * √2",
+    "statement_sha256": "a79350dd888fcd02783e0f6a38a6581a465822ccf3b93ac8698c42a0010a6ada"
+  },
+  "QatlibQuantumInformation.Papers.BellUncert24.re_ketInner_le_mul_norm": {
+    "file": "QatlibQuantumInformation/Papers/BellUncert24/BellUncertaintyLink.lean",
+    "module": "QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink",
+    "note": "Cauchy–Schwarz inequality for `ketInner` (real part and norm).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BellUncert24"
+      }
+    ],
+    "statement": "theorem re_ketInner_le_mul_norm : ∀ {d : Type} [inst : Fintype d] (u v : d → ℂ),\n  (QatlibQuantumInformation.Papers.BellUncert24.ketInner u v).re ≤\n    QatlibQuantumInformation.Papers.BellUncert24.ketNorm u * QatlibQuantumInformation.Papers.BellUncert24.ketNorm v",
+    "statement_sha256": "036b0d523d08aacf685d2a2e7c1b0a3acdc21ad92ad144136252a71534f665cf"
+  },
+  "QatlibQuantumInformation.Papers.BellUncert24.rmsStd_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/BellUncert24/BellUncertaintyLink.lean",
+    "module": "QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink",
+    "note": "theorem rmsStd_nonneg : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {n : ℕ} (X : Fin n → Matrix d d ℂ) (ψ : Ket d),\n  0 ≤ QatlibQuantumInformation.Papers.BellUncert24.rmsStd X ψ",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BellUncert24"
+      }
+    ],
+    "statement": "theorem rmsStd_nonneg : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {n : ℕ} (X : Fin n → Matrix d d ℂ) (ψ : Ket d),\n  0 ≤ QatlibQuantumInformation.Papers.BellUncert24.rmsStd X ψ",
+    "statement_sha256": "6b3e25ecb967a0faf0976f6926247e76b1f35d25e6e80d4167ab7f61b7245d79"
+  },
+  "QatlibQuantumInformation.Papers.BellUncert24.rmsStd_sq": {
+    "file": "QatlibQuantumInformation/Papers/BellUncert24/BellUncertaintyLink.lean",
+    "module": "QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink",
+    "note": "theorem rmsStd_sq : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {n : ℕ} (X : Fin n → Matrix d d ℂ) (ψ : Ket d),\n  QatlibQuantumInformation.Papers.BellUncert24.rmsStd X ψ ^ 2 =\n    ∑ k, QatlibQuantumInformation.Papers.BellUncert24.stdDev (X k) ψ ^ 2",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BellUncert24"
+      }
+    ],
+    "statement": "theorem rmsStd_sq : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {n : ℕ} (X : Fin n → Matrix d d ℂ) (ψ : Ket d),\n  QatlibQuantumInformation.Papers.BellUncert24.rmsStd X ψ ^ 2 =\n    ∑ k, QatlibQuantumInformation.Papers.BellUncert24.stdDev (X k) ψ ^ 2",
+    "statement_sha256": "d4cb213869233dfdad4350f03b189716413cf4a16cd18d32f17d7fd16bc07099"
+  },
+  "QatlibQuantumInformation.Papers.BellUncert24.stdDev_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/BellUncert24/BellUncertaintyLink.lean",
+    "module": "QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink",
+    "note": "theorem stdDev_nonneg : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (A : Matrix d d ℂ) (ψ : Ket d),\n  0 ≤ QatlibQuantumInformation.Papers.BellUncert24.stdDev A ψ",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BellUncert24"
+      }
+    ],
+    "statement": "theorem stdDev_nonneg : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (A : Matrix d d ℂ) (ψ : Ket d),\n  0 ≤ QatlibQuantumInformation.Papers.BellUncert24.stdDev A ψ",
+    "statement_sha256": "b3868d3bff9b12b6782d623f133663f917e762bc4744c697200ad5347d5b9983"
+  },
+  "QatlibQuantumInformation.Papers.BellUncert24.stdDev_sq_eq": {
+    "file": "QatlibQuantumInformation/Papers/BellUncert24/BellUncertaintyLink.lean",
+    "module": "QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink",
+    "note": "Variance formula `ΔA² = ⟨A²⟩ - ⟨A⟩²` for Hermitian `A`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BellUncert24"
+      }
+    ],
+    "statement": "theorem stdDev_sq_eq : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {A : Matrix d d ℂ},\n  A.IsHermitian →\n    ∀ (ψ : Ket d),\n      QatlibQuantumInformation.Papers.BellUncert24.stdDev A ψ ^ 2 =\n        QatlibQuantumInformation.Papers.BellUncert24.expVal (A * A) ψ -\n          QatlibQuantumInformation.Papers.BellUncert24.expVal A ψ ^ 2",
+    "statement_sha256": "2ca3f3ba823ab31021b2b346487dff62183a44fe36e3deab5059b3f4e7b3190e"
+  },
+  "QatlibQuantumInformation.Papers.BellUncert24.stdDev_sq_of_sq_one": {
+    "file": "QatlibQuantumInformation/Papers/BellUncert24/BellUncertaintyLink.lean",
+    "module": "QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink",
+    "note": "For a dichotomic Hermitian involution (`A² = I`), `ΔA² = 1 - ⟨A⟩²` and `|⟨A⟩| ≤ 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "BellUncert24"
+      }
+    ],
+    "statement": "theorem stdDev_sq_of_sq_one : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {A : Matrix d d ℂ},\n  A.IsHermitian →\n    A * A = 1 →\n      ∀ (ψ : Ket d),\n        QatlibQuantumInformation.Papers.BellUncert24.stdDev A ψ ^ 2 =\n          1 - QatlibQuantumInformation.Papers.BellUncert24.expVal A ψ ^ 2",
+    "statement_sha256": "d997d4d7f3f8bbee34858a198aab2b0f5beb2eb85e69064ea60e1c2682e32555"
   },
   "QatlibQuantumInformation.Papers.BiasedEUR23.asympRateBiased_zero_bias": {
     "file": "QatlibQuantumInformation/Papers/BiasedEUR23/BiasedSamplingEUR.lean",
@@ -2931,6 +4195,246 @@
     ],
     "statement": "theorem unitaryDisp_eq_sum_variances : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {U Udag : H →L[ℂ] H},\n  QatlibQuantumInformation.Papers.DFTUncert08.IsUnitaryPair U Udag →\n    ∀ {ψ : H},\n      ‖ψ‖ = 1 →\n        QatlibQuantumInformation.Papers.DFTUncert08.unitaryDisp U ψ =\n            QatlibQuantumInformation.Concepts.ObservableVariance.variance\n                (QatlibQuantumInformation.Papers.DFTUncert08.cosOp U Udag) ψ +\n              QatlibQuantumInformation.Concepts.ObservableVariance.variance\n                (QatlibQuantumInformation.Papers.DFTUncert08.sinOp U Udag) ψ ∧\n          0 ≤ QatlibQuantumInformation.Papers.DFTUncert08.unitaryDisp U ψ ∧\n            QatlibQuantumInformation.Papers.DFTUncert08.unitaryDisp U ψ ≤ 1",
     "statement_sha256": "8484577bd76447ed6d0d44edd2b2ec25ccbee018bf396eea2ecdc72b84cfc56e"
+  },
+  "QatlibQuantumInformation.Papers.DirectTestMUR15.DiscretePOVM.nonneg": {
+    "file": "QatlibQuantumInformation/Papers/DirectTestMUR15/DirectMeasurementUR.lean",
+    "module": "QatlibQuantumInformation.Papers.DirectTestMUR15.DirectMeasurementUR",
+    "note": "theorem nonneg : ∀ {d K : Type} [inst : Fintype d] [inst_1 : DecidableEq d] [inst_2 : Fintype K]\n  (self : QatlibQuantumInformation.Papers.DirectTestMUR15.DiscretePOVM d K) (k : K), 0 ≤ self.effect k",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DirectTestMUR15"
+      }
+    ],
+    "statement": "theorem nonneg : ∀ {d K : Type} [inst : Fintype d] [inst_1 : DecidableEq d] [inst_2 : Fintype K]\n  (self : QatlibQuantumInformation.Papers.DirectTestMUR15.DiscretePOVM d K) (k : K), 0 ≤ self.effect k",
+    "statement_sha256": "e86df5cb6cd5c2ad7944ffa453d5a3a4eaef13c329e5c66301f540bc0c0201db"
+  },
+  "QatlibQuantumInformation.Papers.DirectTestMUR15.DiscretePOVM.sum_eq_one": {
+    "file": "QatlibQuantumInformation/Papers/DirectTestMUR15/DirectMeasurementUR.lean",
+    "module": "QatlibQuantumInformation.Papers.DirectTestMUR15.DirectMeasurementUR",
+    "note": "theorem sum_eq_one : ∀ {d K : Type} [inst : Fintype d] [inst_1 : DecidableEq d] [inst_2 : Fintype K]\n  (self : QatlibQuantumInformation.Papers.DirectTestMUR15.DiscretePOVM d K), ∑ k, self.effect k = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DirectTestMUR15"
+      }
+    ],
+    "statement": "theorem sum_eq_one : ∀ {d K : Type} [inst : Fintype d] [inst_1 : DecidableEq d] [inst_2 : Fintype K]\n  (self : QatlibQuantumInformation.Papers.DirectTestMUR15.DiscretePOVM d K), ∑ k, self.effect k = 1",
+    "statement_sha256": "112c0e48e22aeb0c04bf56ccbb0ff05e2bb79f8a5dde3db927a8b180d06efe16"
+  },
+  "QatlibQuantumInformation.Papers.DirectTestMUR15.SharpPVM.idem": {
+    "file": "QatlibQuantumInformation/Papers/DirectTestMUR15/DirectMeasurementUR.lean",
+    "module": "QatlibQuantumInformation.Papers.DirectTestMUR15.DirectMeasurementUR",
+    "note": "theorem idem : ∀ {d K : Type} [inst : Fintype d] [inst_1 : DecidableEq d] [inst_2 : Fintype K]\n  (self : QatlibQuantumInformation.Papers.DirectTestMUR15.SharpPVM d K) (k : K),\n  ↑(self.effect k) * ↑(self.effect k) = ↑(self.effect k)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DirectTestMUR15"
+      }
+    ],
+    "statement": "theorem idem : ∀ {d K : Type} [inst : Fintype d] [inst_1 : DecidableEq d] [inst_2 : Fintype K]\n  (self : QatlibQuantumInformation.Papers.DirectTestMUR15.SharpPVM d K) (k : K),\n  ↑(self.effect k) * ↑(self.effect k) = ↑(self.effect k)",
+    "statement_sha256": "ca98ac2fa391f4715849c319c28b41b116b283bfaa98fc206a6304ef12b31a4e"
+  },
+  "QatlibQuantumInformation.Papers.DirectTestMUR15.branciard_circle_implies_linear_bound": {
+    "file": "QatlibQuantumInformation/Papers/DirectTestMUR15/DirectMeasurementUR.lean",
+    "module": "QatlibQuantumInformation.Papers.DirectTestMUR15.DirectMeasurementUR",
+    "note": "**Branciard Circle Bound Strengthens the Linear Metric Inequality (Busch–Stevens 2015, p. 4)**:\nFor `d_Z, d_X ≤ 1`, `(d_Z - 1)² + (d_X - 1)² ≤ 1` implies `d_Z + d_X ≥ 2 - √2`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "DirectTestMUR15"
+      }
+    ],
+    "statement": "theorem branciard_circle_implies_linear_bound : ∀ {dZ dX : ℝ}, (dZ - 1) ^ 2 + (dX - 1) ^ 2 ≤ 1 → 2 - √2 ≤ dZ + dX",
+    "statement_sha256": "897dd4a0cbd116e8fd1f1a4c53baf3825c87cf668a17b922891b2f6850d835fb"
+  },
+  "QatlibQuantumInformation.Papers.DirectTestMUR15.commuting_rms_ge_wasserstein": {
+    "file": "QatlibQuantumInformation/Papers/DirectTestMUR15/DirectMeasurementUR.lean",
+    "module": "QatlibQuantumInformation.Papers.DirectTestMUR15.DirectMeasurementUR",
+    "note": "**Wasserstein 2-Distance Lower Bound (Busch–Stevens 2015, p. 4)**:\nIn the commuting case, `luedersJointProb ρ A C` is a valid coupling in `Γ(p_ρ^A, p_ρ^C)` with\ncost equal to `ε(A)²`. Consequently, any lower bound `W2sq` on all coupling costs\n(i.e. `D₂(p_ρ^A, p_ρ^C)²`) obeys `W2sq ≤ ε(A)²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "DirectTestMUR15"
+      }
+    ],
+    "statement": "theorem commuting_rms_ge_wasserstein : ∀ {d K L : Type} [inst : Fintype d] [inst_1 : DecidableEq d] [inst_2 : Fintype K] [inst_3 : Fintype L] (ρ : MState d)\n  (a : K → ℝ) (A : QatlibQuantumInformation.Papers.DirectTestMUR15.SharpPVM d K) (c : L → ℝ)\n  (C : QatlibQuantumInformation.Papers.DirectTestMUR15.DiscretePOVM d L),\n  (∀ (k : K) (l : L), ↑(A.effect k) * ↑(C.effect l) = ↑(C.effect l) * ↑(A.effect k)) →\n    QatlibQuantumInformation.Papers.DirectTestMUR15.IsCoupling\n        (QatlibQuantumInformation.Papers.DirectTestMUR15.povmProb ρ A.toDiscretePOVM)\n        (QatlibQuantumInformation.Papers.DirectTestMUR15.povmProb ρ C)\n        (QatlibQuantumInformation.Papers.DirectTestMUR15.luedersJointProb ρ A C) ∧\n      QatlibQuantumInformation.Papers.DirectTestMUR15.couplingCostSq a c\n            (QatlibQuantumInformation.Papers.DirectTestMUR15.luedersJointProb ρ A C) =\n          QatlibQuantumInformation.Papers.DirectTestMUR15.rmsErrorSq ρ a A c C ∧\n        ∀ (W2sq : ℝ),\n          (∀ (γ : K → L → ℝ),\n              QatlibQuantumInformation.Papers.DirectTestMUR15.IsCoupling\n                  (QatlibQuantumInformation.Papers.DirectTestMUR15.povmProb ρ A.toDiscretePOVM)\n                  (QatlibQuantumInformation.Papers.DirectTestMUR15.povmProb ρ C) γ →\n                W2sq ≤ QatlibQuantumInformation.Papers.DirectTestMUR15.couplingCostSq a c γ) →\n            W2sq ≤ QatlibQuantumInformation.Papers.DirectTestMUR15.rmsErrorSq ρ a A c C",
+    "statement_sha256": "708dc0b9f51ace9f307c453ef54b033662a1cdd245366bffffc01ed04ed9fb14"
+  },
+  "QatlibQuantumInformation.Papers.DirectTestMUR15.eq5_direct_lueders_error": {
+    "file": "QatlibQuantumInformation/Papers/DirectTestMUR15/DirectMeasurementUR.lean",
+    "module": "QatlibQuantumInformation.Papers.DirectTestMUR15.DirectMeasurementUR",
+    "note": "**Commuting Lüders Joint Probability Theorem (Busch–Stevens 2015, p. 2 & Eq. 5)**:\nIf every `C_ℓ` commutes with every spectral projector `A_k`, then:\n1. `luedersJointProb ρ A C k ℓ = Re Tr(ρ A_k C_ℓ) ≥ 0`;\n2. its `K`-marginal equals `p_ρ^A(k)` and its `L`-marginal equals `p_ρ^C(ℓ)` (the sharp initial\n   Lüders measurement of `A` does not disturb the statistics of `C`);\n3. `ε(A)² = ∑_{k,ℓ} (a_k - c_ℓ)² luedersJointProb ρ A C k ℓ` (Eq. 5).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DirectTestMUR15"
+      }
+    ],
+    "statement": "theorem eq5_direct_lueders_error : ∀ {d K L : Type} [inst : Fintype d] [inst_1 : DecidableEq d] [inst_2 : Fintype K] [inst_3 : Fintype L] (ρ : MState d)\n  (a : K → ℝ) (A : QatlibQuantumInformation.Papers.DirectTestMUR15.SharpPVM d K) (c : L → ℝ)\n  (C : QatlibQuantumInformation.Papers.DirectTestMUR15.DiscretePOVM d L),\n  (∀ (k : K) (l : L), ↑(A.effect k) * ↑(C.effect l) = ↑(C.effect l) * ↑(A.effect k)) →\n    (∀ (k : K) (l : L),\n        QatlibQuantumInformation.Papers.DirectTestMUR15.luedersJointProb ρ A C k l =\n            (↑↑ρ * (↑(A.effect k) * ↑(C.effect l))).trace.re ∧\n          0 ≤ QatlibQuantumInformation.Papers.DirectTestMUR15.luedersJointProb ρ A C k l) ∧\n      (∀ (k : K),\n          ∑ l, QatlibQuantumInformation.Papers.DirectTestMUR15.luedersJointProb ρ A C k l =\n            QatlibQuantumInformation.Papers.DirectTestMUR15.povmProb ρ A.toDiscretePOVM k) ∧\n        (∀ (l : L),\n            ∑ k, QatlibQuantumInformation.Papers.DirectTestMUR15.luedersJointProb ρ A C k l =\n              QatlibQuantumInformation.Papers.DirectTestMUR15.povmProb ρ C l) ∧\n          QatlibQuantumInformation.Papers.DirectTestMUR15.rmsErrorSq ρ a A c C =\n            ∑ k, ∑ l, (a k - c l) ^ 2 * QatlibQuantumInformation.Papers.DirectTestMUR15.luedersJointProb ρ A C k l",
+    "statement_sha256": "6c9e1f24b21ec406d5d863dca4048e4861d7c74c3a3f61a83e566c4cb04fbd54"
+  },
+  "QatlibQuantumInformation.Papers.DirectTestMUR15.eq6_direct_sequential_disturbance": {
+    "file": "QatlibQuantumInformation/Papers/DirectTestMUR15/DirectMeasurementUR.lean",
+    "module": "QatlibQuantumInformation.Papers.DirectTestMUR15.DirectMeasurementUR",
+    "note": "**Direct Sequential Disturbance Identity (Busch–Stevens 2015, p. 3 & Eq. 6)**:\nWhen an instrument's dual effects `I_n^*(B_ℓ)` sum to a distorted observable `D_ℓ` commuting with\nsharp `B_k`, summing the three-outcome operational probabilities `Tr(I_n(B_k ρ B_k) B_ℓ)` over\nintermediate outcomes `n` yields `Tr(B_k ρ B_k D_ℓ) = Tr(ρ B_k D_ℓ)` and directly determines\nthe disturbance `η(B)² = ∑_{k,ℓ} (b_k - b_ℓ)² P(B_i = b_k, B_f = b_ℓ)` (Eq. 6).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DirectTestMUR15"
+      }
+    ],
+    "statement": "theorem eq6_direct_sequential_disturbance : ∀ {d K : Type} [inst : Fintype d] [inst_1 : DecidableEq d] [inst_2 : Fintype K] {N : Type} [inst_3 : Fintype N]\n  (ρ : MState d) (b : K → ℝ) (B : QatlibQuantumInformation.Papers.DirectTestMUR15.SharpPVM d K)\n  (D : QatlibQuantumInformation.Papers.DirectTestMUR15.DiscretePOVM d K) (dualOp : N → K → Matrix d d ℂ),\n  (∀ (l : K), ∑ n, dualOp n l = ↑(D.effect l)) →\n    (∀ (k l : K), ↑(B.effect k) * ↑(D.effect l) = ↑(D.effect l) * ↑(B.effect k)) →\n      (∀ (k l : K),\n          ∑ n, (↑(B.effect k) * ↑↑ρ * ↑(B.effect k) * dualOp n l).trace.re =\n            QatlibQuantumInformation.Papers.DirectTestMUR15.luedersJointProb ρ B D k l) ∧\n        QatlibQuantumInformation.Papers.DirectTestMUR15.rmsErrorSq ρ b B b D =\n          ∑ k, ∑ l, (b k - b l) ^ 2 * ∑ n, (↑(B.effect k) * ↑↑ρ * ↑(B.effect k) * dualOp n l).trace.re",
+    "statement_sha256": "8d5a413cef979f25f58bcdad5e5267ea486b654df85556a7c8282c89fe8ed3e3"
+  },
+  "QatlibQuantumInformation.Papers.DirectTestMUR15.lundWisemanCircuit_mem_unitaryGroup": {
+    "file": "QatlibQuantumInformation/Papers/DirectTestMUR15/DirectMeasurementUR.lean",
+    "module": "QatlibQuantumInformation.Papers.DirectTestMUR15.DirectMeasurementUR",
+    "note": "The 3-qubit Lund–Wiseman measurement circuit is unitary (`U_LW ∈ U(8)`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "DirectTestMUR15"
+      }
+    ],
+    "statement": "theorem lundWisemanCircuit_mem_unitaryGroup : QatlibQuantumInformation.Papers.DirectTestMUR15.lundWisemanCircuit ∈\n  𝐔[QatlibQuantumInformation.Papers.DirectTestMUR15.ThreeQubit]",
+    "statement_sha256": "07e0a39b737fea39f98f3a390c0bc88ce256eac5d473bf9f0425a338f2d11e3c"
+  },
+  "QatlibQuantumInformation.Papers.DirectTestMUR15.lwApproxZUnitary_mem_unitaryGroup": {
+    "file": "QatlibQuantumInformation/Papers/DirectTestMUR15/DirectMeasurementUR.lean",
+    "module": "QatlibQuantumInformation.Papers.DirectTestMUR15.DirectMeasurementUR",
+    "note": "theorem lwApproxZUnitary_mem_unitaryGroup : QatlibQuantumInformation.Papers.DirectTestMUR15.lwApproxZUnitary ∈\n  𝐔[QatlibQuantumInformation.Papers.DirectTestMUR15.ThreeQubit]",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "DirectTestMUR15"
+      }
+    ],
+    "statement": "theorem lwApproxZUnitary_mem_unitaryGroup : QatlibQuantumInformation.Papers.DirectTestMUR15.lwApproxZUnitary ∈\n  𝐔[QatlibQuantumInformation.Papers.DirectTestMUR15.ThreeQubit]",
+    "statement_sha256": "a00001cb35ad6549605b34f49cd16c1c18953e1b6929cb73e9688a6024b597c1"
+  },
+  "QatlibQuantumInformation.Papers.DirectTestMUR15.lwWeakXUnitary_mem_unitaryGroup": {
+    "file": "QatlibQuantumInformation/Papers/DirectTestMUR15/DirectMeasurementUR.lean",
+    "module": "QatlibQuantumInformation.Papers.DirectTestMUR15.DirectMeasurementUR",
+    "note": "theorem lwWeakXUnitary_mem_unitaryGroup : QatlibQuantumInformation.Papers.DirectTestMUR15.lwWeakXUnitary ∈\n  𝐔[QatlibQuantumInformation.Papers.DirectTestMUR15.ThreeQubit]",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "DirectTestMUR15"
+      }
+    ],
+    "statement": "theorem lwWeakXUnitary_mem_unitaryGroup : QatlibQuantumInformation.Papers.DirectTestMUR15.lwWeakXUnitary ∈\n  𝐔[QatlibQuantumInformation.Papers.DirectTestMUR15.ThreeQubit]",
+    "statement_sha256": "c212a56e3474af62f99ab4787dc2727264fad95c08a6b05bca1ba67200d80544"
+  },
+  "QatlibQuantumInformation.Papers.DirectTestMUR15.qubit_error_distance_relations": {
+    "file": "QatlibQuantumInformation/Papers/DirectTestMUR15/DirectMeasurementUR.lean",
+    "module": "QatlibQuantumInformation.Papers.DirectTestMUR15.DirectMeasurementUR",
+    "note": "**Qubit State-Independent Error–Distance Relation (Busch–Stevens 2015, p. 4)**:\nFor sharp target `A = a · σ` (`‖a‖ = 1`) and unbiased qubit approximator `C_± = (I ± c · σ)/2`\n(`‖c‖ ≤ 1`), letting `Δ² = 2 ‖a - c‖`:\n1. `ε(A)² = 2 (1 - a · c) = 1 - ‖c‖² + (1/4) Δ⁴` (independent of the state `ρ`);\n2. `ε(A)² ≤ Δ²` always (by the Bloch triangle inequality);\n3. **Vienna case** (`‖c‖ = 1`, misaligned sharp approximator): `ε(A)² = (1/4) Δ⁴`, i.e., `ε = Δ²/2`;\n4. **Toronto case** (`c = λ a`, `λ ∈ [0, 1]`, commuting smearing): `ε(A)² = Δ²`, i.e., `ε = Δ`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "DirectTestMUR15"
+      }
+    ],
+    "statement": "theorem qubit_error_distance_relations : ∀ (a c : QatlibQuantumInformation.Papers.DirectTestMUR15.BlochVec),\n  QatlibQuantumInformation.Papers.DirectTestMUR15.blochNormSq a = 1 →\n    QatlibQuantumInformation.Papers.DirectTestMUR15.blochNormSq c ≤ 1 →\n      have epsSq := 2 * (1 - QatlibQuantumInformation.Papers.DirectTestMUR15.blochDot a c);\n      have deltaSq := 2 * QatlibQuantumInformation.Papers.DirectTestMUR15.blochNorm (a - c);\n      epsSq = 1 - QatlibQuantumInformation.Papers.DirectTestMUR15.blochNormSq c + 1 / 4 * deltaSq ^ 2 ∧\n        epsSq ≤ deltaSq ∧\n          (QatlibQuantumInformation.Papers.DirectTestMUR15.blochNormSq c = 1 → epsSq = 1 / 4 * deltaSq ^ 2) ∧\n            ∀ (lam : ℝ), 0 ≤ lam → lam ≤ 1 → c = lam • a → epsSq = deltaSq",
+    "statement_sha256": "e08117893fecbbbb62265200f5105b9b1af4a40dd0b11e112b82988fc9c21f41"
+  },
+  "QatlibQuantumInformation.Papers.DirectTestMUR15.qubit_worst_case_distance_sq": {
+    "file": "QatlibQuantumInformation/Papers/DirectTestMUR15/DirectMeasurementUR.lean",
+    "module": "QatlibQuantumInformation.Papers.DirectTestMUR15.DirectMeasurementUR",
+    "note": "**Qubit Worst-Case Wasserstein 2-Distance (Busch–Stevens 2015, p. 4)**:\nFor sharp target `A = a · σ` (`‖a‖ = 1`) and unbiased approximator `C_± = (I ± c · σ)/2`,\nin any qubit state `ρ(r)` (`‖r‖ ≤ 1`) the state-dependent Wasserstein 2-distance squared is\n`4 |(1 + a·r)/2 - (1 + c·r)/2| = 2 |(a - c) · r| ≤ 2 ‖a - c‖`, and the worst-case supremum\nover `‖r‖ ≤ 1` is attained with equality: `Δ(A, C)² = 2 ‖a - c‖`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "DirectTestMUR15"
+      }
+    ],
+    "statement": "theorem qubit_worst_case_distance_sq : ∀ (a c : QatlibQuantumInformation.Papers.DirectTestMUR15.BlochVec),\n  (∀ (r : QatlibQuantumInformation.Papers.DirectTestMUR15.BlochVec),\n      QatlibQuantumInformation.Papers.DirectTestMUR15.blochNorm r ≤ 1 →\n        4 *\n            |(1 + QatlibQuantumInformation.Papers.DirectTestMUR15.blochDot a r) / 2 -\n                (1 + QatlibQuantumInformation.Papers.DirectTestMUR15.blochDot c r) / 2| ≤\n          2 * QatlibQuantumInformation.Papers.DirectTestMUR15.blochNorm (a - c)) ∧\n    ∃ r,\n      QatlibQuantumInformation.Papers.DirectTestMUR15.blochNorm r ≤ 1 ∧\n        4 *\n            |(1 + QatlibQuantumInformation.Papers.DirectTestMUR15.blochDot a r) / 2 -\n                (1 + QatlibQuantumInformation.Papers.DirectTestMUR15.blochDot c r) / 2| =\n          2 * QatlibQuantumInformation.Papers.DirectTestMUR15.blochNorm (a - c)",
+    "statement_sha256": "57553a49111339035c58a4576bdb4db5a130b012f1ccac1e58b2d262e3bc853a"
+  },
+  "QatlibQuantumInformation.Papers.DirectTestMUR15.supplement_eight_outcome_prob": {
+    "file": "QatlibQuantumInformation/Papers/DirectTestMUR15/DirectMeasurementUR.lean",
+    "module": "QatlibQuantumInformation.Papers.DirectTestMUR15.DirectMeasurementUR",
+    "note": "**Supplement 8-Outcome Probability Formula (Busch–Stevens 2015, Supplement p. 7)**:\nFor every normalized probe `γ² + γ'² = 1`, normalized qubit state `‖α‖² + ‖β‖² = 1`, and\nmeasurement strength angle `θ`, the 8 joint readout probabilities `P(Z_p = s_k, X_f = s_ℓ, Z_m = s_n)`\n(`s_b = ±1`) satisfy the exact closed form:\n`8 P_{k,ℓ,n} = 1 + s_k (2γ² - 1) ⟨X⟩ + s_ℓ sin(2θ) [s_k (2γ² - 1) + ⟨X⟩] + s_n · 2γγ' cos(2θ) ⟨Z⟩`\nwhere `⟨X⟩ = 2 Re(α β̄) = (α β̄ + ᾱ β)` and `⟨Z⟩ = ‖α‖² - ‖β‖²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "DirectTestMUR15"
+      }
+    ],
+    "statement": "theorem supplement_eight_outcome_prob : ∀ (γ γ' θ : ℝ) (α β : ℂ),\n  γ ^ 2 + γ' ^ 2 = 1 →\n    ‖α‖ ^ 2 + ‖β‖ ^ 2 = 1 →\n      ∀ (k l n : Bool),\n        have sk := if k = true then -1 else 1;\n        have sl := if l = true then -1 else 1;\n        have sn := if n = true then -1 else 1;\n        have expX := 2 * (α * star β).re;\n        have expZ := ‖α‖ ^ 2 - ‖β‖ ^ 2;\n        8 * QatlibQuantumInformation.Papers.DirectTestMUR15.lwOutcomeProb γ γ' θ α β k l n =\n          1 + sk * (2 * γ ^ 2 - 1) * expX + sl * Real.sin (2 * θ) * (sk * (2 * γ ^ 2 - 1) + expX) +\n            sn * (2 * γ * γ' * Real.cos (2 * θ)) * expZ",
+    "statement_sha256": "23de5fefdb9db5810e901d1d64037e3dfbd1c77be6cce696e6b9d8d74eb950a9"
+  },
+  "QatlibQuantumInformation.Papers.DirectTestMUR15.supplement_weak_vs_strong_disturbance": {
+    "file": "QatlibQuantumInformation/Papers/DirectTestMUR15/DirectMeasurementUR.lean",
+    "module": "QatlibQuantumInformation.Papers.DirectTestMUR15.DirectMeasurementUR",
+    "note": "**Supplement Joint Marginal & Weak-vs-Strong Disturbance Formula (Busch–Stevens 2015, Supplement p. 8, Eq. 7)**:\nSumming over the `Z_m` readout gives the operational `(Z_p, X_f)` joint distribution:\n1. `4 P(Z_p = +1, X_f = -1) + 4 P(Z_p = -1, X_f = +1) = 2 - 2 sin(2θ)(2γ² - 1)` (already state-independent!);\n2. In the strong limit `γ = 1, γ' = 0`, this equals `2 - 2 sin(2θ) = 2(cos θ - sin θ)² = η(X)²` directly;\n3. For any weak strength `2γ² - 1 ≠ 0`, the Lund–Wiseman weak-valued reconstruction (Eq. 7)\n   recovers the exact same `η(X)² = 2(1 - sin 2θ) = 2(cos θ - sin θ)²` independently of `γ` and `(α, β)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "DirectTestMUR15"
+      }
+    ],
+    "statement": "theorem supplement_weak_vs_strong_disturbance : ∀ (γ γ' θ : ℝ) (α β : ℂ),\n  γ ^ 2 + γ' ^ 2 = 1 →\n    ‖α‖ ^ 2 + ‖β‖ ^ 2 = 1 →\n      have Ppp :=\n        QatlibQuantumInformation.Papers.DirectTestMUR15.lwOutcomeProb γ γ' θ α β false false false +\n          QatlibQuantumInformation.Papers.DirectTestMUR15.lwOutcomeProb γ γ' θ α β false false true;\n      have Pmp :=\n        QatlibQuantumInformation.Papers.DirectTestMUR15.lwOutcomeProb γ γ' θ α β true false false +\n          QatlibQuantumInformation.Papers.DirectTestMUR15.lwOutcomeProb γ γ' θ α β true false true;\n      have Ppm :=\n        QatlibQuantumInformation.Papers.DirectTestMUR15.lwOutcomeProb γ γ' θ α β false true false +\n          QatlibQuantumInformation.Papers.DirectTestMUR15.lwOutcomeProb γ γ' θ α β false true true;\n      have Pmm :=\n        QatlibQuantumInformation.Papers.DirectTestMUR15.lwOutcomeProb γ γ' θ α β true true false +\n          QatlibQuantumInformation.Papers.DirectTestMUR15.lwOutcomeProb γ γ' θ α β true true true;\n      4 * Ppm + 4 * Pmp = 2 - 2 * Real.sin (2 * θ) * (2 * γ ^ 2 - 1) ∧\n        (γ = 1 → 4 * Ppm + 4 * Pmp = 2 * (Real.cos θ - Real.sin θ) ^ 2) ∧\n          (2 * γ ^ 2 - 1 ≠ 0 →\n            2 * (Ppm + Pmm + (Ppm - Pmm) / (2 * γ ^ 2 - 1)) + 2 * (Ppp + Pmp - (Ppp - Pmp) / (2 * γ ^ 2 - 1)) =\n              2 * (Real.cos θ - Real.sin θ) ^ 2)",
+    "statement_sha256": "afc03ce0bb2d84134111ff2f7747cdb1022b7a3233083260fce71eb9f7989399"
+  },
+  "QatlibQuantumInformation.Papers.DirectTestMUR15.two_outcome_wasserstein_sq": {
+    "file": "QatlibQuantumInformation/Papers/DirectTestMUR15/DirectMeasurementUR.lean",
+    "module": "QatlibQuantumInformation.Papers.DirectTestMUR15.DirectMeasurementUR",
+    "note": "Exact 2-outcome Wasserstein 2-distance squared between `±1`-valued distributions `(p, 1-p)` and\n`(q, 1-q)`: any coupling `γ` satisfies `4 (γ(+,-) + γ(-,+)) ≥ 4 |p - q|`, with equality attained\nby the optimal coupling `γ(+,+) = min(p, q)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "DirectTestMUR15"
+      }
+    ],
+    "statement": "theorem two_outcome_wasserstein_sq : ∀ (p q : ℝ),\n  0 ≤ p →\n    p ≤ 1 →\n      0 ≤ q →\n        q ≤ 1 →\n          (∀ (γ : Bool → Bool → ℝ),\n              QatlibQuantumInformation.Papers.DirectTestMUR15.IsCoupling (fun b => if b = true then 1 - p else p)\n                  (fun b => if b = true then 1 - q else q) γ →\n                4 * |p - q| ≤\n                  QatlibQuantumInformation.Papers.DirectTestMUR15.couplingCostSq (fun b => if b = true then -1 else 1)\n                    (fun b => if b = true then -1 else 1) γ) ∧\n            ∃ γ,\n              QatlibQuantumInformation.Papers.DirectTestMUR15.IsCoupling (fun b => if b = true then 1 - p else p)\n                  (fun b => if b = true then 1 - q else q) γ ∧\n                QatlibQuantumInformation.Papers.DirectTestMUR15.couplingCostSq (fun b => if b = true then -1 else 1)\n                    (fun b => if b = true then -1 else 1) γ =\n                  4 * |p - q|",
+    "statement_sha256": "a64a7cb1b692b7c13fb1c69a87a1b66117b9e610fd2ab26513a2e76f1fd29bcd"
   },
   "QatlibQuantumInformation.Papers.DiscordUpper12.EoF_symm": {
     "file": "QatlibQuantumInformation/Papers/DiscordUpper12/QuantumDiscord.lean",
@@ -8417,6 +9921,459 @@
     ],
     "statement": "theorem singlet_joint_prob_Z : ∀ {η : ℝ} (h0 : 0 ≤ η) (h1 : η ≤ 1) (z z' : Fin 2),\n  QatlibQuantumInformation.Concepts.POVM.bipartiteJointProb QatlibQuantumInformation.Papers.JointMeasEUR15.singletState\n      QatlibQuantumInformation.Papers.JointMeasEUR15.sharpZ\n      (QatlibQuantumInformation.Papers.JointMeasEUR15.unsharpZ η h0 h1) z z' =\n    (1 -\n        η * QatlibQuantumInformation.Papers.JointMeasEUR15.pmSign z *\n          QatlibQuantumInformation.Papers.JointMeasEUR15.pmSign z') /\n      4",
     "statement_sha256": "1750ed16b328c9893ca2c1744bacef15c60a49e153411daf77ce239bf45d75bb"
+  },
+  "QatlibQuantumInformation.Papers.MargSurgJM20.blochDot_le_norm_mul_norm": {
+    "file": "QatlibQuantumInformation/Papers/MargSurgJM20/MarginalSurgeryJM.lean",
+    "module": "QatlibQuantumInformation.Papers.MargSurgJM20.MarginalSurgeryJM",
+    "note": "theorem blochDot_le_norm_mul_norm : ∀ (u v : QatlibQuantumInformation.Papers.MargSurgJM20.Bloch3),\n  QatlibQuantumInformation.Papers.MargSurgJM20.blochDot u v ≤\n    QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm u * QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm v",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "MargSurgJM20"
+      }
+    ],
+    "statement": "theorem blochDot_le_norm_mul_norm : ∀ (u v : QatlibQuantumInformation.Papers.MargSurgJM20.Bloch3),\n  QatlibQuantumInformation.Papers.MargSurgJM20.blochDot u v ≤\n    QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm u * QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm v",
+    "statement_sha256": "341e2e9b04ba2b5748466491001c6fa5db84a510d3fe2c4335f338faed5efd7b"
+  },
+  "QatlibQuantumInformation.Papers.MargSurgJM20.blochEffect_nonneg_iff": {
+    "file": "QatlibQuantumInformation/Papers/MargSurgJM20/MarginalSurgeryJM.lean",
+    "module": "QatlibQuantumInformation.Papers.MargSurgJM20.MarginalSurgeryJM",
+    "note": "Exact positivity criterion for a `2 × 2` qubit operator `α I + v · σ`:\n`0 ≤ α I + v · σ` if and only if `‖v‖ ≤ α`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c005"
+        ],
+        "paper_id": "MargSurgJM20"
+      }
+    ],
+    "statement": "theorem blochEffect_nonneg_iff : ∀ (α : ℝ) (v : QatlibQuantumInformation.Papers.MargSurgJM20.Bloch3),\n  0 ≤ QatlibQuantumInformation.Papers.MargSurgJM20.blochEffect α v ↔\n    QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm v ≤ α",
+    "statement_sha256": "c6a7fde7a3aad411afea5506672035be6fdd04c657c9d40d841fd6518a9b42e2"
+  },
+  "QatlibQuantumInformation.Papers.MargSurgJM20.blochNormSq_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/MargSurgJM20/MarginalSurgeryJM.lean",
+    "module": "QatlibQuantumInformation.Papers.MargSurgJM20.MarginalSurgeryJM",
+    "note": "theorem blochNormSq_nonneg : ∀ (v : QatlibQuantumInformation.Papers.MargSurgJM20.Bloch3),\n  0 ≤ QatlibQuantumInformation.Papers.MargSurgJM20.blochNormSq v",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "MargSurgJM20"
+      }
+    ],
+    "statement": "theorem blochNormSq_nonneg : ∀ (v : QatlibQuantumInformation.Papers.MargSurgJM20.Bloch3),\n  0 ≤ QatlibQuantumInformation.Papers.MargSurgJM20.blochNormSq v",
+    "statement_sha256": "6a00a3618f6c1234f23b2ff8819fd328081770ea885d57a3afe4b8c830ff9974"
+  },
+  "QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm_add_le": {
+    "file": "QatlibQuantumInformation/Papers/MargSurgJM20/MarginalSurgeryJM.lean",
+    "module": "QatlibQuantumInformation.Papers.MargSurgJM20.MarginalSurgeryJM",
+    "note": "theorem blochNorm_add_le : ∀ (u v : QatlibQuantumInformation.Papers.MargSurgJM20.Bloch3),\n  QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm (u + v) ≤\n    QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm u + QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm v",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "MargSurgJM20"
+      }
+    ],
+    "statement": "theorem blochNorm_add_le : ∀ (u v : QatlibQuantumInformation.Papers.MargSurgJM20.Bloch3),\n  QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm (u + v) ≤\n    QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm u + QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm v",
+    "statement_sha256": "d32c469e6dd76fb0978bb1a1a3c71d10572b8e10483e0fdb4e844b7f15ce43c6"
+  },
+  "QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm_eqUnitVec": {
+    "file": "QatlibQuantumInformation/Papers/MargSurgJM20/MarginalSurgeryJM.lean",
+    "module": "QatlibQuantumInformation.Papers.MargSurgJM20.MarginalSurgeryJM",
+    "note": "theorem blochNorm_eqUnitVec : ∀ (θ : ℝ),\n  QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm (QatlibQuantumInformation.Papers.MargSurgJM20.eqUnitVec θ) = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "MargSurgJM20"
+      }
+    ],
+    "statement": "theorem blochNorm_eqUnitVec : ∀ (θ : ℝ),\n  QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm (QatlibQuantumInformation.Papers.MargSurgJM20.eqUnitVec θ) = 1",
+    "statement_sha256": "b98ac52f44d6911923b5ae6c915d753f926d479048452480826df4e18ffc7fe3"
+  },
+  "QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm_eqUnitVec_add": {
+    "file": "QatlibQuantumInformation/Papers/MargSurgJM20/MarginalSurgeryJM.lean",
+    "module": "QatlibQuantumInformation.Papers.MargSurgJM20.MarginalSurgeryJM",
+    "note": "Euclidean norm of the sum of two equatorial unit vectors:\n`‖n(θ₁) + n(θ₂)‖ = 2 cos((θ₂ - θ₁) / 2)` for `0 ≤ θ₂ - θ₁ ≤ π`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "MargSurgJM20"
+      }
+    ],
+    "statement": "theorem blochNorm_eqUnitVec_add : ∀ {θ₁ θ₂ : ℝ},\n  0 ≤ θ₂ - θ₁ →\n    θ₂ - θ₁ ≤ Real.pi →\n      QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm\n          (QatlibQuantumInformation.Papers.MargSurgJM20.eqUnitVec θ₁ +\n            QatlibQuantumInformation.Papers.MargSurgJM20.eqUnitVec θ₂) =\n        2 * Real.cos ((θ₂ - θ₁) / 2)",
+    "statement_sha256": "d5047c9bb692358ec41213c88e8a98ed76dc430337926ca0548a9889dcfb9343"
+  },
+  "QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm_eqUnitVec_sub": {
+    "file": "QatlibQuantumInformation/Papers/MargSurgJM20/MarginalSurgeryJM.lean",
+    "module": "QatlibQuantumInformation.Papers.MargSurgJM20.MarginalSurgeryJM",
+    "note": "Euclidean distance between two equatorial unit vectors:\n`‖n(θ₁) - n(θ₂)‖ = 2 sin((θ₂ - θ₁) / 2)` for `0 ≤ θ₂ - θ₁ ≤ 2π`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "MargSurgJM20"
+      }
+    ],
+    "statement": "theorem blochNorm_eqUnitVec_sub : ∀ {θ₁ θ₂ : ℝ},\n  0 ≤ θ₂ - θ₁ →\n    θ₂ - θ₁ ≤ 2 * Real.pi →\n      QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm\n          (QatlibQuantumInformation.Papers.MargSurgJM20.eqUnitVec θ₁ -\n            QatlibQuantumInformation.Papers.MargSurgJM20.eqUnitVec θ₂) =\n        2 * Real.sin ((θ₂ - θ₁) / 2)",
+    "statement_sha256": "f55cd204ef85da2325fca4a2e428fe9d42c626a793aa2fdaf5de2fbfd0668683"
+  },
+  "QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm_eq_zero_iff": {
+    "file": "QatlibQuantumInformation/Papers/MargSurgJM20/MarginalSurgeryJM.lean",
+    "module": "QatlibQuantumInformation.Papers.MargSurgJM20.MarginalSurgeryJM",
+    "note": "theorem blochNorm_eq_zero_iff : ∀ (v : QatlibQuantumInformation.Papers.MargSurgJM20.Bloch3),\n  QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm v = 0 ↔ v = 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "MargSurgJM20"
+      }
+    ],
+    "statement": "theorem blochNorm_eq_zero_iff : ∀ (v : QatlibQuantumInformation.Papers.MargSurgJM20.Bloch3),\n  QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm v = 0 ↔ v = 0",
+    "statement_sha256": "779f346743ca7718cebcd7e5a2027352f8e2d6b9e73ba76b9067d7c8c7512e4a"
+  },
+  "QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm_neg": {
+    "file": "QatlibQuantumInformation/Papers/MargSurgJM20/MarginalSurgeryJM.lean",
+    "module": "QatlibQuantumInformation.Papers.MargSurgJM20.MarginalSurgeryJM",
+    "note": "theorem blochNorm_neg : ∀ (v : QatlibQuantumInformation.Papers.MargSurgJM20.Bloch3),\n  QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm (-v) = QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm v",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "MargSurgJM20"
+      }
+    ],
+    "statement": "theorem blochNorm_neg : ∀ (v : QatlibQuantumInformation.Papers.MargSurgJM20.Bloch3),\n  QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm (-v) = QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm v",
+    "statement_sha256": "95a9e9ac81733ad790f0835bb7c90d1940f01ac3f4ed4d1fa9d0017d95b6fcb3"
+  },
+  "QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/MargSurgJM20/MarginalSurgeryJM.lean",
+    "module": "QatlibQuantumInformation.Papers.MargSurgJM20.MarginalSurgeryJM",
+    "note": "theorem blochNorm_nonneg : ∀ (v : QatlibQuantumInformation.Papers.MargSurgJM20.Bloch3),\n  0 ≤ QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm v",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "MargSurgJM20"
+      }
+    ],
+    "statement": "theorem blochNorm_nonneg : ∀ (v : QatlibQuantumInformation.Papers.MargSurgJM20.Bloch3),\n  0 ≤ QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm v",
+    "statement_sha256": "982ed3f8f9279c516e2f9787d7d6b12bb4778afd8796008238d789a8cd5f1e19"
+  },
+  "QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm_smul": {
+    "file": "QatlibQuantumInformation/Papers/MargSurgJM20/MarginalSurgeryJM.lean",
+    "module": "QatlibQuantumInformation.Papers.MargSurgJM20.MarginalSurgeryJM",
+    "note": "theorem blochNorm_smul : ∀ (c : ℝ) (v : QatlibQuantumInformation.Papers.MargSurgJM20.Bloch3),\n  QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm (c • v) =\n    |c| * QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm v",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "MargSurgJM20"
+      }
+    ],
+    "statement": "theorem blochNorm_smul : ∀ (c : ℝ) (v : QatlibQuantumInformation.Papers.MargSurgJM20.Bloch3),\n  QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm (c • v) =\n    |c| * QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm v",
+    "statement_sha256": "64e7bb6dce9bdc6c730c2ec57871688e5ee3872f7aa23bb181197efa22a443e9"
+  },
+  "QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm_sq": {
+    "file": "QatlibQuantumInformation/Papers/MargSurgJM20/MarginalSurgeryJM.lean",
+    "module": "QatlibQuantumInformation.Papers.MargSurgJM20.MarginalSurgeryJM",
+    "note": "theorem blochNorm_sq : ∀ (v : QatlibQuantumInformation.Papers.MargSurgJM20.Bloch3),\n  QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm v ^ 2 =\n    QatlibQuantumInformation.Papers.MargSurgJM20.blochNormSq v",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "MargSurgJM20"
+      }
+    ],
+    "statement": "theorem blochNorm_sq : ∀ (v : QatlibQuantumInformation.Papers.MargSurgJM20.Bloch3),\n  QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm v ^ 2 =\n    QatlibQuantumInformation.Papers.MargSurgJM20.blochNormSq v",
+    "statement_sha256": "078a04ee35f2059adf5d67a1044e001203128ead58042d2f8057d0e5f5731d88"
+  },
+  "QatlibQuantumInformation.Papers.MargSurgJM20.corollary1_two_unbiased_iff": {
+    "file": "QatlibQuantumInformation/Papers/MargSurgJM20/MarginalSurgeryJM.lean",
+    "module": "QatlibQuantumInformation.Papers.MargSurgJM20.MarginalSurgeryJM",
+    "note": "**Corollary 1 (Busch 1986; Andrejic–Kunjwal 2020, Sec. II.B.1)**:\nTwo coplanar unbiased binary qubit POVMs of equal purity `η ∈ [0, 1]` at angles `θ₁ ≤ θ₂ ≤ θ₁ + π`\nare jointly measurable if and only if `η * (sin((θ₂ - θ₁)/2) + cos((θ₂ - θ₁)/2)) ≤ 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c003"
+        ],
+        "paper_id": "MargSurgJM20"
+      }
+    ],
+    "statement": "theorem corollary1_two_unbiased_iff : ∀ {θ₁ θ₂ η : ℝ},\n  0 ≤ θ₂ - θ₁ →\n    θ₂ - θ₁ ≤ Real.pi →\n      ∀ (hη0 : 0 ≤ η) (hη1 : η ≤ 1),\n        QatlibQuantumInformation.Concepts.POVM.JointlyMeasurablePair\n            (QatlibQuantumInformation.Papers.MargSurgJM20.unbiasedQubitPOVM η\n              (QatlibQuantumInformation.Papers.MargSurgJM20.eqUnitVec θ₁) hη0 hη1 ⋯)\n            (QatlibQuantumInformation.Papers.MargSurgJM20.unbiasedQubitPOVM η\n              (QatlibQuantumInformation.Papers.MargSurgJM20.eqUnitVec θ₂) hη0 hη1 ⋯) ↔\n          η * (Real.sin ((θ₂ - θ₁) / 2) + Real.cos ((θ₂ - θ₁) / 2)) ≤ 1",
+    "statement_sha256": "f152c526c0b7d026ccc08e7686ba27a48b07133cb083002b6c38cfc7f34576b6"
+  },
+  "QatlibQuantumInformation.Papers.MargSurgJM20.corollary7_N_minus_one_subset_sufficient": {
+    "file": "QatlibQuantumInformation/Papers/MargSurgJM20/MarginalSurgeryJM.lean",
+    "module": "QatlibQuantumInformation.Papers.MargSurgJM20.MarginalSurgeryJM",
+    "note": "**Corollary 7 (Andrejic–Kunjwal 2020, Sec. III.B, Eq. (90))**:\nFor `N ≥ 3`, every `(N - 1)`-element subset (obtained by omitting any `miss : Fin N`) of the `N`\nplanar symmetric qubit POVMs is jointly measurable whenever\n`η ≤ 1 / ((N - 2) * sin(π / (2N)) + sin(π / N))`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MargSurgJM20"
+      }
+    ],
+    "statement": "theorem corollary7_N_minus_one_subset_sufficient : ∀ {N : ℕ},\n  3 ≤ N →\n    ∀ (miss : Fin N) {η : ℝ} (hη0 : 0 ≤ η) (hη1 : η ≤ 1),\n      η * ((↑N - 2) * Real.sin (Real.pi / (2 * ↑N)) + Real.sin (Real.pi / ↑N)) ≤ 1 →\n        QatlibQuantumInformation.Concepts.POVM.JointlyMeasurable fun r =>\n          QatlibQuantumInformation.Papers.MargSurgJM20.planarSymPOVM N η hη0 hη1\n            (QatlibQuantumInformation.Papers.MargSurgJM20.omitIdx miss r)",
+    "statement_sha256": "fc411effb91f666729b937b5e9eb6bc5bb089b77e30c16019db58d648049f9fe"
+  },
+  "QatlibQuantumInformation.Papers.MargSurgJM20.corollary8_N_specker_realization": {
+    "file": "QatlibQuantumInformation/Papers/MargSurgJM20/MarginalSurgeryJM.lean",
+    "module": "QatlibQuantumInformation.Papers.MargSurgJM20.MarginalSurgeryJM",
+    "note": "**Corollary 8 (Andrejic–Kunjwal 2020, Sec. III.B, Eq. (93)): `N`-Specker scenarios on a qubit**:\nFor every integer `N ≥ 3`:\n1. The interval `((N * sin(π / (2N)))⁻¹, ((N - 2) * sin(π / (2N)) + sin(π / N))⁻¹]` is nonempty\n   and lies inside `(0, 1]`.\n2. For every purity `η` in this interval, the `N` planar symmetric qubit POVMs realize an exact\n   `N`-Specker scenario on a single qubit (`dim H = 2`): the full set of `N` POVMs is NOT\n   jointly measurable, while EVERY `(N - 1)`-element subset (and hence every proper subset) IS\n   jointly measurable.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MargSurgJM20"
+      }
+    ],
+    "statement": "theorem corollary8_N_specker_realization : ∀ {N : ℕ},\n  3 ≤ N →\n    have ηMin := 1 / (↑N * Real.sin (Real.pi / (2 * ↑N)));\n    have ηMax := 1 / ((↑N - 2) * Real.sin (Real.pi / (2 * ↑N)) + Real.sin (Real.pi / ↑N));\n    (0 < ηMin ∧ ηMin < ηMax ∧ ηMax ≤ 1) ∧\n      ∀ (η : ℝ) (hη0 : 0 ≤ η) (hη1 : η ≤ 1),\n        ηMin < η →\n          η ≤ ηMax →\n            ¬QatlibQuantumInformation.Concepts.POVM.JointlyMeasurable\n                  (QatlibQuantumInformation.Papers.MargSurgJM20.planarSymPOVM N η hη0 hη1) ∧\n              ∀ (miss : Fin N),\n                QatlibQuantumInformation.Concepts.POVM.JointlyMeasurable fun r =>\n                  QatlibQuantumInformation.Papers.MargSurgJM20.planarSymPOVM N η hη0 hη1\n                    (QatlibQuantumInformation.Papers.MargSurgJM20.omitIdx miss r)",
+    "statement_sha256": "87fd2fb26b618678c4db314e416eea3ad0ea373e32d57ed947fc59355a3fc9af"
+  },
+  "QatlibQuantumInformation.Papers.MargSurgJM20.inner_pauliDot_le_norm_mul_trace": {
+    "file": "QatlibQuantumInformation/Papers/MargSurgJM20/MarginalSurgeryJM.lean",
+    "module": "QatlibQuantumInformation.Papers.MargSurgJM20.MarginalSurgeryJM",
+    "note": "For any positive semidefinite `2 × 2` matrix `M` and any Bloch vector `v`,\n`⟪v · σ, M⟫ ≤ ‖v‖ * Tr(M)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c002"
+        ],
+        "paper_id": "MargSurgJM20"
+      }
+    ],
+    "statement": "theorem inner_pauliDot_le_norm_mul_trace : ∀ (v : QatlibQuantumInformation.Papers.MargSurgJM20.Bloch3) {M : HermitianMat (Fin 2) ℂ},\n  0 ≤ M →\n    inner ℝ (QatlibQuantumInformation.Papers.MargSurgJM20.pauliDot v) M ≤\n      QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm v * M.trace",
+    "statement_sha256": "64e28ef57dd7de9e68664368e4e67da1b74185e5e0679e4a93ca60b35ebac32d"
+  },
+  "QatlibQuantumInformation.Papers.MargSurgJM20.jointlyMeasurable_relabel": {
+    "file": "QatlibQuantumInformation/Papers/MargSurgJM20/MarginalSurgeryJM.lean",
+    "module": "QatlibQuantumInformation.Papers.MargSurgJM20.MarginalSurgeryJM",
+    "note": "**Proposition 1 (Outcome relabeling / permutation invariance)**:\nPermuting the outcomes of each POVM `E i` via a family of bijections `π i : X ≃ X`\npreserves joint measurability.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MargSurgJM20"
+      }
+    ],
+    "statement": "theorem jointlyMeasurable_relabel : ∀ {ι X d : Type} [inst : Fintype X] [inst_1 : Fintype d] [inst_2 : DecidableEq d] (E : ι → POVM X d)\n  (π : ι → Equiv.Perm X),\n  (QatlibQuantumInformation.Concepts.POVM.JointlyMeasurable fun i =>\n      { mats := fun x => (E i).mats ((π i) x), nonneg := ⋯, normalized := ⋯ }) ↔\n    QatlibQuantumInformation.Concepts.POVM.JointlyMeasurable E",
+    "statement_sha256": "7bee8b2a6b25b2763655d0b69975e00d84f4ad02470a1849dbf3ab00963f0458"
+  },
+  "QatlibQuantumInformation.Papers.MargSurgJM20.jointlyMeasurable_subfamily": {
+    "file": "QatlibQuantumInformation/Papers/MargSurgJM20/MarginalSurgeryJM.lean",
+    "module": "QatlibQuantumInformation.Papers.MargSurgJM20.MarginalSurgeryJM",
+    "note": "**Subfamily monotonicity**: any subfamily of a jointly measurable family is jointly measurable.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MargSurgJM20"
+      }
+    ],
+    "statement": "theorem jointlyMeasurable_subfamily : ∀ {ι κ X d : Type} [inst : Fintype X] [inst_1 : Fintype d] [inst_2 : DecidableEq d] (E : ι → POVM X d) (f : κ → ι),\n  QatlibQuantumInformation.Concepts.POVM.JointlyMeasurable E →\n    QatlibQuantumInformation.Concepts.POVM.JointlyMeasurable fun k => E (f k)",
+    "statement_sha256": "649eaf6eecd0c53e874ada6d1a4da715472c77fedd455d80b4abf9f2d7210a98"
+  },
+  "QatlibQuantumInformation.Papers.MargSurgJM20.jointlyMeasurable_transpose": {
+    "file": "QatlibQuantumInformation/Papers/MargSurgJM20/MarginalSurgeryJM.lean",
+    "module": "QatlibQuantumInformation.Papers.MargSurgJM20.MarginalSurgeryJM",
+    "note": "**Proposition 3 (Transpose / anti-unitary invariance)**:\nTransposing all effects `E_i(x) ↦ E_i(x)ᵀ` (reflection in the `xz` plane of the Bloch ball)\npreserves joint measurability.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MargSurgJM20"
+      }
+    ],
+    "statement": "theorem jointlyMeasurable_transpose : ∀ {ι X d : Type} [inst : Fintype X] [inst_1 : Fintype d] [inst_2 : DecidableEq d] (E : ι → POVM X d),\n  QatlibQuantumInformation.Concepts.POVM.JointlyMeasurable E →\n    QatlibQuantumInformation.Concepts.POVM.JointlyMeasurable fun i =>\n      { mats := fun x => QatlibQuantumInformation.Papers.MargSurgJM20.transposeHerm ((E i).mats x), nonneg := ⋯,\n        normalized := ⋯ }",
+    "statement_sha256": "c76e5e1b04e5267c17f481569e2f9f3063ac9f62ad8e015450f3087cc75bac84"
+  },
+  "QatlibQuantumInformation.Papers.MargSurgJM20.jointlyMeasurable_unitary_conj": {
+    "file": "QatlibQuantumInformation/Papers/MargSurgJM20/MarginalSurgeryJM.lean",
+    "module": "QatlibQuantumInformation.Papers.MargSurgJM20.MarginalSurgeryJM",
+    "note": "**Proposition 2 (Unitary equivalence invariance)**:\nSimultaneous unitary conjugation `E_i(x) ↦ U E_i(x) U†` preserves joint measurability.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MargSurgJM20"
+      }
+    ],
+    "statement": "theorem jointlyMeasurable_unitary_conj : ∀ {ι X d : Type} [inst : Fintype X] [inst_1 : Fintype d] [inst_2 : DecidableEq d] (U : ↥𝐔[d]) (E : ι → POVM X d),\n  QatlibQuantumInformation.Concepts.POVM.JointlyMeasurable E →\n    QatlibQuantumInformation.Concepts.POVM.JointlyMeasurable fun i =>\n      { mats := fun x => (HermitianMat.conj ↑U) ((E i).mats x), nonneg := ⋯, normalized := ⋯ }",
+    "statement_sha256": "14582be0b562da135744030963817090a4a70e03669a1872ac89d9214dcd4ded"
+  },
+  "QatlibQuantumInformation.Papers.MargSurgJM20.lemma2_subset_sufficient": {
+    "file": "QatlibQuantumInformation/Papers/MargSurgJM20/MarginalSurgeryJM.lean",
+    "module": "QatlibQuantumInformation.Papers.MargSurgJM20.MarginalSurgeryJM",
+    "note": "**Lemma 2 (Andrejic–Kunjwal 2020, Sec. III.B, Eq. (89))**:\nFor any `M`-element strictly increasing subset `idx : Fin M → Fin N` (`M ≥ 1`) of the `N`\nplanar symmetric qubit POVMs, the subset is jointly measurable whenever\n`η * (∑_{p=0}^{M-2} sin((idx(p+1) - idx(p))π/(2N)) + cos((idx(M-1) - idx(0))π/(2N))) ≤ 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "MargSurgJM20"
+      }
+    ],
+    "statement": "theorem lemma2_subset_sufficient : ∀ {N M : ℕ} (hM : 1 ≤ M) (idx : Fin M → Fin N),\n  StrictMono idx →\n    ∀ {η : ℝ} (hη0 : 0 ≤ η) (hη1 : η ≤ 1),\n      η *\n            (∑ p, Real.sin (↑(↑(idx ⟨↑p + 1, ⋯⟩) - ↑(idx ⟨↑p, ⋯⟩)) * Real.pi / (2 * ↑N)) +\n              Real.cos (↑(↑(idx ⟨M - 1, ⋯⟩) - ↑(idx ⟨0, ⋯⟩)) * Real.pi / (2 * ↑N))) ≤\n          1 →\n        QatlibQuantumInformation.Concepts.POVM.JointlyMeasurable fun r =>\n          QatlibQuantumInformation.Papers.MargSurgJM20.planarSymPOVM N η hη0 hη1 (idx r)",
+    "statement_sha256": "a9238aab022fc964ec475544208889df40c53d48ec3b55a33925ccca316b8298"
+  },
+  "QatlibQuantumInformation.Papers.MargSurgJM20.ncycle_planar_symmetric_realization": {
+    "file": "QatlibQuantumInformation/Papers/MargSurgJM20/MarginalSurgeryJM.lean",
+    "module": "QatlibQuantumInformation.Papers.MargSurgJM20.MarginalSurgeryJM",
+    "note": "**Section III.A (Andrejic–Kunjwal 2020, Eqs. (64)–(66)): `N`-Cycle scenarios on a qubit**:\nFor every `N ≥ 4`:\n1. The interval `((sin(π/N) + cos(π/N))⁻¹, (sin(π/(2N)) + cos(π/(2N)))⁻¹]` is nonempty and\n   lies inside `(0, 1]`.\n2. For every purity `η` in this interval, the `N` planar symmetric qubit POVMs realize the\n   exact `N`-cycle compatibility graph: a pair `{E_j, E_k}` (`j ≠ k`) is jointly measurable if\n   and only if `j` and `k` are cyclically adjacent (`|j - k| = 1` or `|j - k| = N - 1`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "MargSurgJM20"
+      }
+    ],
+    "statement": "theorem ncycle_planar_symmetric_realization : ∀ {N : ℕ},\n  4 ≤ N →\n    have ηLo := 1 / (Real.sin (Real.pi / ↑N) + Real.cos (Real.pi / ↑N));\n    have ηHi := 1 / (Real.sin (Real.pi / (2 * ↑N)) + Real.cos (Real.pi / (2 * ↑N)));\n    (0 < ηLo ∧ ηLo < ηHi ∧ ηHi ≤ 1) ∧\n      ∀ (η : ℝ) (hη0 : 0 ≤ η) (hη1 : η ≤ 1),\n        ηLo < η →\n          η ≤ ηHi →\n            ∀ (j k : Fin N),\n              j ≠ k →\n                (QatlibQuantumInformation.Concepts.POVM.JointlyMeasurablePair\n                    (QatlibQuantumInformation.Papers.MargSurgJM20.planarSymPOVM N η hη0 hη1 j)\n                    (QatlibQuantumInformation.Papers.MargSurgJM20.planarSymPOVM N η hη0 hη1 k) ↔\n                  ↑j + 1 = ↑k ∨ ↑k + 1 = ↑j ∨ ↑j = 0 ∧ ↑k = N - 1 ∨ ↑k = 0 ∧ ↑j = N - 1)",
+    "statement_sha256": "b774fc6b600ef7905da08fa35c370b8ff610ee122e3e9679e882f0a16a8d3d3d"
+  },
+  "QatlibQuantumInformation.Papers.MargSurgJM20.theorem4_necessary": {
+    "file": "QatlibQuantumInformation/Papers/MargSurgJM20/MarginalSurgeryJM.lean",
+    "module": "QatlibQuantumInformation.Papers.MargSurgJM20.MarginalSurgeryJM",
+    "note": "**Theorem 4 part 1 (Andrejic–Kunjwal 2020, Sec. II.B.3, Eq. (26))**:\nLet `E_k(±1) = (I ± η n_k · σ) / 2` (`k = 0, ..., N - 1`) be `N` unbiased binary qubit POVMs\nwith unit Bloch vectors `n_k` (`‖n_k‖ = 1`). If `{E_k}` is jointly measurable and `M` upper-bounds\n`‖∑_k x_k n_k‖` over all sign assignments `x ∈ {±1}^N`, then `N * η ≤ M`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c002"
+        ],
+        "paper_id": "MargSurgJM20"
+      }
+    ],
+    "statement": "theorem theorem4_necessary : ∀ {N : ℕ} (n : Fin N → QatlibQuantumInformation.Papers.MargSurgJM20.Bloch3)\n  (hn : ∀ (k : Fin N), QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm (n k) = 1) {η M : ℝ} (hη0 : 0 ≤ η)\n  (hη1 : η ≤ 1),\n  (∀ (x : Fin N → Bool),\n      QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm (∑ k, (if x k = true then -1 else 1) • n k) ≤ M) →\n    (QatlibQuantumInformation.Concepts.POVM.JointlyMeasurable fun k =>\n        QatlibQuantumInformation.Papers.MargSurgJM20.unbiasedQubitPOVM η (n k) hη0 hη1 ⋯) →\n      ↑N * η ≤ M",
+    "statement_sha256": "66ae14cedeb0754957f7a497bd0a50bf81ecff24c4d3ac0a7700de7c0f43f1a5"
+  },
+  "QatlibQuantumInformation.Papers.MargSurgJM20.theorem5_planar_symmetric_iff": {
+    "file": "QatlibQuantumInformation/Papers/MargSurgJM20/MarginalSurgeryJM.lean",
+    "module": "QatlibQuantumInformation.Papers.MargSurgJM20.MarginalSurgeryJM",
+    "note": "**Theorem 5 (Andrejic–Kunjwal 2020, Sec. II.B.6, Eqs. (32)–(35))**:\nFor every `N ≥ 1`, `N` planar symmetric binary qubit POVMs of sharpness `η ∈ [0, 1]` are jointly\nmeasurable if and only if `η ≤ 1 / (N * sin(π / (2N)))`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002",
+          "c004"
+        ],
+        "paper_id": "MargSurgJM20"
+      }
+    ],
+    "statement": "theorem theorem5_planar_symmetric_iff : ∀ {N : ℕ},\n  1 ≤ N →\n    ∀ {η : ℝ} (hη0 : 0 ≤ η) (hη1 : η ≤ 1),\n      QatlibQuantumInformation.Concepts.POVM.JointlyMeasurable\n          (QatlibQuantumInformation.Papers.MargSurgJM20.planarSymPOVM N η hη0 hη1) ↔\n        η ≤ 1 / (↑N * Real.sin (Real.pi / (2 * ↑N)))",
+    "statement_sha256": "b69902c83f6a089c67f6cad576469b0d554732b8ebcfaa3747ebc63144873e51"
+  },
+  "QatlibQuantumInformation.Papers.MargSurgJM20.theorem7_coplanar_sufficient": {
+    "file": "QatlibQuantumInformation/Papers/MargSurgJM20/MarginalSurgeryJM.lean",
+    "module": "QatlibQuantumInformation.Papers.MargSurgJM20.MarginalSurgeryJM",
+    "note": "**Theorem 7 (Andrejic–Kunjwal 2020, Sec. IV, Eqs. (94)–(99))**:\nLet `E_k(±1) = (I ± η n(α_k) · σ) / 2` (`k = 0, ..., N - 1`, `N ≥ 1`) be coplanar unbiased\nbinary qubit POVMs of common purity `η ∈ [0, 1]` with ordered angles\n`0 ≤ α₀ ≤ α₁ ≤ ... ≤ α_{N-1} ≤ α₀ + π`. Then they are jointly measurable whenever\n`η * (∑_{p=0}^{N-2} sin((α_{p+1} - α_p)/2) + cos((α_{N-1} - α₀)/2)) ≤ 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "MargSurgJM20"
+      }
+    ],
+    "statement": "theorem theorem7_coplanar_sufficient : ∀ {N : ℕ} (hN : 1 ≤ N) (α : Fin N → ℝ),\n  Monotone α →\n    α ⟨N - 1, ⋯⟩ - α ⟨0, ⋯⟩ ≤ Real.pi →\n      ∀ {η : ℝ} (hη0 : 0 ≤ η) (hη1 : η ≤ 1),\n        η * (∑ p, Real.sin ((α ⟨↑p + 1, ⋯⟩ - α ⟨↑p, ⋯⟩) / 2) + Real.cos ((α ⟨N - 1, ⋯⟩ - α ⟨0, ⋯⟩) / 2)) ≤ 1 →\n          QatlibQuantumInformation.Concepts.POVM.JointlyMeasurable fun k =>\n            QatlibQuantumInformation.Papers.MargSurgJM20.unbiasedQubitPOVM η\n              (QatlibQuantumInformation.Papers.MargSurgJM20.eqUnitVec (α k)) hη0 hη1 ⋯",
+    "statement_sha256": "d20d3bf02eb916395f720f20af56348063e6a6f0716581790e3e126c7e561571"
+  },
+  "QatlibQuantumInformation.Papers.MargSurgJM20.theorem8_general_sufficient": {
+    "file": "QatlibQuantumInformation/Papers/MargSurgJM20/MarginalSurgeryJM.lean",
+    "module": "QatlibQuantumInformation.Papers.MargSurgJM20.MarginalSurgeryJM",
+    "note": "**Theorem 8 (Andrejic–Kunjwal 2020, Sec. IV, Eqs. (102)–(110))**:\nLet `E_k(±1) = ((1 ± b_k) I ± a_k · σ) / 2` (`k = 0, ..., N - 1`, `N ≥ 1`) be `N` arbitrary\n(possibly biased, non-coplanar) binary qubit POVMs ordered with non-decreasing non-negative bias\n`0 ≤ b₀ ≤ b₁ ≤ ... ≤ b_{N-1}`. If\n`‖a₀ + a_{N-1}‖ + ∑_{p=0}^{N-2} ‖a_p - a_{p+1}‖ ≤ 2 (1 - b_{N-1})`,\nthen the family `{E_k}` is jointly measurable via the explicit `2N`-outcome cyclic parent POVM `Gs`\nof Eqs. (104)–(105).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "MargSurgJM20"
+      }
+    ],
+    "statement": "theorem theorem8_general_sufficient : ∀ {N : ℕ} (hN : 1 ≤ N) (b : Fin N → ℝ) (a : Fin N → QatlibQuantumInformation.Papers.MargSurgJM20.Bloch3),\n  (∀ (k : Fin N), 0 ≤ b k) →\n    Monotone b →\n      ∀ (hvalid : ∀ (k : Fin N), QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm (a k) ≤ 1 - |b k|),\n        QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm (a ⟨0, ⋯⟩ + a ⟨N - 1, ⋯⟩) +\n              ∑ p, QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm (a ⟨↑p, ⋯⟩ - a ⟨↑p + 1, ⋯⟩) ≤\n            2 * (1 - b ⟨N - 1, ⋯⟩) →\n          QatlibQuantumInformation.Concepts.POVM.JointlyMeasurable fun k =>\n            QatlibQuantumInformation.Papers.MargSurgJM20.binaryQubitPOVM (b k) (a k) ⋯",
+    "statement_sha256": "7d352fcaa976ba5d36f48cd213de092d2497c0c6fb6a7648baa48e2056736563"
+  },
+  "QatlibQuantumInformation.Papers.MargSurgJM20.theorem8_unbiased_sufficient": {
+    "file": "QatlibQuantumInformation/Papers/MargSurgJM20/MarginalSurgeryJM.lean",
+    "module": "QatlibQuantumInformation.Papers.MargSurgJM20.MarginalSurgeryJM",
+    "note": "**Unbiased specialization of Theorem 8 (Eq. (103) with `b_k = 0`)**:\nFor any `N ≥ 1` unbiased binary qubit POVMs with Bloch vectors `a : Fin N → Bloch3`,\nif `‖a₀ + a_{N-1}‖ + ∑_{p=0}^{N-2} ‖a_p - a_{p+1}‖ ≤ 2`, then they are jointly measurable.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "MargSurgJM20"
+      }
+    ],
+    "statement": "theorem theorem8_unbiased_sufficient : ∀ {N : ℕ} (hN : 1 ≤ N) (a : Fin N → QatlibQuantumInformation.Papers.MargSurgJM20.Bloch3)\n  (hvalid : ∀ (k : Fin N), QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm (a k) ≤ 1 - |0|),\n  QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm (a ⟨0, ⋯⟩ + a ⟨N - 1, ⋯⟩) +\n        ∑ p, QatlibQuantumInformation.Papers.MargSurgJM20.blochNorm (a ⟨↑p, ⋯⟩ - a ⟨↑p + 1, ⋯⟩) ≤\n      2 →\n    QatlibQuantumInformation.Concepts.POVM.JointlyMeasurable fun k =>\n      QatlibQuantumInformation.Papers.MargSurgJM20.binaryQubitPOVM 0 (a k) ⋯",
+    "statement_sha256": "5faf955d9727b608682ef4951f196978973e8aa6d0436bfba9bffeaf0e4fa4a9"
+  },
+  "QatlibQuantumInformation.Papers.MargSurgJM20.transposeHerm_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/MargSurgJM20/MarginalSurgeryJM.lean",
+    "module": "QatlibQuantumInformation.Papers.MargSurgJM20.MarginalSurgeryJM",
+    "note": "theorem transposeHerm_nonneg : ∀ {d : Type u_1} [inst : Fintype d] [inst_1 : DecidableEq d] {A : HermitianMat d ℂ},\n  0 ≤ A → 0 ≤ QatlibQuantumInformation.Papers.MargSurgJM20.transposeHerm A",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MargSurgJM20"
+      }
+    ],
+    "statement": "theorem transposeHerm_nonneg : ∀ {d : Type u_1} [inst : Fintype d] [inst_1 : DecidableEq d] {A : HermitianMat d ℂ},\n  0 ≤ A → 0 ≤ QatlibQuantumInformation.Papers.MargSurgJM20.transposeHerm A",
+    "statement_sha256": "206b30df169de85a605062599d5605296257ca317cb0e72452d07b8ca1ac00be"
   },
   "QatlibQuantumInformation.Papers.MultiQMAEUR23.MultipartiteScenario.c_pos": {
     "file": "QatlibQuantumInformation/Papers/MultiQMAEUR23/MultipartiteQMAEUR.lean",

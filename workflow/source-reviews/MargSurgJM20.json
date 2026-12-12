@@ -1,0 +1,111 @@
+{
+  "paper_id": "MargSurgJM20",
+  "source_sha256": "86181d5a440182d3cd73f47de16a69b0e43b3a5361975a79a723cd51219ec32e",
+  "library_commit": "1d89e2897b5b47421886f4f093eea8f3363956d7",
+  "dimensions": {
+    "math": {
+      "target": "Geometric symmetries of joint measurability (Propositions 1-3), general necessary condition (Theorem 4 part 1) and pairwise Busch characterization (Corollary 1), exact N planar symmetric threshold (Theorem 5), N-cycle single-qubit realization for all N >= 4 (Sec. III.A), marginal-surgery M-subset and (N-1)-subset thresholds and N-Specker single-qubit realization for all N >= 3 (Lemma 2, Corollaries 7-8), and general sufficient conditions for coplanar and arbitrary biased binary qubit POVMs (Theorems 7-8).",
+      "boundary": "Formally proves all general mathematical theorems (Propositions 1-3, Corollary 1, Theorem 4 part 1, Theorem 5 iff, Sec. III.A N-cycle for all N >= 4, Lemma 2, Corollaries 7-8 N-Specker for all N >= 3, and Theorems 7-8) directly against Qatlib POVM and Concepts.POVM.JointlyMeasurable without axioms or placeholders. Section V's case-by-case catalog of miscellaneous 4-, 5-, and 6-vertex hypergraphs (and numerical SDP checks for N = 4) is outside the formalized general theorem scope.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.MargSurgJM20.blochEffect_nonneg_iff": {
+              "coverage": "full",
+              "note": "Exact qubit effect positivity."
+            },
+            "QatlibQuantumInformation.Papers.MargSurgJM20.jointlyMeasurable_relabel": {
+              "coverage": "full",
+              "note": "Proposition 1 (outcome relabeling)."
+            },
+            "QatlibQuantumInformation.Papers.MargSurgJM20.jointlyMeasurable_unitary_conj": {
+              "coverage": "full",
+              "note": "Proposition 2 (unitary conjugation)."
+            },
+            "QatlibQuantumInformation.Papers.MargSurgJM20.jointlyMeasurable_transpose": {
+              "coverage": "full",
+              "note": "Proposition 3 (transpose reflection)."
+            },
+            "QatlibQuantumInformation.Papers.MargSurgJM20.theorem4_necessary": {
+              "coverage": "full",
+              "note": "Theorem 4 part 1 (Eq. 26)."
+            },
+            "QatlibQuantumInformation.Papers.MargSurgJM20.corollary1_two_unbiased_iff": {
+              "coverage": "full",
+              "note": "Corollary 1 (exact pairwise Busch iff)."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.MargSurgJM20.theorem5_planar_symmetric_iff": {
+              "coverage": "full",
+              "note": "Theorem 5 (exact iff for N planar symmetric POVMs)."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.MargSurgJM20.ncycle_planar_symmetric_realization": {
+              "coverage": "full",
+              "note": "Sec. III.A exact single-qubit N-cycle realization for all N >= 4."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.MargSurgJM20.lemma2_subset_sufficient": {
+              "coverage": "full",
+              "note": "Lemma 2 (Eq. 89)."
+            },
+            "QatlibQuantumInformation.Papers.MargSurgJM20.corollary7_N_minus_one_subset_sufficient": {
+              "coverage": "full",
+              "note": "Corollary 7 (Eq. 90)."
+            },
+            "QatlibQuantumInformation.Papers.MargSurgJM20.corollary8_N_specker_realization": {
+              "coverage": "full",
+              "note": "Corollary 8 (Eq. 93) N-Specker realization for all N >= 3."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.MargSurgJM20.theorem7_coplanar_sufficient": {
+              "coverage": "full",
+              "note": "Theorem 7 (Eqs. 94-99)."
+            },
+            "QatlibQuantumInformation.Papers.MargSurgJM20.theorem8_general_sufficient": {
+              "coverage": "full",
+              "note": "Theorem 8 (Eqs. 102-110)."
+            },
+            "QatlibQuantumInformation.Papers.MargSurgJM20.theorem8_unbiased_sufficient": {
+              "coverage": "full",
+              "note": "Unbiased specialization of Theorem 8."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "The paper proves exact finite-N compatibility thresholds and constructions without asymptotic scaling claims."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "The paper studies POVM operator compatibility without quantum gate circuit constructions."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "The paper does not analyze quantum circuit or algorithmic resource costs."
+    }
+  }
+}

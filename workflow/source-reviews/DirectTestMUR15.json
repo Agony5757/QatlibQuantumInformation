@@ -1,0 +1,93 @@
+{
+  "paper_id": "DirectTestMUR15",
+  "source_sha256": "3d92175816554068c5c9f57f3e95882f6ed5663d56f878a2509d5bd76cae27bb",
+  "library_commit": "1d89e2897b5b47421886f4f093eea8f3363956d7",
+  "dimensions": {
+    "math": {
+      "target": "Direct Lueders error and disturbance identities for commuting observables (Eqs. 5-6), Wasserstein 2-distance lower bound and two-outcome exact formula, qubit worst-case distance Delta^2 = 2||a - c||, state-independent error-distance relations (Vienna/Toronto specializations), and Branciard circle bound strengthening.",
+      "boundary": "Formally proves Eqs. (5)-(6) in arbitrary finite-dimensional Hilbert spaces, proves the Wasserstein 2-distance coupling lower bound and exact +-1 binary formula, proves the exact qubit worst-case distance and state-independent error-distance relations, and proves Branciard's circle strengthening. Experimental data-analysis commentary on specific photonic/neutron implementations is outside the mathematical claim scope.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.DirectTestMUR15.eq5_direct_lueders_error": {
+              "coverage": "full",
+              "note": "Eq. (5) direct Lueders error identity."
+            },
+            "QatlibQuantumInformation.Papers.DirectTestMUR15.eq6_direct_sequential_disturbance": {
+              "coverage": "full",
+              "note": "Eq. (6) direct sequential disturbance identity."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.DirectTestMUR15.commuting_rms_ge_wasserstein": {
+              "coverage": "full",
+              "note": "Wasserstein 2-distance <= RMS error for commuting A, C."
+            },
+            "QatlibQuantumInformation.Papers.DirectTestMUR15.two_outcome_wasserstein_sq": {
+              "coverage": "full",
+              "note": "Exact two-outcome Wasserstein 2-distance squared."
+            },
+            "QatlibQuantumInformation.Papers.DirectTestMUR15.qubit_worst_case_distance_sq": {
+              "coverage": "full",
+              "note": "Exact qubit worst-case distance Delta(A, C)^2 = 2||a - c||."
+            },
+            "QatlibQuantumInformation.Papers.DirectTestMUR15.qubit_error_distance_relations": {
+              "coverage": "full",
+              "note": "State-independent qubit error-distance relations."
+            },
+            "QatlibQuantumInformation.Papers.DirectTestMUR15.branciard_circle_implies_linear_bound": {
+              "coverage": "full",
+              "note": "Branciard circle bound implies d_Z + d_X >= 2 - sqrt(2)."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "The paper derives exact finite-dimensional error/disturbance relations without asymptotic scaling claims."
+    },
+    "circuit": {
+      "target": "Supplemental Material 3-qubit Lund-Wiseman weak-measurement quantum circuit (8x8 unitary construction, exact 8-outcome output probabilities, and weak-vs-strong disturbance equivalence Eq. 7).",
+      "boundary": "Formally constructs both 3-qubit interaction unitaries and their composite circuit in Matrix.unitaryGroup (Fin 2 x Fin 2 x Fin 2) C, proves unitarity of every gate and the full circuit, proves exact closed-form probabilities for all 8 computational-basis outcomes for arbitrary pure qubit inputs, and proves exact state-independent equivalence between the weak-valued Lund-Wiseman reconstruction and strong-measurement disturbance (Eq. 7).",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.DirectTestMUR15.lwWeakXUnitary_mem_unitaryGroup": {
+              "coverage": "full",
+              "note": "Unitarity of weak-X 3-qubit gate."
+            },
+            "QatlibQuantumInformation.Papers.DirectTestMUR15.lwApproxZUnitary_mem_unitaryGroup": {
+              "coverage": "full",
+              "note": "Unitarity of approximate-Z 3-qubit gate."
+            },
+            "QatlibQuantumInformation.Papers.DirectTestMUR15.lundWisemanCircuit_mem_unitaryGroup": {
+              "coverage": "full",
+              "note": "Unitarity of full 3-qubit Lund-Wiseman circuit."
+            },
+            "QatlibQuantumInformation.Papers.DirectTestMUR15.supplement_eight_outcome_prob": {
+              "coverage": "full",
+              "note": "Exact 8-outcome circuit probabilities (Supplement p. 8)."
+            },
+            "QatlibQuantumInformation.Papers.DirectTestMUR15.supplement_weak_vs_strong_disturbance": {
+              "coverage": "full",
+              "note": "Exact weak-vs-strong disturbance equivalence (Supplement Eq. 7)."
+            }
+          }
+        }
+      }
+    },
+    "resource": {
+      "claims": {},
+      "reason": "The paper analyzes a fixed 3-qubit test circuit without asymptotic gate/resource cost bounds."
+    }
+  }
+}

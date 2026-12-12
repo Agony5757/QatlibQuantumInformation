@@ -1,4 +1,43 @@
 {
+  "AccelMultiEUR20": {
+    "arxiv_id": "2004.09736",
+    "authors": [
+      "Chen Qian",
+      "Ya-Dong Wu",
+      "Jia-Wei Ji",
+      "Yunlong Xiao",
+      "Barry C. Sanders"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "doi": "10.1103/PhysRevD.102.096009",
+    "file": "metadata/papers/AccelMultiEUR20.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.AccelMultiEUR20.AcceleratedMultipleEUR"
+    ],
+    "supplemental_results": 0,
+    "theorems": 14,
+    "title": "Multiple uncertainty relation for accelerated quantum information",
+    "year": "2020"
+  },
+  "AntiCommEUR08": {
+    "arxiv_id": "0710.1185",
+    "authors": [
+      "Stephanie Wehner",
+      "Andreas Winter"
+    ],
+    "cited_by": [],
+    "claims": 5,
+    "doi": "10.1063/1.2943685",
+    "file": "metadata/papers/AntiCommEUR08.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommutingEUR"
+    ],
+    "supplemental_results": 0,
+    "theorems": 28,
+    "title": "Higher entropic uncertainty relations for anti-commuting observables",
+    "year": "2008"
+  },
   "AsympEUR15": {
     "arxiv_id": "1412.7065",
     "authors": [
@@ -38,6 +77,22 @@
     "theorems": 44,
     "title": "Optimal cloning of qubits given by arbitrary axisymmetric distribution on Bloch sphere",
     "year": "2010"
+  },
+  "BellUncert24": {
+    "arxiv_id": "2305.13006",
+    "authors": [
+      "Li-Yi Hsu"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "file": "metadata/papers/BellUncert24.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.BellUncert24.BellUncertaintyLink"
+    ],
+    "supplemental_results": 0,
+    "theorems": 37,
+    "title": "Statistical link between Bell nonlocality and uncertainty relations",
+    "year": "2024"
   },
   "BiasedEUR23": {
     "arxiv_id": "2305.09753",
@@ -126,6 +181,24 @@
     "theorems": 15,
     "title": "Uncertainty Relation for the Discrete Fourier Transform",
     "year": "2008"
+  },
+  "DirectTestMUR15": {
+    "arxiv_id": "1407.7752",
+    "authors": [
+      "Paul Busch",
+      "Neil Stevens"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "doi": "10.1103/PhysRevLett.114.070402",
+    "file": "metadata/papers/DirectTestMUR15.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.DirectTestMUR15.DirectMeasurementUR"
+    ],
+    "supplemental_results": 0,
+    "theorems": 15,
+    "title": "Direct tests of measurement uncertainty relations: what it takes",
+    "year": "2015"
   },
   "DiscordUpper12": {
     "arxiv_id": "1111.3837",
@@ -294,6 +367,24 @@
     "theorems": 13,
     "title": "Joint measurability, steering and entropic uncertainty",
     "year": "2015"
+  },
+  "MargSurgJM20": {
+    "arxiv_id": "2003.00785",
+    "authors": [
+      "Nikola Andrejic",
+      "Ravi Kunjwal"
+    ],
+    "cited_by": [],
+    "claims": 5,
+    "doi": "10.1103/PhysRevResearch.2.043147",
+    "file": "metadata/papers/MargSurgJM20.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.MargSurgJM20.MarginalSurgeryJM"
+    ],
+    "supplemental_results": 0,
+    "theorems": 28,
+    "title": "Joint measurability structures realizable with qubit measurements: incompatibility via marginal surgery",
+    "year": "2020"
   },
   "MultiQMAEUR23": {
     "arxiv_id": "2307.13202",
