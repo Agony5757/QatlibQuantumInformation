@@ -1,0 +1,85 @@
+{
+  "paper_id": "StrongerUR25",
+  "source_sha256": "60ffa55a25af8ba462507abbcbc6b1642ff2e46a17841a8480e226202819c3a1",
+  "library_commit": "efa96109f84277d2eb751717b7c2557f7f323a24",
+  "dimensions": {
+    "math": {
+      "target": "Maccone-Pati stronger uncertainty relations (Eqs. 3-4), their complete eigenstate collapse to tautologies (Eqs. 5-15), and the equivalent real-covariance variance-sum bound (Eq. 16).",
+      "boundary": "Proves every mathematical claim of arXiv:2503.09201v1 (Eqs. 3-16) on arbitrary complex inner product spaces for symmetric linear observables without extra axioms, plus a concrete qubit witness.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.StrongerUR25.maccone_pati_first_ineq": {
+              "coverage": "full",
+              "note": "Proves the first Maccone-Pati stronger uncertainty relation Eq. (3) for both signs."
+            },
+            "QatlibQuantumInformation.Papers.StrongerUR25.maccone_pati_second_ineq": {
+              "coverage": "full",
+              "note": "Proves the second Maccone-Pati stronger uncertainty relation Eq. (4) for any unit orthogonal vector."
+            },
+            "QatlibQuantumInformation.Papers.StrongerUR25.maccone_pati_second_variance_ineq": {
+              "coverage": "full",
+              "note": "Proves the variance form of Eq. (4): Var(A) + Var(B) >= (1/2) Var(A + B)."
+            },
+            "QatlibQuantumInformation.Papers.StrongerUR25.maccone_pati_second_av_eq": {
+              "coverage": "full",
+              "note": "Identifies the optimal Aharonov-Vaidman vector achieving (1/2) Var(A + B) in Eq. (4)."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.StrongerUR25.eigenstate_matrix_element_eq": {
+              "coverage": "full",
+              "note": "Proves Eq. (9) reducing <b|A +- i B|psi_perp> to <b|A|psi_perp>."
+            },
+            "QatlibQuantumInformation.Papers.StrongerUR25.eigenstate_first_ineq_collapse": {
+              "coverage": "full",
+              "note": "Proves Eqs. (5)-(12) showing collapse of the first Maccone-Pati inequality on eigenstates of B."
+            },
+            "QatlibQuantumInformation.Papers.StrongerUR25.eigenstate_first_ineq_trivial_solutions": {
+              "coverage": "full",
+              "note": "Proves both trivial endpoint choices (Var_b(A) = Var_b(A) and 0 <= Var_b(A)) in Eq. (12)."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.StrongerUR25.eigenstate_second_ineq_collapse": {
+              "coverage": "full",
+              "note": "Proves Eqs. (13)-(15) showing collapse of the second Maccone-Pati inequality to Var_b(A) >= (1/2) Var_b(A)."
+            }
+          }
+        },
+        "c004": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.StrongerUR25.variance_add_eq_and_real_cov_bound": {
+              "coverage": "full",
+              "note": "Proves Eq. (16): Var(A) + Var(B) >= 2 |Re Cov(A, B)|."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "The paper establishes exact Hilbert-space algebraic identities and variance inequalities without asymptotic scaling or complexity claims."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "The paper treats abstract symmetric observables on a Hilbert space without specifying quantum circuits or gate decompositions."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "The paper makes no query, gate, sample, or physical resource-cost claims."
+    }
+  }
+}

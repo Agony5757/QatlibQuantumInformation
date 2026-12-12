@@ -1,0 +1,439 @@
+{
+  "id": "SkewInfoUR24",
+  "cite_key": "SkewInfoUR24",
+  "title": "State-dependent and state-independent uncertainty relations for skew information and standard deviation",
+  "authors": [
+    "Sahil"
+  ],
+  "year": "2024",
+  "arxiv_id": "2402.03159",
+  "summary": "Derives finite-dimensional state-dependent uncertainty equalities for arbitrary (not necessarily Hermitian) operators on mixed quantum states (Theorem 1), Wigner-Yanase and Wigner-Yanase-Dyson skew-information product uncertainty equalities and commutator lower bounds (Theorem 2, Corollary 1), Hermitian/anti-Hermitian decompositions (Theorem 3), state-independent lower bounds for sums of Wigner-Yanase skew information, pure-state variances, and quantum-channel coherence via a bipartite purification operator (Theorems 4-6, Corollary 2), and generalized metric-adjusted skew-information and qubit spin-triple relations (Theorem 7, Corollary 3, Eq. 73). Our formalization also exhibits a machine-checked C^4 counterexample confirming a boundary defect in Appendix D's claim that absence of a common eigenstate suffices for a 1-dimensional kernel.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2402.03159v3",
+    "version": "v3",
+    "sha256": "b19a7b0d3a310eea590968a8b344b1cd3f4760ea8e36fc6c85d3e3e14edf19ce"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. II.A, Theorem 1, Eqs. (6)-(9), pp. 2-3",
+      "statement": "For any mixed state rho and any two arbitrary (not necessarily Hermitian) finite-dimensional operators A, B, exact state-dependent product and sum uncertainty equalities express Delta_rho A * Delta_rho B and (Delta_rho A)^2 + (Delta_rho B)^2 in terms of the mixed-state covariance/commutator and an orthogonal complement norm.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. II.B, Theorem 2 & Corollary 1, Eqs. (16)-(23), pp. 3-4",
+      "statement": "For any density matrix rho and arbitrary finite-dimensional operators A, B, the Wigner-Yanase-Dyson skew information I_rho^alpha (in particular the Wigner-Yanase skew information I_rho at alpha = 1/2) satisfies an exact product uncertainty equality and the commutator lower bound I_rho(A) I_rho(B) >= (1/4) |Tr(rho [A, B])|^2 when specialized to compatible commutator forms.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. II.C, Theorem 3, Eqs. (27)-(32), pp. 4-5",
+      "statement": "Decomposing any non-Hermitian operator A = A_R + i A_I into Hermitian parts A_R = (A + A^dagger)/2 and A_I = (A - A^dagger)/(2i) yields exact additive/commutator decompositions of operator variance (Delta_rho A)^2 and Wigner-Yanase skew information I_rho(A).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Sec. III.A-B & Appendix D, Theorems 4-5 & Corollary 2, Eqs. (35)-(53), pp. 5-7, 13-14",
+      "statement": "Via the bipartite purification vector |sqrt(rho)> and Hamiltonian H_M = sum_k (A_k otimes I - I otimes A_k^T)^2, the sum of Wigner-Yanase skew informations satisfies sum_k I_rho(A_k) = (1/2) <sqrt(rho)|H_M|sqrt(rho)>, yielding state-independent ground-eigenvalue and first-excited-eigenvalue lower bounds (and pure-state variance bounds) whose nontriviality relies on the dimension of ker(H_M).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Sec. III.C, Theorem 6, Eqs. (54)-(58), pp. 7-8",
+      "statement": "Viewing Wigner-Yanase skew information over Kraus operators {K_i} as a channel coherence measure C_Phi(rho) = sum_i I_rho(K_i), collections of quantum channels obey state-independent ground- and excited-eigenvalue lower bounds on sum_m C_{Phi_m}(rho).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "Sec. IV-VI, Theorem 7, Corollary 3, Eq. (73), pp. 8-12",
+      "statement": "Metric-adjusted generalized skew informations (including quantum Fisher information) satisfy analogous state-dependent and state-independent relations; on qubits, the three Pauli spin observables satisfy the state-independent variance-sum identity (Delta sigma_x)^2 + (Delta sigma_y)^2 + (Delta sigma_z)^2 = 3 - |r|^2; and Wigner-Yanase-Dyson skew information can be measured via a weak-value protocol.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.mixed_product_uncertainty_equality",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves Theorem 1 product uncertainty equality for arbitrary non-Hermitian operators on mixed states."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.mixed_product_uncertainty_equality_nontrivial",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves the normalized nontrivial form of Theorem 1 product uncertainty equality when Delta_rho A > 0 and Delta_rho B > 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.mixed_sum_uncertainty_equality",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves the Theorem 1 mixed-state sum uncertainty equality for arbitrary operators."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.wy_product_uncertainty_equality",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves Theorem 2 product uncertainty equality for Wigner-Yanase skew information (alpha = 1/2)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.wy_product_uncertainty_corollary",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves Corollary 1 commutator lower bound on the product of Wigner-Yanase skew informations (alpha = 1/2)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.herm_imag_decomp",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves the Cartesian decomposition A = A_R + i A_I into Hermitian components."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.opVar_hermitian_decomp",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves Theorem 3 variance decomposition of a non-Hermitian operator into its Hermitian parts."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo_hermitian_decomp",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves Theorem 3 Wigner-Yanase skew-information decomposition of a non-Hermitian operator."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo_bipartite_hermitian_eq",
+      "claims": [
+        "c004"
+      ],
+      "note": "Proves the single-operator bipartite purification identity I_rho(A) = (1/2) <sqrt(rho)|(A otimes I - I otimes A^T)^2|sqrt(rho)>."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.sum_wySkewInfo_bipartite_eq",
+      "claims": [
+        "c004"
+      ],
+      "note": "Proves the multi-operator bipartite purification identity sum_k I_rho(A_k) = (1/2) <sqrt(rho)|H_M|sqrt(rho)>."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.state_independent_wy_ground_bound",
+      "claims": [
+        "c004"
+      ],
+      "note": "Proves the state-independent ground-eigenvalue lower bound on sum_k I_rho(A_k) (Theorem 5)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.state_independent_wy_excited_bound",
+      "claims": [
+        "c004"
+      ],
+      "note": "Proves the tightened first-excited-eigenvalue lower bound sum_k I_rho(A_k) >= (lambda_1 / 2)(1 - (Tr sqrt(rho))^2 / d) under the sharp 1-dimensional joint-commutant hypothesis (Theorem 5 & repaired Appendix D)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.state_independent_pure_variance_bound",
+      "claims": [
+        "c004"
+      ],
+      "note": "Proves Corollary 2: specialization of the state-independent skew-information bound to pure-state variance sums."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.state_independent_channel_coherence_bounds",
+      "claims": [
+        "c005"
+      ],
+      "note": "Proves Theorem 6: state-independent ground- and excited-eigenvalue lower bounds on quantum-channel coherence sums."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.qubit_spin_variance_sum_eq",
+      "claims": [
+        "c006"
+      ],
+      "note": "Proves Eq. (73): for any qubit density matrix rho, Var_rho(sigma_x) + Var_rho(sigma_y) + Var_rho(sigma_z) = 3 - (<sigma_x>^2 + <sigma_y>^2 + <sigma_z>^2) >= 2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.appendix_d_no_common_eigenstate_counterexample",
+      "claims": [],
+      "supplemental": "s002",
+      "note": "Explicit machine-checked C^4 counterexample (A_1 = sigma_x oplus sigma_x, A_2 = sigma_z oplus sigma_z, rho = diag(1/2, 1/2, 0, 0)) refuting Appendix D's claim that having no common eigenstate forces a 1-dimensional kernel for H_M."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.opStdDev_sq",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Helper identity (opStdDev rho A)^2 = opVar rho A."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.opVar_hermitian",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Helper identity for variance of a Hermitian matrix on a mixed state."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.opVar_nonneg",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Nonnegativity of mixed-state operator variance opVar rho A >= 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.opVar_smul_real",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Quadratic real scaling opVar rho (c • A) = c^2 * opVar rho A."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.pure_sqrt_eq_self",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Helper lemma: for a rank-1 idempotent density matrix rho^2 = rho, sqrt(rho) = rho."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.trace_centered_conjTranspose_mul",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Centered matrix trace identity Tr((A - <A>I)^dagger (B - <B>I) rho) = Tr(A^dagger B rho) - conj(<A>) <B>."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.trace_centered_mul_conjTranspose",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Centered matrix trace identity Tr((A - <A>I) (B - <B>I)^dagger rho)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.trace_conjTranspose_mul_mul_state_nonneg",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Positivity Re Tr(X^dagger X rho) >= 0 for any operator X and density matrix rho."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.trace_conjTranspose_mul_self_nonneg",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Positivity Re Tr(X^dagger X) >= 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.trace_mul_conjTranspose_mul_state_nonneg",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Positivity Re Tr(X X^dagger rho) >= 0 for any operator X and density matrix rho."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo_eq_trace_sub",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Trace-difference representation I_rho(A) = (1/2) Re Tr((A^dagger A + A A^dagger) rho) - Re Tr(A^dagger sqrt(rho) A sqrt(rho))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo_le_opVar",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Fundamental upper bound I_rho(A) <= opVar rho A."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo_nonneg",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Nonnegativity I_rho(A) >= 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo_pure_eq_opVar",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Equality I_rho(A) = opVar rho A on pure (idempotent) states."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.bipDiffOp_mulVec_maxEntVec",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Action of (A otimes I - I otimes A^T) on the maximally entangled vector vanishes iff A commutes with I (identically 0 for Hermitian/general A)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.bipDiffOp_mulVec_sqrtPurifVec",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Identifies (A otimes I - I otimes A^T) |sqrt(rho)> with the vectorization of [A, sqrt(rho)]."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.inner_maxEntVec_sqrtPurifVec",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Inner product <Phi^+|sqrt(rho)> = Tr(sqrt(rho)) / sqrt(d)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.sqrtPurifVec_norm_sq",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Unit normalization || |sqrt(rho)> ||^2 = Tr(rho) = 1."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "Finite-dimensional mixed-state matrix trace positivity, variance/skew-information basic properties (nonnegativity, pure-state equality, I_rho <= Var_rho), and bipartite purification vectorization identities supporting Theorems 1-6.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "s002",
+      "statement": "Machine-checked C^4 counterexample with A_1 = sigma_x oplus sigma_x, A_2 = sigma_z oplus sigma_z, and rho = diag(1/2, 1/2, 0, 0): A_1 and A_2 share no common eigenstate, yet I_rho(A_1) + I_rho(A_2) = 0 while 1 - (Tr sqrt(rho))^2 / 4 = 1/2 > 0, proving that Appendix D requires a 1-dimensional joint commutant rather than merely no common eigenstate.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c004"
+      ],
+      "classification": "boundary",
+      "summary": "Appendix D argues that if Hermitian observables {A_k} have no common eigenstate then the bipartite operator H_M = sum_k (A_k otimes I - I otimes A_k^T)^2 has a 1-dimensional kernel spanned by |Phi^+>, yielding a strictly positive excited-eigenvalue bound (lambda_1/2)(1 - (Tr sqrt(rho))^2/d). This hypothesis is insufficient in dimension d >= 4 when {A_k} act reducibly with a nontrivial joint commutant: the true sharp condition is that the joint commutant {X : forall k, [A_k, X] = 0} is 1-dimensional (Schur irreducibility).",
+      "source": {
+        "locator": "Sec. III.A & Appendix D, pp. 6, 13-14",
+        "evidence_urls": [
+          "https://arxiv.org/abs/2402.03159v3"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Machine-checked counterexample appendix_d_no_common_eigenstate_counterexample on C^4 with A_1 = sigma_x oplus sigma_x, A_2 = sigma_z oplus sigma_z, and rho = diag(1/2, 1/2, 0, 0): A_1 and A_2 have no common eigenstate in C^4, yet [A_k, sqrt(rho)] = 0 so I_rho(A_1) + I_rho(A_2) = 0 while 1 - (Tr sqrt(rho))^2 / 4 = 1/2 > 0. Under the repaired 1-dimensional joint-commutant hypothesis, state_independent_wy_excited_bound holds rigorously."
+      },
+      "repair": {
+        "status": "unrepaired"
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.appendix_d_no_common_eigenstate_counterexample",
+          "file": "QatlibQuantumInformation/Papers/SkewInfoUR24/StateIndependentBounds.lean"
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.state_independent_wy_excited_bound",
+          "file": "QatlibQuantumInformation/Papers/SkewInfoUR24/StateIndependentBounds.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "B",
+      "target": "Mixed-state operator uncertainty equalities (Theorem 1), Wigner-Yanase(-Dyson) skew-information product equality and commutator bound (Theorem 2, Corollary 1), Hermitian decomposition (Theorem 3), state-independent skew-information, pure-state variance, and channel-coherence lower bounds (Theorems 4-6, Corollary 2), and generalized skew-information/qubit spin relations (Theorem 7, Corollary 3, Eq. 73).",
+      "boundary": "Proves Theorem 1 (product and sum equalities for arbitrary non-Hermitian operators), Theorem 2 and Corollary 1 for Wigner-Yanase skew information (alpha = 1/2), Theorem 3 (Hermitian decompositions), Theorem 5 and Corollary 2 (bipartite purification identity, ground-eigenvalue bound, excited-eigenvalue bound under the repaired 1-dimensional joint-commutant hypothesis, and pure-state variance bound), Theorem 6 (channel coherence bounds), and Eq. (73) (qubit Pauli variance-sum identity), plus a machine-checked C^4 counterexample to Appendix D's no-common-eigenstate claim (erratum e001). General Wigner-Yanase-Dyson alpha in (0,1), Theorem 4 weighted extensions, metric-adjusted generalized skew information (Theorem 7, Corollary 3), and Sec. VI weak-value experimental protocol remain outside current coverage.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.herm_imag_decomp",
+          "coverage": "full",
+          "note": "Proves Cartesian decomposition A = A_R + i A_I."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.mixed_product_uncertainty_equality",
+          "coverage": "full",
+          "note": "Proves Theorem 1 mixed-state product uncertainty equality for arbitrary non-Hermitian operators."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.mixed_product_uncertainty_equality_nontrivial",
+          "coverage": "full",
+          "note": "Proves the normalized nontrivial form of Theorem 1 product equality."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.mixed_sum_uncertainty_equality",
+          "coverage": "full",
+          "note": "Proves Theorem 1 mixed-state sum uncertainty equality."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.opVar_hermitian_decomp",
+          "coverage": "full",
+          "note": "Proves Theorem 3 variance decomposition for non-Hermitian operators."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.qubit_spin_variance_sum_eq",
+          "coverage": "partial_support",
+          "note": "Proves the qubit Pauli variance-sum identity Eq. (73); general operator-monotone metric-adjusted skew information (Theorem 7, Corollary 3) and Sec. VI weak-value experiment are not formalized."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.state_independent_channel_coherence_bounds",
+          "coverage": "full",
+          "note": "Proves Theorem 6 state-independent ground- and excited-eigenvalue bounds for quantum-channel coherence."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.state_independent_pure_variance_bound",
+          "coverage": "full",
+          "note": "Proves Corollary 2 pure-state variance-sum specialization."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.state_independent_wy_excited_bound",
+          "coverage": "equivalent",
+          "note": "Proves Theorem 5 first-excited-eigenvalue bound under the sharp repaired 1-dimensional joint-commutant hypothesis (erratum e001 documents why Appendix D's weaker hypothesis fails)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.state_independent_wy_ground_bound",
+          "coverage": "full",
+          "note": "Proves Theorem 5 ground-eigenvalue bound on sum_k I_rho(A_k)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.sum_wySkewInfo_bipartite_eq",
+          "coverage": "full",
+          "note": "Proves multi-operator bipartite purification identity for H_M."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo_bipartite_hermitian_eq",
+          "coverage": "full",
+          "note": "Proves single-operator bipartite purification identity."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo_hermitian_decomp",
+          "coverage": "full",
+          "note": "Proves Theorem 3 Wigner-Yanase skew-information decomposition."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.wy_product_uncertainty_corollary",
+          "coverage": "restricted",
+          "note": "Proves Corollary 1 commutator lower bound for Wigner-Yanase skew information (alpha = 1/2)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SkewInfoUR24.wy_product_uncertainty_equality",
+          "coverage": "restricted",
+          "note": "Proves Theorem 2 product equality for Wigner-Yanase skew information (alpha = 1/2); general alpha in (0, 1) WYD powers rho^alpha are not formalized."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper establishes exact finite-dimensional uncertainty equalities and spectral lower bounds without asymptotic complexity or scaling rates."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper formulates operators, states, and Kraus channels algebraically without gate-level quantum circuit constructions."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The paper makes no query, gate, sample, or physical resource-cost claims (Sec. VI describes a qualitative weak-value estimation scheme without quantitative sample-complexity bounds)."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "efa96109f84277d2eb751717b7c2557f7f323a24",
+    "note": "Theorems 1, 2 (Wigner-Yanase alpha=1/2), 3, 5, 6, Corollaries 1-2, and Eq. (73) of arXiv:2402.03159v3 are proved; Appendix D's insufficient no-common-eigenstate hypothesis is refuted by machine-checked C^4 counterexample (erratum e001) and repaired under a 1-dimensional joint commutant. General WYD alpha in (0,1), Theorem 4, Theorem 7, Corollary 3, and Sec. VI weak-value experiment remain outside coverage."
+  }
+}

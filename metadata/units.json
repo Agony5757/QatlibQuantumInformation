@@ -1,4 +1,12 @@
 {
+  "ObsVariance": {
+    "domains": [
+      "information-metrology"
+    ],
+    "file": "metadata/units/Concepts/ObsVariance.json",
+    "level": "Concepts",
+    "title": "Pure-state observable variance, covariance, and uncertainty identities"
+  },
   "OperatorFrame": {
     "domains": [
       "information-metrology"

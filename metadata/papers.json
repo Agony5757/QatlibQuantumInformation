@@ -40,6 +40,24 @@
     "title": "Necessary and sufficient condition for saturating the upper bound of quantum discord",
     "year": "2012"
   },
+  "JointLocMeas11": {
+    "arxiv_id": "1104.2096",
+    "authors": [
+      "Takayuki Miyadera"
+    ],
+    "cited_by": [],
+    "claims": 5,
+    "doi": "10.1063/1.3614503",
+    "file": "metadata/papers/JointLocMeas11.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.JointLocMeas11.DistanceBounds",
+      "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge"
+    ],
+    "supplemental_results": 2,
+    "theorems": 54,
+    "title": "Uncertainty Relations for Joint Localizability and Joint Measurability in Finite-Dimensional Systems",
+    "year": "2011"
+  },
   "JointMeasEUR15": {
     "arxiv_id": "1410.1148",
     "authors": [
@@ -59,6 +77,56 @@
     "theorems": 13,
     "title": "Joint measurability, steering and entropic uncertainty",
     "year": "2015"
+  },
+  "SkewInfoUR24": {
+    "arxiv_id": "2402.03159",
+    "authors": [
+      "Sahil"
+    ],
+    "cited_by": [],
+    "claims": 6,
+    "file": "metadata/papers/SkewInfoUR24.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.SkewInfoUR24.MixedUncertaintyEqualities",
+      "QatlibQuantumInformation.Papers.SkewInfoUR24.StateIndependentBounds"
+    ],
+    "supplemental_results": 2,
+    "theorems": 34,
+    "title": "State-dependent and state-independent uncertainty relations for skew information and standard deviation",
+    "year": "2024"
+  },
+  "StrongerUR25": {
+    "arxiv_id": "2503.09201",
+    "authors": [
+      "Krzysztof Urbanowski"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "doi": "10.20935/AcadQuant7557",
+    "file": "metadata/papers/StrongerUR25.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.StrongerUR25.WeakPoint"
+    ],
+    "supplemental_results": 2,
+    "theorems": 12,
+    "title": "On the Weak Point of the Stronger Uncertainty Relation",
+    "year": "2025"
+  },
+  "SumUncertWeak26": {
+    "arxiv_id": "2504.09122",
+    "authors": [
+      "Krzysztof Urbanowski"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "file": "metadata/papers/SumUncertWeak26.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.SumUncertWeak26.SumAndReverseUR"
+    ],
+    "supplemental_results": 1,
+    "theorems": 26,
+    "title": "Closer look at some sum uncertainty relations and related relations: Their weak points",
+    "year": "2026"
   },
   "WignerPermSym16": {
     "arxiv_id": "1504.03773",

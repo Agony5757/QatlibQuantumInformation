@@ -1,0 +1,516 @@
+{
+  "id": "JointLocMeas11",
+  "cite_key": "JointLocMeas11",
+  "title": "Uncertainty Relations for Joint Localizability and Joint Measurability in Finite-Dimensional Systems",
+  "authors": [
+    "Takayuki Miyadera"
+  ],
+  "year": "2011",
+  "arxiv_id": "1104.2096",
+  "doi": "10.1063/1.3614503",
+  "venue": "J. Math. Phys. 52, 072105",
+  "summary": "Connects joint localizability (Busch-Pearson overall width W_epsilon(rho^A)) and approximate joint measurability (error bar width W_epsilon(M_1, A)) for arbitrary pairs of finite-dimensional projection-valued measures on finite metric spaces. Proves Theorem 1 via remote state preparation and weighted averaging, derives Landau-Pollak ball-cardinality uncertainty bounds for both joint localizability and joint measurability (Theorem 2, instantiated on qubit Z/X in Example 1), proves Werner geometric-distance bounds (Proposition 1 and Theorem 3) and l_infinity-distance bounds (Theorem 4 and Corollary 1), and constructs a 3-dimensional counterexample (Sec. V) of two PVMs that are jointly sharply localizable yet not jointly measurable.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/1104.2096v2",
+    "version": "v2",
+    "sha256": "afda03bfd8413eb7d733ee2969e8b356a59a2afc9b8a80af1aca2f2e54f1ead8"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. II-III, Theorem 1, Eqs. (4)-(10), pp. 2-4",
+      "statement": "For any two PVMs A, B on finite metric spaces and any approximate joint POVM M with marginals M_1, M_2, and any epsilon_1, epsilon_2 >= 0, there exists a quantum state rho such that W_{epsilon_1 + epsilon_2}(rho^A) <= W_{epsilon_1}(M_1, A) and W_{epsilon_1 + epsilon_2}(rho^B) <= W_{epsilon_2}(M_2, B), via the intermediate trace witness Eq. (8).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. III, Theorem 2 & Examples 1-3, Eqs. (11)-(16), pp. 4-6",
+      "statement": "Via the Landau-Pollak inequality for projections, for any pair of PVMs A, B with uniform overlap bound c >= Tr(A_x B_y), both overall widths (joint localizability) and error bar widths (joint measurability) satisfy (1 - epsilon_1 - epsilon_2)^2 <= c * |O(x, w_1)| * |O(y, w_2)|, instantiated on qubit Z/X (Example 1, yielding min_z Tr(|z><z| M_{1,z}) + min_x Tr(|x><x| M_{2,x}) <= 1 + 1/sqrt(2)), discrete Weyl-Heisenberg bases (Example 2), and spin-j observables (Example 3).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. IV.A, Proposition 1 & Theorem 3, Eqs. (17)-(21), pp. 6-7",
+      "statement": "For Werner's geometric distance D_W defined over 1-Lipschitz functions on a finite metric space, the error bar width obeys W_epsilon(E_1, E) <= (2 / epsilon) D_W(E_1, E) (Proposition 1), and consequently every approximate joint POVM M of PVMs A, B admits a state rho with D_W(M_1, A) >= (epsilon_1 / 2) W_{epsilon_1 + epsilon_2}(rho^A) and D_W(M_2, B) >= (epsilon_2 / 2) W_{epsilon_1 + epsilon_2}(rho^B) (Theorem 3).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Sec. IV.B, Theorem 4 & Corollary 1, Eqs. (22)-(25), pp. 7-8",
+      "statement": "For the l_infinity distance D_infinity between POVMs and the minimum localization error LE(p) = 1 - max_x p(x), any approximate joint POVM M of PVMs A, B admits a state rho with D_infinity(M_1, A) + D_infinity(M_2, B) >= LE(rho^A) + LE(rho^B) (Theorem 4), and combining with Landau-Pollak gives D_infinity(M_1, A) + D_infinity(M_2, B) >= 1 - c (Corollary 1).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Sec. V, pp. 8-9",
+      "statement": "Joint localizability does not imply joint measurability: on C^3 = C oplus C^2, the 3-outcome PVMs {|0><0|, |1><1|, |2><2|} and {|0><0|, |+_{12}><+_{12}|, |-_{12}><-_{12}|} share a sharp common eigenstate |0> yet admit no joint POVM.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.theorem1_eq8_witness",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves Eq. (8) in Miyadera's proof of Theorem 1: existence of (x', y') and state rho = M_{x'y'}/Tr(M_{x'y'}) with rho^A(O(x', w_1)) + rho^B(O(y', w_2)) >= 2 - epsilon_1 - epsilon_2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.theorem1_width_bridge",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves Theorem 1 (Eqs. (9)-(10)) bridging error bar widths W_{epsilon_1}(M_1, A), W_{epsilon_2}(M_2, B) to overall widths W_{epsilon_1+epsilon_2}(rho^A), W_{epsilon_1+epsilon_2}(rho^B)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.landau_pollak_general",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves the unconditional mixed-state Landau-Pollak inequality Tr(rho P) + Tr(rho Q) <= 1 + c for arbitrary projections P, Q."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.landau_pollak_hs_bound",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves the Hilbert-Schmidt Landau-Pollak projection bound Tr(rho P) + Tr(rho Q) <= 1 + sqrt(Re Tr(P Q))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.theorem2_joint_localizability",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves Theorem 2(i): ball-cardinality lower bound (1 - epsilon_1 - epsilon_2)^2 <= c |O(x, W_{epsilon_1})| |O(y, W_{epsilon_2})| for joint localizability."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.theorem2_joint_measurability",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves Theorem 2(ii): ball-cardinality lower bound for approximate joint measurability."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.example1_qubit_min_fidelity_sum",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves Example 1 qubit fidelity trade-off min_z Tr(|z><z| M_{1,z}) + min_x Tr(|x><x| M_{2,x}) <= 1 + 1/sqrt(2)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.qubitZX_overlap",
+      "claims": [
+        "c002"
+      ],
+      "note": "Computes the exact overlap Re Tr(Z_z X_x) = 1/2 in Example 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.proposition1_werner_errorBar_le",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves Proposition 1 (Sec. IV.A): W_epsilon(E_1, E) <= (2 / epsilon) D_W(E_1, E)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.theorem3_werner_joint_measurability",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves Theorem 3 (Sec. IV.A): joint-measurement lower bounds on Werner distances D_W(M_1, A) and D_W(M_2, B)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.theorem4_linf_joint_measurability",
+      "claims": [
+        "c004"
+      ],
+      "note": "Proves Theorem 4 (Sec. IV.B): existence of a state rho with LE(rho^A) + LE(rho^B) <= D_infinity(M_1, A) + D_infinity(M_2, B)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.corollary1_linf_overlap_bound",
+      "claims": [
+        "c004"
+      ],
+      "note": "Proves Corollary 1 (Sec. IV.B): 1 - c <= D_infinity(M_1, A) + D_infinity(M_2, B)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.sec5_c3_jointly_localizable_not_jointly_measurable",
+      "claims": [
+        "c005"
+      ],
+      "note": "Proves the Sec. V converse counterexample on C^3 = C oplus C^2: c3PVM_A and c3PVM_B are PVMs sharing sharp eigenstate |0> yet are not jointly measurable."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric.eq_of_dist_eq_zero",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "FiniteMetric structure axiom: d(x, y) = 0 implies x = y."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric.nonneg",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "FiniteMetric structure axiom: d(x, y) >= 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric.self_eq_zero",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "FiniteMetric structure axiom: d(x, x) = 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric.symm",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "FiniteMetric structure axiom: d(x, y) = d(y, x)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric.triangle",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "FiniteMetric structure axiom: triangle inequality."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.IsPVM.idem",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "IsPVM structure projection: A_x * A_x = A_x."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.IsPVM.orth",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "IsPVM structure projection: A_x * A_y = 0 for x != y."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.coverDiam_nonneg",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Nonnegativity of covering diameter coverDiam m."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.errorBarWidthSet_nonempty",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Nonemptiness of the admissible error bar width set on finite metric spaces."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.errorBarWidth_mem",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Attainment of the infimum errorBarWidth on finite metric spaces."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.errorBarWidth_nonneg",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Nonnegativity of errorBarWidth."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.overallWidthSet_nonempty",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Nonemptiness of the admissible overall width set on finite metric spaces."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.overallWidth_mem",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Attainment of the infimum overallWidth on finite metric spaces."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.overallWidth_nonneg",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Nonnegativity of overallWidth."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.sInf_mem_of_ball_closed",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Finite metric discretization lemma proving infimum attainment for ball-determined sets."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.self_mem_metricBall",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Center membership x in metricBall m x w for w >= 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.mem_metricBall_symm",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Symmetry of closed ball membership y in metricBall m x w iff x in metricBall m y w."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.metricBall_coverDiam_eq_univ",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Ball of width coverDiam m covers the entire finite metric space."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.metricBall_mono",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Monotonicity of metricBall in width w."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.exists_pos_weight_ge",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Weighted pigeonhole averaging lemma used in Theorem 1, Example 1, and Theorem 4."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.hermitian_inner_eq_re_trace",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Inner product identity <A, B> = Re Tr(A B) on HermitianMat."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.psd_trace_nonneg_and_eq_zero",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Trace nonnegativity and faithfulness for PSD Hermitian matrices."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.measure_stateOfPSD",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Born probability formula on the normalized PSD effect state E / Tr(E)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.pvm_stateOfPSD_measure_self",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Normalized PVM effect state A_x / Tr(A_x) produces outcome x with probability 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.pvm_sum_isProj",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Finite subset sum of PVM effects is an orthogonal projection."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.dist_isLipschitz1",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Distance function y -> d(x_0, y) is 1-Lipschitz."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.wernerDist_bddAbove",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Upper boundedness of the set defining Werner's geometric distance."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.wernerDist_nonneg",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Nonnegativity of Werner's geometric distance."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.linfDist_bddAbove",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Upper boundedness of the set defining l_infinity POVM distance."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.minLocErr_le_one_sub",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Upper bound LE(p) <= 1 - p(x) for any outcome x."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.qubitZPVM_isPVM",
+      "claims": [],
+      "supplemental": "s002",
+      "note": "Verifies that qubitZPVM is a sharp PVM."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.qubitXPVM_isPVM",
+      "claims": [],
+      "supplemental": "s002",
+      "note": "Verifies that qubitXPVM is a sharp PVM."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.z0Mat_herm",
+      "claims": [],
+      "supplemental": "s002",
+      "note": "Hermiticity witness for |0><0| matrix."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.z1Mat_herm",
+      "claims": [],
+      "supplemental": "s002",
+      "note": "Hermiticity witness for |1><1| matrix."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.x0Mat_herm",
+      "claims": [],
+      "supplemental": "s002",
+      "note": "Hermiticity witness for |+><+| matrix."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.x1Mat_herm",
+      "claims": [],
+      "supplemental": "s002",
+      "note": "Hermiticity witness for |-><-| matrix."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.c3E0Mat_herm",
+      "claims": [],
+      "supplemental": "s002",
+      "note": "Hermiticity witness for C^3 projector |0><0|."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.c3E1Mat_herm",
+      "claims": [],
+      "supplemental": "s002",
+      "note": "Hermiticity witness for C^3 projector |1><1|."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.c3E2Mat_herm",
+      "claims": [],
+      "supplemental": "s002",
+      "note": "Hermiticity witness for C^3 projector |2><2|."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.c3B1Mat_herm",
+      "claims": [],
+      "supplemental": "s002",
+      "note": "Hermiticity witness for C^3 projector |+_{12}><+_{12}|."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.c3B2Mat_herm",
+      "claims": [],
+      "supplemental": "s002",
+      "note": "Hermiticity witness for C^3 projector |-_{12}><-_{12}|."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "Finite metric-ball infimum attainment, normalized PSD effect state properties, weighted pigeonhole averaging, and boundedness/Lipschitz lemmas supporting Theorems 1-4 and Proposition 1.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "s002",
+      "statement": "Explicit qubit (C^2) and qutrit (C^3) Hermiticity and PVM verification lemmas backing Example 1 and the Section V converse counterexample.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "errata": [],
+  "relations": [
+    {
+      "target": "POVM",
+      "kind": "related",
+      "locator": "Sec. II-V, pp. 2-9",
+      "note": "Uses marginalFst, marginalSnd, and JointlyMeasurablePair from Concepts.POVM.JointMeasurability."
+    }
+  ],
+  "coverage_claims": {
+    "math": {
+      "rank": "B",
+      "target": "Remote-state-preparation bridge between error bar width and overall width (Theorem 1), Landau-Pollak ball-cardinality bounds and examples (Theorem 2, Examples 1-3), Werner geometric distance bounds (Proposition 1, Theorem 3), l_infinity-distance bounds (Theorem 4, Corollary 1), and the C^3 joint-localizability-without-joint-measurability counterexample (Sec. V).",
+      "boundary": "Proves Theorem 1 (Eqs. 4-10), mixed-state Landau-Pollak inequality and Theorem 2 (both joint localizability and joint measurability ball-cardinality bounds), Example 1 (qubit Z/X min-fidelity sum <= 1 + 1/sqrt(2)), Proposition 1 and Theorem 3 (Werner geometric distance), Theorem 4 and Corollary 1 (l_infinity distance), and the Sec. V C^3 converse counterexample without extra axioms. Explicit instantiations of Examples 2 and 3 (discrete Weyl-Heisenberg and spin-j systems) remain outside current coverage.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.corollary1_linf_overlap_bound",
+          "coverage": "full",
+          "note": "Proves Corollary 1: 1 - c <= D_infinity(M_1, A) + D_infinity(M_2, B)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.example1_qubit_min_fidelity_sum",
+          "coverage": "restricted",
+          "note": "Instantiates Theorem 2 on qubit Z/X (Example 1); Examples 2 and 3 (Weyl-Heisenberg and spin-j) are not individually instantiated."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.landau_pollak_general",
+          "coverage": "full",
+          "note": "Proves mixed-state Landau-Pollak inequality for arbitrary projections."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.landau_pollak_hs_bound",
+          "coverage": "full",
+          "note": "Proves Hilbert-Schmidt Landau-Pollak projection overlap bound."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.proposition1_werner_errorBar_le",
+          "coverage": "full",
+          "note": "Proves Proposition 1: W_epsilon(E_1, E) <= (2 / epsilon) D_W(E_1, E)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.qubitZX_overlap",
+          "coverage": "partial_support",
+          "note": "Computes the qubit Z/X overlap 1/2 in Example 1."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.sec5_c3_jointly_localizable_not_jointly_measurable",
+          "coverage": "full",
+          "note": "Proves the Sec. V C^3 converse counterexample of two jointly localizable PVMs that are not jointly measurable."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.theorem1_eq8_witness",
+          "coverage": "full",
+          "note": "Proves Eq. (8) witness state and ball-probability sum lower bound."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.theorem1_width_bridge",
+          "coverage": "full",
+          "note": "Proves Theorem 1 (Eqs. 9-10) bridging error bar width and overall width."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.theorem2_joint_localizability",
+          "coverage": "full",
+          "note": "Proves Theorem 2(i) ball-cardinality bound for joint localizability."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.theorem2_joint_measurability",
+          "coverage": "full",
+          "note": "Proves Theorem 2(ii) ball-cardinality bound for joint measurability."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.theorem3_werner_joint_measurability",
+          "coverage": "full",
+          "note": "Proves Theorem 3 Werner-distance joint-measurability lower bounds."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.JointLocMeas11.theorem4_linf_joint_measurability",
+          "coverage": "full",
+          "note": "Proves Theorem 4: LE(rho^A) + LE(rho^B) <= D_infinity(M_1, A) + D_infinity(M_2, B)."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper establishes exact finite-dimensional measurement uncertainty inequalities without asymptotic complexity or scaling claims."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper formulates measurements abstractly as POVMs and PVMs without specifying gate-level quantum circuits."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The paper makes no query, gate, sample, or physical resource-cost claims."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "efa96109f84277d2eb751717b7c2557f7f323a24",
+    "note": "Theorems 1, 2, 3, 4, Proposition 1, Corollary 1, Example 1, and the Sec. V C^3 converse counterexample of arXiv:1104.2096v2 are formally proved on finite metric spaces without extra axioms; Examples 2 and 3 (discrete Weyl-Heisenberg and spin-j) remain outside coverage."
+  }
+}
