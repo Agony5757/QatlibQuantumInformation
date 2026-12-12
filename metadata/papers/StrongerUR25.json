@@ -1,0 +1,232 @@
+{
+  "id": "StrongerUR25",
+  "cite_key": "StrongerUR25",
+  "title": "On the Weak Point of the Stronger Uncertainty Relation",
+  "authors": [
+    "Krzysztof Urbanowski"
+  ],
+  "year": "2025",
+  "arxiv_id": "2503.09201",
+  "doi": "10.20935/AcadQuant7557",
+  "venue": "Academia Quantum 2(1)",
+  "summary": "Analyzes the Maccone-Pati stronger uncertainty relations for the sum of variances of two observables A and B using the Aharonov-Vaidman decomposition. Proves that when the state is an eigenstate of one observable (say B), both the first and second Maccone-Pati inequalities collapse to tautological identities on the variance of A (Var_b(A) >= |<b|A|psi_perp>|^2 <= Var_b(A) and Var_b(A) >= (1/2) Var_b(A)) and therefore impose no nontrivial lower bound on Var_b(A), matching the degeneracy of the Heisenberg-Robertson relation; also derives the equivalent real-covariance lower bound Eq. (16).",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2503.09201v1",
+    "version": "v1",
+    "sha256": "60ffa55a25af8ba462507abbcbc6b1642ff2e46a17841a8480e226202819c3a1"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. 1-2, Eqs. (3)-(4), pp. 1-2",
+      "statement": "For any two symmetric observables A, B and any normalized pure state |psi>, the first and second Maccone-Pati stronger uncertainty relations hold: Var_psi(A) + Var_psi(B) >= +- i <psi|[A, B]|psi> + |<psi|A +- i B|psi_perp>|^2 for every unit vector |psi_perp> orthogonal to |psi>, and Var_psi(A) + Var_psi(B) >= (1/2) |<psi_perp^{A+B}|A + B|psi>|^2 = (1/2) Var_psi(A + B).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. 2, Eqs. (5)-(12), pp. 2-3",
+      "statement": "On any normalized eigenstate |b> of B, Var_b(B) = 0, <[A, B]>_b = 0, and |<b|A +- i B|psi_perp>|^2 = |<b|A|psi_perp>|^2 <= Var_b(A) for every unit vector |psi_perp> orthogonal to |b|; consequently the first Maccone-Pati inequality collapses to the tautology Var_b(A) >= |<b|A|psi_perp>|^2 (reducing to Var_b(A) >= Var_b(A) at the Aharonov-Vaidman vector and Var_b(A) >= 0 when |psi_perp> is orthogonal to A|b>), giving no nontrivial lower bound on Var_b(A).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. 2, Eqs. (13)-(15), p. 3",
+      "statement": "On any normalized eigenstate |b> of B, the second Maccone-Pati stronger uncertainty relation reduces to the tautology Var_b(A) >= (1/2) Var_b(A), likewise imposing no nontrivial lower bound on Var_b(A).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Sec. 2, Eq. (16), p. 3",
+      "statement": "Expanding Var_psi(A + B) = Var_psi(A) + Var_psi(B) + 2 Re Cov_psi(A, B) >= 0 together with the A - B counterpart yields the equivalent variance-sum lower bound Var_psi(A) + Var_psi(B) >= 2 |Re Cov_psi(A, B)|.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StrongerUR25.maccone_pati_first_ineq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves the first Maccone-Pati stronger uncertainty relation Eq. (3) for both signs s in {-1, +1} on general complex inner product spaces."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StrongerUR25.maccone_pati_second_ineq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves the second Maccone-Pati stronger uncertainty relation Eq. (4) in orthogonal matrix-element form for any unit vector orthogonal to |psi>."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StrongerUR25.maccone_pati_second_variance_ineq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves the variance form Var_psi(A) + Var_psi(B) >= (1/2) Var_psi(A + B) of the second Maccone-Pati inequality Eq. (4)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StrongerUR25.maccone_pati_second_av_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Identifies the optimal Aharonov-Vaidman orthogonal matrix element |(1/2) <psi_perp^{A+B}|A+B|psi>|^2 = (1/2) Var_psi(A + B) in Eq. (4)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StrongerUR25.eigenstate_matrix_element_eq",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves <b|(A + s*i B)|psi_perp> = <b|A|psi_perp> on an eigenstate |b> of B (Eq. (9))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StrongerUR25.eigenstate_first_ineq_collapse",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves Eqs. (5)-(12): on an eigenstate of B, Var_b(B) = 0, <[A,B]>_b = 0, and the first Maccone-Pati RHS reduces to |<b|A|psi_perp>|^2 <= Var_b(A)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StrongerUR25.eigenstate_first_ineq_trivial_solutions",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves both degenerate regimes of Eq. (12): the Aharonov-Vaidman choice yields Var_b(A) = Var_b(A) and any |psi_perp> orthogonal to A|b> yields 0 <= Var_b(A)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StrongerUR25.eigenstate_second_ineq_collapse",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves Eqs. (13)-(15): on an eigenstate of B, Var_b(A + B) = Var_b(A) so the second Maccone-Pati inequality collapses to Var_b(A) >= (1/2) Var_b(A)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StrongerUR25.variance_add_eq_and_real_cov_bound",
+      "claims": [
+        "c004"
+      ],
+      "note": "Proves Eq. (16): Var_psi(A + B) = Var_psi(A) + Var_psi(B) + 2 Re Cov_psi(A, B) and the equivalent lower bound Var_psi(A) + Var_psi(B) >= 2 |Re Cov_psi(A, B)|."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StrongerUR25.variance_sum_eq_commutator_add_norm_sq",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Algebraic decomposition Var_psi(A) + Var_psi(B) = 2 s Im Cov_psi(A, B) + ||(A_c + s*i B_c) psi||^2 underlying Eq. (3)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StrongerUR25.inner_state_add_I_smul_orth",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Orthogonal-vector inner product identity <psi_perp, (A_c + s*i B_c) psi> = <psi_perp, (A + s*i B) psi>."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StrongerUR25.qubit_zero_commutator_nontrivial_witness",
+      "claims": [],
+      "supplemental": "s002",
+      "note": "Explicit rational single-qubit witness (A = sigma_x, B = sigma_z, psi = |+>) demonstrating a positive variance-sum lower bound even when <[A,B]>_psi = 0."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "Hilbert-space norm decomposition Var_psi(A) + Var_psi(B) = 2 s Im Cov_psi(A, B) + ||(A_c + s*i B_c) psi||^2 and orthogonal-vector centering elimination used to derive Eq. (3).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "s002",
+      "statement": "Explicit qubit witness on C^2 with Pauli X and Z on |+> showing that <[X,Z]> = 0 while Var(X) + Var(Z) = 1 > 0 and the real-covariance / second Maccone-Pati expressions are verified explicitly.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "errata": [],
+  "relations": [
+    {
+      "target": "ObsVariance",
+      "kind": "related",
+      "locator": "Sec. 1-2, pp. 1-3",
+      "note": "Builds directly on the shared pure-state variance, Aharonov-Vaidman decomposition, and eigenstate lemmas in Concepts.ObservableVariance."
+    }
+  ],
+  "coverage_claims": {
+    "math": {
+      "rank": "A",
+      "target": "Maccone-Pati stronger uncertainty relations (Eqs. 3-4), their complete eigenstate collapse to tautologies (Eqs. 5-15), and the equivalent real-covariance variance-sum bound (Eq. 16).",
+      "boundary": "Proves every mathematical claim of arXiv:2503.09201v1 (Eqs. 3-16) on arbitrary complex inner product spaces for symmetric linear observables without extra axioms, plus a concrete qubit witness.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StrongerUR25.eigenstate_first_ineq_collapse",
+          "coverage": "full",
+          "note": "Proves Eqs. (5)-(12) showing collapse of the first Maccone-Pati inequality on eigenstates of B."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StrongerUR25.eigenstate_first_ineq_trivial_solutions",
+          "coverage": "full",
+          "note": "Proves both trivial endpoint choices (Var_b(A) = Var_b(A) and 0 <= Var_b(A)) in Eq. (12)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StrongerUR25.eigenstate_matrix_element_eq",
+          "coverage": "full",
+          "note": "Proves Eq. (9) reducing <b|A +- i B|psi_perp> to <b|A|psi_perp>."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StrongerUR25.eigenstate_second_ineq_collapse",
+          "coverage": "full",
+          "note": "Proves Eqs. (13)-(15) showing collapse of the second Maccone-Pati inequality to Var_b(A) >= (1/2) Var_b(A)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StrongerUR25.maccone_pati_first_ineq",
+          "coverage": "full",
+          "note": "Proves the first Maccone-Pati stronger uncertainty relation Eq. (3) for both signs."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StrongerUR25.maccone_pati_second_av_eq",
+          "coverage": "full",
+          "note": "Identifies the optimal Aharonov-Vaidman vector achieving (1/2) Var(A + B) in Eq. (4)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StrongerUR25.maccone_pati_second_ineq",
+          "coverage": "full",
+          "note": "Proves the second Maccone-Pati stronger uncertainty relation Eq. (4) for any unit orthogonal vector."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StrongerUR25.maccone_pati_second_variance_ineq",
+          "coverage": "full",
+          "note": "Proves the variance form of Eq. (4): Var(A) + Var(B) >= (1/2) Var(A + B)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StrongerUR25.variance_add_eq_and_real_cov_bound",
+          "coverage": "full",
+          "note": "Proves Eq. (16): Var(A) + Var(B) >= 2 |Re Cov(A, B)|."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper establishes exact Hilbert-space algebraic identities and variance inequalities without asymptotic scaling or complexity claims."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper treats abstract symmetric observables on a Hilbert space without specifying quantum circuits or gate decompositions."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The paper makes no query, gate, sample, or physical resource-cost claims."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "efa96109f84277d2eb751717b7c2557f7f323a24",
+    "note": "All four claims (Eqs. 3-16) of arXiv:2503.09201v1 are formally proved on general complex inner product spaces with zero extra axioms, plus a concrete qubit witness."
+  }
+}

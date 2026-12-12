@@ -1,0 +1,15 @@
+{
+  "id": "ObsVariance",
+  "level": "Concepts",
+  "title": "Pure-state observable variance, covariance, and uncertainty identities",
+  "summary": "Pure-state expectation values, centered symmetric operators, variances, standard deviations, Aharonov-Vaidman decomposition, quantum correlation, eigenstate degeneracy lemmas, and the Heisenberg-Robertson and Schrodinger-Robertson uncertainty relations on general complex Hilbert spaces.",
+  "domains": [
+    "information-metrology"
+  ],
+  "modules": [
+    {
+      "module": "QatlibQuantumInformation.Concepts.ObservableVariance.PureStateVariance",
+      "file": "QatlibQuantumInformation/Concepts/ObservableVariance/PureStateVariance.lean"
+    }
+  ]
+}

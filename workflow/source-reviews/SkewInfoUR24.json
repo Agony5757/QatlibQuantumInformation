@@ -1,0 +1,121 @@
+{
+  "paper_id": "SkewInfoUR24",
+  "source_sha256": "b19a7b0d3a310eea590968a8b344b1cd3f4760ea8e36fc6c85d3e3e14edf19ce",
+  "library_commit": "efa96109f84277d2eb751717b7c2557f7f323a24",
+  "dimensions": {
+    "math": {
+      "target": "Mixed-state operator uncertainty equalities (Theorem 1), Wigner-Yanase(-Dyson) skew-information product equality and commutator bound (Theorem 2, Corollary 1), Hermitian decomposition (Theorem 3), state-independent skew-information, pure-state variance, and channel-coherence lower bounds (Theorems 4-6, Corollary 2), and generalized skew-information/qubit spin relations (Theorem 7, Corollary 3, Eq. 73).",
+      "boundary": "Proves Theorem 1 (product and sum equalities for arbitrary non-Hermitian operators), Theorem 2 and Corollary 1 for Wigner-Yanase skew information (alpha = 1/2), Theorem 3 (Hermitian decompositions), Theorem 5 and Corollary 2 (bipartite purification identity, ground-eigenvalue bound, excited-eigenvalue bound under the repaired 1-dimensional joint-commutant hypothesis, and pure-state variance bound), Theorem 6 (channel coherence bounds), and Eq. (73) (qubit Pauli variance-sum identity), plus a machine-checked C^4 counterexample to Appendix D's no-common-eigenstate claim (erratum e001). General Wigner-Yanase-Dyson alpha in (0,1), Theorem 4 weighted extensions, metric-adjusted generalized skew information (Theorem 7, Corollary 3), and Sec. VI weak-value experimental protocol remain outside current coverage.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SkewInfoUR24.mixed_product_uncertainty_equality": {
+              "coverage": "full",
+              "note": "Proves Theorem 1 mixed-state product uncertainty equality for arbitrary non-Hermitian operators."
+            },
+            "QatlibQuantumInformation.Papers.SkewInfoUR24.mixed_product_uncertainty_equality_nontrivial": {
+              "coverage": "full",
+              "note": "Proves the normalized nontrivial form of Theorem 1 product equality."
+            },
+            "QatlibQuantumInformation.Papers.SkewInfoUR24.mixed_sum_uncertainty_equality": {
+              "coverage": "full",
+              "note": "Proves Theorem 1 mixed-state sum uncertainty equality."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SkewInfoUR24.wy_product_uncertainty_equality": {
+              "coverage": "restricted",
+              "note": "Proves Theorem 2 product equality for Wigner-Yanase skew information (alpha = 1/2); general alpha in (0, 1) WYD powers rho^alpha are not formalized."
+            },
+            "QatlibQuantumInformation.Papers.SkewInfoUR24.wy_product_uncertainty_corollary": {
+              "coverage": "restricted",
+              "note": "Proves Corollary 1 commutator lower bound for Wigner-Yanase skew information (alpha = 1/2)."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SkewInfoUR24.herm_imag_decomp": {
+              "coverage": "full",
+              "note": "Proves Cartesian decomposition A = A_R + i A_I."
+            },
+            "QatlibQuantumInformation.Papers.SkewInfoUR24.opVar_hermitian_decomp": {
+              "coverage": "full",
+              "note": "Proves Theorem 3 variance decomposition for non-Hermitian operators."
+            },
+            "QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo_hermitian_decomp": {
+              "coverage": "full",
+              "note": "Proves Theorem 3 Wigner-Yanase skew-information decomposition."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo_bipartite_hermitian_eq": {
+              "coverage": "full",
+              "note": "Proves single-operator bipartite purification identity."
+            },
+            "QatlibQuantumInformation.Papers.SkewInfoUR24.sum_wySkewInfo_bipartite_eq": {
+              "coverage": "full",
+              "note": "Proves multi-operator bipartite purification identity for H_M."
+            },
+            "QatlibQuantumInformation.Papers.SkewInfoUR24.state_independent_wy_ground_bound": {
+              "coverage": "full",
+              "note": "Proves Theorem 5 ground-eigenvalue bound on sum_k I_rho(A_k)."
+            },
+            "QatlibQuantumInformation.Papers.SkewInfoUR24.state_independent_wy_excited_bound": {
+              "coverage": "equivalent",
+              "note": "Proves Theorem 5 first-excited-eigenvalue bound under the sharp repaired 1-dimensional joint-commutant hypothesis (erratum e001 documents why Appendix D's weaker hypothesis fails)."
+            },
+            "QatlibQuantumInformation.Papers.SkewInfoUR24.state_independent_pure_variance_bound": {
+              "coverage": "full",
+              "note": "Proves Corollary 2 pure-state variance-sum specialization."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SkewInfoUR24.state_independent_channel_coherence_bounds": {
+              "coverage": "full",
+              "note": "Proves Theorem 6 state-independent ground- and excited-eigenvalue bounds for quantum-channel coherence."
+            }
+          }
+        },
+        "c006": {
+          "core": false,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SkewInfoUR24.qubit_spin_variance_sum_eq": {
+              "coverage": "partial_support",
+              "note": "Proves the qubit Pauli variance-sum identity Eq. (73); general operator-monotone metric-adjusted skew information (Theorem 7, Corollary 3) and Sec. VI weak-value experiment are not formalized."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "The paper establishes exact finite-dimensional uncertainty equalities and spectral lower bounds without asymptotic complexity or scaling rates."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "The paper formulates operators, states, and Kraus channels algebraically without gate-level quantum circuit constructions."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "The paper makes no query, gate, sample, or physical resource-cost claims (Sec. VI describes a qualitative weak-value estimation scheme without quantitative sample-complexity bounds)."
+    }
+  }
+}

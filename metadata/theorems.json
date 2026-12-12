@@ -1,4 +1,292 @@
 {
+  "QatlibQuantumInformation.Concepts.ObservableVariance.aharonov_vaidman_identity": {
+    "file": "QatlibQuantumInformation/Concepts/ObservableVariance/PureStateVariance.lean",
+    "module": "QatlibQuantumInformation.Concepts.ObservableVariance.PureStateVariance",
+    "note": "The Aharonov–Vaidman identity: `F |φ⟩ = ⟨F⟩_φ |φ⟩ + (Δ_φ F) |φ_F^⊥⟩`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem aharonov_vaidman_identity : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (F : H →L[ℂ] H) (φ : H),\n  F φ =\n    ↑(QatlibQuantumInformation.Concepts.ObservableVariance.expectVal F φ) • φ +\n      ↑(QatlibQuantumInformation.Concepts.ObservableVariance.stdDev F φ) •\n        QatlibQuantumInformation.Concepts.ObservableVariance.aharonovVaidmanVec F φ",
+    "statement_sha256": "5321dec97670220c6ce872e24e68af0f808e023022216d729e95051942f45e3a"
+  },
+  "QatlibQuantumInformation.Concepts.ObservableVariance.centeredOp_add": {
+    "file": "QatlibQuantumInformation/Concepts/ObservableVariance/PureStateVariance.lean",
+    "module": "QatlibQuantumInformation.Concepts.ObservableVariance.PureStateVariance",
+    "note": "The centered observable of a sum is the sum of centered observables.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem centeredOp_add : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (A B : H →L[ℂ] H) (φ : H),\n  QatlibQuantumInformation.Concepts.ObservableVariance.centeredOp (A + B) φ =\n    QatlibQuantumInformation.Concepts.ObservableVariance.centeredOp A φ +\n      QatlibQuantumInformation.Concepts.ObservableVariance.centeredOp B φ",
+    "statement_sha256": "d6b0931281b8026b6bf823dde84ff335e72133fbdada1c89dd72e6cb3e6e7c93"
+  },
+  "QatlibQuantumInformation.Concepts.ObservableVariance.centeredOp_isSymmetric": {
+    "file": "QatlibQuantumInformation/Concepts/ObservableVariance/PureStateVariance.lean",
+    "module": "QatlibQuantumInformation.Concepts.ObservableVariance.PureStateVariance",
+    "note": "Centering preserves symmetry of an observable.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem centeredOp_isSymmetric : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {A : H →L[ℂ] H},\n  (↑A).IsSymmetric → ∀ (φ : H), (↑(QatlibQuantumInformation.Concepts.ObservableVariance.centeredOp A φ)).IsSymmetric",
+    "statement_sha256": "509a9028cf5daacb75d4b7fbcfd6bc154031d15fdc8613ce934b3843ddcb735c"
+  },
+  "QatlibQuantumInformation.Concepts.ObservableVariance.centeredOp_smul_real": {
+    "file": "QatlibQuantumInformation/Concepts/ObservableVariance/PureStateVariance.lean",
+    "module": "QatlibQuantumInformation.Concepts.ObservableVariance.PureStateVariance",
+    "note": "Centering commutes with scaling by a real scalar.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem centeredOp_smul_real : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (c : ℝ) (A : H →L[ℂ] H) (φ : H),\n  QatlibQuantumInformation.Concepts.ObservableVariance.centeredOp (↑c • A) φ =\n    ↑c • QatlibQuantumInformation.Concepts.ObservableVariance.centeredOp A φ",
+    "statement_sha256": "b4cdbdc2ba80894d2754f7140787cf71a93d8c60555ae02f8befb831801b6c8c"
+  },
+  "QatlibQuantumInformation.Concepts.ObservableVariance.centeredOp_sub": {
+    "file": "QatlibQuantumInformation/Concepts/ObservableVariance/PureStateVariance.lean",
+    "module": "QatlibQuantumInformation.Concepts.ObservableVariance.PureStateVariance",
+    "note": "The centered observable of a difference is the difference of centered observables.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem centeredOp_sub : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (A B : H →L[ℂ] H) (φ : H),\n  QatlibQuantumInformation.Concepts.ObservableVariance.centeredOp (A - B) φ =\n    QatlibQuantumInformation.Concepts.ObservableVariance.centeredOp A φ -\n      QatlibQuantumInformation.Concepts.ObservableVariance.centeredOp B φ",
+    "statement_sha256": "109e34932ae143577ed317a1f5b7368599090b930754f89d1f6525c6b8640ea4"
+  },
+  "QatlibQuantumInformation.Concepts.ObservableVariance.centeredOp_sum": {
+    "file": "QatlibQuantumInformation/Concepts/ObservableVariance/PureStateVariance.lean",
+    "module": "QatlibQuantumInformation.Concepts.ObservableVariance.PureStateVariance",
+    "note": "Centering a finite sum of observables distributes over the sum.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem centeredOp_sum : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {ι : Type u_2} (s : Finset ι)\n  (A : ι → H →L[ℂ] H) (φ : H),\n  QatlibQuantumInformation.Concepts.ObservableVariance.centeredOp (∑ i ∈ s, A i) φ =\n    ∑ i ∈ s, QatlibQuantumInformation.Concepts.ObservableVariance.centeredOp (A i) φ",
+    "statement_sha256": "e1587b08072a6051ee3cafc3578a119f41d928265292a8e8c803ea8ff70dda3c"
+  },
+  "QatlibQuantumInformation.Concepts.ObservableVariance.commutator_eq_centered_commutator": {
+    "file": "QatlibQuantumInformation/Concepts/ObservableVariance/PureStateVariance.lean",
+    "module": "QatlibQuantumInformation.Concepts.ObservableVariance.PureStateVariance",
+    "note": "The commutator of two observables equals the commutator of their centered observables.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem commutator_eq_centered_commutator : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (A B : H →L[ℂ] H) (φ : H),\n  QatlibQuantumInformation.Concepts.ObservableVariance.commutator A B =\n    QatlibQuantumInformation.Concepts.ObservableVariance.commutator\n      (QatlibQuantumInformation.Concepts.ObservableVariance.centeredOp A φ)\n      (QatlibQuantumInformation.Concepts.ObservableVariance.centeredOp B φ)",
+    "statement_sha256": "3f026ef0b1576fe98c48425f405cfed42587b59dea4f21508f85ca69b01d4b3b"
+  },
+  "QatlibQuantumInformation.Concepts.ObservableVariance.eigenstate_centered_eq_zero": {
+    "file": "QatlibQuantumInformation/Concepts/ObservableVariance/PureStateVariance.lean",
+    "module": "QatlibQuantumInformation.Concepts.ObservableVariance.PureStateVariance",
+    "note": "If `φ` is a unit eigenvector of `B` with real eigenvalue `b`, then `δ_φ B |φ⟩ = 0`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem eigenstate_centered_eq_zero : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {B : H →L[ℂ] H} {φ : H} {b : ℝ},\n  ‖φ‖ = 1 → B φ = ↑b • φ → (QatlibQuantumInformation.Concepts.ObservableVariance.centeredOp B φ) φ = 0",
+    "statement_sha256": "6b9d6bfc7c6d9b7d771db0de52938ee8d35440bd275ac974fec4782a2d283a5a"
+  },
+  "QatlibQuantumInformation.Concepts.ObservableVariance.eigenstate_commutator_eq_zero": {
+    "file": "QatlibQuantumInformation/Concepts/ObservableVariance/PureStateVariance.lean",
+    "module": "QatlibQuantumInformation.Concepts.ObservableVariance.PureStateVariance",
+    "note": "If `φ` is a unit eigenvector of `B` and `A, B` are symmetric, then `⟨φ, [A, B] φ⟩ = 0`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem eigenstate_commutator_eq_zero : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {A B : H →L[ℂ] H},\n  (↑A).IsSymmetric →\n    (↑B).IsSymmetric →\n      ∀ {φ : H} {b : ℝ},\n        ‖φ‖ = 1 → B φ = ↑b • φ → inner ℂ φ ((QatlibQuantumInformation.Concepts.ObservableVariance.commutator A B) φ) = 0",
+    "statement_sha256": "a2c6ee229e1258c2a094f8d90a9776a2b884c1c3db7ceda995f4854cf03930b1"
+  },
+  "QatlibQuantumInformation.Concepts.ObservableVariance.eigenstate_expectVal": {
+    "file": "QatlibQuantumInformation/Concepts/ObservableVariance/PureStateVariance.lean",
+    "module": "QatlibQuantumInformation.Concepts.ObservableVariance.PureStateVariance",
+    "note": "If `φ` is a unit eigenvector of `B` with real eigenvalue `b`, then `⟨B⟩_φ = b`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem eigenstate_expectVal : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {B : H →L[ℂ] H} {φ : H} {b : ℝ},\n  ‖φ‖ = 1 → B φ = ↑b • φ → QatlibQuantumInformation.Concepts.ObservableVariance.expectVal B φ = b",
+    "statement_sha256": "37c33c6fc6cd063432ff47763f4f06304b5e04c0e0cc9c9967839a881888d1f2"
+  },
+  "QatlibQuantumInformation.Concepts.ObservableVariance.eigenstate_stdDev_eq_zero": {
+    "file": "QatlibQuantumInformation/Concepts/ObservableVariance/PureStateVariance.lean",
+    "module": "QatlibQuantumInformation.Concepts.ObservableVariance.PureStateVariance",
+    "note": "If `φ` is a unit eigenvector of `B` with real eigenvalue `b`, then `Δ_φ B = 0`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem eigenstate_stdDev_eq_zero : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {B : H →L[ℂ] H} {φ : H} {b : ℝ},\n  ‖φ‖ = 1 → B φ = ↑b • φ → QatlibQuantumInformation.Concepts.ObservableVariance.stdDev B φ = 0",
+    "statement_sha256": "df523e84f9f6fa4d34412642b5288d9d2c135f306f4a08b53772b8752cc7b79d"
+  },
+  "QatlibQuantumInformation.Concepts.ObservableVariance.eigenstate_variance_eq_zero": {
+    "file": "QatlibQuantumInformation/Concepts/ObservableVariance/PureStateVariance.lean",
+    "module": "QatlibQuantumInformation.Concepts.ObservableVariance.PureStateVariance",
+    "note": "If `φ` is a unit eigenvector of `B` with real eigenvalue `b`, then `(Δ_φ B)² = 0`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem eigenstate_variance_eq_zero : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {B : H →L[ℂ] H} {φ : H} {b : ℝ},\n  ‖φ‖ = 1 → B φ = ↑b • φ → QatlibQuantumInformation.Concepts.ObservableVariance.variance B φ = 0",
+    "statement_sha256": "617c890fabf835915b9377e03fd283c09dd0a2edf76b8ba289655e952e15c847"
+  },
+  "QatlibQuantumInformation.Concepts.ObservableVariance.expectVal_add": {
+    "file": "QatlibQuantumInformation/Concepts/ObservableVariance/PureStateVariance.lean",
+    "module": "QatlibQuantumInformation.Concepts.ObservableVariance.PureStateVariance",
+    "note": "The real expectation value is additive in the observable.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem expectVal_add : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (A B : H →L[ℂ] H) (φ : H),\n  QatlibQuantumInformation.Concepts.ObservableVariance.expectVal (A + B) φ =\n    QatlibQuantumInformation.Concepts.ObservableVariance.expectVal A φ +\n      QatlibQuantumInformation.Concepts.ObservableVariance.expectVal B φ",
+    "statement_sha256": "bc80f54d30082fae08882203b7f57c9126ec3d6b133cdba79bfb4eb83d81ab3e"
+  },
+  "QatlibQuantumInformation.Concepts.ObservableVariance.expectVal_smul_real": {
+    "file": "QatlibQuantumInformation/Concepts/ObservableVariance/PureStateVariance.lean",
+    "module": "QatlibQuantumInformation.Concepts.ObservableVariance.PureStateVariance",
+    "note": "Scaling an observable by a real scalar scales its expectation value by the same scalar.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem expectVal_smul_real : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (c : ℝ) (A : H →L[ℂ] H) (φ : H),\n  QatlibQuantumInformation.Concepts.ObservableVariance.expectVal (↑c • A) φ =\n    c * QatlibQuantumInformation.Concepts.ObservableVariance.expectVal A φ",
+    "statement_sha256": "f5a30f509a99a5a2b94af0115980f23640ff52b97a76c0f69ceb38b52c66413d"
+  },
+  "QatlibQuantumInformation.Concepts.ObservableVariance.expectVal_sub": {
+    "file": "QatlibQuantumInformation/Concepts/ObservableVariance/PureStateVariance.lean",
+    "module": "QatlibQuantumInformation.Concepts.ObservableVariance.PureStateVariance",
+    "note": "The real expectation value is linear under subtraction.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem expectVal_sub : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (A B : H →L[ℂ] H) (φ : H),\n  QatlibQuantumInformation.Concepts.ObservableVariance.expectVal (A - B) φ =\n    QatlibQuantumInformation.Concepts.ObservableVariance.expectVal A φ -\n      QatlibQuantumInformation.Concepts.ObservableVariance.expectVal B φ",
+    "statement_sha256": "224b44aa9342e711c7f66381d13f38af27289b6bb830783bca6d0da4a30cd5c5"
+  },
+  "QatlibQuantumInformation.Concepts.ObservableVariance.heisenberg_robertson": {
+    "file": "QatlibQuantumInformation/Concepts/ObservableVariance/PureStateVariance.lean",
+    "module": "QatlibQuantumInformation.Concepts.ObservableVariance.PureStateVariance",
+    "note": "Heisenberg–Robertson uncertainty relation: `Δ_φ A · Δ_φ B ≥ (1/2) |⟨φ, [A, B] φ⟩|`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem heisenberg_robertson : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {A B : H →L[ℂ] H},\n  (↑A).IsSymmetric →\n    (↑B).IsSymmetric →\n      ∀ (φ : H),\n        1 / 2 * ‖inner ℂ φ ((QatlibQuantumInformation.Concepts.ObservableVariance.commutator A B) φ)‖ ≤\n          QatlibQuantumInformation.Concepts.ObservableVariance.stdDev A φ *\n            QatlibQuantumInformation.Concepts.ObservableVariance.stdDev B φ",
+    "statement_sha256": "965c3097dbefddc25b7ed921581dd8a63c20060109042e534d07d4b61827f01b"
+  },
+  "QatlibQuantumInformation.Concepts.ObservableVariance.inner_aharonovVaidmanVec_apply": {
+    "file": "QatlibQuantumInformation/Concepts/ObservableVariance/PureStateVariance.lean",
+    "module": "QatlibQuantumInformation.Concepts.ObservableVariance.PureStateVariance",
+    "note": "The matrix element `⟨φ_F^⊥, F φ⟩` equals `Δ_φ F` for symmetric `F` and unit `φ`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem inner_aharonovVaidmanVec_apply : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {F : H →L[ℂ] H},\n  (↑F).IsSymmetric →\n    ∀ {φ : H},\n      ‖φ‖ = 1 →\n        inner ℂ (QatlibQuantumInformation.Concepts.ObservableVariance.aharonovVaidmanVec F φ) (F φ) =\n          ↑(QatlibQuantumInformation.Concepts.ObservableVariance.stdDev F φ)",
+    "statement_sha256": "a0c5770ffbb025b5e266fc31243d516b4232772b0896c589b239053b21a67954"
+  },
+  "QatlibQuantumInformation.Concepts.ObservableVariance.inner_commutator_eq_two_I_im_qCorr": {
+    "file": "QatlibQuantumInformation/Concepts/ObservableVariance/PureStateVariance.lean",
+    "module": "QatlibQuantumInformation.Concepts.ObservableVariance.PureStateVariance",
+    "note": "For symmetric `A, B`, the expectation of `[A, B]` equals `2 i Im C_φ(A, B)`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem inner_commutator_eq_two_I_im_qCorr : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {A B : H →L[ℂ] H},\n  (↑A).IsSymmetric →\n    (↑B).IsSymmetric →\n      ∀ (φ : H),\n        inner ℂ φ ((QatlibQuantumInformation.Concepts.ObservableVariance.commutator A B) φ) =\n          2 * Complex.I * ↑(QatlibQuantumInformation.Concepts.ObservableVariance.qCorr A B φ).im",
+    "statement_sha256": "9649c98aee36393cfd0cbb4ac1547cc2de9d537652fa7258cb3af1f01f477e24"
+  },
+  "QatlibQuantumInformation.Concepts.ObservableVariance.inner_self_eq_expectVal": {
+    "file": "QatlibQuantumInformation/Concepts/ObservableVariance/PureStateVariance.lean",
+    "module": "QatlibQuantumInformation.Concepts.ObservableVariance.PureStateVariance",
+    "note": "For a symmetric operator `A`, the inner product `⟨φ, A φ⟩` is real and equals\n`(expectVal A φ : ℂ)`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem inner_self_eq_expectVal : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {A : H →L[ℂ] H},\n  (↑A).IsSymmetric → ∀ (φ : H), inner ℂ φ (A φ) = ↑(QatlibQuantumInformation.Concepts.ObservableVariance.expectVal A φ)",
+    "statement_sha256": "87fd1a4b0ea512118a3b7f36b5196fabb5ca60ba50b90b7810aff7d64d3ea261"
+  },
+  "QatlibQuantumInformation.Concepts.ObservableVariance.inner_state_aharonovVaidmanVec": {
+    "file": "QatlibQuantumInformation/Concepts/ObservableVariance/PureStateVariance.lean",
+    "module": "QatlibQuantumInformation.Concepts.ObservableVariance.PureStateVariance",
+    "note": "The Aharonov–Vaidman vector is orthogonal to `φ` whenever `F` is symmetric and `‖φ‖ = 1`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem inner_state_aharonovVaidmanVec : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {F : H →L[ℂ] H},\n  (↑F).IsSymmetric →\n    ∀ {φ : H}, ‖φ‖ = 1 → inner ℂ φ (QatlibQuantumInformation.Concepts.ObservableVariance.aharonovVaidmanVec F φ) = 0",
+    "statement_sha256": "44833d65f97417e86225d3473c235a4ef94e5480e1be654586bee29a7bdeb46c"
+  },
+  "QatlibQuantumInformation.Concepts.ObservableVariance.inner_state_centeredOp_eq_zero": {
+    "file": "QatlibQuantumInformation/Concepts/ObservableVariance/PureStateVariance.lean",
+    "module": "QatlibQuantumInformation.Concepts.ObservableVariance.PureStateVariance",
+    "note": "For a unit state `φ` and symmetric observable `A`, the centered vector `δ_φ A |φ⟩` is\northogonal to `φ`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem inner_state_centeredOp_eq_zero : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {A : H →L[ℂ] H},\n  (↑A).IsSymmetric →\n    ∀ {φ : H}, ‖φ‖ = 1 → inner ℂ φ ((QatlibQuantumInformation.Concepts.ObservableVariance.centeredOp A φ) φ) = 0",
+    "statement_sha256": "7b933ed60459d01918255fbeeb4b27b8c519dc31777ac18e2e61eebf59002c30"
+  },
+  "QatlibQuantumInformation.Concepts.ObservableVariance.isSymmetric_inner": {
+    "file": "QatlibQuantumInformation/Concepts/ObservableVariance/PureStateVariance.lean",
+    "module": "QatlibQuantumInformation.Concepts.ObservableVariance.PureStateVariance",
+    "note": "Direct inner-product symmetry lemma for a continuous symmetric operator `A : H →L[ℂ] H`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem isSymmetric_inner : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {A : H →L[ℂ] H},\n  (↑A).IsSymmetric → ∀ (x y : H), inner ℂ (A x) y = inner ℂ x (A y)",
+    "statement_sha256": "6c3f0e3a30ea76dddb7dc56488f2bbc99f53b8be2b227ea36faf6a33e0a0143c"
+  },
+  "QatlibQuantumInformation.Concepts.ObservableVariance.norm_aharonovVaidmanVec": {
+    "file": "QatlibQuantumInformation/Concepts/ObservableVariance/PureStateVariance.lean",
+    "module": "QatlibQuantumInformation.Concepts.ObservableVariance.PureStateVariance",
+    "note": "When `Δ_φ F > 0`, the Aharonov–Vaidman vector has unit norm.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem norm_aharonovVaidmanVec : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {F : H →L[ℂ] H} {φ : H},\n  0 < QatlibQuantumInformation.Concepts.ObservableVariance.stdDev F φ →\n    ‖QatlibQuantumInformation.Concepts.ObservableVariance.aharonovVaidmanVec F φ‖ = 1",
+    "statement_sha256": "05fa5720b3380872ba274f3b1683e1c8afc7d37b6773036975f7a229e806f416"
+  },
+  "QatlibQuantumInformation.Concepts.ObservableVariance.norm_inner_commutator_eq": {
+    "file": "QatlibQuantumInformation/Concepts/ObservableVariance/PureStateVariance.lean",
+    "module": "QatlibQuantumInformation.Concepts.ObservableVariance.PureStateVariance",
+    "note": "The modulus of `⟨φ, [A, B] φ⟩` for symmetric `A, B` equals `2 |Im C_φ(A, B)|`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem norm_inner_commutator_eq : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {A B : H →L[ℂ] H},\n  (↑A).IsSymmetric →\n    (↑B).IsSymmetric →\n      ∀ (φ : H),\n        ‖inner ℂ φ ((QatlibQuantumInformation.Concepts.ObservableVariance.commutator A B) φ)‖ =\n          2 * |(QatlibQuantumInformation.Concepts.ObservableVariance.qCorr A B φ).im|",
+    "statement_sha256": "e20deced4c09b312286d154e7d26d4080a3f94206c6d67fd4877c57b3523dfd9"
+  },
+  "QatlibQuantumInformation.Concepts.ObservableVariance.qCorr_eq_inner_comp_sub": {
+    "file": "QatlibQuantumInformation/Concepts/ObservableVariance/PureStateVariance.lean",
+    "module": "QatlibQuantumInformation.Concepts.ObservableVariance.PureStateVariance",
+    "note": "For symmetric `A` and unit `φ`, `qCorr A B φ = ⟨φ, (A ∘ B) φ⟩ - ⟨A⟩_φ ⟨φ, B φ⟩`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem qCorr_eq_inner_comp_sub : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {A B : H →L[ℂ] H},\n  (↑A).IsSymmetric →\n    ∀ {φ : H},\n      ‖φ‖ = 1 →\n        QatlibQuantumInformation.Concepts.ObservableVariance.qCorr A B φ =\n          inner ℂ φ ((A ∘SL B) φ) -\n            ↑(QatlibQuantumInformation.Concepts.ObservableVariance.expectVal A φ) * inner ℂ φ (B φ)",
+    "statement_sha256": "110f63d50e17e6bdf239c1d97b5577d5bafb169fdefa888f782925a0299a99e8"
+  },
+  "QatlibQuantumInformation.Concepts.ObservableVariance.schrodinger_robertson_stdDev": {
+    "file": "QatlibQuantumInformation/Concepts/ObservableVariance/PureStateVariance.lean",
+    "module": "QatlibQuantumInformation.Concepts.ObservableVariance.PureStateVariance",
+    "note": "Compact Schrödinger–Robertson uncertainty relation: `Δ_φ A · Δ_φ B ≥ |C_φ(A, B)|`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem schrodinger_robertson_stdDev : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (A B : H →L[ℂ] H) (φ : H),\n  ‖QatlibQuantumInformation.Concepts.ObservableVariance.qCorr A B φ‖ ≤\n    QatlibQuantumInformation.Concepts.ObservableVariance.stdDev A φ *\n      QatlibQuantumInformation.Concepts.ObservableVariance.stdDev B φ",
+    "statement_sha256": "956727cc3eda2b6aa7738a939b42a640cfda1a1cccfb8e84f7570e6cd5e68fb2"
+  },
+  "QatlibQuantumInformation.Concepts.ObservableVariance.schrodinger_robertson_variance": {
+    "file": "QatlibQuantumInformation/Concepts/ObservableVariance/PureStateVariance.lean",
+    "module": "QatlibQuantumInformation.Concepts.ObservableVariance.PureStateVariance",
+    "note": "Squared Schrödinger–Robertson uncertainty relation:\n`(Δ_φ A)² (Δ_φ B)² ≥ (Re C_φ(A, B))² + (Im C_φ(A, B))²`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem schrodinger_robertson_variance : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (A B : H →L[ℂ] H) (φ : H),\n  QatlibQuantumInformation.Concepts.ObservableVariance.qCov A B φ ^ 2 +\n      (QatlibQuantumInformation.Concepts.ObservableVariance.qCorr A B φ).im ^ 2 ≤\n    QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ *\n      QatlibQuantumInformation.Concepts.ObservableVariance.variance B φ",
+    "statement_sha256": "1257399dcfc06931835ba6d4d075624ce91df6a0bac6d13e4152ff67288c070c"
+  },
+  "QatlibQuantumInformation.Concepts.ObservableVariance.stdDev_nonneg": {
+    "file": "QatlibQuantumInformation/Concepts/ObservableVariance/PureStateVariance.lean",
+    "module": "QatlibQuantumInformation.Concepts.ObservableVariance.PureStateVariance",
+    "note": "Standard deviation is always nonnegative.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem stdDev_nonneg : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (A : H →L[ℂ] H) (φ : H),\n  0 ≤ QatlibQuantumInformation.Concepts.ObservableVariance.stdDev A φ",
+    "statement_sha256": "210349f51585b7adc2b9402430a1034dcdaad930a6d38a30398e208566183b39"
+  },
+  "QatlibQuantumInformation.Concepts.ObservableVariance.stdDev_smul_real": {
+    "file": "QatlibQuantumInformation/Concepts/ObservableVariance/PureStateVariance.lean",
+    "module": "QatlibQuantumInformation.Concepts.ObservableVariance.PureStateVariance",
+    "note": "Scaling an observable by a real scalar `c` scales its standard deviation by `|c|`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem stdDev_smul_real : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (c : ℝ) (A : H →L[ℂ] H) (φ : H),\n  QatlibQuantumInformation.Concepts.ObservableVariance.stdDev (↑c • A) φ =\n    |c| * QatlibQuantumInformation.Concepts.ObservableVariance.stdDev A φ",
+    "statement_sha256": "8107f1f5bd25efe32141d7bf5b2eb62813ab0942162eff37d54901526f553caa"
+  },
+  "QatlibQuantumInformation.Concepts.ObservableVariance.variance_eq_expect_sq_sub_sq": {
+    "file": "QatlibQuantumInformation/Concepts/ObservableVariance/PureStateVariance.lean",
+    "module": "QatlibQuantumInformation.Concepts.ObservableVariance.PureStateVariance",
+    "note": "For a unit state `φ` and symmetric `A`, `variance A φ = ⟨A²⟩_φ - ⟨A⟩_φ²`.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem variance_eq_expect_sq_sub_sq : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {A : H →L[ℂ] H},\n  (↑A).IsSymmetric →\n    ∀ {φ : H},\n      ‖φ‖ = 1 →\n        QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ =\n          QatlibQuantumInformation.Concepts.ObservableVariance.expectVal (A ∘SL A) φ -\n            QatlibQuantumInformation.Concepts.ObservableVariance.expectVal A φ ^ 2",
+    "statement_sha256": "cb0bf31d28140dc7be7a49467caeb549586dd755fbc5ccbc2110fcfba5f9515f"
+  },
+  "QatlibQuantumInformation.Concepts.ObservableVariance.variance_eq_stdDev_sq": {
+    "file": "QatlibQuantumInformation/Concepts/ObservableVariance/PureStateVariance.lean",
+    "module": "QatlibQuantumInformation.Concepts.ObservableVariance.PureStateVariance",
+    "note": "Variance equals the square of standard deviation.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem variance_eq_stdDev_sq : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (A : H →L[ℂ] H) (φ : H),\n  QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ =\n    QatlibQuantumInformation.Concepts.ObservableVariance.stdDev A φ ^ 2",
+    "statement_sha256": "aea539e4b9a30fc89489b693c98bcb00650084d2a664174ac7653f0e0e780e37"
+  },
+  "QatlibQuantumInformation.Concepts.ObservableVariance.variance_nonneg": {
+    "file": "QatlibQuantumInformation/Concepts/ObservableVariance/PureStateVariance.lean",
+    "module": "QatlibQuantumInformation.Concepts.ObservableVariance.PureStateVariance",
+    "note": "Variance is always nonnegative.",
+    "note_source": "docstring",
+    "paper_links": [],
+    "statement": "theorem variance_nonneg : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (A : H →L[ℂ] H) (φ : H),\n  0 ≤ QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ",
+    "statement_sha256": "9f2ba8cd6d09831917ea1e6493fc28f33202a1bf4274513ce0524852e733a724"
+  },
   "QatlibQuantumInformation.Concepts.OperatorFrame.BasisPermAction.conj_basis": {
     "file": "QatlibQuantumInformation/Concepts/OperatorFrame/SymmetryOrbits.lean",
     "module": "QatlibQuantumInformation.Concepts.OperatorFrame.SymmetryOrbits",
@@ -1511,6 +1799,829 @@
     "statement": "theorem two_qubit_mixed_strict_discord_bound : ∀ (ρ : MState (Fin 2 × Fin 2)),\n  0 < Sᵥₙ ρ →\n    0 < Sᵥₙ ρ.traceLeft →\n      Sᵥₙ ρ.traceRight - Sᵥₙ ρ.traceLeft < Sᵥₙ ρ ∧\n        QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord ρ < Sᵥₙ ρ.traceLeft",
     "statement_sha256": "87925d088ceaa9a741ad7b235a7f2093a0fd7718d0e90c94a5d54beec7a5df58"
   },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric.eq_of_dist_eq_zero": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "Positivity for distinct points `d(x, y) = 0 → x = y`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem eq_of_dist_eq_zero : ∀ {Ω : Type} (self : QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric Ω) (x y : Ω), self.dist x y = 0 → x = y",
+    "statement_sha256": "65dc8059ac7531690182b6db08a51f16fa4464b6b0ee24173cf467af69734a5c"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric.nonneg": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "Nonnegativity `0 ≤ d(x, y)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem nonneg : ∀ {Ω : Type} (self : QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric Ω) (x y : Ω), 0 ≤ self.dist x y",
+    "statement_sha256": "a419c9fa4b3551c152266e2de2e45840bd4989c8c6c7849af2604989a87b951f"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric.self_eq_zero": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "Zero self-distance `d(x, x) = 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem self_eq_zero : ∀ {Ω : Type} (self : QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric Ω) (x : Ω), self.dist x x = 0",
+    "statement_sha256": "49a5908eace6ca01afd4fdc99c9079faf6b7cea9306627013dceeaa7048a9278"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric.symm": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "Symmetry `d(x, y) = d(y, x)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem symm : ∀ {Ω : Type} (self : QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric Ω) (x y : Ω),\n  self.dist x y = self.dist y x",
+    "statement_sha256": "46ba32891facc48668ae54f7556b2f0a59af64f629f1d8edd5382c2bf2fbdcbc"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric.triangle": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "Triangle inequality `d(x, z) ≤ d(x, y) + d(y, z)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem triangle : ∀ {Ω : Type} (self : QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric Ω) (x y z : Ω),\n  self.dist x z ≤ self.dist x y + self.dist y z",
+    "statement_sha256": "b44c65451f979e486eff64775456e68c796a24adabd6bc49773e5dfdfb3a54b4"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.IsPVM.idem": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "Each effect is idempotent: `E_x * E_x = E_x`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem idem : ∀ {Ω d : Type} [inst : Fintype Ω] [inst_1 : Fintype d] [inst_2 : DecidableEq d] {E : POVM Ω d},\n  QatlibQuantumInformation.Papers.JointLocMeas11.IsPVM E → ∀ (x : Ω), ↑(E.mats x) * ↑(E.mats x) = ↑(E.mats x)",
+    "statement_sha256": "293e967791a9fa50da2bbb1c1b6309fa7ad4d5fb6865aca34592406f7cea25fc"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.IsPVM.orth": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "Distinct effects are orthogonal: `x ≠ y → E_x * E_y = 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem orth : ∀ {Ω d : Type} [inst : Fintype Ω] [inst_1 : Fintype d] [inst_2 : DecidableEq d] {E : POVM Ω d},\n  QatlibQuantumInformation.Papers.JointLocMeas11.IsPVM E → ∀ (x y : Ω), x ≠ y → ↑(E.mats x) * ↑(E.mats y) = 0",
+    "statement_sha256": "ca9eefc47891fd51023db60aa868ca5fe3751cb879dcffebce40375745c1d01e"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.c3B1Mat_herm": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/DistanceBounds.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.DistanceBounds",
+    "note": "theorem c3B1Mat_herm : QatlibQuantumInformation.Papers.JointLocMeas11.c3B1Mat.IsHermitian",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem c3B1Mat_herm : QatlibQuantumInformation.Papers.JointLocMeas11.c3B1Mat.IsHermitian",
+    "statement_sha256": "970e5f03b05f5ecd3245a3c9856943afaa5c36cc86297fcb89585190bfbbbd6c"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.c3B2Mat_herm": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/DistanceBounds.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.DistanceBounds",
+    "note": "theorem c3B2Mat_herm : QatlibQuantumInformation.Papers.JointLocMeas11.c3B2Mat.IsHermitian",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem c3B2Mat_herm : QatlibQuantumInformation.Papers.JointLocMeas11.c3B2Mat.IsHermitian",
+    "statement_sha256": "f2daa4b76afc190abfb3efbacf8817a33f20f2ca59181bfb69d1601d267e5e99"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.c3E0Mat_herm": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/DistanceBounds.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.DistanceBounds",
+    "note": "theorem c3E0Mat_herm : QatlibQuantumInformation.Papers.JointLocMeas11.c3E0Mat.IsHermitian",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem c3E0Mat_herm : QatlibQuantumInformation.Papers.JointLocMeas11.c3E0Mat.IsHermitian",
+    "statement_sha256": "f7c007872f361ca2ac235555c838c01ab08909eef1ea8259d70571004d4425da"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.c3E1Mat_herm": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/DistanceBounds.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.DistanceBounds",
+    "note": "theorem c3E1Mat_herm : QatlibQuantumInformation.Papers.JointLocMeas11.c3E1Mat.IsHermitian",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem c3E1Mat_herm : QatlibQuantumInformation.Papers.JointLocMeas11.c3E1Mat.IsHermitian",
+    "statement_sha256": "4d06d9384d3166c1194e445423049d94236652feced4ff5470aec1b29dc13993"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.c3E2Mat_herm": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/DistanceBounds.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.DistanceBounds",
+    "note": "theorem c3E2Mat_herm : QatlibQuantumInformation.Papers.JointLocMeas11.c3E2Mat.IsHermitian",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem c3E2Mat_herm : QatlibQuantumInformation.Papers.JointLocMeas11.c3E2Mat.IsHermitian",
+    "statement_sha256": "998eb1d8f721856e795cbac752d55112ab335d45aa65753794bcba1661a451dd"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.corollary1_linf_overlap_bound": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/DistanceBounds.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.DistanceBounds",
+    "note": "Corollary 1 (Sec. IV.B): combining Theorem 4 with the Landau–Pollak inequality yields\n`1 - c ≤ D_∞(M₁, A) + D_∞(M₂, B)` whenever `c ≥ 0` bounds all projection overlaps\n`Re Tr(ρ A_x B_y) ≤ c √(Re Tr(ρ A_x) Re Tr(ρ B_y))` (in particular `c = max_{x,y} ‖A_x B_y‖_op`\nor `c = max_{x,y} √(Re Tr(A_x B_y))`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "JointLocMeas11"
+      }
+    ],
+    "statement": "theorem corollary1_linf_overlap_bound : ∀ {ΩA ΩB d : Type} [inst : Fintype ΩA] [inst_1 : Fintype ΩB] [inst_2 : Fintype d] [inst_3 : DecidableEq d] [Nonempty d]\n  [Nonempty ΩA] [Nonempty ΩB] (A : POVM ΩA d) (B : POVM ΩB d),\n  QatlibQuantumInformation.Papers.JointLocMeas11.IsPVM A →\n    QatlibQuantumInformation.Papers.JointLocMeas11.IsPVM B →\n      ∀ (M : POVM (ΩA × ΩB) d) {c : ℝ},\n        0 ≤ c →\n          (∀ (ρ : MState d) (x : ΩA) (y : ΩB),\n              (↑(A.mats x) * ↑(B.mats y) * ρ.m).trace.re ≤\n                c * √((↑(A.mats x) * ρ.m).trace.re * (↑(B.mats y) * ρ.m).trace.re)) →\n            1 - c ≤\n              QatlibQuantumInformation.Papers.JointLocMeas11.linfDist\n                  (QatlibQuantumInformation.Concepts.POVM.marginalFst M) A +\n                QatlibQuantumInformation.Papers.JointLocMeas11.linfDist\n                  (QatlibQuantumInformation.Concepts.POVM.marginalSnd M) B",
+    "statement_sha256": "bb7211ac1d368e8ab028cacbb73503ec17395e58c5a9d064e52a1df79c16b76f"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.coverDiam_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "theorem coverDiam_nonneg : ∀ {Ω : Type} [inst : Fintype Ω] (m : QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric Ω),\n  0 ≤ QatlibQuantumInformation.Papers.JointLocMeas11.coverDiam m",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem coverDiam_nonneg : ∀ {Ω : Type} [inst : Fintype Ω] (m : QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric Ω),\n  0 ≤ QatlibQuantumInformation.Papers.JointLocMeas11.coverDiam m",
+    "statement_sha256": "a988afee40636efbb9aa958248ec3cef8147b5e26433840711cefb4847a3494c"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.dist_isLipschitz1": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/DistanceBounds.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.DistanceBounds",
+    "note": "Distance from a fixed base point `x₀` is 1-Lipschitz.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem dist_isLipschitz1 : ∀ {Ω : Type} (m : QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric Ω) (x₀ : Ω),\n  QatlibQuantumInformation.Papers.JointLocMeas11.IsLipschitz1 m fun y => m.dist x₀ y",
+    "statement_sha256": "91dc631ea50f733bc0db8ea8485c3a31e6ffe4ec039ea1f307212c7dc4701e28"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.errorBarWidthSet_nonempty": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "On a finite metric space, `errorBarWidthSet` is nonempty whenever `0 ≤ ε`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem errorBarWidthSet_nonempty : ∀ {Ω d : Type} [inst : Fintype Ω] [inst_1 : Fintype d] [inst_2 : DecidableEq d]\n  (m : QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric Ω) (E₁ E : POVM Ω d) {ε : ℝ},\n  0 ≤ ε → (QatlibQuantumInformation.Papers.JointLocMeas11.errorBarWidthSet m E₁ E ε).Nonempty",
+    "statement_sha256": "4682a1c9ccd45bfd688d188cfe58c38f89edac11b4f843b681661d324b794201"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.errorBarWidth_mem": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "The error bar width `W_ε(E₁, E)` is attained on a finite metric space.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem errorBarWidth_mem : ∀ {Ω d : Type} [inst : Fintype Ω] [inst_1 : Fintype d] [inst_2 : DecidableEq d]\n  (m : QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric Ω) (E₁ E : POVM Ω d) {ε : ℝ},\n  0 ≤ ε →\n    QatlibQuantumInformation.Papers.JointLocMeas11.errorBarWidth m E₁ E ε ∈\n      QatlibQuantumInformation.Papers.JointLocMeas11.errorBarWidthSet m E₁ E ε",
+    "statement_sha256": "4bb777e28ba947b198a44929139f069a73c464b6731d4bd68a84ffd8929ef654"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.errorBarWidth_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "The error bar width is nonnegative.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem errorBarWidth_nonneg : ∀ {Ω d : Type} [inst : Fintype Ω] [inst_1 : Fintype d] [inst_2 : DecidableEq d]\n  (m : QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric Ω) (E₁ E : POVM Ω d) (ε : ℝ),\n  0 ≤ QatlibQuantumInformation.Papers.JointLocMeas11.errorBarWidth m E₁ E ε",
+    "statement_sha256": "8fade329274ed5dd19cb635d99cef06cf38e44f82f47d4e649d24a5beb6083d7"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.example1_qubit_min_fidelity_sum": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "Example 1 (Eq. (11) & joint measurement counterpart): for qubit `Z` and `X` PVMs with overlap\n`Tr(Z_z X_x) = 1/2`, both overall widths and error bar widths obey the factor-2 ball bound, and\nany approximate joint POVM `M` satisfies\n`min_z Tr(|z⟩⟨z| M₁_z) + min_x Tr(|x⟩⟨x| M₂_x) ≤ 1 + 1 / √2`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "JointLocMeas11"
+      }
+    ],
+    "statement": "theorem example1_qubit_min_fidelity_sum : ∀ (M : POVM (Fin 2 × Fin 2) (Fin 2)),\n  min\n        ↑(((QatlibQuantumInformation.Concepts.POVM.marginalFst M).measure\n              (QatlibQuantumInformation.Papers.JointLocMeas11.stateOfPSD ⋯\n                QatlibQuantumInformation.Papers.JointLocMeas11.example1_qubit_min_fidelity_sum._proof_1))\n            0)\n        ↑(((QatlibQuantumInformation.Concepts.POVM.marginalFst M).measure\n              (QatlibQuantumInformation.Papers.JointLocMeas11.stateOfPSD ⋯\n                QatlibQuantumInformation.Papers.JointLocMeas11.example1_qubit_min_fidelity_sum._proof_2))\n            1) +\n      min\n        ↑(((QatlibQuantumInformation.Concepts.POVM.marginalSnd M).measure\n              (QatlibQuantumInformation.Papers.JointLocMeas11.stateOfPSD ⋯\n                QatlibQuantumInformation.Papers.JointLocMeas11.example1_qubit_min_fidelity_sum._proof_3))\n            0)\n        ↑(((QatlibQuantumInformation.Concepts.POVM.marginalSnd M).measure\n              (QatlibQuantumInformation.Papers.JointLocMeas11.stateOfPSD ⋯\n                QatlibQuantumInformation.Papers.JointLocMeas11.example1_qubit_min_fidelity_sum._proof_4))\n            1) ≤\n    1 + 1 / √2",
+    "statement_sha256": "11bffaef4ab650d15463f293949c9eab637542541c02e2d1c7b62008598fcc2d"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.exists_pos_weight_ge": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "Weighted averaging (pigeonhole): if `0 ≤ w i` for all `i`, `0 < ∑ w i`, and\n`c * ∑ w i ≤ ∑ g i`, then some `i` has `0 < w i` and `c * w i ≤ g i`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem exists_pos_weight_ge : ∀ {ι : Type u_1} (s : Finset ι) (w g : ι → ℝ),\n  (∀ i ∈ s, 0 ≤ w i) →\n    0 < ∑ i ∈ s, w i →\n      (∀ i ∈ s, w i = 0 → g i = 0) → ∀ {c : ℝ}, c * ∑ i ∈ s, w i ≤ ∑ i ∈ s, g i → ∃ i ∈ s, 0 < w i ∧ c * w i ≤ g i",
+    "statement_sha256": "3d1d5bdeb077f752226c9bca29f77bfab612fcb7528093a968298940062588fc"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.hermitian_inner_eq_re_trace": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "Inner product `⟪A, B⟫` on `HermitianMat d ℂ` equals `Re Tr(A B)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem hermitian_inner_eq_re_trace : ∀ {d : Type} [inst : Fintype d] (A B : HermitianMat d ℂ), inner ℝ A B = (↑A * ↑B).trace.re",
+    "statement_sha256": "65057582cef05051b8ee25f1ba6b11468ebc0b9316a10c4678931957f268b5f6"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.landau_pollak_general": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "Unconditional mixed-state Landau–Pollak inequality: for any density matrix `ρ`, any two\northogonal projections `P, Q` (`Pᴴ = P = P²`, `Qᴴ = Q = Q²`), and any spectral-norm bound `c ≥ 0`\nsatisfying `Re Tr(ρ P Q) ≤ c * √(Re Tr(ρ P) * Re Tr(ρ Q))`,\n`Re Tr(ρ P) + Re Tr(ρ Q) ≤ 1 + c`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "JointLocMeas11"
+      }
+    ],
+    "statement": "theorem landau_pollak_general : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (ρ : MState d) {P Q : Matrix d d ℂ},\n  P.IsHermitian →\n    P * P = P →\n      Q.IsHermitian →\n        Q * Q = Q →\n          ∀ {c : ℝ},\n            0 ≤ c →\n              (P * Q * ρ.m).trace.re ≤ c * √((P * ρ.m).trace.re * (Q * ρ.m).trace.re) →\n                (P * ρ.m).trace.re + (Q * ρ.m).trace.re ≤ 1 + c",
+    "statement_sha256": "80512957bcc461e487a246226e231ed2cbc3b7fa67bea13b79658b4fd19bf034"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.landau_pollak_hs_bound": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "Hilbert–Schmidt trace bound for projections:\n`Re Tr(ρ P Q) ≤ √(Re Tr(P Q)) · √(Re Tr(ρ P) · Re Tr(ρ Q))`, yielding the Landau–Pollak bound\n`Re Tr(ρ P) + Re Tr(ρ Q) ≤ 1 + √(Re Tr(P Q))` used in Miyadera's Theorem 2.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "JointLocMeas11"
+      }
+    ],
+    "statement": "theorem landau_pollak_hs_bound : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (ρ : MState d) {P Q : Matrix d d ℂ},\n  P.IsHermitian →\n    P * P = P → Q.IsHermitian → Q * Q = Q → (P * ρ.m).trace.re + (Q * ρ.m).trace.re ≤ 1 + √(P * Q).trace.re",
+    "statement_sha256": "99723dbdd42f89b321f77ea72b09d762d306ab830cbe736a35dfe2f48ccefd6b"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.linfDist_bddAbove": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/DistanceBounds.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.DistanceBounds",
+    "note": "theorem linfDist_bddAbove : ∀ {Ω d : Type} [inst : Fintype Ω] [inst_1 : Fintype d] [inst_2 : DecidableEq d] (E₁ E₂ : POVM Ω d),\n  BddAbove {r | ∃ ρ x, r = |↑((E₁.measure ρ) x) - ↑((E₂.measure ρ) x)|}",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem linfDist_bddAbove : ∀ {Ω d : Type} [inst : Fintype Ω] [inst_1 : Fintype d] [inst_2 : DecidableEq d] (E₁ E₂ : POVM Ω d),\n  BddAbove {r | ∃ ρ x, r = |↑((E₁.measure ρ) x) - ↑((E₂.measure ρ) x)|}",
+    "statement_sha256": "961d8ffefe08ce2f42db9ea8b6d19020a402fe787670384963bc57b12130b589"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.measure_stateOfPSD": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "Measurement probability of an effect `F` on `stateOfPSD hE htr` equals `Re Tr(F E) / Re Tr(E)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem measure_stateOfPSD : ∀ {Ω d : Type} [inst : Fintype Ω] [inst_1 : Fintype d] [inst_2 : DecidableEq d] {E : HermitianMat d ℂ} (hE : 0 ≤ E)\n  (htr : 0 < (↑E).trace.re) (F : POVM Ω d) (y : Ω),\n  ↑((F.measure (QatlibQuantumInformation.Papers.JointLocMeas11.stateOfPSD hE htr)) y) =\n    (↑(F.mats y) * ↑E).trace.re / (↑E).trace.re",
+    "statement_sha256": "5646f6f6ce26d7b01804f59651f2f461561cd017053e65c5f82f4bf909bb84b6"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.mem_metricBall_symm": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "Membership in `metricBall` is symmetric in `x` and `y`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem mem_metricBall_symm : ∀ {Ω : Type} [inst : Fintype Ω] (m : QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric Ω) (x y : Ω) (L : ℝ),\n  y ∈ QatlibQuantumInformation.Papers.JointLocMeas11.metricBall m x L ↔\n    x ∈ QatlibQuantumInformation.Papers.JointLocMeas11.metricBall m y L",
+    "statement_sha256": "5cbd5c49d031e77bee41788a9ea7d87cfa1319e77cfa33e608a2522674a78b0c"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.metricBall_coverDiam_eq_univ": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "theorem metricBall_coverDiam_eq_univ : ∀ {Ω : Type} [inst : Fintype Ω] (m : QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric Ω) (x : Ω),\n  QatlibQuantumInformation.Papers.JointLocMeas11.metricBall m x\n      (QatlibQuantumInformation.Papers.JointLocMeas11.coverDiam m) =\n    Finset.univ",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem metricBall_coverDiam_eq_univ : ∀ {Ω : Type} [inst : Fintype Ω] (m : QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric Ω) (x : Ω),\n  QatlibQuantumInformation.Papers.JointLocMeas11.metricBall m x\n      (QatlibQuantumInformation.Papers.JointLocMeas11.coverDiam m) =\n    Finset.univ",
+    "statement_sha256": "8ef485e18d1b90c3b7a04e3b99e42b0db104b5dfdb56651079e5fc39a759b8bf"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.metricBall_mono": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "Ball monotonicity in the diameter `L`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem metricBall_mono : ∀ {Ω : Type} [inst : Fintype Ω] (m : QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric Ω) (x : Ω) {L₁ L₂ : ℝ},\n  L₁ ≤ L₂ →\n    QatlibQuantumInformation.Papers.JointLocMeas11.metricBall m x L₁ ⊆\n      QatlibQuantumInformation.Papers.JointLocMeas11.metricBall m x L₂",
+    "statement_sha256": "31e3cf7c90568b81f78cee010ca115930770f6a77b3d5862d72c61a9721c9635"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.minLocErr_le_one_sub": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/DistanceBounds.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.DistanceBounds",
+    "note": "theorem minLocErr_le_one_sub : ∀ {Ω : Type} [inst : Fintype Ω] [inst_1 : Nonempty Ω] (p : ProbDistribution Ω) (x : Ω),\n  QatlibQuantumInformation.Papers.JointLocMeas11.minLocErr p ≤ 1 - ↑(p x)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem minLocErr_le_one_sub : ∀ {Ω : Type} [inst : Fintype Ω] [inst_1 : Nonempty Ω] (p : ProbDistribution Ω) (x : Ω),\n  QatlibQuantumInformation.Papers.JointLocMeas11.minLocErr p ≤ 1 - ↑(p x)",
+    "statement_sha256": "3d604cf80320a967d16ad3dce71492f83a46dcb2e08a659f5d1455810ed17fd0"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.overallWidthSet_nonempty": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "On a finite metric space, `overallWidthSet` is nonempty whenever `Ω` is nonempty and `0 ≤ ε`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem overallWidthSet_nonempty : ∀ {Ω : Type} [inst : Fintype Ω] [Nonempty Ω] (m : QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric Ω)\n  (p : ProbDistribution Ω) {ε : ℝ},\n  0 ≤ ε → (QatlibQuantumInformation.Papers.JointLocMeas11.overallWidthSet m p ε).Nonempty",
+    "statement_sha256": "dc1dcca562cd4675f36a4fad459105725394a3bc2a51c51b99e53aaf12aa6c8e"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.overallWidth_mem": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "The overall width `W_ε(p)` is attained on a finite metric space.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem overallWidth_mem : ∀ {Ω : Type} [inst : Fintype Ω] [Nonempty Ω] (m : QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric Ω)\n  (p : ProbDistribution Ω) {ε : ℝ},\n  0 ≤ ε →\n    QatlibQuantumInformation.Papers.JointLocMeas11.overallWidth m p ε ∈\n      QatlibQuantumInformation.Papers.JointLocMeas11.overallWidthSet m p ε",
+    "statement_sha256": "9c142ae9ef5204e48100547f1ac8667fcc3d866a7fbaa2d297eeea435ebdface"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.overallWidth_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "The overall width is nonnegative.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem overallWidth_nonneg : ∀ {Ω : Type} [inst : Fintype Ω] (m : QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric Ω)\n  (p : ProbDistribution Ω) (ε : ℝ), 0 ≤ QatlibQuantumInformation.Papers.JointLocMeas11.overallWidth m p ε",
+    "statement_sha256": "efc4b5afcf71f7217b5dd3da02bc8d86d843b947c834f444413e0f70c3322dac"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.proposition1_werner_errorBar_le": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/DistanceBounds.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.DistanceBounds",
+    "note": "Proposition 1 (Busch–Pearson, Sec. IV.A): for any POVM `E₁`, any PVM `E` on a finite metric\nspace `(Ω, m)`, and any `ε ∈ (0, 1]`,\n`W_ε(E₁, E) ≤ (2 / ε) D_W(E₁, E)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "JointLocMeas11"
+      }
+    ],
+    "statement": "theorem proposition1_werner_errorBar_le : ∀ {Ω d : Type} [inst : Fintype Ω] [inst_1 : Fintype d] [inst_2 : DecidableEq d] [Nonempty d]\n  (m : QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric Ω) (E₁ E : POVM Ω d) {ε : ℝ},\n  0 < ε →\n    QatlibQuantumInformation.Papers.JointLocMeas11.errorBarWidth m E₁ E ε ≤\n      2 / ε * QatlibQuantumInformation.Papers.JointLocMeas11.wernerDist m E₁ E",
+    "statement_sha256": "8a6fd4ace32518a3bd2427d7257f5a11a581056992d71f4f10cf8588c3b388f6"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.psd_trace_nonneg_and_eq_zero": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "If `E : HermitianMat d ℂ` is PSD (`0 ≤ E`), then `0 ≤ Re Tr(E)` and `Re Tr(E) = 0 → E = 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem psd_trace_nonneg_and_eq_zero : ∀ {d : Type} [inst : Fintype d] [DecidableEq d] {E : HermitianMat d ℂ},\n  0 ≤ E → 0 ≤ (↑E).trace.re ∧ ((↑E).trace.re = 0 → E = 0)",
+    "statement_sha256": "95e0a537413de48cc24b3d06ce038f78ed6c09ef4494771a71fe728731a51b2b"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.pvm_stateOfPSD_measure_self": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "For a PVM `A` and any outcome `x` with `0 < Re Tr(A_x)`, the normalized projection state\n`ρ_x = A_x / Tr(A_x)` satisfies `A.measure ρ_x x = 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem pvm_stateOfPSD_measure_self : ∀ {Ω d : Type} [inst : Fintype Ω] [inst_1 : Fintype d] [inst_2 : DecidableEq d] {A : POVM Ω d},\n  QatlibQuantumInformation.Papers.JointLocMeas11.IsPVM A →\n    ∀ {x : Ω} (htr : 0 < (↑(A.mats x)).trace.re),\n      ↑((A.measure (QatlibQuantumInformation.Papers.JointLocMeas11.stateOfPSD ⋯ htr)) x) = 1",
+    "statement_sha256": "291b4e73c87985d33f99de8b9694e66a736b0ca3cb3c4a3396f588757b53bd5c"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.pvm_sum_isProj": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "Sum of effects of a PVM over any subset `s` is an orthogonal projection.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem pvm_sum_isProj : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {Ω : Type} [inst_2 : Fintype Ω] [DecidableEq Ω] {E : POVM Ω d},\n  QatlibQuantumInformation.Papers.JointLocMeas11.IsPVM E →\n    ∀ (s : Finset Ω),\n      (∑ x ∈ s, ↑(E.mats x)).IsHermitian ∧ (∑ x ∈ s, ↑(E.mats x)) * ∑ x ∈ s, ↑(E.mats x) = ∑ x ∈ s, ↑(E.mats x)",
+    "statement_sha256": "e7e78f53270aecc836bc5c9d4db0bd099b524afdb8ce95c172db36611aa5fb1e"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.qubitXPVM_isPVM": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "theorem qubitXPVM_isPVM : QatlibQuantumInformation.Papers.JointLocMeas11.IsPVM QatlibQuantumInformation.Papers.JointLocMeas11.qubitXPVM",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem qubitXPVM_isPVM : QatlibQuantumInformation.Papers.JointLocMeas11.IsPVM QatlibQuantumInformation.Papers.JointLocMeas11.qubitXPVM",
+    "statement_sha256": "ec8183467b11c48bd91954ced0641e563c7408c2bef9f1ac1545626e508b9026"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.qubitZPVM_isPVM": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "theorem qubitZPVM_isPVM : QatlibQuantumInformation.Papers.JointLocMeas11.IsPVM QatlibQuantumInformation.Papers.JointLocMeas11.qubitZPVM",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem qubitZPVM_isPVM : QatlibQuantumInformation.Papers.JointLocMeas11.IsPVM QatlibQuantumInformation.Papers.JointLocMeas11.qubitZPVM",
+    "statement_sha256": "5da2e8dbec82593c3daf1541de5a222d5cdcb120e85fa90d80aef86b8e0e799b"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.qubitZX_overlap": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "theorem qubitZX_overlap : ∀ (z x : Fin 2),\n  (↑(QatlibQuantumInformation.Papers.JointLocMeas11.qubitZPVM.mats z) *\n          ↑(QatlibQuantumInformation.Papers.JointLocMeas11.qubitXPVM.mats x)).trace.re =\n    1 / 2",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "JointLocMeas11"
+      }
+    ],
+    "statement": "theorem qubitZX_overlap : ∀ (z x : Fin 2),\n  (↑(QatlibQuantumInformation.Papers.JointLocMeas11.qubitZPVM.mats z) *\n          ↑(QatlibQuantumInformation.Papers.JointLocMeas11.qubitXPVM.mats x)).trace.re =\n    1 / 2",
+    "statement_sha256": "b3a61694d4b15841a5804fda78e21cf74173d084362428846143fccda0623669"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.sInf_mem_of_ball_closed": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "On a finite metric space, any admissible set that is upward-closed and determined by ball\nmemberships attains its infimum: there exists `w* = sInf S` with `w* ∈ S`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem sInf_mem_of_ball_closed : ∀ {Ω : Type} [inst : Fintype Ω] (m : QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric Ω) (S : Set ℝ),\n  S.Nonempty →\n    (∀ w ∈ S, 0 ≤ w) →\n      (∀ (w₁ w₂ : ℝ),\n          0 ≤ w₁ →\n            0 ≤ w₂ →\n              (∀ (x : Ω),\n                  QatlibQuantumInformation.Papers.JointLocMeas11.metricBall m x w₁ =\n                    QatlibQuantumInformation.Papers.JointLocMeas11.metricBall m x w₂) →\n                w₁ ∈ S → w₂ ∈ S) →\n        sInf S ∈ S",
+    "statement_sha256": "a01d9daa0740c000b2c56601eb0c39904211a8bd28269d5c4a766b8743304285"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.sec5_c3_jointly_localizable_not_jointly_measurable": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/DistanceBounds.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.DistanceBounds",
+    "note": "Section V converse counterexample: on `ℂ³ = ℂ ⊕ ℂ²`, the PVMs `c3PVM_A` and `c3PVM_B` are\njointly sharply localizable (the state `|0⟩⟨0|` gives probability `1` for outcome `0` of both),\nyet they are NOT jointly measurable (`¬ JointlyMeasurablePair c3PVM_A c3PVM_B`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "JointLocMeas11"
+      }
+    ],
+    "statement": "theorem sec5_c3_jointly_localizable_not_jointly_measurable : QatlibQuantumInformation.Papers.JointLocMeas11.IsPVM QatlibQuantumInformation.Papers.JointLocMeas11.c3PVM_A ∧\n  QatlibQuantumInformation.Papers.JointLocMeas11.IsPVM QatlibQuantumInformation.Papers.JointLocMeas11.c3PVM_B ∧\n    (∃ ρ,\n        ↑((QatlibQuantumInformation.Papers.JointLocMeas11.c3PVM_A.measure ρ) 0) = 1 ∧\n          ↑((QatlibQuantumInformation.Papers.JointLocMeas11.c3PVM_B.measure ρ) 0) = 1) ∧\n      ¬QatlibQuantumInformation.Concepts.POVM.JointlyMeasurablePair\n          QatlibQuantumInformation.Papers.JointLocMeas11.c3PVM_A QatlibQuantumInformation.Papers.JointLocMeas11.c3PVM_B",
+    "statement_sha256": "10e8d35868d3203d02aebf0cccfbc6537f6f13f4451249b1fa8dda7ddc5480dc"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.self_mem_metricBall": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "For `L ≥ 0`, every point belongs to its own ball `O_d(x, L)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem self_mem_metricBall : ∀ {Ω : Type} [inst : Fintype Ω] (m : QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric Ω) (x : Ω) {L : ℝ},\n  0 ≤ L → x ∈ QatlibQuantumInformation.Papers.JointLocMeas11.metricBall m x L",
+    "statement_sha256": "814201ffadcd512436a28e6639b353542911ee601d7ffc322bc5899ed2c5cff7"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.theorem1_eq8_witness": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "Core inequality Eq. (8) in Miyadera's proof of Theorem 1: for any pair of PVMs `A, B` on finite\nmetric spaces, any joint POVM `M` on `ΩA × ΩB` with marginals `M₁, M₂`, and any admissible error-bar\nwidths `w₁ ∈ errorBarWidthSet mA M₁ A ε₁` and `w₂ ∈ errorBarWidthSet mB M₂ B ε₂`, there exist\n`(x', y')` and a quantum state `ρ` (`= M_{x'y'} / Tr(M_{x'y'})`) satisfying\n`ρ^A(O(x', w₁)) + ρ^B(O(y', w₂)) ≥ 2 - ε₁ - ε₂`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "JointLocMeas11"
+      }
+    ],
+    "statement": "theorem theorem1_eq8_witness : ∀ {ΩA ΩB d : Type} [inst : Fintype ΩA] [inst_1 : Fintype ΩB] [inst_2 : Fintype d] [inst_3 : DecidableEq d] [Nonempty d]\n  (mA : QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric ΩA)\n  (mB : QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric ΩB) (A : POVM ΩA d) (B : POVM ΩB d),\n  QatlibQuantumInformation.Papers.JointLocMeas11.IsPVM A →\n    QatlibQuantumInformation.Papers.JointLocMeas11.IsPVM B →\n      ∀ (M : POVM (ΩA × ΩB) d) {ε₁ ε₂ w₁ w₂ : ℝ},\n        w₁ ∈\n            QatlibQuantumInformation.Papers.JointLocMeas11.errorBarWidthSet mA\n              (QatlibQuantumInformation.Concepts.POVM.marginalFst M) A ε₁ →\n          w₂ ∈\n              QatlibQuantumInformation.Papers.JointLocMeas11.errorBarWidthSet mB\n                (QatlibQuantumInformation.Concepts.POVM.marginalSnd M) B ε₂ →\n            ∃ x' y' ρ,\n              2 - ε₁ - ε₂ ≤\n                ∑ x ∈ QatlibQuantumInformation.Papers.JointLocMeas11.metricBall mA x' w₁, ↑((A.measure ρ) x) +\n                  ∑ y ∈ QatlibQuantumInformation.Papers.JointLocMeas11.metricBall mB y' w₂, ↑((B.measure ρ) y)",
+    "statement_sha256": "f1c7f9ef05b935236b400dd9ecea25e536f2ad94d7f13fb252302576d961cbc4"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.theorem1_width_bridge": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "Theorem 1 (Eqs. (9)–(10)): for any pair of PVMs `A, B` on finite metric spaces, any joint POVM\n`M` on `ΩA × ΩB` with marginals `M₁ = marginalFst M` and `M₂ = marginalSnd M`, and any\n`ε₁, ε₂ ∈ [0, 1]` with `ε₁ + ε₂ ≤ 1`, there exists a state `ρ : MState d` satisfying\n`W_{ε₁+ε₂}(ρ^A) ≤ W_{ε₁}(M₁, A)` and `W_{ε₁+ε₂}(ρ^B) ≤ W_{ε₂}(M₂, B)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "JointLocMeas11"
+      }
+    ],
+    "statement": "theorem theorem1_width_bridge : ∀ {ΩA ΩB d : Type} [inst : Fintype ΩA] [inst_1 : Fintype ΩB] [inst_2 : Fintype d] [inst_3 : DecidableEq d] [Nonempty d]\n  (mA : QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric ΩA)\n  (mB : QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric ΩB) (A : POVM ΩA d) (B : POVM ΩB d),\n  QatlibQuantumInformation.Papers.JointLocMeas11.IsPVM A →\n    QatlibQuantumInformation.Papers.JointLocMeas11.IsPVM B →\n      ∀ (M : POVM (ΩA × ΩB) d) {ε₁ ε₂ : ℝ},\n        0 ≤ ε₁ →\n          0 ≤ ε₂ →\n            ∃ ρ,\n              QatlibQuantumInformation.Papers.JointLocMeas11.overallWidth mA (A.measure ρ) (ε₁ + ε₂) ≤\n                  QatlibQuantumInformation.Papers.JointLocMeas11.errorBarWidth mA\n                    (QatlibQuantumInformation.Concepts.POVM.marginalFst M) A ε₁ ∧\n                QatlibQuantumInformation.Papers.JointLocMeas11.overallWidth mB (B.measure ρ) (ε₁ + ε₂) ≤\n                  QatlibQuantumInformation.Papers.JointLocMeas11.errorBarWidth mB\n                    (QatlibQuantumInformation.Concepts.POVM.marginalSnd M) B ε₂",
+    "statement_sha256": "deeab08992451c69b9ae656190093f16ae82dd9787b06866b55abdb05df5605c"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.theorem2_joint_localizability": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "Theorem 2(i) (Joint localizability ball-cardinality bound): for any PVMs `A, B`, any state `ρ`,\nany `ε₁, ε₂ ≥ 0` with `ε₁ + ε₂ ≤ 1`, and any uniform overlap upper bound\n`c ≥ Re Tr(A_x B_y)` for all `x, y`,\n`(1 - ε₁ - ε₂)² ≤ c · (max_x |O(x, W_{ε₁}(ρ^A))|) · (max_y |O(y, W_{ε₂}(ρ^B))|)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "JointLocMeas11"
+      }
+    ],
+    "statement": "theorem theorem2_joint_localizability : ∀ {ΩA ΩB d : Type} [inst : Fintype ΩA] [inst_1 : Fintype ΩB] [inst_2 : Fintype d] [inst_3 : DecidableEq d] [Nonempty ΩA]\n  [Nonempty ΩB] [DecidableEq ΩA] [DecidableEq ΩB] (mA : QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric ΩA)\n  (mB : QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric ΩB) (A : POVM ΩA d) (B : POVM ΩB d),\n  QatlibQuantumInformation.Papers.JointLocMeas11.IsPVM A →\n    QatlibQuantumInformation.Papers.JointLocMeas11.IsPVM B →\n      ∀ (ρ : MState d) {ε₁ ε₂ c : ℝ},\n        0 ≤ ε₁ →\n          0 ≤ ε₂ →\n            ε₁ + ε₂ ≤ 1 →\n              (∀ (x : ΩA) (y : ΩB), (↑(A.mats x) * ↑(B.mats y)).trace.re ≤ c) →\n                ∃ x y,\n                  (1 - ε₁ - ε₂) ^ 2 ≤\n                    c *\n                        ↑(QatlibQuantumInformation.Papers.JointLocMeas11.metricBall mA x\n                              (QatlibQuantumInformation.Papers.JointLocMeas11.overallWidth mA (A.measure ρ) ε₁)).card *\n                      ↑(QatlibQuantumInformation.Papers.JointLocMeas11.metricBall mB y\n                            (QatlibQuantumInformation.Papers.JointLocMeas11.overallWidth mB (B.measure ρ) ε₂)).card",
+    "statement_sha256": "53a0bfc060808135920b82dd17ade4adf82ea93fb12983c35caa07bce1596186"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.theorem2_joint_measurability": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "Theorem 2(ii) (Joint measurability ball-cardinality bound): starting directly from Eq. (8),\nfor any PVMs `A, B` and any approximate joint POVM `M` on `ΩA × ΩB`,\n`(1 - ε₁ - ε₂)² ≤ c · |O(x', W_{ε₁}(M₁, A))| · |O(y', W_{ε₂}(M₂, B))|` for some `(x', y')`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "JointLocMeas11"
+      }
+    ],
+    "statement": "theorem theorem2_joint_measurability : ∀ {ΩA ΩB d : Type} [inst : Fintype ΩA] [inst_1 : Fintype ΩB] [inst_2 : Fintype d] [inst_3 : DecidableEq d] [Nonempty d]\n  [DecidableEq ΩA] [DecidableEq ΩB] (mA : QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric ΩA)\n  (mB : QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric ΩB) (A : POVM ΩA d) (B : POVM ΩB d),\n  QatlibQuantumInformation.Papers.JointLocMeas11.IsPVM A →\n    QatlibQuantumInformation.Papers.JointLocMeas11.IsPVM B →\n      ∀ (M : POVM (ΩA × ΩB) d) {ε₁ ε₂ c : ℝ},\n        0 ≤ ε₁ →\n          0 ≤ ε₂ →\n            ε₁ + ε₂ ≤ 1 →\n              (∀ (x : ΩA) (y : ΩB), (↑(A.mats x) * ↑(B.mats y)).trace.re ≤ c) →\n                ∃ x' y',\n                  (1 - ε₁ - ε₂) ^ 2 ≤\n                    c *\n                        ↑(QatlibQuantumInformation.Papers.JointLocMeas11.metricBall mA x'\n                              (QatlibQuantumInformation.Papers.JointLocMeas11.errorBarWidth mA\n                                (QatlibQuantumInformation.Concepts.POVM.marginalFst M) A ε₁)).card *\n                      ↑(QatlibQuantumInformation.Papers.JointLocMeas11.metricBall mB y'\n                            (QatlibQuantumInformation.Papers.JointLocMeas11.errorBarWidth mB\n                              (QatlibQuantumInformation.Concepts.POVM.marginalSnd M) B ε₂)).card",
+    "statement_sha256": "2bc5dcbbe13d702feba6892cbea9ee3e89df690b10e5aaaaf364f1b8426c52b9"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.theorem3_werner_joint_measurability": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/DistanceBounds.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.DistanceBounds",
+    "note": "Theorem 3 (Sec. IV.A): combining Proposition 1 with Theorem 1, for any PVMs `A, B` on finite\nmetric spaces, any joint POVM `M` on `ΩA × ΩB`, and any `ε₁, ε₂ > 0`, there exists a state `ρ`\nsatisfying `D_W(M₁, A) ≥ (ε₁ / 2) W_{ε₁+ε₂}(ρ^A)` and `D_W(M₂, B) ≥ (ε₂ / 2) W_{ε₁+ε₂}(ρ^B)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "JointLocMeas11"
+      }
+    ],
+    "statement": "theorem theorem3_werner_joint_measurability : ∀ {ΩA ΩB d : Type} [inst : Fintype ΩA] [inst_1 : Fintype ΩB] [inst_2 : Fintype d] [inst_3 : DecidableEq d] [Nonempty d]\n  (mA : QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric ΩA)\n  (mB : QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric ΩB) (A : POVM ΩA d) (B : POVM ΩB d),\n  QatlibQuantumInformation.Papers.JointLocMeas11.IsPVM A →\n    QatlibQuantumInformation.Papers.JointLocMeas11.IsPVM B →\n      ∀ (M : POVM (ΩA × ΩB) d) {ε₁ ε₂ : ℝ},\n        0 < ε₁ →\n          0 < ε₂ →\n            ∃ ρ,\n              ε₁ / 2 * QatlibQuantumInformation.Papers.JointLocMeas11.overallWidth mA (A.measure ρ) (ε₁ + ε₂) ≤\n                  QatlibQuantumInformation.Papers.JointLocMeas11.wernerDist mA\n                    (QatlibQuantumInformation.Concepts.POVM.marginalFst M) A ∧\n                ε₂ / 2 * QatlibQuantumInformation.Papers.JointLocMeas11.overallWidth mB (B.measure ρ) (ε₁ + ε₂) ≤\n                  QatlibQuantumInformation.Papers.JointLocMeas11.wernerDist mB\n                    (QatlibQuantumInformation.Concepts.POVM.marginalSnd M) B",
+    "statement_sha256": "7e00ff43f66c2ff5406889b7417af15198bc51362fc21085ac037f7aa1a8f3d6"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.theorem4_linf_joint_measurability": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/DistanceBounds.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.DistanceBounds",
+    "note": "Theorem 4 (Sec. IV.B): for any pair of PVMs `A, B` on finite outcome spaces and any approximate\njoint POVM `M` on `ΩA × ΩB`, there exists a state `ρ : MState d` satisfying\n`LE(ρ^A) + LE(ρ^B) ≤ D_∞(M₁, A) + D_∞(M₂, B)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "JointLocMeas11"
+      }
+    ],
+    "statement": "theorem theorem4_linf_joint_measurability : ∀ {ΩA ΩB d : Type} [inst : Fintype ΩA] [inst_1 : Fintype ΩB] [inst_2 : Fintype d] [inst_3 : DecidableEq d] [Nonempty d]\n  [inst_5 : Nonempty ΩA] [inst_6 : Nonempty ΩB] (A : POVM ΩA d) (B : POVM ΩB d),\n  QatlibQuantumInformation.Papers.JointLocMeas11.IsPVM A →\n    QatlibQuantumInformation.Papers.JointLocMeas11.IsPVM B →\n      ∀ (M : POVM (ΩA × ΩB) d),\n        ∃ ρ,\n          QatlibQuantumInformation.Papers.JointLocMeas11.minLocErr (A.measure ρ) +\n              QatlibQuantumInformation.Papers.JointLocMeas11.minLocErr (B.measure ρ) ≤\n            QatlibQuantumInformation.Papers.JointLocMeas11.linfDist\n                (QatlibQuantumInformation.Concepts.POVM.marginalFst M) A +\n              QatlibQuantumInformation.Papers.JointLocMeas11.linfDist\n                (QatlibQuantumInformation.Concepts.POVM.marginalSnd M) B",
+    "statement_sha256": "107964129e6f835bfef204cc54a4f7bfffea6f10d652f056409e9f828148f05d"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.wernerDist_bddAbove": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/DistanceBounds.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.DistanceBounds",
+    "note": "The set defining `wernerDist` is bounded above by `coverDiam m` (since subtracting `f(x₀)`\nleaves the zero-sum expectation unchanged and `|f(x) - f(x₀)| ≤ coverDiam m / 2`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem wernerDist_bddAbove : ∀ {Ω d : Type} [inst : Fintype Ω] [inst_1 : Fintype d] [inst_2 : DecidableEq d]\n  (m : QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric Ω) (F₁ F₂ : POVM Ω d),\n  BddAbove\n    {r |\n      ∃ ρ f,\n        QatlibQuantumInformation.Papers.JointLocMeas11.IsLipschitz1 m f ∧\n          r = |∑ x, f x * (↑((F₁.measure ρ) x) - ↑((F₂.measure ρ) x))|}",
+    "statement_sha256": "2431c3754c21654e94793165e3be5bc4aae45be6f74579c392d5fa77df3b01c8"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.wernerDist_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/DistanceBounds.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.DistanceBounds",
+    "note": "Werner distance is nonnegative (whenever `d` is nonempty).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem wernerDist_nonneg : ∀ {Ω d : Type} [inst : Fintype Ω] [inst_1 : Fintype d] [inst_2 : DecidableEq d] [Nonempty d]\n  (m : QatlibQuantumInformation.Papers.JointLocMeas11.FiniteMetric Ω) (F₁ F₂ : POVM Ω d),\n  0 ≤ QatlibQuantumInformation.Papers.JointLocMeas11.wernerDist m F₁ F₂",
+    "statement_sha256": "163cc0d41314a880fbc1bde5a69916110450720deaf05d41f4e372fbdc70625d"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.x0Mat_herm": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "theorem x0Mat_herm : QatlibQuantumInformation.Papers.JointLocMeas11.x0Mat.IsHermitian",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem x0Mat_herm : QatlibQuantumInformation.Papers.JointLocMeas11.x0Mat.IsHermitian",
+    "statement_sha256": "deb2ffe79da10080216041a4bb6be3821a446b681a06f2b5d87176e934f2b4c3"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.x1Mat_herm": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "theorem x1Mat_herm : QatlibQuantumInformation.Papers.JointLocMeas11.x1Mat.IsHermitian",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem x1Mat_herm : QatlibQuantumInformation.Papers.JointLocMeas11.x1Mat.IsHermitian",
+    "statement_sha256": "a36ae1cedb8d68c43f7fab65d71f651e148f06c38d5a3e1871a25313df0a5300"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.z0Mat_herm": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "theorem z0Mat_herm : QatlibQuantumInformation.Papers.JointLocMeas11.z0Mat.IsHermitian",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem z0Mat_herm : QatlibQuantumInformation.Papers.JointLocMeas11.z0Mat.IsHermitian",
+    "statement_sha256": "286b86298a512717fb93ce12a68e6baaf70876098231f7b62154b3ddb46e5270"
+  },
+  "QatlibQuantumInformation.Papers.JointLocMeas11.z1Mat_herm": {
+    "file": "QatlibQuantumInformation/Papers/JointLocMeas11/WidthBridge.lean",
+    "module": "QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge",
+    "note": "theorem z1Mat_herm : QatlibQuantumInformation.Papers.JointLocMeas11.z1Mat.IsHermitian",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "JointLocMeas11",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem z1Mat_herm : QatlibQuantumInformation.Papers.JointLocMeas11.z1Mat.IsHermitian",
+    "statement_sha256": "078dd9aa9809017c7b26401260667fefac0db1c63ed7f35ecb1166b890dd383b"
+  },
   "QatlibQuantumInformation.Papers.JointMeasEUR15.entropic_steering_of_jointly_measurable": {
     "file": "QatlibQuantumInformation/Papers/JointMeasEUR15/EntropicSteering.lean",
     "module": "QatlibQuantumInformation.Papers.JointMeasEUR15.EntropicSteering",
@@ -1716,6 +2827,1131 @@
     ],
     "statement": "theorem singlet_joint_prob_Z : ∀ {η : ℝ} (h0 : 0 ≤ η) (h1 : η ≤ 1) (z z' : Fin 2),\n  QatlibQuantumInformation.Concepts.POVM.bipartiteJointProb QatlibQuantumInformation.Papers.JointMeasEUR15.singletState\n      QatlibQuantumInformation.Papers.JointMeasEUR15.sharpZ\n      (QatlibQuantumInformation.Papers.JointMeasEUR15.unsharpZ η h0 h1) z z' =\n    (1 -\n        η * QatlibQuantumInformation.Papers.JointMeasEUR15.pmSign z *\n          QatlibQuantumInformation.Papers.JointMeasEUR15.pmSign z') /\n      4",
     "statement_sha256": "1750ed16b328c9893ca2c1744bacef15c60a49e153411daf77ce239bf45d75bb"
+  },
+  "QatlibQuantumInformation.Papers.SkewInfoUR24.appendix_d_no_common_eigenstate_counterexample": {
+    "file": "QatlibQuantumInformation/Papers/SkewInfoUR24/StateIndependentBounds.lean",
+    "module": "QatlibQuantumInformation.Papers.SkewInfoUR24.StateIndependentBounds",
+    "note": "Machine-checked counterexample to the Appendix D / Theorem 5 claim that \"no common eigenstate\"\nsuffices to make `|Φ_max⟩` the unique ground state of `H_tot`: on `ℂ⁴ = ℂ² ⊕ ℂ²`, the Hermitian\noperators `A₁ = σ_x ⊕ σ_x` and `A₂ = σ_z ⊕ σ_z` share NO common eigenvector, yet for\n`ρ = diag(1/2, 1/2, 0, 0)` we have `I_ρ(A₁) + I_ρ(A₂) = 0` while `1 - (Tr √ρ)² / 4 = 1/2 > 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SkewInfoUR24",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem appendix_d_no_common_eigenstate_counterexample : ∃ A₁ A₂ ρ,\n  A₁.IsHermitian ∧\n    A₂.IsHermitian ∧\n      (∀ (v : Fin 4 → ℂ), (∃ μ₁ μ₂, A₁.mulVec v = μ₁ • v ∧ A₂.mulVec v = μ₂ • v) → v = 0) ∧\n        QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo ρ A₁ +\n              QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo ρ A₂ =\n            0 ∧\n          1 - (↑(↑ρ).sqrt).trace.re ^ 2 / 4 = 1 / 2",
+    "statement_sha256": "02095fae7504498abd48b2f1d876143c478e5bc7de4cdd1fab583b1840e1ef18"
+  },
+  "QatlibQuantumInformation.Papers.SkewInfoUR24.bipDiffOp_mulVec_maxEntVec": {
+    "file": "QatlibQuantumInformation/Papers/SkewInfoUR24/StateIndependentBounds.lean",
+    "module": "QatlibQuantumInformation.Papers.SkewInfoUR24.StateIndependentBounds",
+    "note": "`H_A |Φ_max⟩ = 0` for every operator `A`, so `|Φ_max⟩` always lies in `ker(H_tot)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SkewInfoUR24",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem bipDiffOp_mulVec_maxEntVec : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (A : Matrix d d ℂ),\n  (QatlibQuantumInformation.Papers.SkewInfoUR24.bipDiffOp A).mulVec\n      (QatlibQuantumInformation.Papers.SkewInfoUR24.maxEntVec d) =\n    0",
+    "statement_sha256": "48b6d200b5259f75114d91a58fc61a207a76a2415b85a56e66a4252fe97756a5"
+  },
+  "QatlibQuantumInformation.Papers.SkewInfoUR24.bipDiffOp_mulVec_sqrtPurifVec": {
+    "file": "QatlibQuantumInformation/Papers/SkewInfoUR24/StateIndependentBounds.lean",
+    "module": "QatlibQuantumInformation.Papers.SkewInfoUR24.StateIndependentBounds",
+    "note": "Action of `bipDiffOp A` on the vectorized purification `|Φ_ρ⟩`:\n`(H_A |Φ_ρ⟩)(i, j) = (1/√2) (A √ρ - √ρ A)_{i j}`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SkewInfoUR24",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem bipDiffOp_mulVec_sqrtPurifVec : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (ρ : MState d) (A : Matrix d d ℂ) (i j : d),\n  (QatlibQuantumInformation.Papers.SkewInfoUR24.bipDiffOp A).mulVec\n      (QatlibQuantumInformation.Papers.SkewInfoUR24.sqrtPurifVec ρ) (i, j) =\n    ↑(1 / √2) * (A * ↑(↑ρ).sqrt - ↑(↑ρ).sqrt * A) i j",
+    "statement_sha256": "7767d6b4abbd75f1864151af0eb007fd0d149d1a53152b69ea122e0e1360f87f"
+  },
+  "QatlibQuantumInformation.Papers.SkewInfoUR24.herm_imag_decomp": {
+    "file": "QatlibQuantumInformation/Papers/SkewInfoUR24/MixedUncertaintyEqualities.lean",
+    "module": "QatlibQuantumInformation.Papers.SkewInfoUR24.MixedUncertaintyEqualities",
+    "note": "The Hermitian decomposition `A = A₁ + i A₂` (Eq. (20)), with both `A₁` and `A₂` Hermitian.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "SkewInfoUR24"
+      }
+    ],
+    "statement": "theorem herm_imag_decomp : ∀ {d : Type} (A : Matrix d d ℂ),\n  (QatlibQuantumInformation.Papers.SkewInfoUR24.hermPart A).IsHermitian ∧\n    (QatlibQuantumInformation.Papers.SkewInfoUR24.imagPart A).IsHermitian ∧\n      A =\n        QatlibQuantumInformation.Papers.SkewInfoUR24.hermPart A +\n          Complex.I • QatlibQuantumInformation.Papers.SkewInfoUR24.imagPart A",
+    "statement_sha256": "6cf68a876bd7c455fc9fd23a43795825735c4f95e850576d91ce7f0d48a078f7"
+  },
+  "QatlibQuantumInformation.Papers.SkewInfoUR24.inner_maxEntVec_sqrtPurifVec": {
+    "file": "QatlibQuantumInformation/Papers/SkewInfoUR24/StateIndependentBounds.lean",
+    "module": "QatlibQuantumInformation.Papers.SkewInfoUR24.StateIndependentBounds",
+    "note": "Overlap `⟨Φ_max | Φ_ρ⟩ = Tr(√ρ) / √d` (Appendix D).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SkewInfoUR24",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem inner_maxEntVec_sqrtPurifVec : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (ρ : MState d),\n  star (QatlibQuantumInformation.Papers.SkewInfoUR24.maxEntVec d) ⬝ᵥ\n      QatlibQuantumInformation.Papers.SkewInfoUR24.sqrtPurifVec ρ =\n    ↑((↑(↑ρ).sqrt).trace.re / √↑(Fintype.card d))",
+    "statement_sha256": "56ed270fe5c625997f8b82b654ea3ee1a9f3e0230195d9328c680e9376ca0301"
+  },
+  "QatlibQuantumInformation.Papers.SkewInfoUR24.mixed_product_uncertainty_equality": {
+    "file": "QatlibQuantumInformation/Papers/SkewInfoUR24/MixedUncertaintyEqualities.lean",
+    "module": "QatlibQuantumInformation.Papers.SkewInfoUR24.MixedUncertaintyEqualities",
+    "note": "Theorem 1, Eq. (14): exact mixed-state product uncertainty equality obtained by normalizing\n`A ↦ A / ⟨Δ A⟩_ρ`, `B ↦ B / ⟨Δ B⟩_ρ` in Eq. (13).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SkewInfoUR24"
+      }
+    ],
+    "statement": "theorem mixed_product_uncertainty_equality : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (ρ : MState d) (A B : Matrix d d ℂ),\n  0 < QatlibQuantumInformation.Papers.SkewInfoUR24.opStdDev ρ A →\n    0 < QatlibQuantumInformation.Papers.SkewInfoUR24.opStdDev ρ B →\n      ∀ (s : ℝ),\n        s ^ 2 = 1 →\n          have A' := ↑(QatlibQuantumInformation.Papers.SkewInfoUR24.opStdDev ρ A)⁻¹ • A;\n          have B' := ↑(QatlibQuantumInformation.Papers.SkewInfoUR24.opStdDev ρ B)⁻¹ • B;\n          have R := A' - (↑s * Complex.I) • B' - ((A' - (↑s * Complex.I) • B') * ρ.m).trace • 1;\n          have S := A' + (↑s * Complex.I) • B' - ((A' + (↑s * Complex.I) • B') * ρ.m).trace • 1;\n          QatlibQuantumInformation.Papers.SkewInfoUR24.opStdDev ρ A *\n                QatlibQuantumInformation.Papers.SkewInfoUR24.opStdDev ρ B *\n              (1 - 1 / 4 * ((R.conjTranspose * R + S * S.conjTranspose) * ρ.m).trace.re) =\n            s * (1 / 4) *\n              (Complex.I *\n                  ((QatlibQuantumInformation.Papers.SkewInfoUR24.matComm A.conjTranspose B +\n                        QatlibQuantumInformation.Papers.SkewInfoUR24.matComm A B.conjTranspose) *\n                      ρ.m).trace).re",
+    "statement_sha256": "d1d9aa00540d9b19d7b35761b3e5210f0a47686a985a60bfa366555ebcb68747"
+  },
+  "QatlibQuantumInformation.Papers.SkewInfoUR24.mixed_product_uncertainty_equality_nontrivial": {
+    "file": "QatlibQuantumInformation/Papers/SkewInfoUR24/MixedUncertaintyEqualities.lean",
+    "module": "QatlibQuantumInformation.Papers.SkewInfoUR24.MixedUncertaintyEqualities",
+    "note": "Theorem 1, Eq. (15): nontrivial mixed-state product uncertainty equality without any\nvanishing-denominator issue.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SkewInfoUR24"
+      }
+    ],
+    "statement": "theorem mixed_product_uncertainty_equality_nontrivial : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (ρ : MState d) (A B : Matrix d d ℂ),\n  0 < QatlibQuantumInformation.Papers.SkewInfoUR24.opStdDev ρ A →\n    0 < QatlibQuantumInformation.Papers.SkewInfoUR24.opStdDev ρ B →\n      ∀ (s : ℝ),\n        s ^ 2 = 1 →\n          have α :=\n            √(QatlibQuantumInformation.Papers.SkewInfoUR24.opStdDev ρ B /\n                QatlibQuantumInformation.Papers.SkewInfoUR24.opStdDev ρ A);\n          have β :=\n            √(QatlibQuantumInformation.Papers.SkewInfoUR24.opStdDev ρ A /\n                QatlibQuantumInformation.Papers.SkewInfoUR24.opStdDev ρ B);\n          have At := ↑α • A;\n          have Bt := ↑β • B;\n          have Mt := At - (↑s * Complex.I) • Bt - ((At - (↑s * Complex.I) • Bt) * ρ.m).trace • 1;\n          have Nt := At + (↑s * Complex.I) • Bt - ((At + (↑s * Complex.I) • Bt) * ρ.m).trace • 1;\n          QatlibQuantumInformation.Papers.SkewInfoUR24.opStdDev ρ A *\n              QatlibQuantumInformation.Papers.SkewInfoUR24.opStdDev ρ B =\n            s * (1 / 4) *\n                (Complex.I *\n                    ((QatlibQuantumInformation.Papers.SkewInfoUR24.matComm A.conjTranspose B +\n                          QatlibQuantumInformation.Papers.SkewInfoUR24.matComm A B.conjTranspose) *\n                        ρ.m).trace).re +\n              1 / 4 * ((Mt.conjTranspose * Mt + Nt * Nt.conjTranspose) * ρ.m).trace.re",
+    "statement_sha256": "07aa1760c7ab17773fefcc0a1ff098b149469969243c3bc2faf3b14c9b6d1986"
+  },
+  "QatlibQuantumInformation.Papers.SkewInfoUR24.mixed_sum_uncertainty_equality": {
+    "file": "QatlibQuantumInformation/Papers/SkewInfoUR24/MixedUncertaintyEqualities.lean",
+    "module": "QatlibQuantumInformation.Papers.SkewInfoUR24.MixedUncertaintyEqualities",
+    "note": "Theorem 1, Eq. (13): exact sum uncertainty equality for any two operators `A, B` (not\nnecessarily Hermitian) on any mixed state `ρ` and either sign `s ∈ {1, -1}`:\n`V_ρ(A) + V_ρ(B) = s · (1/2) Re(i Tr(([A†, B] + [A, B†]) ρ)) + (1/2) Re Tr((M† M + N N†) ρ)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SkewInfoUR24"
+      }
+    ],
+    "statement": "theorem mixed_sum_uncertainty_equality : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (ρ : MState d) (A B : Matrix d d ℂ) (s : ℝ),\n  s ^ 2 = 1 →\n    have X := A - (↑s * Complex.I) • B;\n    have Y := A + (↑s * Complex.I) • B;\n    have M := X - (X * ρ.m).trace • 1;\n    have N := Y - (Y * ρ.m).trace • 1;\n    QatlibQuantumInformation.Papers.SkewInfoUR24.opVar ρ A + QatlibQuantumInformation.Papers.SkewInfoUR24.opVar ρ B =\n      s * (1 / 2) *\n          (Complex.I *\n              ((QatlibQuantumInformation.Papers.SkewInfoUR24.matComm A.conjTranspose B +\n                    QatlibQuantumInformation.Papers.SkewInfoUR24.matComm A B.conjTranspose) *\n                  ρ.m).trace).re +\n        1 / 2 * ((M.conjTranspose * M + N * N.conjTranspose) * ρ.m).trace.re",
+    "statement_sha256": "148284921cd46fbd548ec6e95e91965db41f65d9fa1ac86aaf97b55708008830"
+  },
+  "QatlibQuantumInformation.Papers.SkewInfoUR24.opStdDev_sq": {
+    "file": "QatlibQuantumInformation/Papers/SkewInfoUR24/MixedUncertaintyEqualities.lean",
+    "module": "QatlibQuantumInformation.Papers.SkewInfoUR24.MixedUncertaintyEqualities",
+    "note": "Standard deviation squared equals variance.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SkewInfoUR24",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem opStdDev_sq : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (ρ : MState d) (A : Matrix d d ℂ),\n  QatlibQuantumInformation.Papers.SkewInfoUR24.opStdDev ρ A ^ 2 = QatlibQuantumInformation.Papers.SkewInfoUR24.opVar ρ A",
+    "statement_sha256": "4161161120786728c03966eae0a625957485193bbfc07267d80703dfe2ea12d9"
+  },
+  "QatlibQuantumInformation.Papers.SkewInfoUR24.opVar_hermitian": {
+    "file": "QatlibQuantumInformation/Papers/SkewInfoUR24/MixedUncertaintyEqualities.lean",
+    "module": "QatlibQuantumInformation.Papers.SkewInfoUR24.MixedUncertaintyEqualities",
+    "note": "For a Hermitian operator `A`, `V_ρ(A) = Re Tr(A² ρ) - (Re Tr(A ρ))²` (Sec. II.A.1).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SkewInfoUR24",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem opVar_hermitian : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (ρ : MState d) {A : Matrix d d ℂ},\n  A.IsHermitian →\n    QatlibQuantumInformation.Papers.SkewInfoUR24.opVar ρ A = (A * A * ρ.m).trace.re - (A * ρ.m).trace.re ^ 2",
+    "statement_sha256": "b22cce11eae6c08370422ff9725d5e9b8330fb0c0abd5f510e874eec41b74a8a"
+  },
+  "QatlibQuantumInformation.Papers.SkewInfoUR24.opVar_hermitian_decomp": {
+    "file": "QatlibQuantumInformation/Papers/SkewInfoUR24/MixedUncertaintyEqualities.lean",
+    "module": "QatlibQuantumInformation.Papers.SkewInfoUR24.MixedUncertaintyEqualities",
+    "note": "Theorem 3, Eq. (22): the mixed-state variance of any operator `A` equals the sum of the\nvariances of its Hermitian and imaginary parts `A₁, A₂`: `V_ρ(A) = V_ρ(A₁) + V_ρ(A₂)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "SkewInfoUR24"
+      }
+    ],
+    "statement": "theorem opVar_hermitian_decomp : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (ρ : MState d) (A : Matrix d d ℂ),\n  QatlibQuantumInformation.Papers.SkewInfoUR24.opVar ρ A =\n    QatlibQuantumInformation.Papers.SkewInfoUR24.opVar ρ (QatlibQuantumInformation.Papers.SkewInfoUR24.hermPart A) +\n      QatlibQuantumInformation.Papers.SkewInfoUR24.opVar ρ (QatlibQuantumInformation.Papers.SkewInfoUR24.imagPart A)",
+    "statement_sha256": "83306ae9a5d1606c5c28211f6e2b4f5a24029be3806563a82c64d301dad92bb3"
+  },
+  "QatlibQuantumInformation.Papers.SkewInfoUR24.opVar_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/SkewInfoUR24/MixedUncertaintyEqualities.lean",
+    "module": "QatlibQuantumInformation.Papers.SkewInfoUR24.MixedUncertaintyEqualities",
+    "note": "Nonnegativity of the mixed-state variance `V_ρ(A) ≥ 0` for every operator `A` (Eq. (1)).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SkewInfoUR24",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem opVar_nonneg : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (ρ : MState d) (A : Matrix d d ℂ),\n  0 ≤ QatlibQuantumInformation.Papers.SkewInfoUR24.opVar ρ A",
+    "statement_sha256": "f1d43dd87e0bea625b36734c76090067bf0bed5bbe893cba3163c7f667c1162c"
+  },
+  "QatlibQuantumInformation.Papers.SkewInfoUR24.opVar_smul_real": {
+    "file": "QatlibQuantumInformation/Papers/SkewInfoUR24/MixedUncertaintyEqualities.lean",
+    "module": "QatlibQuantumInformation.Papers.SkewInfoUR24.MixedUncertaintyEqualities",
+    "note": "Scaling `A` by a real constant `c` scales `opVar ρ A` by `c²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SkewInfoUR24",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem opVar_smul_real : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (ρ : MState d) (c : ℝ) (A : Matrix d d ℂ),\n  QatlibQuantumInformation.Papers.SkewInfoUR24.opVar ρ (↑c • A) =\n    c ^ 2 * QatlibQuantumInformation.Papers.SkewInfoUR24.opVar ρ A",
+    "statement_sha256": "7b31d9a9d2d7e4c9c67720ca25a05cac13fb553e7b1c6352a71ba48e31d8621b"
+  },
+  "QatlibQuantumInformation.Papers.SkewInfoUR24.pure_sqrt_eq_self": {
+    "file": "QatlibQuantumInformation/Papers/SkewInfoUR24/MixedUncertaintyEqualities.lean",
+    "module": "QatlibQuantumInformation.Papers.SkewInfoUR24.MixedUncertaintyEqualities",
+    "note": "For a pure state `ρ = |ψ⟩⟨ψ|`, `√ρ = ρ`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SkewInfoUR24",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem pure_sqrt_eq_self : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (ψ : Ket d), (↑(MState.pure ψ)).sqrt = ↑(MState.pure ψ)",
+    "statement_sha256": "8939e2b55cb7f6f1fcb594fdef7099ba872a3c9e57ca528c416cfc0dcd76ba43"
+  },
+  "QatlibQuantumInformation.Papers.SkewInfoUR24.qubit_spin_variance_sum_eq": {
+    "file": "QatlibQuantumInformation/Papers/SkewInfoUR24/StateIndependentBounds.lean",
+    "module": "QatlibQuantumInformation.Papers.SkewInfoUR24.StateIndependentBounds",
+    "note": "Sec. III.D, Eq. (73): for a qubit density matrix `ρ` and the three spin-1/2 operators\n`S_k = (1/2) σ_k` (`k = x, y, z`),\n`V_ρ(S_x) + V_ρ(S_y) + V_ρ(S_z) = 1 - (1/2) Tr(ρ²)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "SkewInfoUR24"
+      }
+    ],
+    "statement": "theorem qubit_spin_variance_sum_eq : ∀ (ρ : MState (Fin 2)),\n  have Sx := !![0, 1 / 2; 1 / 2, 0];\n  have Sy := !![0, -Complex.I / 2; Complex.I / 2, 0];\n  have Sz := !![1 / 2, 0; 0, -1 / 2];\n  QatlibQuantumInformation.Papers.SkewInfoUR24.opVar ρ Sx + QatlibQuantumInformation.Papers.SkewInfoUR24.opVar ρ Sy +\n      QatlibQuantumInformation.Papers.SkewInfoUR24.opVar ρ Sz =\n    1 - 1 / 2 * (ρ.m * ρ.m).trace.re",
+    "statement_sha256": "46367c46e5396b96760e3be05538821b635965a169154571ceb5bea6ce66fc63"
+  },
+  "QatlibQuantumInformation.Papers.SkewInfoUR24.sqrtPurifVec_norm_sq": {
+    "file": "QatlibQuantumInformation/Papers/SkewInfoUR24/StateIndependentBounds.lean",
+    "module": "QatlibQuantumInformation.Papers.SkewInfoUR24.StateIndependentBounds",
+    "note": "The vectorized purification `|Φ_ρ⟩` has unit norm: `⟨Φ_ρ | Φ_ρ⟩ = 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SkewInfoUR24",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem sqrtPurifVec_norm_sq : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (ρ : MState d),\n  star (QatlibQuantumInformation.Papers.SkewInfoUR24.sqrtPurifVec ρ) ⬝ᵥ\n      QatlibQuantumInformation.Papers.SkewInfoUR24.sqrtPurifVec ρ =\n    1",
+    "statement_sha256": "5dc9f90cc2a0c1b4d9fd3595257658a227789b76be462a38211b68f6eb174dab"
+  },
+  "QatlibQuantumInformation.Papers.SkewInfoUR24.state_independent_channel_coherence_bounds": {
+    "file": "QatlibQuantumInformation/Papers/SkewInfoUR24/StateIndependentBounds.lean",
+    "module": "QatlibQuantumInformation.Papers.SkewInfoUR24.StateIndependentBounds",
+    "note": "Theorem 6, Eqs. (47)–(48): state-independent uncertainty relations for the sum of\nWigner–Yanase skew informations of a collection of quantum channels `{E_l}` with Kraus operators\n`{K_{l,i}}`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "SkewInfoUR24"
+      }
+    ],
+    "statement": "theorem state_independent_channel_coherence_bounds : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {ι : Type u_1} {κ : Type u_2} (sL : Finset ι) (sK : Finset κ)\n  (ρ : MState d) (K : ι → κ → Matrix d d ℂ) {ε₀ ε₁ : ℝ},\n  (∀ (v : d × d → ℂ),\n      ε₀ * (star v ⬝ᵥ v).re ≤\n        (star v ⬝ᵥ\n            (QatlibQuantumInformation.Papers.SkewInfoUR24.bipTotalOp (sL ×ˢ sK) fun p => K p.1 p.2).mulVec v).re) →\n    (∀ (v : d × d → ℂ),\n        star (QatlibQuantumInformation.Papers.SkewInfoUR24.maxEntVec d) ⬝ᵥ v = 0 →\n          ε₁ * (star v ⬝ᵥ v).re ≤\n            (star v ⬝ᵥ\n                (QatlibQuantumInformation.Papers.SkewInfoUR24.bipTotalOp (sL ×ˢ sK) fun p => K p.1 p.2).mulVec v).re) →\n      ε₀ ≤ ∑ l ∈ sL, QatlibQuantumInformation.Papers.SkewInfoUR24.channelSkewInfo sK ρ (K l) ∧\n        ε₁ * (1 - (↑(↑ρ).sqrt).trace.re ^ 2 / ↑(Fintype.card d)) ≤\n          ∑ l ∈ sL, QatlibQuantumInformation.Papers.SkewInfoUR24.channelSkewInfo sK ρ (K l)",
+    "statement_sha256": "7649c67ca7ba8d6821dd1c5afddd6b2da8b5bab49061e9274046ce39a2d0805a"
+  },
+  "QatlibQuantumInformation.Papers.SkewInfoUR24.state_independent_pure_variance_bound": {
+    "file": "QatlibQuantumInformation/Papers/SkewInfoUR24/StateIndependentBounds.lean",
+    "module": "QatlibQuantumInformation.Papers.SkewInfoUR24.StateIndependentBounds",
+    "note": "Corollary 2, Eq. (39): for a pure state `|ψ⟩`, the sum of variances of arbitrary operators\n`{A_k}` satisfies `∑ k, V_{|ψ⟩⟨ψ|}(A_k) ≥ ε₀`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "SkewInfoUR24"
+      }
+    ],
+    "statement": "theorem state_independent_pure_variance_bound : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {ι : Type u_1} (s : Finset ι) (ψ : Ket d)\n  (A : ι → Matrix d d ℂ) {ε₀ : ℝ},\n  (∀ (v : d × d → ℂ),\n      ε₀ * (star v ⬝ᵥ v).re ≤ (star v ⬝ᵥ (QatlibQuantumInformation.Papers.SkewInfoUR24.bipTotalOp s A).mulVec v).re) →\n    ε₀ ≤ ∑ k ∈ s, QatlibQuantumInformation.Papers.SkewInfoUR24.opVar (MState.pure ψ) (A k)",
+    "statement_sha256": "8d1ca8ff09cdb512a219d236d586f862a6243ee4b6e39b855f180e352ab25a6e"
+  },
+  "QatlibQuantumInformation.Papers.SkewInfoUR24.state_independent_wy_excited_bound": {
+    "file": "QatlibQuantumInformation/Papers/SkewInfoUR24/StateIndependentBounds.lean",
+    "module": "QatlibQuantumInformation.Papers.SkewInfoUR24.StateIndependentBounds",
+    "note": "Theorem 5, Eq. (34) (under the exact sharp spectral gap condition orthogonal to `|Φ_max⟩`):\nwhenever `⟨v | H_tot | v⟩ ≥ ε₁ ‖v‖²` for all `v ⊥ |Φ_max⟩`,\n`∑ k, I_ρ(A_k) ≥ ε₁ (1 - (Tr √ρ)² / d)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "SkewInfoUR24"
+      }
+    ],
+    "statement": "theorem state_independent_wy_excited_bound : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {ι : Type u_1} (s : Finset ι) (ρ : MState d)\n  (A : ι → Matrix d d ℂ) {ε₁ : ℝ},\n  (∀ (v : d × d → ℂ),\n      star (QatlibQuantumInformation.Papers.SkewInfoUR24.maxEntVec d) ⬝ᵥ v = 0 →\n        ε₁ * (star v ⬝ᵥ v).re ≤ (star v ⬝ᵥ (QatlibQuantumInformation.Papers.SkewInfoUR24.bipTotalOp s A).mulVec v).re) →\n    ε₁ * (1 - (↑(↑ρ).sqrt).trace.re ^ 2 / ↑(Fintype.card d)) ≤\n      ∑ k ∈ s, QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo ρ (A k)",
+    "statement_sha256": "214c5148cf6001cc23f222827530f297ea6443671b4b28af4add8d791d0848f1"
+  },
+  "QatlibQuantumInformation.Papers.SkewInfoUR24.state_independent_wy_ground_bound": {
+    "file": "QatlibQuantumInformation/Papers/SkewInfoUR24/StateIndependentBounds.lean",
+    "module": "QatlibQuantumInformation.Papers.SkewInfoUR24.StateIndependentBounds",
+    "note": "Theorem 5, Eq. (33): state-independent lower bound `∑ k, I_ρ(A_k) ≥ ε₀` where `ε₀` is any\nlower bound on the Rayleigh quotient of `H_tot` (in particular its ground-state eigenvalue).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "SkewInfoUR24"
+      }
+    ],
+    "statement": "theorem state_independent_wy_ground_bound : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {ι : Type u_1} (s : Finset ι) (ρ : MState d)\n  (A : ι → Matrix d d ℂ) {ε₀ : ℝ},\n  (∀ (v : d × d → ℂ),\n      ε₀ * (star v ⬝ᵥ v).re ≤ (star v ⬝ᵥ (QatlibQuantumInformation.Papers.SkewInfoUR24.bipTotalOp s A).mulVec v).re) →\n    ε₀ ≤ ∑ k ∈ s, QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo ρ (A k)",
+    "statement_sha256": "2a89383d600d6cc4b5583c45b3c3490121bfdc0300f854a311280b7bb78448b5"
+  },
+  "QatlibQuantumInformation.Papers.SkewInfoUR24.sum_wySkewInfo_bipartite_eq": {
+    "file": "QatlibQuantumInformation/Papers/SkewInfoUR24/StateIndependentBounds.lean",
+    "module": "QatlibQuantumInformation.Papers.SkewInfoUR24.StateIndependentBounds",
+    "note": "Eq. (28) / Eq. (35): for any finite family `{A_k}` of arbitrary operators,\n`∑ k, I_ρ(A_k) = ⟨Φ_ρ | H_tot | Φ_ρ⟩`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "SkewInfoUR24"
+      }
+    ],
+    "statement": "theorem sum_wySkewInfo_bipartite_eq : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] {ι : Type u_1} (s : Finset ι) (ρ : MState d)\n  (A : ι → Matrix d d ℂ),\n  ∑ k ∈ s, QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo ρ (A k) =\n    (star (QatlibQuantumInformation.Papers.SkewInfoUR24.sqrtPurifVec ρ) ⬝ᵥ\n        (QatlibQuantumInformation.Papers.SkewInfoUR24.bipTotalOp s A).mulVec\n          (QatlibQuantumInformation.Papers.SkewInfoUR24.sqrtPurifVec ρ)).re",
+    "statement_sha256": "a7cde1fd388c3190cd2a94d33363d350b809eb77663010b2967f869119d436b6"
+  },
+  "QatlibQuantumInformation.Papers.SkewInfoUR24.trace_centered_conjTranspose_mul": {
+    "file": "QatlibQuantumInformation/Papers/SkewInfoUR24/MixedUncertaintyEqualities.lean",
+    "module": "QatlibQuantumInformation.Papers.SkewInfoUR24.MixedUncertaintyEqualities",
+    "note": "Shifting an operator by its expectation value subtracts `|Tr(X ρ)|²` from `Tr(X† X ρ)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SkewInfoUR24",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem trace_centered_conjTranspose_mul : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (ρ : MState d) (X : Matrix d d ℂ),\n  ((X - (X * ρ.m).trace • 1).conjTranspose * (X - (X * ρ.m).trace • 1) * ρ.m).trace.re =\n    (X.conjTranspose * X * ρ.m).trace.re - ‖(X * ρ.m).trace‖ ^ 2",
+    "statement_sha256": "5ed4d804281f129d08faa4a5d4d719f1f571aac3908279e5131f1bb97cce2e76"
+  },
+  "QatlibQuantumInformation.Papers.SkewInfoUR24.trace_centered_mul_conjTranspose": {
+    "file": "QatlibQuantumInformation/Papers/SkewInfoUR24/MixedUncertaintyEqualities.lean",
+    "module": "QatlibQuantumInformation.Papers.SkewInfoUR24.MixedUncertaintyEqualities",
+    "note": "Shifting an operator by its expectation value subtracts `|Tr(X ρ)|²` from `Tr(X X† ρ)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SkewInfoUR24",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem trace_centered_mul_conjTranspose : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (ρ : MState d) (X : Matrix d d ℂ),\n  ((X - (X * ρ.m).trace • 1) * (X - (X * ρ.m).trace • 1).conjTranspose * ρ.m).trace.re =\n    (X * X.conjTranspose * ρ.m).trace.re - ‖(X * ρ.m).trace‖ ^ 2",
+    "statement_sha256": "343627d81c1b1997549b7ab07a19bd65efc578a8ed260e85475d650b7599f6a1"
+  },
+  "QatlibQuantumInformation.Papers.SkewInfoUR24.trace_conjTranspose_mul_mul_state_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/SkewInfoUR24/MixedUncertaintyEqualities.lean",
+    "module": "QatlibQuantumInformation.Papers.SkewInfoUR24.MixedUncertaintyEqualities",
+    "note": "For any density matrix `ρ` and matrix `X`, `Re Tr(X† X ρ) ≥ 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SkewInfoUR24",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem trace_conjTranspose_mul_mul_state_nonneg : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (ρ : MState d) (X : Matrix d d ℂ),\n  0 ≤ (X.conjTranspose * X * ρ.m).trace.re",
+    "statement_sha256": "d2375f8c293f182278f1e2b44e70f054d43e79e7f2d8892834e5053c2059d63f"
+  },
+  "QatlibQuantumInformation.Papers.SkewInfoUR24.trace_conjTranspose_mul_self_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/SkewInfoUR24/MixedUncertaintyEqualities.lean",
+    "module": "QatlibQuantumInformation.Papers.SkewInfoUR24.MixedUncertaintyEqualities",
+    "note": "The Frobenius inner product trace `Re Tr(X† X)` is nonnegative for every matrix `X`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SkewInfoUR24",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem trace_conjTranspose_mul_self_nonneg : ∀ {d : Type} [inst : Fintype d] (X : Matrix d d ℂ), 0 ≤ (X.conjTranspose * X).trace.re",
+    "statement_sha256": "42e2f3cfab40d67f52d73e1e8f8f38f4461e7baa5474e79855ac68d163cfe389"
+  },
+  "QatlibQuantumInformation.Papers.SkewInfoUR24.trace_mul_conjTranspose_mul_state_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/SkewInfoUR24/MixedUncertaintyEqualities.lean",
+    "module": "QatlibQuantumInformation.Papers.SkewInfoUR24.MixedUncertaintyEqualities",
+    "note": "For any density matrix `ρ` and matrix `X`, `Re Tr(X X† ρ) ≥ 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SkewInfoUR24",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem trace_mul_conjTranspose_mul_state_nonneg : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (ρ : MState d) (X : Matrix d d ℂ),\n  0 ≤ (X * X.conjTranspose * ρ.m).trace.re",
+    "statement_sha256": "05a1d2f117bbbd3631ec36e438139e50b2cdde1a829bd1c88b1feb6b35240e3b"
+  },
+  "QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo_bipartite_hermitian_eq": {
+    "file": "QatlibQuantumInformation/Papers/SkewInfoUR24/StateIndependentBounds.lean",
+    "module": "QatlibQuantumInformation.Papers.SkewInfoUR24.StateIndependentBounds",
+    "note": "Eq. (26) (`s = 1/2`): for Hermitian `A`, the Wigner–Yanase skew information equals the\nexpectation value `⟨Φ_ρ | H_A² | Φ_ρ⟩` of the bipartite operator `H_A²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "SkewInfoUR24"
+      }
+    ],
+    "statement": "theorem wySkewInfo_bipartite_hermitian_eq : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (ρ : MState d) {A : Matrix d d ℂ},\n  A.IsHermitian →\n    QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo ρ A =\n      (star (QatlibQuantumInformation.Papers.SkewInfoUR24.sqrtPurifVec ρ) ⬝ᵥ\n          (QatlibQuantumInformation.Papers.SkewInfoUR24.bipDiffOp A *\n                QatlibQuantumInformation.Papers.SkewInfoUR24.bipDiffOp A).mulVec\n            (QatlibQuantumInformation.Papers.SkewInfoUR24.sqrtPurifVec ρ)).re",
+    "statement_sha256": "8dc22640510f2e8d45a8f2e68aaeb8284f317b1dab8bde5b124f8c7be916d5ad"
+  },
+  "QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo_eq_trace_sub": {
+    "file": "QatlibQuantumInformation/Papers/SkewInfoUR24/MixedUncertaintyEqualities.lean",
+    "module": "QatlibQuantumInformation.Papers.SkewInfoUR24.MixedUncertaintyEqualities",
+    "note": "Trace expansion of Wigner–Yanase skew information:\n`I_ρ(A) = (1/2) Re Tr((A† A + A A†) ρ) - Re Tr(√ρ A† √ρ A)` (Eq. (B1) at `s = 1/2`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SkewInfoUR24",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem wySkewInfo_eq_trace_sub : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (ρ : MState d) (A : Matrix d d ℂ),\n  QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo ρ A =\n    1 / 2 * ((A.conjTranspose * A + A * A.conjTranspose) * ρ.m).trace.re -\n      (↑(↑ρ).sqrt * A.conjTranspose * ↑(↑ρ).sqrt * A).trace.re",
+    "statement_sha256": "321bf6d67b3688a9f62eb217f1bafa13ef8d9aedf88ae9c1c0cd926fb46a8d8d"
+  },
+  "QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo_hermitian_decomp": {
+    "file": "QatlibQuantumInformation/Papers/SkewInfoUR24/MixedUncertaintyEqualities.lean",
+    "module": "QatlibQuantumInformation.Papers.SkewInfoUR24.MixedUncertaintyEqualities",
+    "note": "Theorem 3, Eq. (21) (`s = 1/2`): the Wigner–Yanase skew information of any operator `A` equals\nthe sum of the skew informations of its Hermitian parts: `I_ρ(A) = I_ρ(A₁) + I_ρ(A₂)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "SkewInfoUR24"
+      }
+    ],
+    "statement": "theorem wySkewInfo_hermitian_decomp : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (ρ : MState d) (A : Matrix d d ℂ),\n  QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo ρ A =\n    QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo ρ\n        (QatlibQuantumInformation.Papers.SkewInfoUR24.hermPart A) +\n      QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo ρ\n        (QatlibQuantumInformation.Papers.SkewInfoUR24.imagPart A)",
+    "statement_sha256": "cd14a9795fc3e40f005d56d0ff9ab1b84aa97b2df66cbd12dabbee2768a3275b"
+  },
+  "QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo_le_opVar": {
+    "file": "QatlibQuantumInformation/Papers/SkewInfoUR24/MixedUncertaintyEqualities.lean",
+    "module": "QatlibQuantumInformation.Papers.SkewInfoUR24.MixedUncertaintyEqualities",
+    "note": "Eq. (7) (`s = 1/2`): Wigner–Yanase skew information never exceeds mixed-state variance,\n`0 ≤ I_ρ(A) ≤ V_ρ(A)`, for every (possibly non-Hermitian) operator `A`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SkewInfoUR24",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem wySkewInfo_le_opVar : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (ρ : MState d) (A : Matrix d d ℂ),\n  QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo ρ A ≤ QatlibQuantumInformation.Papers.SkewInfoUR24.opVar ρ A",
+    "statement_sha256": "fd8d31898661cfeb6f2891cc1d85eed7735416e33475fdf2838622976e2258ea"
+  },
+  "QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/SkewInfoUR24/MixedUncertaintyEqualities.lean",
+    "module": "QatlibQuantumInformation.Papers.SkewInfoUR24.MixedUncertaintyEqualities",
+    "note": "Nonnegativity of the Wigner–Yanase skew information `I_ρ(A) ≥ 0` (Eq. (2)).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SkewInfoUR24",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem wySkewInfo_nonneg : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (ρ : MState d) (A : Matrix d d ℂ),\n  0 ≤ QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo ρ A",
+    "statement_sha256": "45cd74a07126da2008c23a76b81d18ffcd10e35f03e90d09a066b3cba32d5d41"
+  },
+  "QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo_pure_eq_opVar": {
+    "file": "QatlibQuantumInformation/Papers/SkewInfoUR24/MixedUncertaintyEqualities.lean",
+    "module": "QatlibQuantumInformation.Papers.SkewInfoUR24.MixedUncertaintyEqualities",
+    "note": "For a pure state `ρ = |ψ⟩⟨ψ|`, Wigner–Yanase skew information equals variance:\n`I_{|ψ⟩⟨ψ|}(A) = V_{|ψ⟩⟨ψ|}(A)` (Sec. I & III.B.2).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SkewInfoUR24",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem wySkewInfo_pure_eq_opVar : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (ψ : Ket d) (A : Matrix d d ℂ),\n  QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo (MState.pure ψ) A =\n    QatlibQuantumInformation.Papers.SkewInfoUR24.opVar (MState.pure ψ) A",
+    "statement_sha256": "5fa55ff56a3beec4c9a5252a6506ad8c88e9069c759f5cd86dba3124cf385ff7"
+  },
+  "QatlibQuantumInformation.Papers.SkewInfoUR24.wy_product_uncertainty_corollary": {
+    "file": "QatlibQuantumInformation/Papers/SkewInfoUR24/MixedUncertaintyEqualities.lean",
+    "module": "QatlibQuantumInformation.Papers.SkewInfoUR24.MixedUncertaintyEqualities",
+    "note": "Corollary 1, Eq. (19) at `s = 1/2`: product of standard deviations is bounded below by the\ngeometric mean of Wigner–Yanase skew informations.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SkewInfoUR24"
+      }
+    ],
+    "statement": "theorem wy_product_uncertainty_corollary : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (ρ : MState d) (A B : Matrix d d ℂ),\n  √(QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo ρ A *\n        QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo ρ B) ≤\n    QatlibQuantumInformation.Papers.SkewInfoUR24.opStdDev ρ A *\n      QatlibQuantumInformation.Papers.SkewInfoUR24.opStdDev ρ B",
+    "statement_sha256": "8b01056fd6ad4cff164d5650e1e488792212c0198f3329fd4dec934dfc072614"
+  },
+  "QatlibQuantumInformation.Papers.SkewInfoUR24.wy_product_uncertainty_equality": {
+    "file": "QatlibQuantumInformation/Papers/SkewInfoUR24/MixedUncertaintyEqualities.lean",
+    "module": "QatlibQuantumInformation.Papers.SkewInfoUR24.MixedUncertaintyEqualities",
+    "note": "Theorem 2, Eq. (16) at `s = 1/2` (Wigner–Yanase skew-information product uncertainty equality):\nfor any two operators `A, B` with `I_ρ(A) > 0`, `I_ρ(B) > 0`, and either sign `t ∈ {1, -1}`,\n`√(I_ρ(A) I_ρ(B)) · (1 + Ω - (1/4) Re Tr((ξ + η)(I - √ρ))) = t · (1/4) Re(i Tr(([A†,B] + [A,B†]) √ρ))`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SkewInfoUR24"
+      }
+    ],
+    "statement": "theorem wy_product_uncertainty_equality : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (ρ : MState d) (A B : Matrix d d ℂ),\n  0 < QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo ρ A →\n    0 < QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo ρ B →\n      ∀ (t : ℝ),\n        t ^ 2 = 1 →\n          have S := ↑(↑ρ).sqrt;\n          have a := √(QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo ρ A);\n          have b := √(QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo ρ B);\n          have A' := ↑a⁻¹ • A;\n          have B' := ↑b⁻¹ • B;\n          have U := A' + (↑t * Complex.I) • B';\n          have V := A' - (↑t * Complex.I) • B';\n          have ξ := U.conjTranspose * S * U;\n          have η := V * S * V.conjTranspose;\n          have σ := S - ρ.m;\n          have Ω :=\n            ((A.conjTranspose * A + A * A.conjTranspose) * σ).trace.re /\n                (4 * QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo ρ A) +\n              ((B.conjTranspose * B + B * B.conjTranspose) * σ).trace.re /\n                (4 * QatlibQuantumInformation.Papers.SkewInfoUR24.wySkewInfo ρ B);\n          a * b * (1 + Ω - 1 / 4 * ((ξ + η) * (1 - S)).trace.re) =\n            t * (1 / 4) *\n              (Complex.I *\n                  ((QatlibQuantumInformation.Papers.SkewInfoUR24.matComm A.conjTranspose B +\n                        QatlibQuantumInformation.Papers.SkewInfoUR24.matComm A B.conjTranspose) *\n                      S).trace).re",
+    "statement_sha256": "4d1a5a4aafb93561ec5deb0fe94f5cab67ebbda46fe1518cd2792422d326bbb3"
+  },
+  "QatlibQuantumInformation.Papers.StrongerUR25.eigenstate_first_ineq_collapse": {
+    "file": "QatlibQuantumInformation/Papers/StrongerUR25/WeakPoint.lean",
+    "module": "QatlibQuantumInformation.Papers.StrongerUR25.WeakPoint",
+    "note": "Eq. (7): On an eigenstate `φ` of `B`, both sides of Maccone–Pati's first stronger uncertainty\nrelation Eq. (3) collapse to `(Δ_φ A)²` on the left and `(Δ_φ A)² |⟨φ_A^⊥, φ_perp⟩|²` on the right.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "StrongerUR25"
+      }
+    ],
+    "statement": "theorem eigenstate_first_ineq_collapse : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {A B : H →L[ℂ] H},\n  (↑A).IsSymmetric →\n    (↑B).IsSymmetric →\n      ∀ {φ φ_perp : H} {b : ℝ},\n        ‖φ‖ = 1 →\n          B φ = ↑b • φ →\n            inner ℂ φ φ_perp = 0 →\n              ∀ (s : ℝ),\n                QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ +\n                      QatlibQuantumInformation.Concepts.ObservableVariance.variance B φ =\n                    QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ ∧\n                  s *\n                        (Complex.I *\n                            inner ℂ φ ((QatlibQuantumInformation.Concepts.ObservableVariance.commutator A B) φ)).re +\n                      ‖inner ℂ φ ((A + (↑s * Complex.I) • B) φ_perp)‖ ^ 2 =\n                    QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ *\n                      ‖inner ℂ (QatlibQuantumInformation.Concepts.ObservableVariance.aharonovVaidmanVec A φ) φ_perp‖ ^ 2",
+    "statement_sha256": "0e5f2d29a4de854596349459f7553f74fde5916bb218faf691997b839ccc9604"
+  },
+  "QatlibQuantumInformation.Papers.StrongerUR25.eigenstate_first_ineq_trivial_solutions": {
+    "file": "QatlibQuantumInformation/Papers/StrongerUR25/WeakPoint.lean",
+    "module": "QatlibQuantumInformation.Papers.StrongerUR25.WeakPoint",
+    "note": "Eqs. (12)–(14): On an eigenstate of `B` with `Δ_φ A > 0`, Eq. (7) rearranges to\n`(1 - |⟨φ_A^⊥, φ_perp⟩|²) (Δ_φ A)² ≥ 0`, which holds unconditionally for EVERY value of `Δ_φ A ≥ 0`\nbecause `|⟨φ_A^⊥, φ_perp⟩|² ≤ 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "StrongerUR25"
+      }
+    ],
+    "statement": "theorem eigenstate_first_ineq_trivial_solutions : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {A : H →L[ℂ] H} {φ φ_perp : H},\n  0 < QatlibQuantumInformation.Concepts.ObservableVariance.stdDev A φ →\n    ‖φ_perp‖ = 1 →\n      ‖inner ℂ (QatlibQuantumInformation.Concepts.ObservableVariance.aharonovVaidmanVec A φ) φ_perp‖ ^ 2 ≤ 1 ∧\n        ∀ (v : ℝ),\n          0 ≤ v →\n            (1 - ‖inner ℂ (QatlibQuantumInformation.Concepts.ObservableVariance.aharonovVaidmanVec A φ) φ_perp‖ ^ 2) *\n                v ≥\n              0",
+    "statement_sha256": "270cde3788e8d96e25126478b7179a758c2915152e95d8899f088c4e9e3b799d"
+  },
+  "QatlibQuantumInformation.Papers.StrongerUR25.eigenstate_matrix_element_eq": {
+    "file": "QatlibQuantumInformation/Papers/StrongerUR25/WeakPoint.lean",
+    "module": "QatlibQuantumInformation.Papers.StrongerUR25.WeakPoint",
+    "note": "Eqs. (5)–(6): When `φ` is a unit eigenvector of symmetric `B` with real eigenvalue `b`,\nthe matrix element in Eq. (3) reduces to `⟨φ, (A + s i B) φ_perp⟩ = (Δ_φ A) ⟨φ_A^⊥, φ_perp⟩`\nfor every `φ_perp` orthogonal to `φ`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "StrongerUR25"
+      }
+    ],
+    "statement": "theorem eigenstate_matrix_element_eq : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {A B : H →L[ℂ] H},\n  (↑A).IsSymmetric →\n    (↑B).IsSymmetric →\n      ∀ {φ φ_perp : H} {b : ℝ},\n        ‖φ‖ = 1 →\n          B φ = ↑b • φ →\n            inner ℂ φ φ_perp = 0 →\n              ∀ (s : ℝ),\n                inner ℂ φ ((A + (↑s * Complex.I) • B) φ_perp) =\n                  ↑(QatlibQuantumInformation.Concepts.ObservableVariance.stdDev A φ) *\n                    inner ℂ (QatlibQuantumInformation.Concepts.ObservableVariance.aharonovVaidmanVec A φ) φ_perp",
+    "statement_sha256": "11b4fdd2e56d8797acf611ff028f00b9a39db7e192688152880777754a1380b9"
+  },
+  "QatlibQuantumInformation.Papers.StrongerUR25.eigenstate_second_ineq_collapse": {
+    "file": "QatlibQuantumInformation/Papers/StrongerUR25/WeakPoint.lean",
+    "module": "QatlibQuantumInformation.Papers.StrongerUR25.WeakPoint",
+    "note": "Eqs. (11) and (15): On an eigenstate `φ` of `B`, `Δ_φ (A + B) = Δ_φ A`, so Eq. (4)/(8)\nreduces identically to `(Δ_φ A)² ≥ (1/2) (Δ_φ A)²`, which is equivalent to `(Δ_φ A)² ≥ 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "StrongerUR25"
+      }
+    ],
+    "statement": "theorem eigenstate_second_ineq_collapse : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {A B : H →L[ℂ] H} {φ : H} {b : ℝ},\n  ‖φ‖ = 1 →\n    B φ = ↑b • φ →\n      QatlibQuantumInformation.Concepts.ObservableVariance.stdDev (A + B) φ =\n          QatlibQuantumInformation.Concepts.ObservableVariance.stdDev A φ ∧\n        QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ +\n              QatlibQuantumInformation.Concepts.ObservableVariance.variance B φ =\n            QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ ∧\n          1 / 2 * QatlibQuantumInformation.Concepts.ObservableVariance.variance (A + B) φ =\n              1 / 2 * QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ ∧\n            (1 / 2 * QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ ≤\n                QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ ↔\n              0 ≤ QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ)",
+    "statement_sha256": "4cdfdff772947446c49e1b45445a0f6a8748bed341b4b089abefb14b513d5d86"
+  },
+  "QatlibQuantumInformation.Papers.StrongerUR25.inner_state_add_I_smul_orth": {
+    "file": "QatlibQuantumInformation/Papers/StrongerUR25/WeakPoint.lean",
+    "module": "QatlibQuantumInformation.Papers.StrongerUR25.WeakPoint",
+    "note": "Matrix element identity for orthogonal `φ_perp` (`⟨φ, φ_perp⟩ = 0`):\n`⟨φ, (A + s i B) φ_perp⟩ = ⟨δ_φ A φ - s i δ_φ B φ, φ_perp⟩`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "StrongerUR25",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem inner_state_add_I_smul_orth : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {A B : H →L[ℂ] H},\n  (↑A).IsSymmetric →\n    (↑B).IsSymmetric →\n      ∀ {φ φ_perp : H},\n        inner ℂ φ φ_perp = 0 →\n          ∀ (s : ℝ),\n            inner ℂ φ ((A + (↑s * Complex.I) • B) φ_perp) =\n              inner ℂ\n                ((QatlibQuantumInformation.Concepts.ObservableVariance.centeredOp A φ) φ -\n                  (↑s * Complex.I) • (QatlibQuantumInformation.Concepts.ObservableVariance.centeredOp B φ) φ)\n                φ_perp",
+    "statement_sha256": "23a7de7cbe8277d4985b55dac1cd62bcfe0f69bca1d0dbd588503b33c4987528"
+  },
+  "QatlibQuantumInformation.Papers.StrongerUR25.maccone_pati_first_ineq": {
+    "file": "QatlibQuantumInformation/Papers/StrongerUR25/WeakPoint.lean",
+    "module": "QatlibQuantumInformation.Papers.StrongerUR25.WeakPoint",
+    "note": "Eq. (3) (Maccone–Pati first stronger uncertainty relation): for symmetric `A, B`, any state `φ`,\nany unit vector `φ_perp` orthogonal to `φ`, and either sign `s ∈ {1, -1}`,\n`(Δ_φ A)² + (Δ_φ B)² ≥ s · Re(i ⟨φ, [A, B] φ⟩) + |⟨φ, (A + s i B) φ_perp⟩|²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StrongerUR25"
+      }
+    ],
+    "statement": "theorem maccone_pati_first_ineq : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {A B : H →L[ℂ] H},\n  (↑A).IsSymmetric →\n    (↑B).IsSymmetric →\n      ∀ {φ φ_perp : H},\n        inner ℂ φ φ_perp = 0 →\n          ‖φ_perp‖ = 1 →\n            ∀ (s : ℝ),\n              s ^ 2 = 1 →\n                s *\n                      (Complex.I *\n                          inner ℂ φ ((QatlibQuantumInformation.Concepts.ObservableVariance.commutator A B) φ)).re +\n                    ‖inner ℂ φ ((A + (↑s * Complex.I) • B) φ_perp)‖ ^ 2 ≤\n                  QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ +\n                    QatlibQuantumInformation.Concepts.ObservableVariance.variance B φ",
+    "statement_sha256": "ac01662fbd2a99e9bcac135c7d4612bbf5ca84271020b22710a0bb8b8b558dda"
+  },
+  "QatlibQuantumInformation.Papers.StrongerUR25.maccone_pati_second_av_eq": {
+    "file": "QatlibQuantumInformation/Papers/StrongerUR25/WeakPoint.lean",
+    "module": "QatlibQuantumInformation.Papers.StrongerUR25.WeakPoint",
+    "note": "Eqs. (9)–(10): For symmetric `A, B` and unit `φ`, the Aharonov–Vaidman matrix element satisfies\n`⟨φ_{A+B}^⊥, (A + B) φ⟩ = Δ_φ (A + B)`, establishing exact equivalence between Eq. (4) and Eq. (8).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StrongerUR25"
+      }
+    ],
+    "statement": "theorem maccone_pati_second_av_eq : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {A B : H →L[ℂ] H},\n  (↑A).IsSymmetric →\n    (↑B).IsSymmetric →\n      ∀ {φ : H},\n        ‖φ‖ = 1 →\n          ‖inner ℂ (QatlibQuantumInformation.Concepts.ObservableVariance.aharonovVaidmanVec (A + B) φ) ((A + B) φ)‖ ^\n              2 =\n            QatlibQuantumInformation.Concepts.ObservableVariance.variance (A + B) φ",
+    "statement_sha256": "209d604365d0e4b5782a92d13a89c62f4e30330ab828e5883296d072cb725aaf"
+  },
+  "QatlibQuantumInformation.Papers.StrongerUR25.maccone_pati_second_ineq": {
+    "file": "QatlibQuantumInformation/Papers/StrongerUR25/WeakPoint.lean",
+    "module": "QatlibQuantumInformation.Papers.StrongerUR25.WeakPoint",
+    "note": "Eq. (4) (Maccone–Pati second stronger uncertainty relation in Aharonov–Vaidman form):\n`(Δ_φ A)² + (Δ_φ B)² ≥ (1/2) |⟨φ_{A+B}^⊥, (A + B) φ⟩|²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StrongerUR25"
+      }
+    ],
+    "statement": "theorem maccone_pati_second_ineq : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {A B : H →L[ℂ] H},\n  (↑A).IsSymmetric →\n    (↑B).IsSymmetric →\n      ∀ {φ : H},\n        ‖φ‖ = 1 →\n          1 / 2 *\n              ‖inner ℂ (QatlibQuantumInformation.Concepts.ObservableVariance.aharonovVaidmanVec (A + B) φ)\n                    ((A + B) φ)‖ ^\n                2 ≤\n            QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ +\n              QatlibQuantumInformation.Concepts.ObservableVariance.variance B φ",
+    "statement_sha256": "a270ce696665d10451778eaea31220b5e3f3789446cd4fff1c5bfdc5fafbebaf"
+  },
+  "QatlibQuantumInformation.Papers.StrongerUR25.maccone_pati_second_variance_ineq": {
+    "file": "QatlibQuantumInformation/Papers/StrongerUR25/WeakPoint.lean",
+    "module": "QatlibQuantumInformation.Papers.StrongerUR25.WeakPoint",
+    "note": "Eq. (8): Maccone–Pati second stronger uncertainty relation in variance form,\n`(Δ_φ A)² + (Δ_φ B)² ≥ (1/2) (Δ_φ (A + B))²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "StrongerUR25"
+      }
+    ],
+    "statement": "theorem maccone_pati_second_variance_ineq : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (A B : H →L[ℂ] H) (φ : H),\n  1 / 2 * QatlibQuantumInformation.Concepts.ObservableVariance.variance (A + B) φ ≤\n    QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ +\n      QatlibQuantumInformation.Concepts.ObservableVariance.variance B φ",
+    "statement_sha256": "7782a5fa92c641db601dd8bf7912ef12c5c9e4e0e0aeaa8f3bd3b1550cf1dfd6"
+  },
+  "QatlibQuantumInformation.Papers.StrongerUR25.qubit_zero_commutator_nontrivial_witness": {
+    "file": "QatlibQuantumInformation/Papers/StrongerUR25/WeakPoint.lean",
+    "module": "QatlibQuantumInformation.Papers.StrongerUR25.WeakPoint",
+    "note": "Explicit qubit witness (Sec. 3 discussion): for Pauli `σ_x` and `σ_z` on the unit state\n`|φ⟩ = (3/5)|0⟩ + (4/5)|1⟩ ∈ ℂ²`, `|φ⟩` is not an eigenstate of either observable and\n`⟨φ, [σ_x, σ_z] φ⟩ = 0` (so the Heisenberg–Robertson lower bound vanishes), yet the real-covariance\nbound `2 |Re C_φ(σ_x, σ_z)| = 336/625 > 0` is strictly positive.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "StrongerUR25",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem qubit_zero_commutator_nontrivial_witness : ∃ A B φ,\n  (↑A).IsSymmetric ∧\n    (↑B).IsSymmetric ∧\n      ‖φ‖ = 1 ∧\n        inner ℂ φ ((QatlibQuantumInformation.Concepts.ObservableVariance.commutator A B) φ) = 0 ∧\n          0 < QatlibQuantumInformation.Concepts.ObservableVariance.stdDev A φ ∧\n            0 < QatlibQuantumInformation.Concepts.ObservableVariance.stdDev B φ ∧\n              2 * |QatlibQuantumInformation.Concepts.ObservableVariance.qCov A B φ| = 336 / 625",
+    "statement_sha256": "09fdfe80dec59b4f0b2e26ca13c9615915df652866198b32c2890f8ac222a77a"
+  },
+  "QatlibQuantumInformation.Papers.StrongerUR25.variance_add_eq_and_real_cov_bound": {
+    "file": "QatlibQuantumInformation/Papers/StrongerUR25/WeakPoint.lean",
+    "module": "QatlibQuantumInformation.Papers.StrongerUR25.WeakPoint",
+    "note": "Eq. (16) (Sec. 3): Expansion `(Δ_φ (A + B))² = (Δ_φ A)² + (Δ_φ B)² + 2 Re C_φ(A, B)` and the\nequivalent real-covariance lower bound `(Δ_φ A)² + (Δ_φ B)² ≥ 2 |Re C_φ(A, B)|`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "StrongerUR25"
+      }
+    ],
+    "statement": "theorem variance_add_eq_and_real_cov_bound : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (A B : H →L[ℂ] H) (φ : H),\n  QatlibQuantumInformation.Concepts.ObservableVariance.variance (A + B) φ =\n      QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ +\n          QatlibQuantumInformation.Concepts.ObservableVariance.variance B φ +\n        2 * QatlibQuantumInformation.Concepts.ObservableVariance.qCov A B φ ∧\n    2 * |QatlibQuantumInformation.Concepts.ObservableVariance.qCov A B φ| ≤\n      QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ +\n        QatlibQuantumInformation.Concepts.ObservableVariance.variance B φ",
+    "statement_sha256": "cf00cec65058927009b6a5a8176b8b0e39d37309158840b01bca900df3b04c42"
+  },
+  "QatlibQuantumInformation.Papers.StrongerUR25.variance_sum_eq_commutator_add_norm_sq": {
+    "file": "QatlibQuantumInformation/Papers/StrongerUR25/WeakPoint.lean",
+    "module": "QatlibQuantumInformation.Papers.StrongerUR25.WeakPoint",
+    "note": "Exact variance-sum expansion behind Maccone–Pati Eq. (3) with sign `s ∈ {1, -1}`:\n`(Δ_φ A)² + (Δ_φ B)² = s · Re(i ⟨φ, [A, B] φ⟩) + ‖δ_φ A φ - s i δ_φ B φ‖²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "StrongerUR25",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem variance_sum_eq_commutator_add_norm_sq : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {A B : H →L[ℂ] H},\n  (↑A).IsSymmetric →\n    (↑B).IsSymmetric →\n      ∀ (φ : H) (s : ℝ),\n        s ^ 2 = 1 →\n          QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ +\n              QatlibQuantumInformation.Concepts.ObservableVariance.variance B φ =\n            s * (Complex.I * inner ℂ φ ((QatlibQuantumInformation.Concepts.ObservableVariance.commutator A B) φ)).re +\n              ‖(QatlibQuantumInformation.Concepts.ObservableVariance.centeredOp A φ) φ -\n                    (↑s * Complex.I) • (QatlibQuantumInformation.Concepts.ObservableVariance.centeredOp B φ) φ‖ ^\n                2",
+    "statement_sha256": "f2369279cdf6d31aad8511d7ee2619725f8dbdd0a96c45274739ad1875106b75"
+  },
+  "QatlibQuantumInformation.Papers.SumUncertWeak26.am_gm_variance_sum": {
+    "file": "QatlibQuantumInformation/Papers/SumUncertWeak26/SumAndReverseUR.lean",
+    "module": "QatlibQuantumInformation.Papers.SumUncertWeak26.SumAndReverseUR",
+    "note": "Eq. (50): AM–GM lower bound `2 Δ_φ A Δ_φ B ≤ (Δ_φ A)² + (Δ_φ B)²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SumUncertWeak26"
+      }
+    ],
+    "statement": "theorem am_gm_variance_sum : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (A B : H →L[ℂ] H) (φ : H),\n  2 * QatlibQuantumInformation.Concepts.ObservableVariance.stdDev A φ *\n      QatlibQuantumInformation.Concepts.ObservableVariance.stdDev B φ ≤\n    QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ +\n      QatlibQuantumInformation.Concepts.ObservableVariance.variance B φ",
+    "statement_sha256": "b48b905c249b46727b8af13d4880a21324d4179912d9c3cf202b00a30dd6caac"
+  },
+  "QatlibQuantumInformation.Papers.SumUncertWeak26.barnett_knight_norm_ineq": {
+    "file": "QatlibQuantumInformation/Papers/SumUncertWeak26/SumAndReverseUR.lean",
+    "module": "QatlibQuantumInformation.Papers.SumUncertWeak26.SumAndReverseUR",
+    "note": "Eq. (29) (Barnett–Knight norm inequality): `‖u - v‖ ‖u + v‖ ≤ ‖u‖² + ‖v‖²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SumUncertWeak26",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem barnett_knight_norm_ineq : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [InnerProductSpace ℂ H] (u v : H), ‖u - v‖ * ‖u + v‖ ≤ ‖u‖ ^ 2 + ‖v‖ ^ 2",
+    "statement_sha256": "01715f9d7b4a6d4f94897ebf7735953f83ccb9cec4d0e59bc9ba424144ccb914"
+  },
+  "QatlibQuantumInformation.Papers.SumUncertWeak26.barnett_knight_ur": {
+    "file": "QatlibQuantumInformation/Papers/SumUncertWeak26/SumAndReverseUR.lean",
+    "module": "QatlibQuantumInformation.Papers.SumUncertWeak26.SumAndReverseUR",
+    "note": "Eq. (51) (Barnett–Knight sum uncertainty relation):\n`Δ_φ (A - B) · Δ_φ (A + B) ≤ (Δ_φ A)² + (Δ_φ B)²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SumUncertWeak26"
+      }
+    ],
+    "statement": "theorem barnett_knight_ur : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (A B : H →L[ℂ] H) (φ : H),\n  QatlibQuantumInformation.Concepts.ObservableVariance.stdDev (A - B) φ *\n      QatlibQuantumInformation.Concepts.ObservableVariance.stdDev (A + B) φ ≤\n    QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ +\n      QatlibQuantumInformation.Concepts.ObservableVariance.variance B φ",
+    "statement_sha256": "550459d077c0edb6870eed89d8f6612ffb033aa0a9e6680bef85a3c1b6835d06"
+  },
+  "QatlibQuantumInformation.Papers.SumUncertWeak26.dunkl_williams_ineq": {
+    "file": "QatlibQuantumInformation/Papers/SumUncertWeak26/SumAndReverseUR.lean",
+    "module": "QatlibQuantumInformation.Papers.SumUncertWeak26.SumAndReverseUR",
+    "note": "Eq. (35) (Dunkl–Williams inequality): for nonzero vectors `u, v ∈ H`,\n`(1/2) (‖u‖ + ‖v‖) ‖‖u‖⁻¹ u - ‖v‖⁻¹ v‖ ≤ ‖u - v‖`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SumUncertWeak26"
+      }
+    ],
+    "statement": "theorem dunkl_williams_ineq : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {u v : H},\n  u ≠ 0 → v ≠ 0 → 1 / 2 * (‖u‖ + ‖v‖) * ‖(↑‖u‖)⁻¹ • u - (↑‖v‖)⁻¹ • v‖ ≤ ‖u - v‖",
+    "statement_sha256": "01453d115bca6f8b7cc4466596884a916557baf9fcbf2c1372d34baee58a7b77"
+  },
+  "QatlibQuantumInformation.Papers.SumUncertWeak26.eigenstate_sum_and_reverse_collapse": {
+    "file": "QatlibQuantumInformation/Papers/SumUncertWeak26/SumAndReverseUR.lean",
+    "module": "QatlibQuantumInformation.Papers.SumUncertWeak26.SumAndReverseUR",
+    "note": "Eqs. (55)–(62): When `φ` is a unit eigenvector of `B`, `δ_φ (A ± B) φ = δ_φ A φ`,\n`Δ_φ (A ± B) = Δ_φ A`, and all five sum/reverse relations Eqs. (38), (43), (45), (48), (51)\ncollapse to tautologies giving no positive lower bound on `Δ_φ A`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "SumUncertWeak26"
+      }
+    ],
+    "statement": "theorem eigenstate_sum_and_reverse_collapse : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {A B : H →L[ℂ] H} {φ : H} {b : ℝ},\n  ‖φ‖ = 1 →\n    B φ = ↑b • φ →\n      QatlibQuantumInformation.Concepts.ObservableVariance.stdDev (A + B) φ =\n          QatlibQuantumInformation.Concepts.ObservableVariance.stdDev A φ ∧\n        QatlibQuantumInformation.Concepts.ObservableVariance.stdDev (A - B) φ =\n            QatlibQuantumInformation.Concepts.ObservableVariance.stdDev A φ ∧\n          QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ +\n                QatlibQuantumInformation.Concepts.ObservableVariance.variance B φ =\n              QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ ∧\n            QatlibQuantumInformation.Concepts.ObservableVariance.variance (A - B) φ +\n                  2 * QatlibQuantumInformation.Concepts.ObservableVariance.stdDev A φ *\n                    QatlibQuantumInformation.Concepts.ObservableVariance.stdDev B φ =\n                QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ ∧\n              QatlibQuantumInformation.Concepts.ObservableVariance.stdDev (A - B) φ *\n                  QatlibQuantumInformation.Concepts.ObservableVariance.stdDev (A + B) φ =\n                QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ",
+    "statement_sha256": "6bfda6bbf21d4c7e20bd77b4eeb0c4bb7b6368836387359165d3466a9c3e39fd"
+  },
+  "QatlibQuantumInformation.Papers.SumUncertWeak26.mondal_bagchi_pati_collinear_singularity": {
+    "file": "QatlibQuantumInformation/Papers/SumUncertWeak26/SumAndReverseUR.lean",
+    "module": "QatlibQuantumInformation.Papers.SumUncertWeak26.SumAndReverseUR",
+    "note": "Sec. 4 collinearity singularity of Eq. (46): if `B φ = λ A φ` with `λ > 0` and `Δ_φ A > 0`,\nthen `Δ_φ B = λ Δ_φ A`, `C_φ(A, B) = λ (Δ_φ A)²`, and the denominator\n`1 - cov_φ(A, B) / (Δ_φ A Δ_φ B)` vanishes identically (producing `0 / 0` when `λ = 1`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "SumUncertWeak26"
+      }
+    ],
+    "statement": "theorem mondal_bagchi_pati_collinear_singularity : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {A B : H →L[ℂ] H} {φ : H} {lam : ℝ},\n  0 < lam →\n    B φ = ↑lam • A φ →\n      0 < QatlibQuantumInformation.Concepts.ObservableVariance.stdDev A φ →\n        QatlibQuantumInformation.Concepts.ObservableVariance.stdDev B φ =\n            lam * QatlibQuantumInformation.Concepts.ObservableVariance.stdDev A φ ∧\n          QatlibQuantumInformation.Concepts.ObservableVariance.qCorr A B φ =\n              ↑lam * ↑(QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ) ∧\n            1 -\n                  QatlibQuantumInformation.Concepts.ObservableVariance.qCov A B φ /\n                    (QatlibQuantumInformation.Concepts.ObservableVariance.stdDev A φ *\n                      QatlibQuantumInformation.Concepts.ObservableVariance.stdDev B φ) =\n                0 ∧\n              (lam = 1 → QatlibQuantumInformation.Concepts.ObservableVariance.variance (A - B) φ = 0)",
+    "statement_sha256": "e7dbd0b8198b5929f3423e398b57c5cd18a76e445c8acf321670f7663bda62d3"
+  },
+  "QatlibQuantumInformation.Papers.SumUncertWeak26.mondal_bagchi_pati_reverse_ur": {
+    "file": "QatlibQuantumInformation/Papers/SumUncertWeak26/SumAndReverseUR.lean",
+    "module": "QatlibQuantumInformation.Papers.SumUncertWeak26.SumAndReverseUR",
+    "note": "Eq. (46) (Mondal–Bagchi–Pati reverse uncertainty relation): when `Δ_φ A > 0`, `Δ_φ B > 0`,\nand `cov_φ(A, B) < Δ_φ A Δ_φ B`,\n`(Δ_φ A)² + (Δ_φ B)² ≤ 2 (Δ_φ (A - B))² / (1 - cov_φ(A, B) / (Δ_φ A Δ_φ B)) - 2 Δ_φ A Δ_φ B`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SumUncertWeak26"
+      }
+    ],
+    "statement": "theorem mondal_bagchi_pati_reverse_ur : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {A B : H →L[ℂ] H} {φ : H},\n  0 < QatlibQuantumInformation.Concepts.ObservableVariance.stdDev A φ →\n    0 < QatlibQuantumInformation.Concepts.ObservableVariance.stdDev B φ →\n      QatlibQuantumInformation.Concepts.ObservableVariance.qCov A B φ <\n          QatlibQuantumInformation.Concepts.ObservableVariance.stdDev A φ *\n            QatlibQuantumInformation.Concepts.ObservableVariance.stdDev B φ →\n        QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ +\n            QatlibQuantumInformation.Concepts.ObservableVariance.variance B φ ≤\n          2 * QatlibQuantumInformation.Concepts.ObservableVariance.variance (A - B) φ /\n              (1 -\n                QatlibQuantumInformation.Concepts.ObservableVariance.qCov A B φ /\n                  (QatlibQuantumInformation.Concepts.ObservableVariance.stdDev A φ *\n                    QatlibQuantumInformation.Concepts.ObservableVariance.stdDev B φ)) -\n            2 * QatlibQuantumInformation.Concepts.ObservableVariance.stdDev A φ *\n              QatlibQuantumInformation.Concepts.ObservableVariance.stdDev B φ",
+    "statement_sha256": "044419cafff37b966c4792eafd1700d972954d6415a12b483684a36e835718d8"
+  },
+  "QatlibQuantumInformation.Papers.SumUncertWeak26.norm_diff_mul_norm_add_sq_eq": {
+    "file": "QatlibQuantumInformation/Papers/SumUncertWeak26/SumAndReverseUR.lean",
+    "module": "QatlibQuantumInformation.Papers.SumUncertWeak26.SumAndReverseUR",
+    "note": "Eq. (28): Product identity `‖u - v‖² ‖u + v‖² = (‖u‖² + ‖v‖²)² - 4 (Re ⟨u, v⟩)²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SumUncertWeak26",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem norm_diff_mul_norm_add_sq_eq : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (u v : H),\n  ‖u - v‖ ^ 2 * ‖u + v‖ ^ 2 = (‖u‖ ^ 2 + ‖v‖ ^ 2) ^ 2 - 4 * (inner ℂ u v).re ^ 2",
+    "statement_sha256": "91e98cf00dfa4a53fe06fe0676c39e141896c5e19ff1c3d7209c603e4e2101d7"
+  },
+  "QatlibQuantumInformation.Papers.SumUncertWeak26.reverse_triangle_ur": {
+    "file": "QatlibQuantumInformation/Papers/SumUncertWeak26/SumAndReverseUR.lean",
+    "module": "QatlibQuantumInformation.Papers.SumUncertWeak26.SumAndReverseUR",
+    "note": "Eq. (48) (reverse triangle uncertainty relation): `|Δ_φ A - Δ_φ B| ≤ Δ_φ (A - B)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SumUncertWeak26"
+      }
+    ],
+    "statement": "theorem reverse_triangle_ur : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (A B : H →L[ℂ] H) (φ : H),\n  |QatlibQuantumInformation.Concepts.ObservableVariance.stdDev A φ -\n        QatlibQuantumInformation.Concepts.ObservableVariance.stdDev B φ| ≤\n    QatlibQuantumInformation.Concepts.ObservableVariance.stdDev (A - B) φ",
+    "statement_sha256": "3d659e95181dcae4031329211112d3970b91c719c262226481d088f16845d791"
+  },
+  "QatlibQuantumInformation.Papers.SumUncertWeak26.reverse_ur_diff": {
+    "file": "QatlibQuantumInformation/Papers/SumUncertWeak26/SumAndReverseUR.lean",
+    "module": "QatlibQuantumInformation.Papers.SumUncertWeak26.SumAndReverseUR",
+    "note": "Eq. (45): Reverse uncertainty relation `(Δ_φ A)² + (Δ_φ B)² ≤ (Δ_φ (A - B))² + 2 Δ_φ A Δ_φ B`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SumUncertWeak26"
+      }
+    ],
+    "statement": "theorem reverse_ur_diff : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (A B : H →L[ℂ] H) (φ : H),\n  QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ +\n      QatlibQuantumInformation.Concepts.ObservableVariance.variance B φ ≤\n    QatlibQuantumInformation.Concepts.ObservableVariance.variance (A - B) φ +\n      2 * QatlibQuantumInformation.Concepts.ObservableVariance.stdDev A φ *\n        QatlibQuantumInformation.Concepts.ObservableVariance.stdDev B φ",
+    "statement_sha256": "0c03e222bc8cf718b0a79ff2ca4bba1292b9b30eefebca6ecc91805518e3bebb"
+  },
+  "QatlibQuantumInformation.Papers.SumUncertWeak26.schrodinger_robertson_dominates_stronger_sum": {
+    "file": "QatlibQuantumInformation/Papers/SumUncertWeak26/SumAndReverseUR.lean",
+    "module": "QatlibQuantumInformation.Papers.SumUncertWeak26.SumAndReverseUR",
+    "note": "Appendix A (Eqs. (A1)–(A5), Eq. (68)) and Appendix B (Eqs. (B2)–(B4)):\n`2 |cov_φ(A, B)| ≤ 2 Δ_φ A Δ_φ B ≤ (Δ_φ A)² + (Δ_φ B)²`, showing that the Schrödinger–Robertson\nrelation `Δ_φ A Δ_φ B ≥ |cov_φ(A, B)|` already dominates the real-covariance bound Eq. (68)\nwhenever `Im C_φ(A, B) = 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SumUncertWeak26"
+      }
+    ],
+    "statement": "theorem schrodinger_robertson_dominates_stronger_sum : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (A B : H →L[ℂ] H) (φ : H),\n  |QatlibQuantumInformation.Concepts.ObservableVariance.qCov A B φ| ≤\n      QatlibQuantumInformation.Concepts.ObservableVariance.stdDev A φ *\n        QatlibQuantumInformation.Concepts.ObservableVariance.stdDev B φ ∧\n    2 * |QatlibQuantumInformation.Concepts.ObservableVariance.qCov A B φ| ≤\n        2 * QatlibQuantumInformation.Concepts.ObservableVariance.stdDev A φ *\n          QatlibQuantumInformation.Concepts.ObservableVariance.stdDev B φ ∧\n      2 * QatlibQuantumInformation.Concepts.ObservableVariance.stdDev A φ *\n          QatlibQuantumInformation.Concepts.ObservableVariance.stdDev B φ ≤\n        QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ +\n          QatlibQuantumInformation.Concepts.ObservableVariance.variance B φ",
+    "statement_sha256": "504bdfcb90d0dbf73fe08b7050a92b222a31e002bac10596dbe6cb68bad3f1b7"
+  },
+  "QatlibQuantumInformation.Papers.SumUncertWeak26.stronger_sum_ur_add": {
+    "file": "QatlibQuantumInformation/Papers/SumUncertWeak26/SumAndReverseUR.lean",
+    "module": "QatlibQuantumInformation.Papers.SumUncertWeak26.SumAndReverseUR",
+    "note": "Eq. (43) (Maccone–Pati stronger sum uncertainty relation):\n`(Δ_φ A)² + (Δ_φ B)² ≥ (1/2) (Δ_φ (A + B))²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SumUncertWeak26"
+      }
+    ],
+    "statement": "theorem stronger_sum_ur_add : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (A B : H →L[ℂ] H) (φ : H),\n  1 / 2 * QatlibQuantumInformation.Concepts.ObservableVariance.variance (A + B) φ ≤\n    QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ +\n      QatlibQuantumInformation.Concepts.ObservableVariance.variance B φ",
+    "statement_sha256": "491ff0deb27f6a74fc81b54b1db49e60f2a8bcd991d6c7cdfae350ae9b44e91a"
+  },
+  "QatlibQuantumInformation.Papers.SumUncertWeak26.stronger_sum_ur_sub": {
+    "file": "QatlibQuantumInformation/Papers/SumUncertWeak26/SumAndReverseUR.lean",
+    "module": "QatlibQuantumInformation.Papers.SumUncertWeak26.SumAndReverseUR",
+    "note": "Eq. (44): Difference counterpart `(Δ_φ A)² + (Δ_φ B)² ≥ (1/2) (Δ_φ (A - B))²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SumUncertWeak26"
+      }
+    ],
+    "statement": "theorem stronger_sum_ur_sub : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (A B : H →L[ℂ] H) (φ : H),\n  1 / 2 * QatlibQuantumInformation.Concepts.ObservableVariance.variance (A - B) φ ≤\n    QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ +\n      QatlibQuantumInformation.Concepts.ObservableVariance.variance B φ",
+    "statement_sha256": "14183d63a8381218676831c12e2a3cd374cb50a41b898924764230324ca29ae5"
+  },
+  "QatlibQuantumInformation.Papers.SumUncertWeak26.sum_ur_finset": {
+    "file": "QatlibQuantumInformation/Papers/SumUncertWeak26/SumAndReverseUR.lean",
+    "module": "QatlibQuantumInformation.Papers.SumUncertWeak26.SumAndReverseUR",
+    "note": "Eq. (40) (`N`-observable sum uncertainty relation): `∑ i, Δ_φ A_i ≥ Δ_φ (∑ i, A_i)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SumUncertWeak26"
+      }
+    ],
+    "statement": "theorem sum_ur_finset : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {ι : Type u_2} (s : Finset ι)\n  (A : ι → H →L[ℂ] H) (φ : H),\n  QatlibQuantumInformation.Concepts.ObservableVariance.stdDev (∑ i ∈ s, A i) φ ≤\n    ∑ i ∈ s, QatlibQuantumInformation.Concepts.ObservableVariance.stdDev (A i) φ",
+    "statement_sha256": "bc4e8a67ea9eb96b0a8682535c71cee71e7de46606207d832d88ce4f4d31e1a6"
+  },
+  "QatlibQuantumInformation.Papers.SumUncertWeak26.sum_ur_two": {
+    "file": "QatlibQuantumInformation/Papers/SumUncertWeak26/SumAndReverseUR.lean",
+    "module": "QatlibQuantumInformation.Papers.SumUncertWeak26.SumAndReverseUR",
+    "note": "Eq. (38) (Pati–Sahu sum uncertainty relation): `Δ_φ A + Δ_φ B ≥ Δ_φ (A + B)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SumUncertWeak26"
+      }
+    ],
+    "statement": "theorem sum_ur_two : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (A B : H →L[ℂ] H) (φ : H),\n  QatlibQuantumInformation.Concepts.ObservableVariance.stdDev (A + B) φ ≤\n    QatlibQuantumInformation.Concepts.ObservableVariance.stdDev A φ +\n      QatlibQuantumInformation.Concepts.ObservableVariance.stdDev B φ",
+    "statement_sha256": "895f8d35d246867b41e9a6b3a3c7513e3b438ef5d4f652a94259aa6ee7d67fa3"
+  },
+  "QatlibQuantumInformation.Papers.SumUncertWeak26.uncorrelated_state_collapse": {
+    "file": "QatlibQuantumInformation/Papers/SumUncertWeak26/SumAndReverseUR.lean",
+    "module": "QatlibQuantumInformation.Papers.SumUncertWeak26.SumAndReverseUR",
+    "note": "Eqs. (63)–(66): When `A` and `B` are uncorrelated in `φ` (`C_φ(A, B) = 0`), we have\n`(Δ_φ (A ± B))² = (Δ_φ A)² + (Δ_φ B)²` and `⟨φ, [A, B] φ⟩ = 0`, so Eqs. (38) and (43) collapse\nto `Δ_φ A · Δ_φ B ≥ 0` and `(Δ_φ A)² + (Δ_φ B)² ≥ 0` even when `Δ_φ A > 0` and `Δ_φ B > 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "SumUncertWeak26"
+      }
+    ],
+    "statement": "theorem uncorrelated_state_collapse : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {A B : H →L[ℂ] H},\n  (↑A).IsSymmetric →\n    (↑B).IsSymmetric →\n      ∀ {φ : H},\n        QatlibQuantumInformation.Concepts.ObservableVariance.qCorr A B φ = 0 →\n          QatlibQuantumInformation.Concepts.ObservableVariance.variance (A + B) φ =\n              QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ +\n                QatlibQuantumInformation.Concepts.ObservableVariance.variance B φ ∧\n            QatlibQuantumInformation.Concepts.ObservableVariance.variance (A - B) φ =\n                QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ +\n                  QatlibQuantumInformation.Concepts.ObservableVariance.variance B φ ∧\n              inner ℂ φ ((QatlibQuantumInformation.Concepts.ObservableVariance.commutator A B) φ) = 0",
+    "statement_sha256": "67a5524caaa26fb44d0afa785f63440b96ee0ee3ba8584c4764a54f447308a1d"
+  },
+  "QatlibQuantumInformation.Papers.SumUncertWeak26.urbanowski_norm_fourth_sum_le": {
+    "file": "QatlibQuantumInformation/Papers/SumUncertWeak26/SumAndReverseUR.lean",
+    "module": "QatlibQuantumInformation.Papers.SumUncertWeak26.SumAndReverseUR",
+    "note": "Eq. (33) (equivalent fourth-power form of Eq. (32)):\n`‖u‖⁴ + ‖v‖⁴ ≤ ‖u - v‖² ‖u + v‖² + 2 ‖u‖² ‖v‖²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SumUncertWeak26",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem urbanowski_norm_fourth_sum_le : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [InnerProductSpace ℂ H] (u v : H),\n  ‖u‖ ^ 4 + ‖v‖ ^ 4 ≤ ‖u - v‖ ^ 2 * ‖u + v‖ ^ 2 + 2 * ‖u‖ ^ 2 * ‖v‖ ^ 2",
+    "statement_sha256": "8c70c1e00c1d7c584311379d3320b8c6615313c085774bbac588b7886a4dfee8"
+  },
+  "QatlibQuantumInformation.Papers.SumUncertWeak26.urbanowski_norm_sq_sum_le_inner": {
+    "file": "QatlibQuantumInformation/Papers/SumUncertWeak26/SumAndReverseUR.lean",
+    "module": "QatlibQuantumInformation.Papers.SumUncertWeak26.SumAndReverseUR",
+    "note": "Eq. (31) (new vector inequality): `(‖u‖² + ‖v‖²)² ≤ ‖u - v‖² ‖u + v‖² + 4 ‖⟨u, v⟩‖²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SumUncertWeak26",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem urbanowski_norm_sq_sum_le_inner : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (u v : H),\n  (‖u‖ ^ 2 + ‖v‖ ^ 2) ^ 2 ≤ ‖u - v‖ ^ 2 * ‖u + v‖ ^ 2 + 4 * ‖inner ℂ u v‖ ^ 2",
+    "statement_sha256": "7e6af29190c7bdd265818025bcf563d2e7ca762771c298c50ac49fdd983c31e1"
+  },
+  "QatlibQuantumInformation.Papers.SumUncertWeak26.urbanowski_norm_sq_sum_le_prod": {
+    "file": "QatlibQuantumInformation/Papers/SumUncertWeak26/SumAndReverseUR.lean",
+    "module": "QatlibQuantumInformation.Papers.SumUncertWeak26.SumAndReverseUR",
+    "note": "Eq. (32) (new vector inequality): `(‖u‖² + ‖v‖²)² ≤ ‖u - v‖² ‖u + v‖² + 4 ‖u‖² ‖v‖²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SumUncertWeak26",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem urbanowski_norm_sq_sum_le_prod : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [InnerProductSpace ℂ H] (u v : H),\n  (‖u‖ ^ 2 + ‖v‖ ^ 2) ^ 2 ≤ ‖u - v‖ ^ 2 * ‖u + v‖ ^ 2 + 4 * ‖u‖ ^ 2 * ‖v‖ ^ 2",
+    "statement_sha256": "74ccaa71edc6d8adf8f4ffa385fe1a0dd1f96cb680aa44a0023f001b51574db7"
+  },
+  "QatlibQuantumInformation.Papers.SumUncertWeak26.urbanowski_reverse_ur_corr": {
+    "file": "QatlibQuantumInformation/Papers/SumUncertWeak26/SumAndReverseUR.lean",
+    "module": "QatlibQuantumInformation.Papers.SumUncertWeak26.SumAndReverseUR",
+    "note": "Eq. (52) (new reverse variance-sum uncertainty relation):\n`((Δ_φ A)² + (Δ_φ B)²)² ≤ (Δ_φ (A - B) · Δ_φ (A + B))² + 4 |C_φ(A, B)|²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SumUncertWeak26"
+      }
+    ],
+    "statement": "theorem urbanowski_reverse_ur_corr : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (A B : H →L[ℂ] H) (φ : H),\n  (QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ +\n        QatlibQuantumInformation.Concepts.ObservableVariance.variance B φ) ^\n      2 ≤\n    (QatlibQuantumInformation.Concepts.ObservableVariance.stdDev (A - B) φ *\n          QatlibQuantumInformation.Concepts.ObservableVariance.stdDev (A + B) φ) ^\n        2 +\n      4 * ‖QatlibQuantumInformation.Concepts.ObservableVariance.qCorr A B φ‖ ^ 2",
+    "statement_sha256": "a9547f291e52df71bf45703fb7e2d7573912ffeec3dcc399ca3158e7e933dc50"
+  },
+  "QatlibQuantumInformation.Papers.SumUncertWeak26.urbanowski_reverse_ur_fourth": {
+    "file": "QatlibQuantumInformation/Papers/SumUncertWeak26/SumAndReverseUR.lean",
+    "module": "QatlibQuantumInformation.Papers.SumUncertWeak26.SumAndReverseUR",
+    "note": "Eq. (54) (fourth-power reverse uncertainty relation):\n`(Δ_φ A)⁴ + (Δ_φ B)⁴ ≤ (Δ_φ (A - B) · Δ_φ (A + B))² + 2 (Δ_φ A)² (Δ_φ B)²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SumUncertWeak26"
+      }
+    ],
+    "statement": "theorem urbanowski_reverse_ur_fourth : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (A B : H →L[ℂ] H) (φ : H),\n  QatlibQuantumInformation.Concepts.ObservableVariance.stdDev A φ ^ 4 +\n      QatlibQuantumInformation.Concepts.ObservableVariance.stdDev B φ ^ 4 ≤\n    (QatlibQuantumInformation.Concepts.ObservableVariance.stdDev (A - B) φ *\n          QatlibQuantumInformation.Concepts.ObservableVariance.stdDev (A + B) φ) ^\n        2 +\n      2 * QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ *\n        QatlibQuantumInformation.Concepts.ObservableVariance.variance B φ",
+    "statement_sha256": "9e9f3dbaa785848fbc0cb4fc8bf2f3e7ea21ab17d0db89d208c2c94dfc860259"
+  },
+  "QatlibQuantumInformation.Papers.SumUncertWeak26.urbanowski_reverse_ur_prod": {
+    "file": "QatlibQuantumInformation/Papers/SumUncertWeak26/SumAndReverseUR.lean",
+    "module": "QatlibQuantumInformation.Papers.SumUncertWeak26.SumAndReverseUR",
+    "note": "Eq. (53) (weaker new reverse variance-sum uncertainty relation):\n`((Δ_φ A)² + (Δ_φ B)²)² ≤ (Δ_φ (A - B) · Δ_φ (A + B))² + 4 (Δ_φ A · Δ_φ B)²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SumUncertWeak26"
+      }
+    ],
+    "statement": "theorem urbanowski_reverse_ur_prod : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (A B : H →L[ℂ] H) (φ : H),\n  (QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ +\n        QatlibQuantumInformation.Concepts.ObservableVariance.variance B φ) ^\n      2 ≤\n    (QatlibQuantumInformation.Concepts.ObservableVariance.stdDev (A - B) φ *\n          QatlibQuantumInformation.Concepts.ObservableVariance.stdDev (A + B) φ) ^\n        2 +\n      4 *\n        (QatlibQuantumInformation.Concepts.ObservableVariance.stdDev A φ *\n            QatlibQuantumInformation.Concepts.ObservableVariance.stdDev B φ) ^\n          2",
+    "statement_sha256": "3114b5a8a45b91891e879269b69671efece6c05ded3bc17ae4da4fc0dc4f61a2"
+  },
+  "QatlibQuantumInformation.Papers.SumUncertWeak26.variance_chain_hr": {
+    "file": "QatlibQuantumInformation/Papers/SumUncertWeak26/SumAndReverseUR.lean",
+    "module": "QatlibQuantumInformation.Papers.SumUncertWeak26.SumAndReverseUR",
+    "note": "Eq. (70): `(1/2) |⟨φ, [A, B] φ⟩| ≤ Δ_φ A Δ_φ B ≤ (1/2) ((Δ_φ A)² + (Δ_φ B)²)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SumUncertWeak26"
+      }
+    ],
+    "statement": "theorem variance_chain_hr : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] {A B : H →L[ℂ] H},\n  (↑A).IsSymmetric →\n    (↑B).IsSymmetric →\n      ∀ (φ : H),\n        1 / 2 * ‖inner ℂ φ ((QatlibQuantumInformation.Concepts.ObservableVariance.commutator A B) φ)‖ ≤\n            QatlibQuantumInformation.Concepts.ObservableVariance.stdDev A φ *\n              QatlibQuantumInformation.Concepts.ObservableVariance.stdDev B φ ∧\n          QatlibQuantumInformation.Concepts.ObservableVariance.stdDev A φ *\n              QatlibQuantumInformation.Concepts.ObservableVariance.stdDev B φ ≤\n            1 / 2 *\n              (QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ +\n                QatlibQuantumInformation.Concepts.ObservableVariance.variance B φ)",
+    "statement_sha256": "1cedff4ee3e0ede2b700039993a7be97f4ffa33da9fd112aed2c2693ee3bd580"
+  },
+  "QatlibQuantumInformation.Papers.SumUncertWeak26.variance_chain_reverse_amgm": {
+    "file": "QatlibQuantumInformation/Papers/SumUncertWeak26/SumAndReverseUR.lean",
+    "module": "QatlibQuantumInformation.Papers.SumUncertWeak26.SumAndReverseUR",
+    "note": "Eq. (72): `2 Δ_φ A Δ_φ B ≤ (Δ_φ A)² + (Δ_φ B)² ≤ (Δ_φ (A - B))² + 2 Δ_φ A Δ_φ B`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SumUncertWeak26"
+      }
+    ],
+    "statement": "theorem variance_chain_reverse_amgm : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (A B : H →L[ℂ] H) (φ : H),\n  2 * QatlibQuantumInformation.Concepts.ObservableVariance.stdDev A φ *\n        QatlibQuantumInformation.Concepts.ObservableVariance.stdDev B φ ≤\n      QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ +\n        QatlibQuantumInformation.Concepts.ObservableVariance.variance B φ ∧\n    QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ +\n        QatlibQuantumInformation.Concepts.ObservableVariance.variance B φ ≤\n      QatlibQuantumInformation.Concepts.ObservableVariance.variance (A - B) φ +\n        2 * QatlibQuantumInformation.Concepts.ObservableVariance.stdDev A φ *\n          QatlibQuantumInformation.Concepts.ObservableVariance.stdDev B φ",
+    "statement_sha256": "eb478448e38b16fe85420be5f344207d45ab78383bd5c2284f9d2c46eba55b8c"
+  },
+  "QatlibQuantumInformation.Papers.SumUncertWeak26.variance_chain_reverse_stronger": {
+    "file": "QatlibQuantumInformation/Papers/SumUncertWeak26/SumAndReverseUR.lean",
+    "module": "QatlibQuantumInformation.Papers.SumUncertWeak26.SumAndReverseUR",
+    "note": "Eq. (71): `(1/2) (Δ_φ (A + B))² ≤ (Δ_φ A)² + (Δ_φ B)² ≤ (Δ_φ (A - B))² + 2 Δ_φ A Δ_φ B`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SumUncertWeak26"
+      }
+    ],
+    "statement": "theorem variance_chain_reverse_stronger : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (A B : H →L[ℂ] H) (φ : H),\n  1 / 2 * QatlibQuantumInformation.Concepts.ObservableVariance.variance (A + B) φ ≤\n      QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ +\n        QatlibQuantumInformation.Concepts.ObservableVariance.variance B φ ∧\n    QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ +\n        QatlibQuantumInformation.Concepts.ObservableVariance.variance B φ ≤\n      QatlibQuantumInformation.Concepts.ObservableVariance.variance (A - B) φ +\n        2 * QatlibQuantumInformation.Concepts.ObservableVariance.stdDev A φ *\n          QatlibQuantumInformation.Concepts.ObservableVariance.stdDev B φ",
+    "statement_sha256": "c95806d523d35237cedd8d7e8451d164a1e3b69dc31217aa419974300817c127"
+  },
+  "QatlibQuantumInformation.Papers.SumUncertWeak26.variance_parallelogram_eq": {
+    "file": "QatlibQuantumInformation/Papers/SumUncertWeak26/SumAndReverseUR.lean",
+    "module": "QatlibQuantumInformation.Papers.SumUncertWeak26.SumAndReverseUR",
+    "note": "Eq. (69): Exact variance-sum parallelogram equality\n`(Δ_φ A)² + (Δ_φ B)² = (1/2) ((Δ_φ (A + B))² + (Δ_φ (A - B))²)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SumUncertWeak26"
+      }
+    ],
+    "statement": "theorem variance_parallelogram_eq : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (A B : H →L[ℂ] H) (φ : H),\n  QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ +\n      QatlibQuantumInformation.Concepts.ObservableVariance.variance B φ =\n    1 / 2 *\n      (QatlibQuantumInformation.Concepts.ObservableVariance.variance (A + B) φ +\n        QatlibQuantumInformation.Concepts.ObservableVariance.variance (A - B) φ)",
+    "statement_sha256": "ceb1eb3ef4cc7f271c813645e1e9d1ff22e32a66512f34d6eed3e67273948324"
   },
   "QatlibQuantumInformation.Papers.WignerPermSym16.eq_haarTwoCopyTwirl_of_mem_span": {
     "file": "QatlibQuantumInformation/Papers/WignerPermSym16/OrbitCommutant.lean",

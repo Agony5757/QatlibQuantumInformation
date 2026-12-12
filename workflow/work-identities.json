@@ -63,6 +63,66 @@
           "rating_source": "paper_record"
         }
       ]
+    },
+    {
+      "id": "arxiv:2504.09122",
+      "aliases": [],
+      "source_version": "2504.09122v3",
+      "source_sha256": "42175669345e8c7953fa7ea3b3779bd5fd15d2d6ea0835b33f5e3c6c2f76871a",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/SumUncertWeak26.json",
+          "lean_commit": "efa96109f84277d2eb751717b7c2557f7f323a24",
+          "rating_source": "paper_record"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2503.09201",
+      "aliases": [
+        "doi:10.20935/acadquant7557"
+      ],
+      "source_version": "2503.09201v1",
+      "source_sha256": "60ffa55a25af8ba462507abbcbc6b1642ff2e46a17841a8480e226202819c3a1",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/StrongerUR25.json",
+          "lean_commit": "efa96109f84277d2eb751717b7c2557f7f323a24",
+          "rating_source": "paper_record"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2402.03159",
+      "aliases": [],
+      "source_version": "2402.03159v3",
+      "source_sha256": "b19a7b0d3a310eea590968a8b344b1cd3f4760ea8e36fc6c85d3e3e14edf19ce",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/SkewInfoUR24.json",
+          "lean_commit": "efa96109f84277d2eb751717b7c2557f7f323a24",
+          "rating_source": "paper_record"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:1104.2096",
+      "aliases": [
+        "doi:10.1063/1.3614503"
+      ],
+      "source_version": "1104.2096v2",
+      "source_sha256": "afda03bfd8413eb7d733ee2969e8b356a59a2afc9b8a80af1aca2f2e54f1ead8",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/JointLocMeas11.json",
+          "lean_commit": "efa96109f84277d2eb751717b7c2557f7f323a24",
+          "rating_source": "paper_record"
+        }
+      ]
     }
   ]
 }

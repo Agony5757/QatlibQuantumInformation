@@ -1,0 +1,127 @@
+{
+  "paper_id": "SumUncertWeak26",
+  "source_sha256": "42175669345e8c7953fa7ea3b3779bd5fd15d2d6ea0835b33f5e3c6c2f76871a",
+  "library_commit": "efa96109f84277d2eb751717b7c2557f7f323a24",
+  "dimensions": {
+    "math": {
+      "target": "Sum, stronger sum, and reverse uncertainty relations for variances and standard deviations (including new bounds Eqs. 52-54), critical-point collapse, Mondal-Bagchi-Pati collinearity singularity, parallelogram identity Eq. (69), and Schrodinger-Robertson dominance.",
+      "boundary": "Proves all mathematical inequalities, equalities, critical-point degeneracies, and appendices (Eqs. 16-72, A1-A5, B1-B4) of arXiv:2504.09122v3 on general complex inner product spaces for symmetric linear observables.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SumUncertWeak26.sum_ur_two": {
+              "coverage": "full",
+              "note": "Proves two-observable sum uncertainty relation Eq. (38)."
+            },
+            "QatlibQuantumInformation.Papers.SumUncertWeak26.sum_ur_finset": {
+              "coverage": "full",
+              "note": "Proves N-observable sum uncertainty relation Eq. (40)."
+            },
+            "QatlibQuantumInformation.Papers.SumUncertWeak26.stronger_sum_ur_add": {
+              "coverage": "full",
+              "note": "Proves stronger sum variance bound Eq. (43)."
+            },
+            "QatlibQuantumInformation.Papers.SumUncertWeak26.stronger_sum_ur_sub": {
+              "coverage": "full",
+              "note": "Proves difference stronger sum variance bound Eq. (44)."
+            },
+            "QatlibQuantumInformation.Papers.SumUncertWeak26.am_gm_variance_sum": {
+              "coverage": "full",
+              "note": "Proves AM-GM variance-sum bound Eq. (50)."
+            },
+            "QatlibQuantumInformation.Papers.SumUncertWeak26.schrodinger_robertson_dominates_stronger_sum": {
+              "coverage": "full",
+              "note": "Proves Schrodinger-Robertson dominance over sum and stronger sum bounds (Sec. 5 & Appendices A-B)."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SumUncertWeak26.dunkl_williams_ineq": {
+              "coverage": "full",
+              "note": "Proves Hilbert-space Dunkl-Williams inequality Eq. (21)."
+            },
+            "QatlibQuantumInformation.Papers.SumUncertWeak26.barnett_knight_ur": {
+              "coverage": "full",
+              "note": "Proves Barnett-Knight reverse uncertainty relation."
+            },
+            "QatlibQuantumInformation.Papers.SumUncertWeak26.reverse_triangle_ur": {
+              "coverage": "full",
+              "note": "Proves reverse triangle standard-deviation inequality."
+            },
+            "QatlibQuantumInformation.Papers.SumUncertWeak26.reverse_ur_diff": {
+              "coverage": "full",
+              "note": "Proves reverse variance bound Eq. (45)."
+            },
+            "QatlibQuantumInformation.Papers.SumUncertWeak26.mondal_bagchi_pati_reverse_ur": {
+              "coverage": "full",
+              "note": "Proves Mondal-Bagchi-Pati reverse uncertainty relation Eq. (46)."
+            },
+            "QatlibQuantumInformation.Papers.SumUncertWeak26.urbanowski_reverse_ur_prod": {
+              "coverage": "full",
+              "note": "Proves new reverse variance-sum upper bound Eq. (52)."
+            },
+            "QatlibQuantumInformation.Papers.SumUncertWeak26.urbanowski_reverse_ur_corr": {
+              "coverage": "full",
+              "note": "Proves new reverse variance-sum correlation bound Eq. (53)."
+            },
+            "QatlibQuantumInformation.Papers.SumUncertWeak26.urbanowski_reverse_ur_fourth": {
+              "coverage": "full",
+              "note": "Proves new fourth-power reverse uncertainty relation Eq. (54)."
+            },
+            "QatlibQuantumInformation.Papers.SumUncertWeak26.variance_parallelogram_eq": {
+              "coverage": "full",
+              "note": "Proves exact variance parallelogram identity Eq. (69)."
+            },
+            "QatlibQuantumInformation.Papers.SumUncertWeak26.variance_chain_hr": {
+              "coverage": "full",
+              "note": "Proves variance-HR chain Eq. (70)."
+            },
+            "QatlibQuantumInformation.Papers.SumUncertWeak26.variance_chain_reverse_stronger": {
+              "coverage": "full",
+              "note": "Proves two-sided variance chain Eq. (71)."
+            },
+            "QatlibQuantumInformation.Papers.SumUncertWeak26.variance_chain_reverse_amgm": {
+              "coverage": "full",
+              "note": "Proves two-sided variance chain Eq. (72)."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SumUncertWeak26.eigenstate_sum_and_reverse_collapse": {
+              "coverage": "full",
+              "note": "Proves eigenstate collapse of sum, stronger sum, and reverse uncertainty relations."
+            },
+            "QatlibQuantumInformation.Papers.SumUncertWeak26.uncorrelated_state_collapse": {
+              "coverage": "full",
+              "note": "Proves uncorrelated-state collapse when Cov(A, B) = 0."
+            },
+            "QatlibQuantumInformation.Papers.SumUncertWeak26.mondal_bagchi_pati_collinear_singularity": {
+              "coverage": "full",
+              "note": "Proves collinearity singularity of the Mondal-Bagchi-Pati bound when Delta(A - B) = 0."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "The paper derives exact Hilbert-space variance and standard-deviation inequalities without asymptotic scaling or complexity claims."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "The paper studies abstract symmetric observables on a Hilbert space without specifying quantum circuits or gate decompositions."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "The paper makes no query, gate, sample, or physical resource-cost claims."
+    }
+  }
+}

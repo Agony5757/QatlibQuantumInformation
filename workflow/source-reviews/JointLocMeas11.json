@@ -1,0 +1,107 @@
+{
+  "paper_id": "JointLocMeas11",
+  "source_sha256": "afda03bfd8413eb7d733ee2969e8b356a59a2afc9b8a80af1aca2f2e54f1ead8",
+  "library_commit": "efa96109f84277d2eb751717b7c2557f7f323a24",
+  "dimensions": {
+    "math": {
+      "target": "Remote-state-preparation bridge between error bar width and overall width (Theorem 1), Landau-Pollak ball-cardinality bounds and examples (Theorem 2, Examples 1-3), Werner geometric distance bounds (Proposition 1, Theorem 3), l_infinity-distance bounds (Theorem 4, Corollary 1), and the C^3 joint-localizability-without-joint-measurability counterexample (Sec. V).",
+      "boundary": "Proves Theorem 1 (Eqs. 4-10), mixed-state Landau-Pollak inequality and Theorem 2 (both joint localizability and joint measurability ball-cardinality bounds), Example 1 (qubit Z/X min-fidelity sum <= 1 + 1/sqrt(2)), Proposition 1 and Theorem 3 (Werner geometric distance), Theorem 4 and Corollary 1 (l_infinity distance), and the Sec. V C^3 converse counterexample without extra axioms. Explicit instantiations of Examples 2 and 3 (discrete Weyl-Heisenberg and spin-j systems) remain outside current coverage.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.JointLocMeas11.theorem1_eq8_witness": {
+              "coverage": "full",
+              "note": "Proves Eq. (8) witness state and ball-probability sum lower bound."
+            },
+            "QatlibQuantumInformation.Papers.JointLocMeas11.theorem1_width_bridge": {
+              "coverage": "full",
+              "note": "Proves Theorem 1 (Eqs. 9-10) bridging error bar width and overall width."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.JointLocMeas11.landau_pollak_general": {
+              "coverage": "full",
+              "note": "Proves mixed-state Landau-Pollak inequality for arbitrary projections."
+            },
+            "QatlibQuantumInformation.Papers.JointLocMeas11.landau_pollak_hs_bound": {
+              "coverage": "full",
+              "note": "Proves Hilbert-Schmidt Landau-Pollak projection overlap bound."
+            },
+            "QatlibQuantumInformation.Papers.JointLocMeas11.theorem2_joint_localizability": {
+              "coverage": "full",
+              "note": "Proves Theorem 2(i) ball-cardinality bound for joint localizability."
+            },
+            "QatlibQuantumInformation.Papers.JointLocMeas11.theorem2_joint_measurability": {
+              "coverage": "full",
+              "note": "Proves Theorem 2(ii) ball-cardinality bound for joint measurability."
+            },
+            "QatlibQuantumInformation.Papers.JointLocMeas11.example1_qubit_min_fidelity_sum": {
+              "coverage": "restricted",
+              "note": "Instantiates Theorem 2 on qubit Z/X (Example 1); Examples 2 and 3 (Weyl-Heisenberg and spin-j) are not individually instantiated."
+            },
+            "QatlibQuantumInformation.Papers.JointLocMeas11.qubitZX_overlap": {
+              "coverage": "partial_support",
+              "note": "Computes the qubit Z/X overlap 1/2 in Example 1."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.JointLocMeas11.proposition1_werner_errorBar_le": {
+              "coverage": "full",
+              "note": "Proves Proposition 1: W_epsilon(E_1, E) <= (2 / epsilon) D_W(E_1, E)."
+            },
+            "QatlibQuantumInformation.Papers.JointLocMeas11.theorem3_werner_joint_measurability": {
+              "coverage": "full",
+              "note": "Proves Theorem 3 Werner-distance joint-measurability lower bounds."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.JointLocMeas11.theorem4_linf_joint_measurability": {
+              "coverage": "full",
+              "note": "Proves Theorem 4: LE(rho^A) + LE(rho^B) <= D_infinity(M_1, A) + D_infinity(M_2, B)."
+            },
+            "QatlibQuantumInformation.Papers.JointLocMeas11.corollary1_linf_overlap_bound": {
+              "coverage": "full",
+              "note": "Proves Corollary 1: 1 - c <= D_infinity(M_1, A) + D_infinity(M_2, B)."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.JointLocMeas11.sec5_c3_jointly_localizable_not_jointly_measurable": {
+              "coverage": "full",
+              "note": "Proves the Sec. V C^3 converse counterexample of two jointly localizable PVMs that are not jointly measurable."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "The paper establishes exact finite-dimensional measurement uncertainty inequalities without asymptotic complexity or scaling claims."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "The paper formulates measurements abstractly as POVMs and PVMs without specifying gate-level quantum circuits."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "The paper makes no query, gate, sample, or physical resource-cost claims."
+    }
+  }
+}

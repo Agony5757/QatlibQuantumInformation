@@ -1,0 +1,377 @@
+{
+  "id": "SumUncertWeak26",
+  "cite_key": "SumUncertWeak26",
+  "title": "Closer look at some sum uncertainty relations and related relations: Their weak points",
+  "authors": [
+    "Krzysztof Urbanowski"
+  ],
+  "year": "2026",
+  "arxiv_id": "2504.09122",
+  "summary": "Systematically derives state-dependent sum, stronger sum, and reverse uncertainty relations for variances and standard deviations from Hilbert-space norm inequalities, and examines their critical points and degeneracies. Proves that on eigenstates of one observable or uncorrelated states (Cov(A,B) = 0), sum and stronger sum bounds collapse to tautologies and are always dominated by the Schrodinger-Robertson relation via AM-GM; proves the collinearity singularity of the Mondal-Bagchi-Pati reverse uncertainty relation; and establishes Urbanowski's new reverse uncertainty relations Eqs. (52)-(54) together with the parallelogram identity Eq. (69) and inequality chains Eqs. (70)-(72).",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2504.09122v3",
+    "version": "v3",
+    "sha256": "42175669345e8c7953fa7ea3b3779bd5fd15d2d6ea0835b33f5e3c6c2f76871a"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. 2-3 & Appendix A-B, Eqs. (16)-(24), (38)-(44), (67)-(68), (A1)-(A5), (B1)-(B4)",
+      "statement": "For symmetric observables on a Hilbert space, the sum uncertainty relations Delta A + Delta B >= Delta(A +- B) and sum_i Delta A_i >= Delta(sum_i A_i), the stronger sum variance bounds Var(A) + Var(B) >= (1/2) Var(A +- B) and Var(A) + Var(B) >= 2 Delta A Delta B, and the Schrodinger-Robertson dominance (Var(A) + Var(B) >= 2 Delta A Delta B >= 2 |Cov(A, B)| >= 2 |Re Cov(A, B)|) all hold universally.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. 4 & Sec. 6, Eqs. (45)-(59), (69)-(72)",
+      "statement": "Hilbert-space norm inequalities (Dunkl-Williams, Barnett-Knight, reverse triangle, and new vector-norm inequalities) yield reverse uncertainty relations for variances and standard deviations, including Mondal-Bagchi-Pati Eq. (46), Urbanowski's new reverse variance-sum upper bounds Eqs. (52)-(54), the variance parallelogram identity Eq. (69), and the two-sided variance chains Eqs. (70)-(72).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. 3 & Sec. 5, Eqs. (25)-(37), (60)-(66)",
+      "statement": "At critical points—eigenstates of one observable or uncorrelated states with Cov(A, B) = 0—the sum, stronger sum, and reverse uncertainty relations collapse to tautologies giving no nontrivial information beyond the Schrodinger-Robertson relation, and the Mondal-Bagchi-Pati reverse bound exhibits a collinearity singularity when Delta(A - B) = 0 (centeredOp A psi = centeredOp B psi).",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.sum_ur_two",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves the two-observable sum uncertainty relations Delta(A +- B) <= Delta A + Delta B (Eq. (38))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.sum_ur_finset",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves the N-observable sum uncertainty relation Delta(sum_i A_i) <= sum_i Delta A_i (Eq. (40))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.stronger_sum_ur_add",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves the stronger sum variance lower bound (1/2) Var(A + B) <= Var(A) + Var(B) (Eq. (43))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.stronger_sum_ur_sub",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves the difference stronger sum variance lower bound (1/2) Var(A - B) <= Var(A) + Var(B) (Eq. (44))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.am_gm_variance_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves the AM-GM variance-sum bound 2 Delta A Delta B <= Var(A) + Var(B) (Eq. (50))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.schrodinger_robertson_dominates_stronger_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves Sec. 5 & Appendices A-B: Var(A) + Var(B) >= 2 Delta A Delta B >= 2 |Cov(A, B)| >= 2 |Re Cov(A, B)|, establishing Schrodinger-Robertson dominance."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.dunkl_williams_ineq",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves the Hilbert-space Dunkl-Williams norm inequality (Eq. (21)) used to derive Mondal-Bagchi-Pati Eq. (46)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.barnett_knight_ur",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves the Barnett-Knight reverse uncertainty relation for standard deviations."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.reverse_triangle_ur",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves the reverse triangle standard-deviation inequality |Delta A - Delta B| <= Delta(A +- B)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.reverse_ur_diff",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves Eq. (45): Var(A) + Var(B) <= Var(A - B) + 2 Delta A Delta B."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.mondal_bagchi_pati_reverse_ur",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves the Mondal-Bagchi-Pati reverse uncertainty relation Eq. (46) via Dunkl-Williams."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.urbanowski_reverse_ur_prod",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves Urbanowski's first new reverse variance-sum upper bound Eq. (52)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.urbanowski_reverse_ur_corr",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves Urbanowski's second new reverse variance-sum upper bound Eq. (53) in correlation form."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.urbanowski_reverse_ur_fourth",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves Urbanowski's third new reverse fourth-power uncertainty relation Eq. (54)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.variance_parallelogram_eq",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves the exact variance parallelogram identity Eq. (69): Var(A) + Var(B) = (1/2)(Var(A + B) + Var(A - B))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.variance_chain_hr",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves the variance-product-commutator chain Eq. (70)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.variance_chain_reverse_stronger",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves the two-sided variance chain Eq. (71) combining Eq. (45) and Eq. (43)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.variance_chain_reverse_amgm",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves the two-sided variance chain Eq. (72) combining Eq. (45) and Eq. (50)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.eigenstate_sum_and_reverse_collapse",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves eigenstate collapse of sum, stronger sum, and reverse uncertainty relations (Sec. 3 & Sec. 5)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.uncorrelated_state_collapse",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves uncorrelated-state collapse (Cov(A, B) = 0) where Var(A +- B) = Var(A) + Var(B) and sum/reverse bounds become tautologies."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.mondal_bagchi_pati_collinear_singularity",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves the collinearity singularity of the Mondal-Bagchi-Pati bound when centeredOp A psi = centeredOp B psi (Delta(A - B) = 0)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.barnett_knight_norm_ineq",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Abstract inner-product-space norm inequality underlying the Barnett-Knight uncertainty relation."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.norm_diff_mul_norm_add_sq_eq",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Vector-norm identity ||u - v||^2 ||u + v||^2 = (||u||^2 + ||v||^2)^2 - 4 (Re <u, v>)^2 underlying Eqs. (52)-(54)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.urbanowski_norm_sq_sum_le_prod",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Hilbert-space norm inequality ||u||^2 + ||v||^2 <= ||u - v|| ||u + v|| + 2 |Re <u, v>| underlying Eq. (52)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.urbanowski_norm_sq_sum_le_inner",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Hilbert-space norm inequality underlying Eq. (53)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.urbanowski_norm_fourth_sum_le",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Hilbert-space fourth-power norm inequality underlying Eq. (54)."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "Pure Hilbert-space vector-norm identities and inequalities (Barnett-Knight norm bound, ||u-v||^2||u+v||^2 identity, and quadratic/fourth-power upper bounds) used to derive Urbanowski's reverse uncertainty relations Eqs. (52)-(54).",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "errata": [],
+  "relations": [
+    {
+      "target": "ObsVariance",
+      "kind": "related",
+      "locator": "Sec. 2-6 & Appendix A-B",
+      "note": "Builds on the shared pure-state variance, correlation, and Schrodinger-Robertson infrastructure in Concepts.ObservableVariance."
+    },
+    {
+      "target": "StrongerUR25",
+      "kind": "extends",
+      "locator": "Sec. 3 & Sec. 5, pp. 6-15",
+      "note": "Extends the critical-point eigenstate analysis of StrongerUR25 to general sum, stronger sum, and reverse uncertainty relations."
+    }
+  ],
+  "coverage_claims": {
+    "math": {
+      "rank": "A",
+      "target": "Sum, stronger sum, and reverse uncertainty relations for variances and standard deviations (including new bounds Eqs. 52-54), critical-point collapse, Mondal-Bagchi-Pati collinearity singularity, parallelogram identity Eq. (69), and Schrodinger-Robertson dominance.",
+      "boundary": "Proves all mathematical inequalities, equalities, critical-point degeneracies, and appendices (Eqs. 16-72, A1-A5, B1-B4) of arXiv:2504.09122v3 on general complex inner product spaces for symmetric linear observables.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.am_gm_variance_sum",
+          "coverage": "full",
+          "note": "Proves AM-GM variance-sum bound Eq. (50)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.barnett_knight_ur",
+          "coverage": "full",
+          "note": "Proves Barnett-Knight reverse uncertainty relation."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.dunkl_williams_ineq",
+          "coverage": "full",
+          "note": "Proves Hilbert-space Dunkl-Williams inequality Eq. (21)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.eigenstate_sum_and_reverse_collapse",
+          "coverage": "full",
+          "note": "Proves eigenstate collapse of sum, stronger sum, and reverse uncertainty relations."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.mondal_bagchi_pati_collinear_singularity",
+          "coverage": "full",
+          "note": "Proves collinearity singularity of the Mondal-Bagchi-Pati bound when Delta(A - B) = 0."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.mondal_bagchi_pati_reverse_ur",
+          "coverage": "full",
+          "note": "Proves Mondal-Bagchi-Pati reverse uncertainty relation Eq. (46)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.reverse_triangle_ur",
+          "coverage": "full",
+          "note": "Proves reverse triangle standard-deviation inequality."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.reverse_ur_diff",
+          "coverage": "full",
+          "note": "Proves reverse variance bound Eq. (45)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.schrodinger_robertson_dominates_stronger_sum",
+          "coverage": "full",
+          "note": "Proves Schrodinger-Robertson dominance over sum and stronger sum bounds (Sec. 5 & Appendices A-B)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.stronger_sum_ur_add",
+          "coverage": "full",
+          "note": "Proves stronger sum variance bound Eq. (43)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.stronger_sum_ur_sub",
+          "coverage": "full",
+          "note": "Proves difference stronger sum variance bound Eq. (44)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.sum_ur_finset",
+          "coverage": "full",
+          "note": "Proves N-observable sum uncertainty relation Eq. (40)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.sum_ur_two",
+          "coverage": "full",
+          "note": "Proves two-observable sum uncertainty relation Eq. (38)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.uncorrelated_state_collapse",
+          "coverage": "full",
+          "note": "Proves uncorrelated-state collapse when Cov(A, B) = 0."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.urbanowski_reverse_ur_corr",
+          "coverage": "full",
+          "note": "Proves new reverse variance-sum correlation bound Eq. (53)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.urbanowski_reverse_ur_fourth",
+          "coverage": "full",
+          "note": "Proves new fourth-power reverse uncertainty relation Eq. (54)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.urbanowski_reverse_ur_prod",
+          "coverage": "full",
+          "note": "Proves new reverse variance-sum upper bound Eq. (52)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.variance_chain_hr",
+          "coverage": "full",
+          "note": "Proves variance-HR chain Eq. (70)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.variance_chain_reverse_amgm",
+          "coverage": "full",
+          "note": "Proves two-sided variance chain Eq. (72)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.variance_chain_reverse_stronger",
+          "coverage": "full",
+          "note": "Proves two-sided variance chain Eq. (71)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SumUncertWeak26.variance_parallelogram_eq",
+          "coverage": "full",
+          "note": "Proves exact variance parallelogram identity Eq. (69)."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper derives exact Hilbert-space variance and standard-deviation inequalities without asymptotic scaling or complexity claims."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper studies abstract symmetric observables on a Hilbert space without specifying quantum circuits or gate decompositions."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The paper makes no query, gate, sample, or physical resource-cost claims."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "efa96109f84277d2eb751717b7c2557f7f323a24",
+    "note": "All sum, stronger sum, and reverse uncertainty relations (including new bounds Eqs. 52-54), critical-point degeneracies, Mondal-Bagchi-Pati collinearity singularity, parallelogram identity Eq. (69), chains Eqs. (70)-(72), and Appendices A-B of arXiv:2504.09122v3 are formally proved."
+  }
+}
