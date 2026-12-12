@@ -1,0 +1,123 @@
+{
+  "paper_id": "TimeEnergyEUR19",
+  "source_sha256": "de342cd6df0e675eb9ac8a5d3f3a7c39143587fe6594c38ef171110c041e93ee",
+  "library_commit": "2ca422b5f4a47cce00bc1c42e9a28f1708398ada",
+  "dimensions": {
+    "math": {
+      "target": "Entropic energy-time uncertainty relations for general time-independent Hamiltonians: full α > 0 sandwiched Rényi asymmetry EURs (Eq. 10 & App. C), relative-entropy asymmetry Eq. (11), exact von Neumann identity and EURs with saturation criteria (Eqs. 8-9 & App. E), memory-splitting/quantum-memory extensions (Eq. 7 & App. D), multi-time quantum speed limits (App. A), and spin-1/2 H = κ σ_z analytical evaluation.",
+      "boundary": "Formally proves all discrete-time finite-dimensional theorems in the main text and Appendices A, C, D, E directly on Qatlib MState, CPTPMap, SandwichedRelRentropy, qRelativeEnt, Sᵥₙ, and qConditionalEnt. Continuous-time differential-entropy limits (Appendix F) and the Petz-Rényi α ∈ (0, 1/2) variant are not separately formalized.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.TimeEnergyEUR19.sandwichedRelRentropy_clockState_eq": {
+              "coverage": "full",
+              "note": "Exact sandwiched Rényi divergence reduction on the clock state (App. C)."
+            },
+            "QatlibQuantumInformation.Papers.TimeEnergyEUR19.renyi_energy_time_uncertainty_nonuniform": {
+              "coverage": "full",
+              "note": "Nonuniform α > 0 sandwiched Rényi energy-time asymmetry EUR (Eq. 10 & App. C)."
+            },
+            "QatlibQuantumInformation.Papers.TimeEnergyEUR19.renyi_energy_time_uncertainty_uniform": {
+              "coverage": "full",
+              "note": "Uniform α > 0 sandwiched Rényi energy-time EUR (Eq. 10)."
+            },
+            "QatlibQuantumInformation.Papers.TimeEnergyEUR19.renyi_energy_time_uncertainty_real": {
+              "coverage": "full",
+              "note": "Real-valued sandwiched Rényi energy-time EUR."
+            },
+            "QatlibQuantumInformation.Papers.TimeEnergyEUR19.qRelativeEnt_dephase_eq_sub_Sᵥₙ": {
+              "coverage": "full",
+              "note": "Proves D(ρ || Δ(ρ)) = S(Δ(ρ)) - S(ρ) (Eq. 11)."
+            },
+            "QatlibQuantumInformation.Papers.TimeEnergyEUR19.qRelativeEnt_pythagorean_dephase": {
+              "coverage": "full",
+              "note": "Energy-dephasing Pythagorean identity for quantum relative entropy."
+            },
+            "QatlibQuantumInformation.Papers.TimeEnergyEUR19.renyiAsymmetry_one_eq_qRelativeEnt_dephase": {
+              "coverage": "full",
+              "note": "Proves A_H^(1)(ρ) = D(ρ || Δ(ρ)) = S(Δ(ρ)) - S(ρ) (Eq. 11)."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.TimeEnergyEUR19.vonNeumann_energy_time_exact_identity": {
+              "coverage": "full",
+              "note": "Exact von Neumann identity Eq. (E10)."
+            },
+            "QatlibQuantumInformation.Papers.TimeEnergyEUR19.vonNeumann_energy_time_EUR_nonuniform": {
+              "coverage": "full",
+              "note": "Nonuniform von Neumann EUR Eq. (E11)."
+            },
+            "QatlibQuantumInformation.Papers.TimeEnergyEUR19.vonNeumann_energy_time_EUR_uniform": {
+              "coverage": "full",
+              "note": "Uniform von Neumann EUR Eq. (8) & Eq. (E13)."
+            },
+            "QatlibQuantumInformation.Papers.TimeEnergyEUR19.vonNeumann_energy_time_saturation_of_eq": {
+              "coverage": "full",
+              "note": "Saturation criterion κ_A = Δ(ρ) (Eqs. 9, E12)."
+            },
+            "QatlibQuantumInformation.Papers.TimeEnergyEUR19.vonNeumann_energy_time_saturation_of_incoherent": {
+              "coverage": "full",
+              "note": "Saturation for energy-incoherent states."
+            },
+            "QatlibQuantumInformation.Papers.TimeEnergyEUR19.vonNeumann_energy_time_saturation_of_fourier_ortho": {
+              "coverage": "full",
+              "note": "Saturation via Fourier phase orthogonality."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.TimeEnergyEUR19.memory_splitting_energy_time_EUR": {
+              "coverage": "full",
+              "note": "Memory-splitting EUR (Eq. 7 & App. D)."
+            },
+            "QatlibQuantumInformation.Papers.TimeEnergyEUR19.quantum_memory_energy_time_EUR": {
+              "coverage": "full",
+              "note": "Quantum-memory-assisted EUR (Eq. 7 & App. D)."
+            },
+            "QatlibQuantumInformation.Papers.TimeEnergyEUR19.multi_time_speed_limit_of_zero_time_uncertainty": {
+              "coverage": "full",
+              "note": "Multi-time quantum speed limit (App. A Eq. A1)."
+            },
+            "QatlibQuantumInformation.Papers.TimeEnergyEUR19.no_orthogonalization_below_one_bit": {
+              "coverage": "full",
+              "note": "Prohibition of orthogonalization below log 2 (App. A Eq. A2)."
+            },
+            "QatlibQuantumInformation.Papers.TimeEnergyEUR19.spinHalf_relEntAsymmetry": {
+              "coverage": "full",
+              "note": "Exact spin-1/2 H = κ σ_z asymmetry evaluation."
+            },
+            "QatlibQuantumInformation.Papers.TimeEnergyEUR19.spinHalf_theta_zero_saturates": {
+              "coverage": "full",
+              "note": "Spin-1/2 θ = 0 saturation."
+            },
+            "QatlibQuantumInformation.Papers.TimeEnergyEUR19.spinHalf_theta_pi_div_two_asymmetry": {
+              "coverage": "full",
+              "note": "Spin-1/2 θ = π/2 maximal asymmetry log 2."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "The paper derives exact single-shot and von Neumann entropic energy-time inequalities without asymptotic rate-scaling theorems."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "The paper does not contain quantum gate-level circuits."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "The paper does not analyze quantum algorithm or circuit resource costs."
+    }
+  }
+}

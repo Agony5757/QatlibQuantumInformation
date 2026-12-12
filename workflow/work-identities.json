@@ -399,6 +399,82 @@
           "rating_source": "paper_record"
         }
       ]
+    },
+    {
+      "id": "arxiv:quant-ph/0511091",
+      "aliases": [],
+      "source_version": "quant-ph/0511091v3",
+      "source_sha256": "b4832b96c86e6e4b975dd46ef72eb9195e65e24993726d2a936787bf677920f0",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/DissTimeUR06.json",
+          "lean_commit": "2ca422b5f4a47cce00bc1c42e9a28f1708398ada",
+          "rating_source": "paper_record"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:1805.07772",
+      "aliases": [
+        "doi:10.1103/physrevlett.122.100401"
+      ],
+      "source_version": "1805.07772v2",
+      "source_sha256": "de342cd6df0e675eb9ac8a5d3f3a7c39143587fe6594c38ef171110c041e93ee",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/TimeEnergyEUR19.json",
+          "lean_commit": "2ca422b5f4a47cce00bc1c42e9a28f1708398ada",
+          "rating_source": "paper_record"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2408.09082",
+      "aliases": [
+        "doi:10.1007/s11128-024-04510-x"
+      ],
+      "source_version": "2408.09082v1",
+      "source_sha256": "0c21c69b67f393b38f907622239f2bd38c22f7b6c3014d93ffa938049b7ae19a",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/ChannelCohUR24.json",
+          "lean_commit": "2ca422b5f4a47cce00bc1c42e9a28f1708398ada",
+          "rating_source": "paper_record"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2508.10670",
+      "aliases": [],
+      "source_version": "2508.10670v1",
+      "source_sha256": "7c435d6f028551e99771ee17c4b6f5ff5dd8365a26033d7af72410c8442cdbdf",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/NetIncompat25.json",
+          "lean_commit": "2ca422b5f4a47cce00bc1c42e9a28f1708398ada",
+          "rating_source": "paper_record"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2307.13202",
+      "aliases": [
+        "doi:10.1103/physreva.108.012211"
+      ],
+      "source_version": "2307.13202v1",
+      "source_sha256": "2f9d1a8319c214f009b4fa30bcbca00ba00fdbab5a6f1f3e539bf10852fcb09e",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/MultiQMAEUR23.json",
+          "lean_commit": "2ca422b5f4a47cce00bc1c42e9a28f1708398ada",
+          "rating_source": "paper_record"
+        }
+      ]
     }
   ]
 }

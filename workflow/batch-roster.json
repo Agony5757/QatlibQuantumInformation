@@ -575,6 +575,113 @@
       "year": "2020",
       "locators": "Sec. 2-5, Theorems 1-5, regular polygon GPTs",
       "target": "广义概率理论（GPT）中的制备熵不确定关系与 Buscemi 型测量熵不确定关系定理及其在正多边形 GPT 模型中的精确计算。"
+    },
+    {
+      "field": "D08",
+      "field_ordinal": 33,
+      "batch": 5,
+      "field_name": "不相容观测、联合可测性与不确定关系",
+      "paper_id": "DissTimeUR06",
+      "arxiv_id": "quant-ph/0511091",
+      "source_version": "quant-ph/0511091v3",
+      "source_url": "https://arxiv.org/pdf/quant-ph/0511091v3",
+      "qatlas_id": "qa_01m0qtxd83qc1fjha99nyy76pe",
+      "source_pdf_sha256": "b4832b96c86e6e4b975dd46ef72eb9195e65e24993726d2a936787bf677920f0",
+      "title": "Time-energy and time-entropy uncertainty relations in dissipative quantum dynamics",
+      "authors": [
+        "Gian Paolo Beretta"
+      ],
+      "year": "2006",
+      "locators": "Secs. II-VI, Eqs. (14)-(77)",
+      "target": "算符内积空间上的广义 Schrödinger 不等式、锐化时间-能量不确定关系、一般耗散动力学时间-能量与时间-熵速度限制、占据概率演进界及最速熵升（SEA）正交分解定理。"
+    },
+    {
+      "field": "D08",
+      "field_ordinal": 34,
+      "batch": 5,
+      "field_name": "不相容观测、联合可测性与不确定关系",
+      "paper_id": "TimeEnergyEUR19",
+      "arxiv_id": "1805.07772",
+      "source_version": "1805.07772v2",
+      "source_url": "https://arxiv.org/pdf/1805.07772v2",
+      "qatlas_id": "qa_01m0qv6x6zfcy98xjbjg1zncek",
+      "doi": "10.1103/PhysRevLett.122.100401",
+      "source_pdf_sha256": "de342cd6df0e675eb9ac8a5d3f3a7c39143587fe6594c38ef171110c041e93ee",
+      "title": "Entropic Energy-Time Uncertainty Relation",
+      "authors": [
+        "Patrick J. Coles",
+        "Vishal Katariya",
+        "Seth Lloyd",
+        "Iman Marvian",
+        "Mark M. Wilde"
+      ],
+      "year": "2019",
+      "locators": "Eqs. (5)-(11), Appendices A, C, D, E, F",
+      "target": "基于 Qatlib 夹心 Rényi 相对熵与冯·诺依曼相对熵的一般定常哈密顿量能量-时间熵不确定关系、相对熵不对称性表述、非均匀时间权重精确恒等式与饱和充要条件、记忆分裂及多时刻量子速度极限。"
+    },
+    {
+      "field": "D08",
+      "field_ordinal": 35,
+      "batch": 5,
+      "field_name": "不相容观测、联合可测性与不确定关系",
+      "paper_id": "ChannelCohUR24",
+      "arxiv_id": "2408.09082",
+      "source_version": "2408.09082v1",
+      "source_url": "https://arxiv.org/pdf/2408.09082v1",
+      "qatlas_id": "qa_01m0qvgnbp1da2naqr1qx4vvec",
+      "doi": "10.1007/s11128-024-04510-x",
+      "source_pdf_sha256": "0c21c69b67f393b38f907622239f2bd38c22f7b6c3014d93ffa938049b7ae19a",
+      "title": "The quantum uncertainty relations of quantum channels",
+      "authors": [
+        "Shi-Yun Kong",
+        "Ming-Jing Zhao",
+        "Zhi-Xi Wang",
+        "Shao-Ming Fei"
+      ],
+      "year": "2024",
+      "locators": "Secs. II-IV, Lemmas 1-2, Theorems 1-2, Examples 1-5",
+      "target": "量子比特 CPTP 信道基于 Choi 态的相对熵相干性不确定关系（Theorem 1 与 Lemma 1）、酉信道的 l1 范数相干性不确定关系（Theorem 2 与球面正弦 Lemma 2）及饱和刻画与具体信道示例。"
+    },
+    {
+      "field": "D08",
+      "field_ordinal": 36,
+      "batch": 5,
+      "field_name": "不相容观测、联合可测性与不确定关系",
+      "paper_id": "NetIncompat25",
+      "arxiv_id": "2508.10670",
+      "source_version": "2508.10670v1",
+      "source_url": "https://arxiv.org/pdf/2508.10670v1",
+      "qatlas_id": "qa_01m0qvjtntnsmvgd3xh14hyckv",
+      "source_pdf_sha256": "7c435d6f028551e99771ee17c4b6f5ff5dd8365a26033d7af72410c8442cdbdf",
+      "title": "Measurement Incompatibility Based In-equivalence Between Bell and Network Nonlocality",
+      "authors": [
+        "Kaushiki Mukherjee",
+        "Biswajit Paul"
+      ],
+      "year": "2025",
+      "locators": "Theorems 1-7, Appendices A-H",
+      "target": "线性与星型 n-local 量子网络中测量不相容性与非局域性的不等价性：Busch 兼容判据、单端不相容违背（Theorems 1 & 4）、全端 Pauli 测量无违背（Theorems 2 & 5）、全兼容隐变量分解与链式归约（Theorems 3 & 6）及全网络非局域性全端不相容必要性（Theorem 7）。"
+    },
+    {
+      "field": "D08",
+      "field_ordinal": 38,
+      "batch": 5,
+      "field_name": "不相容观测、联合可测性与不确定关系",
+      "paper_id": "MultiQMAEUR23",
+      "arxiv_id": "2307.13202",
+      "source_version": "2307.13202v1",
+      "source_url": "https://arxiv.org/pdf/2307.13202v1",
+      "qatlas_id": "qa_01m0qveqdxgaqvn6pwxaqy2qs1",
+      "doi": "10.1103/PhysRevA.108.012211",
+      "source_pdf_sha256": "2f9d1a8319c214f009b4fa30bcbca00ba00fdbab5a6f1f3e539bf10852fcb09e",
+      "title": "Entropic uncertainty relations with quantum memory in a multipartite scenario",
+      "authors": [
+        "Qing-Hua Zhang",
+        "Shao-Ming Fei"
+      ],
+      "year": "2023",
+      "locators": "Secs. II-III, Lemma 1, Theorems 1-3, Eqs. (9)-(29)",
+      "target": "多方多测量量子记忆辅助熵不确定关系：m 个测量按 n 个量子记忆划分的 SCB 界（Lemma 1）、互信息与 Holevo 量加强界（Theorems 1-2）、MUB 严格紧致比较、统一提升框架（Theorem 3）及 Pauli 测量特化。"
     }
   ]
 }

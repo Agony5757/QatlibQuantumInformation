@@ -1,0 +1,135 @@
+{
+  "paper_id": "NetIncompat25",
+  "source_sha256": "7c435d6f028551e99771ee17c4b6f5ff5dd8365a26033d7af72410c8442cdbdf",
+  "library_commit": "2ca422b5f4a47cce00bc1c42e9a28f1708398ada",
+  "dimensions": {
+    "math": {
+      "target": "Busch qubit POVM compatibility criterion (Appendix A Eqs. 8-9), all seven main theorems on measurement incompatibility in linear and star n-local networks (Theorems 1-7, Appendices B-H), and verification of the numerical witnesses and Appendix F comparison.",
+      "boundary": "Formally proves both directions of Busch's joint measurability theorem, equatorial XZ/XY criteria, Pauli pair incompatibility, all seven main theorems (Theorems 1-7) including arbitrary-n arbitrary-finite-dimension Qatlib MState Born-rule proofs for Theorems 3 (Part 2), 6, and 7, Fritz's reduction and non-n-local all-compatible chains for all n >= 3 (Theorem 3 Part 1), Sec. I and Sec. IV Werner-state witnesses, and formally refutes the Appendix F n = 4, v = 0.74 arithmetic erratum (e001) while proving identical linear/star Werner thresholds for all n >= 2. The intermediate correlation-tensor diagonalization derivation of noisy BRGP/star bounds Eqs. (10), (20), (36), (44) from prior refs [14, 29, 32] is taken as the paper's stated closed-form expressions.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.NetIncompat25.jointlyMeasurable_of_subsingleton": {
+              "coverage": "full",
+              "note": "Single-input measurement families are trivially jointly measurable."
+            },
+            "QatlibQuantumInformation.Papers.NetIncompat25.busch_joint_measurability_iff": {
+              "coverage": "full",
+              "note": "Complete necessary and sufficient Busch joint measurability theorem."
+            },
+            "QatlibQuantumInformation.Papers.NetIncompat25.equatorialXZ_compatible_iff": {
+              "coverage": "full",
+              "note": "Equatorial XZ-plane compatibility criterion Eq. (9)."
+            },
+            "QatlibQuantumInformation.Papers.NetIncompat25.equatorialXY_compatible_iff": {
+              "coverage": "full",
+              "note": "Equatorial XY-plane compatibility criterion Eq. (9)."
+            },
+            "QatlibQuantumInformation.Papers.NetIncompat25.pauliXZ_incompatible": {
+              "coverage": "full",
+              "note": "Incompatibility of Pauli {σ_1, σ_3}."
+            },
+            "QatlibQuantumInformation.Papers.NetIncompat25.pauliXY_incompatible": {
+              "coverage": "full",
+              "note": "Incompatibility of Pauli {σ_1, σ_2}."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.NetIncompat25.theorem1_linear_single_incompatible": {
+              "coverage": "full",
+              "note": "Theorem 1 (Appendix B): single-incompatible linear n-local violation."
+            },
+            "QatlibQuantumInformation.Papers.NetIncompat25.sec1_bilocal_werner_example": {
+              "coverage": "full",
+              "note": "Section I bilocal Werner witness (v_1 = 0.87, v_2 = 0.97)."
+            },
+            "QatlibQuantumInformation.Papers.NetIncompat25.theorem2_linear_pauli_xz_no_violation": {
+              "coverage": "full",
+              "note": "Theorem 2 (Appendix C): incompatible Pauli {σ_1, σ_3} never violates Eq. (1)."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.NetIncompat25.bell_local_chsh_bound": {
+              "coverage": "full",
+              "note": "CHSH soundness for Bell-local HV models."
+            },
+            "QatlibQuantumInformation.Papers.NetIncompat25.fritz_reduction_n3": {
+              "coverage": "full",
+              "note": "Fritz reduction for n = 3 linear chain."
+            },
+            "QatlibQuantumInformation.Papers.NetIncompat25.theorem3_chain_n3_nonlocal_compatible": {
+              "coverage": "full",
+              "note": "Theorem 3 Part 1 at n = 3."
+            },
+            "QatlibQuantumInformation.Papers.NetIncompat25.theorem3_chain_all_ge3_nonlocal_compatible": {
+              "coverage": "full",
+              "note": "Theorem 3 Part 1 for all n >= 3."
+            },
+            "QatlibQuantumInformation.Papers.NetIncompat25.theorem3_bilocal_all_compatible_hv": {
+              "coverage": "full",
+              "note": "Theorem 3 Part 2 (n = 2 bilocal HV model on Qatlib MState)."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.NetIncompat25.theorem4_star_single_incompatible": {
+              "coverage": "full",
+              "note": "Theorem 4 (Appendix E): single-incompatible star n-local violation."
+            },
+            "QatlibQuantumInformation.Papers.NetIncompat25.sec4_trilocal_star_werner_example": {
+              "coverage": "full",
+              "note": "Section IV n = 3 trilocal star Werner witness (v = 0.93)."
+            },
+            "QatlibQuantumInformation.Papers.NetIncompat25.appendixF_werner_erratum": {
+              "coverage": "full",
+              "note": "Formal refutation of Appendix F n = 4, v = 0.74 claim (e001) and general threshold equivalence."
+            },
+            "QatlibQuantumInformation.Papers.NetIncompat25.theorem5_star_pauli_xy_no_violation": {
+              "coverage": "full",
+              "note": "Theorem 5 (Appendix G): incompatible Pauli {σ_1, σ_2} never violates Eq. (5)."
+            },
+            "QatlibQuantumInformation.Papers.NetIncompat25.theorem6_star_all_compatible_hv": {
+              "coverage": "full",
+              "note": "Theorem 6 (Sec. IV Eq. 7): full arbitrary-n Qatlib MState star n-local HV model."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.NetIncompat25.theorem7_single_compatible_not_full_network_nonlocal": {
+              "coverage": "full",
+              "note": "Theorem 7 (Appendix H Eqs. 60-64): full arbitrary-n Qatlib MState proof of local-source decomposition."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "The paper studies finite-n quantum network nonlocality without asymptotic scaling claims."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "The paper does not contain quantum gate circuits."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "The paper does not analyze quantum algorithm or circuit resource costs."
+    }
+  }
+}

@@ -55,6 +55,26 @@
     "title": "Entropic Uncertainty for Biased Measurements",
     "year": "2023"
   },
+  "ChannelCohUR24": {
+    "arxiv_id": "2408.09082",
+    "authors": [
+      "Shi-Yun Kong",
+      "Ming-Jing Zhao",
+      "Zhi-Xi Wang",
+      "Shao-Ming Fei"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "doi": "10.1007/s11128-024-04510-x",
+    "file": "metadata/papers/ChannelCohUR24.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.ChannelCohUR24.ChannelCoherenceUR"
+    ],
+    "supplemental_results": 0,
+    "theorems": 25,
+    "title": "The quantum uncertainty relations of quantum channels",
+    "year": "2024"
+  },
   "CoherentTUR25": {
     "arxiv_id": "2505.09973",
     "authors": [
@@ -127,6 +147,22 @@
     "theorems": 28,
     "title": "Necessary and sufficient condition for saturating the upper bound of quantum discord",
     "year": "2012"
+  },
+  "DissTimeUR06": {
+    "arxiv_id": "quant-ph/0511091",
+    "authors": [
+      "Gian Paolo Beretta"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "file": "metadata/papers/DissTimeUR06.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.DissTimeUR06.DissipativeTimeEnergyUR"
+    ],
+    "supplemental_results": 0,
+    "theorems": 114,
+    "title": "Time-energy and time-entropy uncertainty relations in dissipative quantum dynamics",
+    "year": "2006"
   },
   "FineGrainEUR12": {
     "arxiv_id": "1205.0138",
@@ -258,6 +294,41 @@
     "theorems": 13,
     "title": "Joint measurability, steering and entropic uncertainty",
     "year": "2015"
+  },
+  "MultiQMAEUR23": {
+    "arxiv_id": "2307.13202",
+    "authors": [
+      "Qing-Hua Zhang",
+      "Shao-Ming Fei"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "doi": "10.1103/PhysRevA.108.012211",
+    "file": "metadata/papers/MultiQMAEUR23.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.MultiQMAEUR23.MultipartiteQMAEUR"
+    ],
+    "supplemental_results": 0,
+    "theorems": 26,
+    "title": "Entropic uncertainty relations with quantum memory in a multipartite scenario",
+    "year": "2023"
+  },
+  "NetIncompat25": {
+    "arxiv_id": "2508.10670",
+    "authors": [
+      "Kaushiki Mukherjee",
+      "Biswajit Paul"
+    ],
+    "cited_by": [],
+    "claims": 5,
+    "file": "metadata/papers/NetIncompat25.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.NetIncompat25.NetworkIncompatibility"
+    ],
+    "supplemental_results": 0,
+    "theorems": 45,
+    "title": "Measurement Incompatibility Based In-equivalence Between Bell and Network Nonlocality",
+    "year": "2025"
   },
   "ParamMultiUR23": {
     "arxiv_id": "2211.03301",
@@ -412,6 +483,27 @@
     "theorems": 21,
     "title": "Tighter uncertainty relations based on Wigner-Yanase skew information for observables and channels",
     "year": "2020"
+  },
+  "TimeEnergyEUR19": {
+    "arxiv_id": "1805.07772",
+    "authors": [
+      "Patrick J. Coles",
+      "Vishal Katariya",
+      "Seth Lloyd",
+      "Iman Marvian",
+      "Mark M. Wilde"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "doi": "10.1103/PhysRevLett.122.100401",
+    "file": "metadata/papers/TimeEnergyEUR19.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.TimeEnergyEUR19.EntropicEnergyTimeUR"
+    ],
+    "supplemental_results": 0,
+    "theorems": 53,
+    "title": "Entropic Energy-Time Uncertainty Relation",
+    "year": "2019"
   },
   "TripartEUR20": {
     "arxiv_id": "2005.02109",
