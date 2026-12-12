@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "batch": 3,
+  "field": "D08",
+  "ordinal_range": [
+    17,
+    24
+  ],
+  "tracking_csv_sha256": "ddbfc233346fe82935da6775695aec07377a7887bad9dc24d2e5b99a69eb8baf",
+  "short_plan_issue": "https://github.com/Agony5757/QatlibQuantumInformation/issues/8",
+  "records": [
+    {
+      "field_ordinal": 17,
+      "arxiv_id": "2505.09973",
+      "source_version": "2505.09973v3",
+      "qatlas_id": "qa_01m0qvj66bhzyjm1172m42wftg",
+      "source_pdf_sha256": "e09c7d5f5fa6b4e793ef906c5aa06bff81c3967ce5f2ee167e4552f7daf0e69c",
+      "title": "Quantum Thermodynamic Uncertainty Relations without Quantum Corrections: A Coherent-Incoherent Correspondence Approach",
+      "disposition": "admitted",
+      "paper_id": "CoherentTUR25",
+      "reason": "Proves the coherent-incoherent correspondence (CIC) under [L_m, H] = omega_m L_m (interaction-picture phase cancellation, identical jump trajectory statistics, dynamical activity, and entropy production) and transfers classical TURs to quantum Lindblad dynamics without quantum correction terms."
+    },
+    {
+      "field_ordinal": 18,
+      "arxiv_id": "2002.11884",
+      "source_version": "2002.11884v1",
+      "qatlas_id": "qa_01m0qv93vq2qqz5zx83jt9ybk6",
+      "doi": "10.1016/j.physleta.2020.127029",
+      "source_pdf_sha256": "2827746501461eb2481943e4a76a66d2fa89cff7e781cda2b7971a249cc7f7ed",
+      "title": "Tighter uncertainty relations based on Wigner-Yanase skew information for observables and channels",
+      "disposition": "admitted",
+      "paper_id": "TightSkewUR20",
+      "reason": "Proves a tighter multi-observable Wigner-Yanase skew information sum uncertainty relation (Theorem 1, saturating for n = 2) and two uncertainty relations for arbitrary finite N quantum channels with Kraus operators (Theorems 3-4)."
+    },
+    {
+      "field_ordinal": 19,
+      "arxiv_id": "1510.03514",
+      "source_version": "1510.03514v1",
+      "qatlas_id": "qa_01m0qv4fk0tegy83qxfr3pdbew",
+      "source_pdf_sha256": "7681395d9a99b55032cb3c32bb0aacc5384c9e33d89033fe20d193b5ec1e7b1d",
+      "title": "Experimental testing of entropic uncertainty relations with multiple measurements in pure diamond",
+      "disposition": "screened_out",
+      "reason": "Pure room-temperature NV-center experimental demonstration testing published multi-measurement entropic uncertainty relations from Ref. [20] with no original mathematical theorem."
+    },
+    {
+      "field_ordinal": 20,
+      "arxiv_id": "2407.05332",
+      "source_version": "2407.05332v1",
+      "qatlas_id": "qa_01m0qvgjg4d72agt3y1fqe0q06",
+      "source_pdf_sha256": "0df4803aa7d5f5f85c718807877108cc11138ebe18d888612d5d5fc1a4af8a41",
+      "title": "Experimental investigation of direct non-Hermitian measurement and uncertainty relation towards high-dimensional quantum domain",
+      "disposition": "admitted",
+      "paper_id": "PseudoHermUR24",
+      "reason": "Derives the pseudo-Hermitian (PH) uncertainty relation Eq. (4) under a positive-definite PH metric eta, proves its possible violation under non-positive-definite metrics, and formulates a direct-sum dilated orthonormal projection simulation of non-Hermitian projective measurement."
+    },
+    {
+      "field_ordinal": 21,
+      "arxiv_id": "0902.3729",
+      "source_version": "0902.3729v1",
+      "qatlas_id": "qa_01m0qtzmdctmvx68ds6rtpwrcb",
+      "doi": "10.1103/PhysRevA.79.052106",
+      "source_pdf_sha256": "763bb3a9c6ea37dcede44d7752a40f377505e833c91260e999e30dd0a1ceafb9",
+      "title": "Uncertainty relation of mixed states by means of Wigner-Yanase-Dyson information",
+      "disposition": "admitted",
+      "paper_id": "WYDInfoUR09",
+      "reason": "Proves that Wigner-Yanase-Dyson skew information I_alpha violates Luo's skew-information Heisenberg inequality via an explicit 2x2 counterexample (alpha = 1/4) and establishes the modified general mixed-state uncertainty relations Eqs. (8)-(10) with spectral proofs (App. A) and tensor-product additivity (App. B)."
+    },
+    {
+      "field_ordinal": 22,
+      "arxiv_id": "1205.0138",
+      "source_version": "1205.0138v2",
+      "qatlas_id": "qa_01m0qv1rdw24ah861kgwz728xm",
+      "doi": "10.1103/PhysRevLett.110.020402",
+      "source_pdf_sha256": "1468b3308744b71c32b3dce66e6874078b252fadb3be7bdbdea0e933ec0559f3",
+      "title": "Fine-grained lower limit of entropic uncertainty in the presence of quantum memory",
+      "disposition": "admitted",
+      "paper_id": "FineGrainEUR12",
+      "reason": "Formulates a fine-grained entropic uncertainty lower bound in the presence of quantum memory (Eqs. 4-10) via bipartite retrieval-game probabilities and evaluates it on maximally entangled, Bell-diagonal, maximally-mixed-marginal, and Werner two-qubit states."
+    },
+    {
+      "field_ordinal": 23,
+      "arxiv_id": "2406.11974",
+      "source_version": "2406.11974v3",
+      "qatlas_id": "qa_01m0qvgd2511k0nkxhrdybhhyy",
+      "source_pdf_sha256": "42cec9d964497727bb5917e3a8fa94dc5b4c8b42ed65001c81de8a84500e06d4",
+      "title": "Quantum Uncertainty Relations for Thermodynamic Energy Flows",
+      "disposition": "admitted",
+      "paper_id": "ThermoFlowUR24",
+      "reason": "Defines Hermitian work-rate, heat-flow, and internal-energy-rate operators for Hamiltonian system-environment models and Lindblad dynamics (Eqs. 10-15) and derives Robertson-Schrodinger uncertainty relations among thermodynamic energy flows and quantum battery energy-power trade-offs."
+    },
+    {
+      "field_ordinal": 24,
+      "arxiv_id": "2010.08339",
+      "source_version": "2010.08339v1",
+      "qatlas_id": "qa_01m0qva3ttt2za9c06wtpawyjj",
+      "doi": "10.3390/sym12101640",
+      "source_pdf_sha256": "0ca2765aefef78097a552f083b5f272b543bf196b842d71fd0bfa9b43a09d99d",
+      "title": "Uncertainty relations: curiosities and inconsistencies",
+      "disposition": "admitted",
+      "paper_id": "CuriositiesUR20",
+      "reason": "Rigorous analysis of non-commuting Pauli and Gell-Mann operator pairs with vanishing commutator expectation (Eqs. 7-18), particle-in-a-box boundary constraints on self-adjoint momentum extensions, and non-universality/failure of uncertainty relations in PT-symmetric quantum mechanics."
+    }
+  ]
+}

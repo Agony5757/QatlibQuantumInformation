@@ -1,0 +1,248 @@
+{
+  "id": "PseudoHermUR24",
+  "cite_key": "PseudoHermUR24",
+  "title": "Experimental investigation of direct non-Hermitian measurement and uncertainty relation towards high-dimensional quantum domain",
+  "authors": [
+    "Yi-Tao Wang",
+    "Zhao-An Wang",
+    "Zhi-Peng Li",
+    "Xiao-Dong Zeng",
+    "Jia-Ming Ren",
+    "Wei Liu",
+    "Yuan-Ze Yang",
+    "Nai-Jie Guo",
+    "Lin-Ke Xie",
+    "Jun-You Liu",
+    "Yu-Hang Ma",
+    "Jian-Shun Tang",
+    "Chengjie Zhang",
+    "Chuan-Feng Li",
+    "Guang-Can Guo"
+  ],
+  "year": "2024",
+  "arxiv_id": "2407.05332",
+  "venue": "arXiv preprint arXiv:2407.05332v1",
+  "summary": "Develops a pseudo-Hermitian (PH) Robertson-Schrodinger uncertainty relation under a PH metric eta (Eq. 4), constructs skewed non-Hermitian projective measurements via direct-sum dilation, and experimentally tests the 3-dimensional PH uncertainty relation with positive-definite (Eq. 5) and indefinite (Eq. 6) metrics. Proves unconditionally real eta-expectation and variance identities (Eq. 1), the mixed-state PH uncertainty relation Eq. (4) for arbitrary positive-semidefinite metrics eta, the unbiased PH product decomposition A B = (1 + i) C_1 + (1 - i) C_2, skewed projective resolution of the metric sum_k M_k = eta, the 3x3 positive-definite metric verification (Eq. 5), and the 3x3 indefinite-metric violation (Eq. 6, exhibiting both violation of Eq. 4 and negative variance -1/2 < 0). Also documents two source errata: the typo <A>_eta >= 0 on p. 2 (e001) and the false claim on p. 2 that commuting observables always satisfy <A B>_eta = <A>_eta <B>_eta (e002, formally refuted by an explicit commuting counterexample).",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2407.05332v1",
+    "version": "v1",
+    "sha256": "0df4803aa7d5f5f85c718807877108cc11138ebe18d888612d5d5fc1a4af8a41"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Theory / Methods, Eqs. (1)-(4), pp. 1-2",
+      "statement": "For eta-pseudo-Hermitian observables A, B (A^dag eta = eta A, B^dag eta = eta B) under a Hermitian positive-semidefinite metric eta and density state rho (normalized so Tr(eta rho) = 1), eta-expectation values are real and the Robertson-Schrodinger pseudo-Hermitian uncertainty relation Var_eta(A) Var_eta(B) >= |<(1/2){Delta A, Delta B}>_eta|^2 + |(1/2i)<[A, B]>_eta|^2 (Eq. 4) holds.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theory / Measurement Protocol, pp. 2-3",
+      "statement": "The product A B of two eta-pseudo-Hermitian observables decomposes into unbiased eta-pseudo-Hermitian observables as A B = (1 + i) C_1 + (1 - i) C_2, and complete biorthogonal right/left eigenbases define skewed projective operators M_k satisfying sum_k M_k = eta.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "3D Verification & Indefinite Metric, Eqs. (5)-(6), pp. 3-5",
+      "statement": "The 3x3 system Eq. (5) has a positive-definite PH metric eta_1 and satisfies the PH uncertainty relation Eq. (4), whereas the 3x3 system Eq. (6) has an indefinite metric eta_2 under which both negative eta-variance and strict violation of Eq. (4) occur.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.PseudoHermUR24.etaExpect_real",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves reality of eta-expectation values for eta-pseudo-Hermitian observables."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.PseudoHermUR24.etaVar_eq_expect_sq_sub_sq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves Var_eta(A) = <A^2>_eta - <A>_eta^2 (Eq. 1)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.PseudoHermUR24.pseudoHermitian_uncertainty_relation",
+      "claims": [
+        "c001"
+      ],
+      "note": "Unconditional mixed-state proof of the PH Robertson-Schrodinger uncertainty relation Eq. (4) for any positive-semidefinite metric eta."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.PseudoHermUR24.commuting_observables_nonzero_covariance_counterexample",
+      "claims": [
+        "c001"
+      ],
+      "note": "Explicit counterexample refuting the p. 2 claim that commuting observables always satisfy <A B>_eta = <A>_eta <B>_eta (e002)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.PseudoHermUR24.pseudoHermitian_product_unbiased_decomp",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves the unbiased PH decomposition A B = (1 + i) C_1 + (1 - i) C_2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.PseudoHermUR24.skewed_projective_resolution",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves skewed projective resolution completeness sum_k M_k = eta."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.PseudoHermUR24.eq5_positive_metric_system",
+      "claims": [
+        "c003"
+      ],
+      "note": "Verifies positive definiteness and PH properties of the 3x3 Eq. (5) system."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.PseudoHermUR24.eq6_indefinite_metric_violation_and_negative_variance",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves strict violation of Eq. (4) (0 < 4) and negative variance (-1/2 < 0) for the 3x3 Eq. (6) indefinite metric."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.PseudoHermUR24.etaCentered_mul_expect",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Centered observable product expectation expansion."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.PseudoHermUR24.isPseudoHermitian_etaCentered",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Centered observable A - <A>_eta I remains eta-pseudo-Hermitian."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "Centered-observable pseudo-Hermiticity and product-expectation identities.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c001"
+      ],
+      "classification": "typo",
+      "summary": "On p. 2, the paper writes <A>_eta >= 0 when stating nonnegativity under a positive-definite metric, whereas expectation values of pseudo-Hermitian observables can be negative; the intended nonnegativity is for the variance Var_eta(A) >= 0.",
+      "source": {
+        "locator": "p. 2 (discussion of Eq. 1) of arXiv:2407.05332v1",
+        "evidence_urls": [
+          "https://arxiv.org/abs/2407.05332v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "A Hermitian/PH observable such as sigma_z has real expectation value in [-1, 1] rather than >= 0, while Var_eta(A) >= 0 holds for all positive-semidefinite eta as proved in pseudoHermitian_uncertainty_relation."
+      },
+      "repair": {
+        "status": "unrepaired"
+      }
+    },
+    {
+      "id": "e002",
+      "claims": [
+        "c001"
+      ],
+      "classification": "counterexample",
+      "summary": "On p. 2, the paper claims that if two observables commute ([A, B] = 0), then <A B>_eta = <A>_eta <B>_eta (vanishing covariance), which is false in general on superposition states; for example, with eta = I, A = B = sigma_z, and |+> = (|0> + |1>)/sqrt(2), [A, B] = 0 yet <A B> = 1 != 0 = <A><B>.",
+      "source": {
+        "locator": "p. 2 (discussion immediately following Eq. 4) of arXiv:2407.05332v1",
+        "evidence_urls": [
+          "https://arxiv.org/abs/2407.05332v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Formally refuted in commuting_observables_nonzero_covariance_counterexample."
+      },
+      "repair": {
+        "status": "unrepaired"
+      }
+    }
+  ],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "66f4b75313cbcb222729c03e82202bb30b5322d6",
+    "note": "Proves all mathematical results of the paper: real eta-expectation and variance identities, arbitrary-dimension mixed-state PH Robertson-Schrodinger uncertainty relation Eq. (4) for positive-semidefinite metrics, unbiased PH product decomposition, skewed projective resolution, Eq. (5) positive-metric verification, Eq. (6) indefinite-metric violation and negative variance, and documents errata e001-e002. Optical-table experimental implementation and single-photon qutrit data analysis are outside scope."
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "A",
+      "target": "Pseudo-Hermitian Robertson-Schrodinger uncertainty relation Eq. (4), unbiased PH product decomposition, skewed projective resolution, and 3x3 positive/indefinite metric verifications Eqs. (5)-(6).",
+      "boundary": "All mathematical theorems and 3x3 analytical examples in the paper are unconditionally proved in arbitrary finite dimension; only the physical single-photon optical apparatus and experimental datasets are outside scope.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.PseudoHermUR24.commuting_observables_nonzero_covariance_counterexample",
+          "coverage": "full",
+          "note": "Refutation of p. 2 commuting-covariance misstatement (e002)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.PseudoHermUR24.eq5_positive_metric_system",
+          "coverage": "full",
+          "note": "Exact 3x3 Eq. (5) verification."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.PseudoHermUR24.eq6_indefinite_metric_violation_and_negative_variance",
+          "coverage": "full",
+          "note": "Exact 3x3 Eq. (6) violation and negative variance witness."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.PseudoHermUR24.etaExpect_real",
+          "coverage": "full",
+          "note": "Exact reality of eta-expectation."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.PseudoHermUR24.etaVar_eq_expect_sq_sub_sq",
+          "coverage": "full",
+          "note": "Exact variance identity Eq. (1)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.PseudoHermUR24.pseudoHermitian_product_unbiased_decomp",
+          "coverage": "full",
+          "note": "Exact unbiased PH decomposition of A B."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.PseudoHermUR24.pseudoHermitian_uncertainty_relation",
+          "coverage": "full",
+          "note": "Full mixed-state proof of Eq. (4) for positive-semidefinite eta."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.PseudoHermUR24.skewed_projective_resolution",
+          "coverage": "full",
+          "note": "Exact skewed projective resolution sum_k M_k = eta."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper addresses finite-dimensional pseudo-Hermitian uncertainty relations and 3D examples without asymptotic scaling claims."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper describes a photonic linear-optics table-top simulator rather than a formal gate-level quantum circuit family."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The paper does not analyze quantum algorithm or circuit resource costs."
+    }
+  }
+}

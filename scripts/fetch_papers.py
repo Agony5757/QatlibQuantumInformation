@@ -4,6 +4,8 @@ import hashlib
 import json
 import re
 import subprocess
+import sys
+import time
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
@@ -84,14 +86,30 @@ def fetch(paper, directory):
     target = directory / filename
     if matches(target, expected):
         print(f"verified existing {edition} {expected}")
-        return
-    with TemporaryDirectory(dir=directory) as tmp:
-        subprocess.run(["qatlas", "parser", edition, "-o", tmp], check=True)
-        pdf = Path(tmp) / filename
-        if not matches(pdf, expected):
-            raise ValueError(f"{edition}: downloaded PDF differs from the frozen SHA-256 {expected}")
-        pdf.replace(target)
-    print(f"verified {edition} {expected}")
+        return False
+    max_attempts = 5
+    for attempt in range(max_attempts):
+        with TemporaryDirectory(dir=directory) as tmp:
+            try:
+                subprocess.run(["qatlas", "parser", edition, "-o", tmp], check=True)
+            except subprocess.CalledProcessError:
+                if attempt + 1 >= max_attempts:
+                    raise
+                delay = 5 * (2 ** attempt)
+                print(
+                    f"retrying {edition} in {delay}s (attempt {attempt + 2}/{max_attempts})",
+                    file=sys.stderr,
+                    flush=True,
+                )
+                time.sleep(delay)
+                continue
+            pdf = Path(tmp) / filename
+            if not matches(pdf, expected):
+                raise ValueError(f"{edition}: downloaded PDF differs from the frozen SHA-256 {expected}")
+            pdf.replace(target)
+            print(f"verified {edition} {expected}", flush=True)
+            return True
+    raise RuntimeError(f"unreachable retry loop exit for {edition}")
 
 
 def main():
@@ -125,8 +143,10 @@ def main():
                 print(f"{paper['paper_id']} {entry['paper_id']} {entry['arxiv_id']}")
         else:
             args.download.mkdir(parents=True, exist_ok=True)
-            for paper in papers:
-                fetch(paper, args.download)
+            for idx, paper in enumerate(papers):
+                downloaded = fetch(paper, args.download)
+                if downloaded and idx + 1 < len(papers):
+                    time.sleep(1.5)
     except (OSError, ValueError, TypeError, KeyError, subprocess.CalledProcessError) as error:
         parser.exit(1, f"Paper retrieval failed: {error}\n")
 

@@ -1,0 +1,113 @@
+{
+  "paper_id": "WYDInfoUR09",
+  "source_sha256": "763bb3a9c6ea37dcede44d7752a40f377505e833c91260e999e30dd0a1ceafb9",
+  "library_commit": "66f4b75313cbcb222729c03e82202bb30b5322d6",
+  "dimensions": {
+    "math": {
+      "target": "WYD skew information properties, 2x2 counterexample to Luo's Eq. (3), spectral expansions (App. A), mixed-state uncertainty relations Eqs. (8)-(10), and product additivity (App. B).",
+      "boundary": "Claims c001, c002, and c004 are proved unconditionally in full generality. Claim c003 (Eqs. 8-10) is false as stated in dimension >= 3 (formally refuted by qutrit_counterexample_eq8_and_eq10, e001); all true regimes (2D arbitrary alpha, arbitrary dimension at alpha = 1/2, and general dimension under scalar dominance) are formally proved.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.WYDInfoUR09.wydInfo_nonneg": {
+              "coverage": "full",
+              "note": "Nonnegativity of I_alpha."
+            },
+            "QatlibQuantumInformation.Papers.WYDInfoUR09.wydInfo_centered": {
+              "coverage": "full",
+              "note": "Shift invariance of I_alpha."
+            },
+            "QatlibQuantumInformation.Papers.WYDInfoUR09.wydInfo_eq_zero_of_commute": {
+              "coverage": "full",
+              "note": "Vanishing on commuting observables."
+            },
+            "QatlibQuantumInformation.Papers.WYDInfoUR09.wydInfo_le_obsVar_and_uncertainty": {
+              "coverage": "full",
+              "note": "Variance comparison I_alpha <= U_alpha <= V."
+            },
+            "QatlibQuantumInformation.Papers.WYDInfoUR09.section2_counterexample_luo_eq3": {
+              "coverage": "full",
+              "note": "Exact 2x2 counterexample at alpha = 1/4."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.WYDInfoUR09.wydInfo_spectral": {
+              "coverage": "full",
+              "note": "Exact spectral formula Eq. (A5)."
+            },
+            "QatlibQuantumInformation.Papers.WYDInfoUR09.wydAntiInfo_spectral": {
+              "coverage": "full",
+              "note": "Exact spectral formula Eq. (A9)."
+            },
+            "QatlibQuantumInformation.Papers.WYDInfoUR09.wydAntiInfo_nonneg": {
+              "coverage": "full",
+              "note": "Nonnegativity of J_alpha."
+            },
+            "QatlibQuantumInformation.Papers.WYDInfoUR09.trace_stateRpow_comm_spectral": {
+              "coverage": "full",
+              "note": "Exact commutator spectral identity Eq. (A13)."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.WYDInfoUR09.qubit_wyd_uncertainty_relations": {
+              "coverage": "restricted",
+              "note": "Unconditional proof of Eqs. (8)-(10) in 2D."
+            },
+            "QatlibQuantumInformation.Papers.WYDInfoUR09.luo_skew_ur_at_half": {
+              "coverage": "restricted",
+              "note": "Unconditional proof of Eqs. (8)-(10) in arbitrary dimension at alpha = 1/2."
+            },
+            "QatlibQuantumInformation.Papers.WYDInfoUR09.wyd_uncertainty_relations_of_dominance": {
+              "coverage": "restricted",
+              "note": "General-dimension proof under explicit dominance hypothesis."
+            },
+            "QatlibQuantumInformation.Papers.WYDInfoUR09.eqA15_scalar_of_dominance": {
+              "coverage": "restricted",
+              "note": "Scalar inequality Eq. (A15) under dominance."
+            },
+            "QatlibQuantumInformation.Papers.WYDInfoUR09.qubit_rpow_diff_le_diff": {
+              "coverage": "restricted",
+              "note": "2D scalar inequality."
+            },
+            "QatlibQuantumInformation.Papers.WYDInfoUR09.qutrit_counterexample_eq8_and_eq10": {
+              "coverage": "partial_support",
+              "note": "Formal refutation of the unconditional general-dimension claim in dimension >= 3 (e001)."
+            }
+          }
+        },
+        "c004": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.WYDInfoUR09.appendixB_product_additivity": {
+              "coverage": "full",
+              "note": "Exact Appendix B tensor-product additivity."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "The paper deals exclusively with finite-dimensional mixed-state skew-information inequalities without asymptotic scaling claims."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "The paper does not contain quantum circuits."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "The paper does not analyze quantum algorithm or circuit resource costs."
+    }
+  }
+}

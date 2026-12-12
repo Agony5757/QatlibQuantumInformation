@@ -1,0 +1,207 @@
+{
+  "id": "ThermoFlowUR24",
+  "cite_key": "ThermoFlowUR24",
+  "title": "Quantum Uncertainty Relations for Thermodynamic Energy Flows",
+  "authors": [
+    "Pratik Sathe",
+    "Luis Pedro García-Pintos",
+    "Francesco Caravelli"
+  ],
+  "year": "2026",
+  "arxiv_id": "2406.11974",
+  "venue": "arXiv preprint arXiv:2406.11974v3 (SciPost Physics Core submission)",
+  "summary": "Constructs Hermitian operators representing thermodynamic work-rate, heat-flow, and internal-energy-rate currents for Hamiltonian system-environment models and Lindblad open quantum dynamics, and derives Robertson-Schrodinger uncertainty relations among thermodynamic currents and quantum battery energy-power observables. Proves unconditionally the arbitrary-dimension mixed-state Robertson-Schrodinger inequality (Eq. 8) and Appendix B sum-variance bounds (Eqs. B.3-B.7), Hermiticity of all energy-flow operators and the heat-flow Liouville-von Neumann expectation identity (Eqs. 11-13), adjoint Lindblad dissipator duality and Hermiticity (Eqs. 14-15), general energy-flow uncertainty relations (Eqs. 21-24), the exact two-interacting-spin model (Eqs. 17-18, 25-27), and closed/open Lindblad quantum battery energy-power uncertainty relations (Eqs. 30-32, 38-41).",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2406.11974v3",
+    "version": "v3",
+    "sha256": "42cec9d964497727bb5917e3a8fa94dc5b4c8b42ed65001c81de8a84500e06d4"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. 2 & Appendix B, Eq. (8) & Eqs. (B.3)-(B.7), pp. 3, 18-19",
+      "statement": "For any finite-dimensional mixed state rho and Hermitian observables A, B, the Robertson-Schrodinger inequality Var(A) Var(B) >= |<(1/2){Delta A, Delta B}>|^2 + |(1/2i)<[A, B]>|^2 (Eq. 8) holds, together with the Appendix B variance-sum uncertainty bounds Eqs. (B.3)-(B.7).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. 3, Eqs. (10)-(15), pp. 4-6",
+      "statement": "In Hamiltonian system-environment models, the work-rate, heat-flow, and internal-energy-rate operators constructed via -(i/hbar)[H_X, H_Y] are Hermitian and satisfy Tr(rho * Q_dot) = -Tr(H_E * (-i/hbar)[H_tot, rho]) (Eq. 13); in GKSL/Lindblad dynamics, the adjoint dissipator L^dag maps Hermitian observables to Hermitian flow operators satisfying Tr(L(rho) A) = Tr(rho L^dag(A)) (Eqs. 14-15).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. 4, Eqs. (17)-(18), (21)-(27), pp. 6-10",
+      "statement": "Applying the Robertson-Schrodinger inequality to pairs of Hermitian energy-flow operators yields quantum uncertainty relations linking work, heat, and internal energy flows (Eqs. 21-24), illustrated explicitly by the two-interacting-spin model with closed-form flow operators and commutator uncertainty bound (Eqs. 17-18, 25-27).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Sec. 5, Eqs. (30)-(32), (38)-(41), pp. 10-15",
+      "statement": "For both closed Hamiltonian quantum batteries and open Lindblad quantum batteries, the battery Hamiltonian H_B and instantaneous power operator P_B (including dissipative power L^dag(H_B)) are Hermitian and satisfy explicit energy-power uncertainty relations Eqs. (30)-(32) and (38)-(41).",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ThermoFlowUR24.robertson_schrodinger_mixed",
+      "claims": [
+        "c001"
+      ],
+      "note": "Unconditional mixed-state proof of the Robertson-Schrodinger uncertainty relation Eq. (8)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ThermoFlowUR24.appendixB_sum_variance_bounds",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves Appendix B variance-sum uncertainty bounds Eqs. (B.3)-(B.7)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ThermoFlowUR24.flowOps_isHermitian",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves Hermiticity of Hamiltonian work-rate, heat-flow, and internal-energy-rate operators (Eqs. 11-12)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ThermoFlowUR24.eq13_heatFlow_expectation_identity",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves the Liouville-von Neumann heat-flow expectation identity Eq. (13)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ThermoFlowUR24.lindblad_adjoint_duality_and_hermitian",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proves Lindblad adjoint duality Tr(L(rho) A) = Tr(rho L^dag(A)) and Hermiticity preservation (Eqs. 14-15)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ThermoFlowUR24.section4_energy_flow_uncertainty_relations",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves general thermodynamic energy-flow uncertainty relations Eqs. (21)-(24)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ThermoFlowUR24.twoSpins_flow_operators_and_eq27",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves exact two-interacting-spin flow operators and uncertainty relation Eqs. (17)-(18), (25)-(27)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ThermoFlowUR24.closed_battery_energy_power_ur",
+      "claims": [
+        "c004"
+      ],
+      "note": "Proves closed quantum battery energy-power uncertainty relation Eqs. (30)-(32)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ThermoFlowUR24.open_lindblad_battery_eq41_and_ur",
+      "claims": [
+        "c004"
+      ],
+      "note": "Proves open Lindblad quantum battery power operator identity and energy-power uncertainty relation Eqs. (38)-(41)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ThermoFlowUR24.negI_div_comm_isHermitian",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Hermiticity of -(i/hbar)[A, B] for Hermitian A, B."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "Hermiticity of scaled commutator observables -(i/hbar)[A, B] for Hermitian matrices.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "errata": [],
+  "relations": [],
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "66f4b75313cbcb222729c03e82202bb30b5322d6",
+    "note": "Unconditionally proves all main mathematical theorems in finite dimension: mixed-state Robertson-Schrodinger inequality (Eq. 8) and Appendix B sum-variance bounds, Hermitian flow operators and Eq. (13) expectation identity, Lindblad adjoint duality and Hermiticity (Eqs. 14-15), general energy-flow uncertainty relations (Eqs. 21-24), the exact two-spin model (Eqs. 17-18, 25-27), and closed/open quantum battery energy-power uncertainty relations (Eqs. 30-32, 38-41). Numerical time-evolution plots and projective-measurement disturbance simulations in Sec. 5.3 are outside scope."
+  },
+  "coverage_claims": {
+    "math": {
+      "rank": "B",
+      "target": "Mixed-state Robertson-Schrodinger and Appendix B bounds, Hermitian thermodynamic flow operators for Hamiltonian and Lindblad dynamics (Eqs. 11-15), general energy-flow uncertainty relations and two-spin model (Eqs. 17-27), and closed/open quantum battery energy-power uncertainty relations (Eqs. 30-41).",
+      "boundary": "All general analytical theorems and the two-spin and closed/open quantum battery analytical derivations are unconditionally proved in arbitrary finite dimension; only numerical time-evolution plots and Sec. 5.3 measurement-disturbance simulations are omitted.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ThermoFlowUR24.appendixB_sum_variance_bounds",
+          "coverage": "full",
+          "note": "Exact Appendix B variance-sum bounds Eqs. (B.3)-(B.7)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ThermoFlowUR24.closed_battery_energy_power_ur",
+          "coverage": "full",
+          "note": "Closed battery energy-power uncertainty relation Eqs. (30)-(32)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ThermoFlowUR24.eq13_heatFlow_expectation_identity",
+          "coverage": "full",
+          "note": "Exact Liouville-von Neumann identity Eq. (13)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ThermoFlowUR24.flowOps_isHermitian",
+          "coverage": "full",
+          "note": "Hermiticity of work, heat, and internal-energy flow operators."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ThermoFlowUR24.lindblad_adjoint_duality_and_hermitian",
+          "coverage": "full",
+          "note": "Exact Lindblad adjoint duality and Hermiticity (Eqs. 14-15)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ThermoFlowUR24.open_lindblad_battery_eq41_and_ur",
+          "coverage": "full",
+          "note": "Open Lindblad battery power identity and uncertainty relation Eqs. (38)-(41)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ThermoFlowUR24.robertson_schrodinger_mixed",
+          "coverage": "full",
+          "note": "Exact mixed-state Robertson-Schrodinger inequality Eq. (8)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ThermoFlowUR24.section4_energy_flow_uncertainty_relations",
+          "coverage": "full",
+          "note": "General energy-flow uncertainty relations Eqs. (21)-(24)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ThermoFlowUR24.twoSpins_flow_operators_and_eq27",
+          "coverage": "full",
+          "note": "Exact two-spin analytical model Eqs. (17)-(18), (25)-(27)."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper derives exact instantaneous finite-dimensional thermodynamic current uncertainty relations without asymptotic scaling claims."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper analyzes Hamiltonian and Lindblad dynamics without gate-level quantum circuits."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The paper studies physical thermodynamic energy and power fluctuations rather than quantum computational resource complexity."
+    }
+  }
+}
