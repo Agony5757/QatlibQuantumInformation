@@ -1,0 +1,312 @@
+{
+  "id": "UnivMemEUR13",
+  "cite_key": "UnivMemEUR13",
+  "title": "A universal, memory-assisted entropic uncertainty relation",
+  "authors": [
+    "Z.-H. Ma",
+    "C.-M. Yao",
+    "Z.-H. Chen",
+    "S. Severini",
+    "A. Serafini"
+  ],
+  "year": "2013",
+  "arxiv_id": "1302.1011",
+  "venue": "arXiv:1302.1011v1 (2013)",
+  "summary": "Proves an observable-independent (universal) quantum-memory and quantum-discord assisted entropic uncertainty relation: establishes the single- and two-POVM measurement entropy lower bound Lemma 1 (Eqs. 6-9) unconditionally via spectral decomposition and concavity of -x log x, proves the post-measurement conditional entropy identity Eq. (11) reusing DiscordUpper12's quantum mutual information and quantum discord definitions, derives Theorem 1 S(X|B) + S(Z|B) >= 2 S(A|B) + 2 D_A(rho_AB) for arbitrary non-degenerate observables (and a general POVM version, Eqs. 10, 12), and proves strict improvements on two-qubit Werner states over Berta's bound and on two-qutrit Werner states over Pati's bound (Secs. 2.1.1-2.1.2).",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/1302.1011v1",
+    "version": "v1",
+    "sha256": "5dd15a372f91d78296182fe065261419a6d8875fcf4afc0a811f0228da522132"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. 2, Lemma 1, Eqs. (6)-(9), p. 4",
+      "statement": "For any state rho and finite POVMs Lambda_1, Lambda_2 with maximum effect traces c_1, c_2, H(Lambda_1) + H(Lambda_2) >= 2 S(rho) + log(1/(c_1 c_2)) (Eqs. 6-8), specializing for non-degenerate rank-1 projective observables to H(X) + H(Z) >= 2 S(rho) (Eq. 9).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. 2, Theorem 1, Eqs. (10)-(12), pp. 4-5",
+      "statement": "For any bipartite state rho_AB and non-degenerate observables X, Z on A, the post-measurement conditional entropy satisfies S(X|B) = H(X) - I(rho_AB | X) (Eq. 11) and hence the universal memory-assisted entropic uncertainty relation S(X|B) + S(Z|B) >= 2 S(A|B) + 2 D_A(rho_AB) (Eqs. 10, 12; generalized to arbitrary POVMs by adding log(1/(c_1 c_2))).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Secs. 2.1.1-2.1.2, pp. 5-7",
+      "statement": "On two-qubit Werner states, the universal bound strictly exceeds the Berta et al. bound for all mixing parameters f in (0, 1]; on two-qutrit Werner states, it strictly exceeds the Pati et al. bound log_2 3 for all f in (0, 1].",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Sec. 3, Figs. 2-6, pp. 7-13",
+      "statement": "Comparative numerical study of entanglement- and discord-assisted entropic uncertainty bounds for two-qubit systems under Markovian and non-Markovian independent noise channels.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.Sᵥₙ_swapState",
+      "claims": [
+        "c002"
+      ],
+      "note": "Bipartite swap-state and quantum-discord bridge helper (Sᵥₙ_swapState)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.entropy_sub_classicalCorrA_eq_cond_add_discord",
+      "claims": [
+        "c002"
+      ],
+      "note": "Algebraic identity S(rho_A) - J_A(rho_AB) = S(A|B) + D_A(rho_AB)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.lemma1_nondegenerate_bits_eq9",
+      "claims": [
+        "c001"
+      ],
+      "note": "Lemma 1 Eq. (9) for non-degenerate observables in bits."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.lemma1_nondegenerate_nat_eq9",
+      "claims": [
+        "c001"
+      ],
+      "note": "Lemma 1 Eq. (9) for non-degenerate observables in nats."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.lemma1_povm_eur_bits_eq6_8",
+      "claims": [
+        "c001"
+      ],
+      "note": "Lemma 1 Eqs. (6), (8) in bits."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.lemma1_povm_eur_nat_eq6_8",
+      "claims": [
+        "c001"
+      ],
+      "note": "Lemma 1 Eqs. (6), (8) in nats."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.measCondEntropyNat_eq11_expanded",
+      "claims": [
+        "c002"
+      ],
+      "note": "Expanded Eq. (11): S(X|B) = sum_j p_j S(rho_{B|j}) + H(X) - S(rho_B)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.measCondEntropyNat_eq_shannon_sub_holevo_eq11",
+      "claims": [
+        "c002"
+      ],
+      "note": "Eq. (11) & Eq. (12): S(X|B) = H(X) - I(rho_AB | X)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.measCondEntropyNat_ge_shannon_sub_classicalCorrA",
+      "claims": [
+        "c002"
+      ],
+      "note": "First inequality step of Eq. (12): S(X|B) >= H(X) - J_A(rho_AB)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.povmHolevoA_le_classicalCorrA",
+      "claims": [
+        "c002"
+      ],
+      "note": "Accessible information upper bounded by classical correlations J_A(rho_AB)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.povmMaxTrace_pos",
+      "claims": [
+        "c001"
+      ],
+      "note": "Positivity of maximum POVM effect trace."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.povm_shannonNat_ge_entropy_add_log_inv_c",
+      "claims": [
+        "c001"
+      ],
+      "note": "Lemma 1 Eq. (7): single-POVM Shannon entropy lower bound."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.qMutualInfo_swapState",
+      "claims": [
+        "c002"
+      ],
+      "note": "Bipartite swap-state and quantum-discord bridge helper (qMutualInfo_swapState)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.quantumDiscordA_eq_sub",
+      "claims": [
+        "c002"
+      ],
+      "note": "Bipartite swap-state and quantum-discord bridge helper (quantumDiscordA_eq_sub)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.quantumDiscordA_nonneg",
+      "claims": [
+        "c002"
+      ],
+      "note": "Bipartite swap-state and quantum-discord bridge helper (quantumDiscordA_nonneg)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.swapState_traceLeft",
+      "claims": [
+        "c002"
+      ],
+      "note": "Bipartite swap-state and quantum-discord bridge helper (swapState_traceLeft)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.swapState_traceRight",
+      "claims": [
+        "c002"
+      ],
+      "note": "Bipartite swap-state and quantum-discord bridge helper (swapState_traceRight)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.theorem1_general_povm_universal_eur_nat",
+      "claims": [
+        "c002"
+      ],
+      "note": "Generalized Theorem 1 for arbitrary POVMs in nats."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.theorem1_universal_memory_eur_bits_eq10",
+      "claims": [
+        "c002"
+      ],
+      "note": "Theorem 1 Eqs. (10), (12) in bits."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.theorem1_universal_memory_eur_nat_eq10",
+      "claims": [
+        "c002"
+      ],
+      "note": "Theorem 1 Eqs. (10), (12) in nats (noting p. 5 display omits '2 S(A|B) +' typo)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.trace_le_povmMaxTrace",
+      "claims": [
+        "c001"
+      ],
+      "note": "Upper bound on individual POVM effect trace."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.werner2_univBound_ge_bertaBound",
+      "claims": [
+        "c003"
+      ],
+      "note": "Sec. 2.1.1: two-qubit Werner state universal bound >= Berta bound."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.werner2_univBound_gt_bertaBound",
+      "claims": [
+        "c003"
+      ],
+      "note": "Sec. 2.1.1: strict improvement over Berta bound for f in (0, 1]."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.werner3_univBound_gt_patiBound",
+      "claims": [
+        "c003"
+      ],
+      "note": "Sec. 2.1.2: strict improvement over Pati bound log_2 3 on two-qutrit Werner states."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [
+    {
+      "target": "DiscordUpper12",
+      "kind": "cites",
+      "locator": "Sec. 2, Eqs. (11)-(12)",
+      "note": "Reuses DiscordUpper12's quantum mutual information, POVM Holevo quantity, and quantum discord definitions via bipartite subsystem swap."
+    },
+    {
+      "target": "MultiQMAEUR23",
+      "kind": "related",
+      "locator": "Sec. 2",
+      "note": "Both establish memory-assisted entropic uncertainty relations tightened by quantum correlations."
+    }
+  ],
+  "coverage_claims": {
+    "math": {
+      "rank": "B",
+      "target": "Measurement entropy lower bound Lemma 1 (Eqs. 6-9), post-measurement conditional entropy identity Eq. (11), universal memory- and discord-assisted entropic uncertainty relation Theorem 1 (Eqs. 10, 12), analytical two-qubit/two-qutrit Werner state comparisons (Secs. 2.1.1-2.1.2), and noisy two-qubit channel dynamics plots (Sec. 3).",
+      "boundary": "Formally proves all theoretical theorems (Lemma 1, Eq. 11, Theorem 1 in general POVM and non-degenerate nat/bit forms, and the exact Werner-state strict separation theorems of Secs. 2.1.1-2.1.2) unconditionally from first principles. Note that on p. 5 of arXiv:1302.1011v1, the displayed final line of Eq. (12) has a typographical omission of '2 S(A|B) +' which is restored in Theorem 1 (Eq. 10). Sec. 3 consists of numerical dynamical curves under Markovian/non-Markovian noise channels.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.lemma1_nondegenerate_bits_eq9",
+          "coverage": "full",
+          "note": "Lemma 1 Eq. (9)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.lemma1_povm_eur_bits_eq6_8",
+          "coverage": "full",
+          "note": "Lemma 1 Eqs. (6), (8)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.measCondEntropyNat_eq_shannon_sub_holevo_eq11",
+          "coverage": "full",
+          "note": "Eq. (11)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.povm_shannonNat_ge_entropy_add_log_inv_c",
+          "coverage": "full",
+          "note": "Single-POVM inequality Eq. (7)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.theorem1_general_povm_universal_eur_nat",
+          "coverage": "full",
+          "note": "Generalized POVM Theorem 1."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.theorem1_universal_memory_eur_bits_eq10",
+          "coverage": "full",
+          "note": "Theorem 1 Eqs. (10), (12) in bits."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.werner2_univBound_ge_bertaBound",
+          "coverage": "full",
+          "note": "Sec. 2.1.1 two-qubit Werner comparison."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.werner2_univBound_gt_bertaBound",
+          "coverage": "full",
+          "note": "Sec. 2.1.1 strict improvement."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.UnivMemEUR13.werner3_univBound_gt_patiBound",
+          "coverage": "full",
+          "note": "Sec. 2.1.2 two-qutrit Werner strict improvement over Pati bound."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No asymptotic limit claims appear in the paper."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "92d8420e62188096cfe93226d0cf61a8704cc143"
+  }
+}

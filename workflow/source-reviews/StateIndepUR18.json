@@ -1,0 +1,79 @@
+{
+  "paper_id": "StateIndepUR18",
+  "source_sha256": "f79e211c031f2a36801a5c55624ee63c9f8d624ae5bc39ba7504070b0624ba1a",
+  "library_commit": "92d8420e62188096cfe93226d0cf61a8704cc143",
+  "dimensions": {
+    "math": {
+      "target": "SU(N) Bloch variance formula Eq. (5), state-independent eigenvalue variance-sum bounds Theorem 1 (Eqs. 7-12), qubit eigenvalue bounds Corollary 1 (Eqs. 13-16), Horn strict inequality Corollary 2 (Eqs. 17-20), complete orthogonal observable identity Corollary 3 (Eqs. 22-25), and separable-state LUR / Ky Fan norm entanglement criterion Corollary 4 (Eqs. 28-33).",
+      "boundary": "Formally proves Theorem 1 and Corollaries 1-4 in full generality for arbitrary finite-dimensional SU(N) Bloch frames, explicit Pauli qubit frames, and finite convex mixtures of product Bloch states. Numerical plots illustrating specific 2- and 3-observable examples are visual illustrations of the proved bounds.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.StateIndepUR18.bloch_variance_eq5": {
+              "coverage": "full",
+              "note": "Eq. (5)."
+            },
+            "QatlibQuantumInformation.Papers.StateIndepUR18.theorem1_bloch_sum_identity_eq11": {
+              "coverage": "full",
+              "note": "Eq. (11)."
+            },
+            "QatlibQuantumInformation.Papers.StateIndepUR18.theorem1_state_independent_ur_eq7_8": {
+              "coverage": "full",
+              "note": "Theorem 1 Eqs. (7)-(12)."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.StateIndepUR18.qubit_bloch_variance": {
+              "coverage": "full",
+              "note": "Qubit Bloch variance formula."
+            },
+            "QatlibQuantumInformation.Papers.StateIndepUR18.corollary1_qubit_eigenvalue_bounds_eq13_16": {
+              "coverage": "full",
+              "note": "Corollary 1 Eqs. (13)-(16)."
+            },
+            "QatlibQuantumInformation.Papers.StateIndepUR18.corollary2_qubit_horn_strict_eq17": {
+              "coverage": "full",
+              "note": "Corollary 2 Eq. (17)."
+            },
+            "QatlibQuantumInformation.Papers.StateIndepUR18.corollary3_complete_orthogonal_eq23": {
+              "coverage": "full",
+              "note": "Corollary 3 Eqs. (22)-(25)."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.StateIndepUR18.corollary4_separable_lur_eq28_31": {
+              "coverage": "full",
+              "note": "Corollary 4 Eqs. (28), (30)-(31)."
+            },
+            "QatlibQuantumInformation.Papers.StateIndepUR18.corollary4_ky_fan_entanglement_criterion_eq29_33": {
+              "coverage": "full",
+              "note": "Corollary 4 Eqs. (29), (32)-(33)."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "No asymptotic limit claims appear in the paper."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  }
+}

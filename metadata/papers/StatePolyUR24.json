@@ -1,0 +1,472 @@
+{
+  "id": "StatePolyUR24",
+  "cite_key": "StatePolyUR24",
+  "title": "Uncertainty relations from state polynomial optimization",
+  "authors": [
+    "Moisés Bermejo Morán",
+    "Felix Huber"
+  ],
+  "year": "2024",
+  "arxiv_id": "2310.00612",
+  "doi": "10.1103/physrevlett.132.200202",
+  "venue": "Physical Review Letters 132, 200202 (2024); arXiv:2310.00612v4",
+  "summary": "Develops a dimension-free semidefinite programming hierarchy for additive variance uncertainty relations of anticommuting observables via state polynomial optimization: proves the variance-sum identity, anticommuting-clique SOS bound <= 1, and independence-number lower bound alpha(G) <= beta(G) (Eqs. 1-4), constructs the level-1 Lovasz theta relaxation and general level-k monotone SDP hierarchy beta(G) <= ... <= theta_{k+2}(G) <= theta_{k+1}(G) <= ... <= theta_1(G) = theta(G) (Eqs. 5-17), proves complex-to-real PSD block equivalence for non-Hermitian moment matrices (Eq. 22), proves the general odd-cycle bound sum <A_i>^2 <= m for C_{2m+1} (Eq. 23) and the strict pentagon separation beta(C_5) <= 2 < sqrt(5) <= theta(C_5) via an explicit rank-3 Lovasz umbrella Gram matrix (Tables I-II), and proves the separable-state entanglement witness Eq. (24).",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2310.00612v4",
+    "version": "v4",
+    "sha256": "bdbe5efd6d9a1b4dc16bcc32df60a0901b14f8307bbee6db0320345ae02f86cd"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (1)-(4), Sec. 1, pp. 1-2",
+      "statement": "For Hermitian involutory observables realizing an anticommutation graph G, the variance sum equals n - sum_i <A_i>^2 (Eqs. 3-4), every anticommuting clique satisfies sum_{i in S} <A_i>^2 <= 1 (Eqs. 1-2), and every commuting independent set S yields a joint eigenstate attaining sum_i <A_i>^2 >= |S|, hence alpha(G) <= beta(G).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eqs. (5)-(17), pp. 2-3",
+      "statement": "The level-1 state moment matrix is feasible for the Lovasz theta SDP (Eqs. 5-8), and the general level-(k+1) state moment matrix defines a monotonically nonincreasing SDP relaxation hierarchy beta(G) <= ... <= theta_{k+2}(G) <= theta_{k+1}(G) <= ... <= theta_1(G) = theta(G) (Eqs. 9-17).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Eqs. (22)-(24), Tables I-II, pp. 3-5",
+      "statement": "A complex Hermitian moment matrix is PSD iff its 2x2 real block embedding is PSD (Eq. 22); every odd cycle C_{2m+1} obeys sum <A_i>^2 <= m (Eq. 23); the pentagon C_5 exhibits strict separation beta(C_5) <= 2 < sqrt(5) <= theta(C_5) (Tables I-II); and Eq. (24) gives a valid bipartite entanglement witness.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Sec. 'Hierarchy of semidefinite programs', p. 2, Tables I-II",
+      "statement": "By the state-polynomial Positivstellensatz of Klep et al., the SDP hierarchy is asymptotically complete (lim_{k -> infty} theta_k(G) = beta(G)), and numerical SDP computations improve upper bounds for 1292 graphs on up to nine vertices.",
+      "aspects": [
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.CommSignGraph.ζOpt_sq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Commutation-sign graph and Hermitian unitary realization helper (CommSignGraph.ζOpt_sq)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.CommSignGraph.ζOpt_symm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Commutation-sign graph and Hermitian unitary realization helper (CommSignGraph.ζOpt_symm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.CommSignGraph.ζ_diag",
+      "claims": [
+        "c001"
+      ],
+      "note": "Commutation-sign graph and Hermitian unitary realization helper (CommSignGraph.ζ_diag)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.CommSignGraph.ζ_pm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Commutation-sign graph and Hermitian unitary realization helper (CommSignGraph.ζ_pm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.CommSignGraph.ζ_symm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Commutation-sign graph and Hermitian unitary realization helper (CommSignGraph.ζ_symm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.HermUnitaryRealization.comm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Commutation-sign graph and Hermitian unitary realization helper (HermUnitaryRealization.comm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.HermUnitaryRealization.herm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Commutation-sign graph and Hermitian unitary realization helper (HermUnitaryRealization.herm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.HermUnitaryRealization.opOpt_comm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Commutation-sign graph and Hermitian unitary realization helper (HermUnitaryRealization.opOpt_comm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.HermUnitaryRealization.opOpt_herm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Commutation-sign graph and Hermitian unitary realization helper (HermUnitaryRealization.opOpt_herm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.HermUnitaryRealization.opOpt_sq_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Commutation-sign graph and Hermitian unitary realization helper (HermUnitaryRealization.opOpt_sq_one)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.HermUnitaryRealization.sq_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Commutation-sign graph and Hermitian unitary realization helper (HermUnitaryRealization.sq_one)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.LovaszFeasible.anticomm_zero",
+      "claims": [
+        "c002"
+      ],
+      "note": "Level-1 Lovasz SDP anticommuting zero constraint."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.LovaszFeasible.diag_eq_border",
+      "claims": [
+        "c002"
+      ],
+      "note": "Level-1 Lovasz SDP diagonal-equals-border constraint."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.LovaszFeasible.psd",
+      "claims": [
+        "c002"
+      ],
+      "note": "Level-1 Lovasz SDP PSD constraint."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.LovaszFeasible.top_one",
+      "claims": [
+        "c002"
+      ],
+      "note": "Level-1 Lovasz SDP normalization constraint."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.LovaszLevelFeasible.adj_swap",
+      "claims": [
+        "c002"
+      ],
+      "note": "Level-(k+1) SDP adjacent-letter swap constraint."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.LovaszLevelFeasible.anticomm_zero",
+      "claims": [
+        "c002"
+      ],
+      "note": "Level-(k+1) SDP anticommuting zero constraint."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.LovaszLevelFeasible.diag_eq_border",
+      "claims": [
+        "c002"
+      ],
+      "note": "Level-(k+1) SDP diagonal-equals-border constraint."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.LovaszLevelFeasible.psd",
+      "claims": [
+        "c002"
+      ],
+      "note": "Level-(k+1) SDP PSD constraint."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.LovaszLevelFeasible.top_one",
+      "claims": [
+        "c002"
+      ],
+      "note": "Level-(k+1) SDP normalization constraint."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.anticomm_clique_sq_sum_le_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Eqs. (1)-(2): SOS bound sum_{i in S} <A_i>^2 <= 1 on anticommuting cliques."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.complex_psd_iff_realBlock_psd",
+      "claims": [
+        "c003"
+      ],
+      "note": "Eq. (22): complex Hermitian PSD iff 2x2 real block PSD."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.entanglement_witness_sep_nonneg_eq24",
+      "claims": [
+        "c003"
+      ],
+      "note": "Eq. (24): separable-state entanglement witness from Eq. (1)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.expVal_conjTranspose_mul_self_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Commutation-sign graph and Hermitian unitary realization helper (expVal_conjTranspose_mul_self_nonneg)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.expVal_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Commutation-sign graph and Hermitian unitary realization helper (expVal_one)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.indep_set_lower_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "Sec. 1: independence number lower bound alpha(G) <= beta(G)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.lovaszFeasible_diag_le_one",
+      "claims": [
+        "c002"
+      ],
+      "note": "Lovasz SDP diagonal bound helper."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.lovaszLevel_bddAbove",
+      "claims": [
+        "c002"
+      ],
+      "note": "Boundedness above of level-(k+1) SDP objective."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.lovaszThetaLevel_antitone",
+      "claims": [
+        "c002"
+      ],
+      "note": "Eqs. (13), (17): monotonicity theta_{k+2}(G) <= theta_{k+1}(G)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.lovaszThetaLevel_zero_eq_lovaszTheta",
+      "claims": [
+        "c002"
+      ],
+      "note": "Eqs. (6), (17): level-1 coincidence theta_1(G) = theta(G)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.lovasz_bddAbove",
+      "claims": [
+        "c002"
+      ],
+      "note": "Boundedness above of level-1 Lovasz objective."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.momentMatrix1_feasible",
+      "claims": [
+        "c002"
+      ],
+      "note": "Eqs. (7)-(8): level-1 moment matrix is Lovasz-feasible."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.momentMatrixLevel_feasible",
+      "claims": [
+        "c002"
+      ],
+      "note": "Eqs. (14)-(17): level-(k+1) state moment matrix feasibility."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.odd_cycle_sq_sum_le_eq23",
+      "claims": [
+        "c003"
+      ],
+      "note": "Eq. (23): general odd-cycle inequality sum <A_i>^2 <= m for C_{2m+1}."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.pentagon_strict_separation_table1_2",
+      "claims": [
+        "c003"
+      ],
+      "note": "Tables I-II: strict pentagon separation beta(C_5) <= 2 < sqrt(5) <= theta(C_5)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.sq_sum_le_lovaszThetaLevel",
+      "claims": [
+        "c002"
+      ],
+      "note": "Eq. (17): level-(k+1) relaxation upper bound sum <A_i>^2 <= theta_{k+1}(G)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.sq_sum_le_lovaszTheta_eq5",
+      "claims": [
+        "c002"
+      ],
+      "note": "Eq. (5): Lovasz theta upper bound sum <A_i>^2 <= theta(G)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.trace_mul_herm_eq_ofReal",
+      "claims": [
+        "c001"
+      ],
+      "note": "Commutation-sign graph and Hermitian unitary realization helper (trace_mul_herm_eq_ofReal)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.trace_mul_herm_im_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "Commutation-sign graph and Hermitian unitary realization helper (trace_mul_herm_im_zero)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.triple_comm_anticomm_bound",
+      "claims": [
+        "c003"
+      ],
+      "note": "3-operator block-projection lemma driving the odd-cycle induction."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.variance_sum_eq_n_sub_sq_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "Eqs. (3)-(4): variance sum equals n - sum <A_i>^2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.wordProd_append",
+      "claims": [
+        "c002"
+      ],
+      "note": "Word-product concatenation lemma for state moment matrices."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.wordProd_conjTranspose",
+      "claims": [
+        "c002"
+      ],
+      "note": "Word-product adjoint lemma for state moment matrices."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.wordScalar_append",
+      "claims": [
+        "c002"
+      ],
+      "note": "Word-scalar concatenation lemma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.wordScalar_reverse",
+      "claims": [
+        "c002"
+      ],
+      "note": "Word-scalar reversal lemma."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [
+    {
+      "target": "AntiCommEUR08",
+      "kind": "related",
+      "locator": "Eqs. (1)-(2)",
+      "note": "Both prove sum-of-squares bounds <= 1 for sets of mutually anticommuting Hermitian involutory observables."
+    }
+  ],
+  "coverage_claims": {
+    "math": {
+      "rank": "A",
+      "target": "Anticommutation-graph variance-sum identity, clique SOS bound, and independence-number lower bound (Eqs. 1-4), level-1 Lovasz theta and general level-k monotone SDP hierarchy (Eqs. 5-17), complex-to-real PSD block equivalence (Eq. 22), odd-cycle bound C_{2m+1} <= m (Eq. 23), strict pentagon separation beta(C_5) <= 2 < sqrt(5) <= theta(C_5) (Tables I-II), and entanglement witness (Eq. 24).",
+      "boundary": "Formally proves all finite-level mathematical theorems (Eqs. 1-17, 22-24, and Tables I-II pentagon strict separation) unconditionally from first principles. Asymptotic completeness lim_{k -> infty} theta_k(G) = beta(G) (citing Klep et al.'s noncommutative Positivstellensatz) is tracked separately in the asymptotic dimension; the 1292-graph numerical SDP survey is computational.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.anticomm_clique_sq_sum_le_one",
+          "coverage": "full",
+          "note": "Eqs. (1)-(2)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.complex_psd_iff_realBlock_psd",
+          "coverage": "full",
+          "note": "Eq. (22)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.entanglement_witness_sep_nonneg_eq24",
+          "coverage": "full",
+          "note": "Eq. (24)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.indep_set_lower_bound",
+          "coverage": "full",
+          "note": "alpha(G) <= beta(G)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.lovaszThetaLevel_antitone",
+          "coverage": "full",
+          "note": "Hierarchy monotonicity Eqs. (13), (17)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.lovaszThetaLevel_zero_eq_lovaszTheta",
+          "coverage": "full",
+          "note": "Level-1 coincidence Eqs. (6), (17)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.momentMatrix1_feasible",
+          "coverage": "full",
+          "note": "Eqs. (7)-(8)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.momentMatrixLevel_feasible",
+          "coverage": "full",
+          "note": "Eqs. (14)-(17)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.odd_cycle_sq_sum_le_eq23",
+          "coverage": "full",
+          "note": "Eq. (23)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.pentagon_strict_separation_table1_2",
+          "coverage": "full",
+          "note": "Tables I-II strict pentagon separation."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.sq_sum_le_lovaszThetaLevel",
+          "coverage": "full",
+          "note": "Eq. (17)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.sq_sum_le_lovaszTheta_eq5",
+          "coverage": "full",
+          "note": "Eq. (5)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.StatePolyUR24.variance_sum_eq_n_sub_sq_sum",
+          "coverage": "full",
+          "note": "Eqs. (3)-(4)."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Asymptotic completeness of the state-polynomial SDP relaxation hierarchy: lim_{k -> infty} theta_k(G) = beta(G) via the Archimedean state-polynomial Positivstellensatz.",
+      "boundary": "Monotonicity and finite-level soundness are proved for all k, while asymptotic convergence lim_{k -> infty} theta_k(G) = beta(G) (requiring GNS/Archimedean Positivstellensatz completeness) remains open."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "92d8420e62188096cfe93226d0cf61a8704cc143"
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "id": "OperMeasUR14",
+  "cite_key": "OperMeasUR14",
+  "title": "Operationally-Motivated Uncertainty Relations for Joint Measurability and the Error-Disturbance Tradeoff",
+  "authors": [
+    "Joseph M. Renes",
+    "Volkher B. Scholz"
+  ],
+  "year": "2014",
+  "arxiv_id": "1402.6711",
+  "venue": "arXiv:1402.6711v1 (2014)",
+  "summary": "Formalizes operational joint-measurability and error-disturbance uncertainty relations for finite-dimensional orthonormal-basis observables: discovers and formally proves an explicit Fin 3 counterexample to the paper's intermediate inequality step Eqs. (34)-(36) (erratum_eq34_36_counterexample, where the paper reverses min_x(a_x b_x) <= (min_x a_x)(min_x b_x)), proves the tight repaired harmonic-mean joint-measurability bound (joint_meas_harmonic_lower_bound, theorem1_joint_measurability_eq7) which recovers Eq. (7) verbatim whenever rowMaxOverlap is constant (including all qubit bases and MUBs, theorem1_joint_measurability_uniform_eq7), proves the concrete finite-dimensional pinching vs. uniform total-variation bound Eqs. (52)-(54) unconditionally, and proves Theorem 4 (Eq. 39), Theorem 2 (Eq. 10), and Corollary 1 from Stinespring continuity.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/1402.6711v1",
+    "version": "v1",
+    "sha256": "9fb4c4beec18d04bd77538c71d4c1bb7fb866b14e0ba4efca0af8afdb6edf046"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Secs. II, IV, Theorem 1, Eqs. (7), (32)-(36), pp. 2-3, 5-6",
+      "statement": "Any joint measurement approximating two finite-dimensional orthonormal-basis observables X and Z satisfies an operational joint-measurability uncertainty relation bounding the errors eps_X, eps_Z in terms of basis overlap compatibility (Theorem 1, Eq. 7; repaired generally via harmonic compatibility c_1_harm(X, Z) after refuting the non-uniform step in Eqs. 34-36 by an explicit Fin 3 counterexample, and matching Eq. 7 exactly for constant rowMaxOverlap including all qubit bases and MUBs).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Secs. III, V-VI, Theorem 4, Theorem 2, Corollary 1, Eqs. (8)-(10), (38)-(54), pp. 3-7",
+      "statement": "The pinching vs. uniform total-variation distance is bounded by sqrt(1 - c_2) (Eqs. 52-54), any approximate measurement apparatus with error eps_X has complementary channel within sqrt(2 eps_X) of the ideal measurement channel (Theorem 4, Eq. 39), yielding the error-disturbance tradeoff eps_X + sqrt(2 eps_X) + delta_Z >= r / c_1 (Theorem 2, Eq. 10) and complementary-channel information-leakage bound (Corollary 1).",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OperMeasUR14.ChannelDistModel.δ_nonneg",
+      "claims": [
+        "c002"
+      ],
+      "note": "Operational channel-distance model nonnegativity."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OperMeasUR14.ChannelDistModel.δ_symm",
+      "claims": [
+        "c002"
+      ],
+      "note": "Operational channel-distance model symmetry."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OperMeasUR14.ChannelDistModel.δ_triangle",
+      "claims": [
+        "c002"
+      ],
+      "note": "Operational channel-distance model triangle inequality."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OperMeasUR14.OrthoBasis.unitary_left",
+      "claims": [
+        "c001"
+      ],
+      "note": "Orthonormal-basis overlap and compatibility helper (OrthoBasis.unitary_left)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OperMeasUR14.OrthoBasis.unitary_right",
+      "claims": [
+        "c001"
+      ],
+      "note": "Orthonormal-basis overlap and compatibility helper (OrthoBasis.unitary_right)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OperMeasUR14.basisProj_herm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Orthonormal-basis overlap and compatibility helper (basisProj_herm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OperMeasUR14.basisProj_sum_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Orthonormal-basis overlap and compatibility helper (basisProj_sum_one)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OperMeasUR14.basisProj_trace_mul",
+      "claims": [
+        "c001"
+      ],
+      "note": "Orthonormal-basis overlap and compatibility helper (basisProj_trace_mul)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OperMeasUR14.c1CompatHarm_symm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Orthonormal-basis overlap and compatibility helper (c1CompatHarm_symm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OperMeasUR14.c1Compat_symm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Orthonormal-basis overlap and compatibility helper (c1Compat_symm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OperMeasUR14.c2Compat_le_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Orthonormal-basis overlap and compatibility helper (c2Compat_le_one)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OperMeasUR14.corollary1_complementary_leakage",
+      "claims": [
+        "c002"
+      ],
+      "note": "Corollary 1: complementary-channel leakage bound for faithful transmission."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OperMeasUR14.erratum_eq34_36_counterexample",
+      "claims": [
+        "c001"
+      ],
+      "note": "Formal Fin 3 counterexample refuting the reversed-minimum step in Eqs. (34)-(36) of arXiv:1402.6711v1: LHS = 5/9 < 2/3 = RHS."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OperMeasUR14.joint_meas_harmonic_lower_bound",
+      "claims": [
+        "c001"
+      ],
+      "note": "Unconditional repaired Choi lower bound (Eqs. 32-34 repaired via harmonic mean compatibility)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OperMeasUR14.mub_compat_values",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact compatibility values for mutually unbiased bases (MUBs)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OperMeasUR14.overlapSq_le_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Orthonormal-basis overlap and compatibility helper (overlapSq_le_one)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OperMeasUR14.overlapSq_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Orthonormal-basis overlap and compatibility helper (overlapSq_nonneg)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OperMeasUR14.overlapSq_sum_left",
+      "claims": [
+        "c001"
+      ],
+      "note": "Orthonormal-basis overlap and compatibility helper (overlapSq_sum_left)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OperMeasUR14.overlapSq_sum_right",
+      "claims": [
+        "c001"
+      ],
+      "note": "Orthonormal-basis overlap and compatibility helper (overlapSq_sum_right)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OperMeasUR14.overlapSq_symm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Orthonormal-basis overlap and compatibility helper (overlapSq_symm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OperMeasUR14.pinch_vs_uniform_tv_bound_eq52_54",
+      "claims": [
+        "c002"
+      ],
+      "note": "Eqs. (52)-(54): unconditional finite-dimensional pinching vs. uniform TV bound."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OperMeasUR14.rCompatHarm_eq_rCompat_of_const",
+      "claims": [
+        "c001"
+      ],
+      "note": "Orthonormal-basis overlap and compatibility helper (rCompatHarm_eq_rCompat_of_const)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OperMeasUR14.rCompatHarm_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Orthonormal-basis overlap and compatibility helper (rCompatHarm_nonneg)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OperMeasUR14.rowMaxOverlap_le_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Orthonormal-basis overlap and compatibility helper (rowMaxOverlap_le_one)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OperMeasUR14.rowMaxOverlap_pos",
+      "claims": [
+        "c001"
+      ],
+      "note": "Orthonormal-basis overlap and compatibility helper (rowMaxOverlap_pos)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OperMeasUR14.theorem1_joint_measurability_eq7",
+      "claims": [
+        "c001"
+      ],
+      "note": "Theorem 1 (Eq. 7) in repaired general harmonic-compatibility form."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OperMeasUR14.theorem1_joint_measurability_uniform_eq7",
+      "claims": [
+        "c001"
+      ],
+      "note": "Theorem 1 (Eq. 7) exact original formula whenever rowMaxOverlap is constant (all qubit bases and MUBs)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OperMeasUR14.theorem2_error_disturbance_eq10",
+      "claims": [
+        "c002"
+      ],
+      "note": "Theorem 2 (Eq. 10): operational error-disturbance tradeoff."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OperMeasUR14.theorem4_approx_meas_prepare_eq39",
+      "claims": [
+        "c002"
+      ],
+      "note": "Theorem 4 (Eq. 39): complementary channel of approximate measurement from Stinespring continuity."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [
+    {
+      "target": "JointLocMeas11",
+      "kind": "related",
+      "locator": "Sec. II",
+      "note": "Both establish operational joint-measurability and error-disturbance uncertainty relations."
+    },
+    {
+      "target": "DirectTestMUR15",
+      "kind": "related",
+      "locator": "Sec. III",
+      "note": "Both study operational error-disturbance tradeoffs for quantum measurement apparatuses."
+    }
+  ],
+  "coverage_claims": {
+    "math": {
+      "rank": "B",
+      "target": "Operational joint-measurability uncertainty relation Theorem 1 (Eq. 7, Eqs. 32-36), pinching vs. uniform total-variation bound Eqs. (52)-(54), approximate-measurement complementary channel Theorem 4 (Eq. 39), error-disturbance tradeoff Theorem 2 (Eq. 10), and complementary-channel leakage Corollary 1.",
+      "boundary": "Unconditionally proves the matrix-level pinching vs. uniform TV bound (Eqs. 52-54), discovers and formally proves an explicit Fin 3 counterexample refuting the paper's non-uniform minimum step in Eqs. (34)-(36) (LHS = 5/9 < 2/3 = RHS), and proves the tight repaired harmonic-compatibility Theorem 1 (which coincides verbatim with Eq. 7 whenever rowMaxOverlap is constant, including all qubit bases and MUBs). Operational channel distinguishability is modeled via an abstract metric interface ChannelDistModel and Kretschmann-Schlingemann-Werner Stinespring continuity is taken as an explicit hypothesis in Theorems 4, 2, and Corollary 1 rather than reproved in concrete diamond-norm form.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.OperMeasUR14.corollary1_complementary_leakage",
+          "coverage": "restricted",
+          "note": "Corollary 1 over ChannelDistModel."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.OperMeasUR14.erratum_eq34_36_counterexample",
+          "coverage": "full",
+          "note": "Explicit Fin 3 counterexample to Eqs. (34)-(36)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.OperMeasUR14.joint_meas_harmonic_lower_bound",
+          "coverage": "full",
+          "note": "Unconditional repaired Choi lower bound."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.OperMeasUR14.pinch_vs_uniform_tv_bound_eq52_54",
+          "coverage": "full",
+          "note": "Concrete matrix proof of Eqs. (52)-(54)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.OperMeasUR14.theorem1_joint_measurability_eq7",
+          "coverage": "full",
+          "note": "Theorem 1 repaired general form."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.OperMeasUR14.theorem1_joint_measurability_uniform_eq7",
+          "coverage": "full",
+          "note": "Theorem 1 exact Eq. (7) for constant rowMaxOverlap and MUBs."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.OperMeasUR14.theorem2_error_disturbance_eq10",
+          "coverage": "restricted",
+          "note": "Theorem 2 (Eq. 10) over ChannelDistModel."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.OperMeasUR14.theorem4_approx_meas_prepare_eq39",
+          "coverage": "restricted",
+          "note": "Theorem 4 (Eq. 39) from explicit Stinespring continuity hypothesis."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No asymptotic limit claims appear in the paper."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "92d8420e62188096cfe93226d0cf61a8704cc143"
+  }
+}

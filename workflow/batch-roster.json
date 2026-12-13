@@ -957,6 +957,136 @@
       "year": "2026",
       "locators": "Secs. II-VI, Theorems 1-2, Corollaries 1-2, Eqs. (8)-(66)",
       "target": "证明复内积空间 Buzano 不等式（Eq. 10）、3-向量 Gram 行列式与广义 Schwarz 不等式（Eqs. 11, 13）、Jensen 范数/平方范数不等式（Eqs. 17-21）、多观测量 SR/HR 与和式不确定关系（含 Eqs. 29/35 精确常数 1/64 与 1/12 修正）、Theorem 1（二维态空间非本征态永不无关联）、量子 Pearson 相关矩阵 CM(2)/CM(3) 行列式非负、Theorem 2（r_12=1 推 r_13=r_23）及 Corollary 2 传递性。"
+    },
+    {
+      "field": "D08",
+      "field_ordinal": 66,
+      "batch": 9,
+      "field_name": "不相容观测、联合可测性与不确定关系",
+      "paper_id": "StateIndepUR18",
+      "arxiv_id": "1709.03780",
+      "source_version": "1709.03780v2",
+      "source_url": "https://arxiv.org/pdf/1709.03780v2",
+      "qatlas_id": "qa_01m0qv67xg5tz0me7jwgge620g",
+      "doi": "10.1007/s11128-018-1855-4",
+      "source_pdf_sha256": "f79e211c031f2a36801a5c55624ee63c9f8d624ae5bc39ba7504070b0624ba1a",
+      "title": "State-independent Uncertainty Relations and Entanglement Detection",
+      "authors": [
+        "Chen Qian",
+        "Jun-Li Li",
+        "Cong-Feng Qiao"
+      ],
+      "year": "2018",
+      "locators": "Secs. 2-4, Theorem 1, Corollaries 1-4, Eqs. (5)-(33)",
+      "target": "在一般 SU(N) Bloch 标架中证明任意 M 个观测量方差和的态无关特征值上下界（Theorem 1, Eqs. 7-12）、qubit 显式上下界与 Horn 严格不等式（Corollaries 1-2, Eqs. 13-17）、完备正交观测量恒等式（Corollary 3, Eqs. 22-25）及可分态局域不确定关系与 Ky Fan 范数纠缠判据（Corollary 4, Eqs. 28-33）。"
+    },
+    {
+      "field": "D08",
+      "field_ordinal": 67,
+      "batch": 9,
+      "field_name": "不相容观测、联合可测性与不确定关系",
+      "paper_id": "GenMandelTamm96",
+      "arxiv_id": "quant-ph/9507004",
+      "source_version": "quant-ph/9507004v1",
+      "source_url": "https://arxiv.org/pdf/quant-ph/9507004v1",
+      "qatlas_id": "qa_01m0qvmkmn72bm7n1ajk2m4p1r",
+      "doi": "10.1006/aphy.1996.0040",
+      "source_pdf_sha256": "482e3791627364fa920ff531e95b901a7399d9e8fa0a1b2017957e1df5018b1c",
+      "title": "Generalized uncertainty relations: Theory, examples, and Lorentz invariance",
+      "authors": [
+        "Samuel L. Braunstein",
+        "Carlton M. Caves",
+        "G. J. Milburn"
+      ],
+      "year": "1996",
+      "locators": "Sec. 2, Eqs. (8)-(31)",
+      "target": "建立经典 Fisher 信息与单位校正 Cramér-Rao 界（含 N-副本 i.i.d. 可加性）、对称对数导数 SLD 与 Lyapunov 方程、量子 Fisher 信息线元三种等价形式、量子 Cramér-Rao 界 F(E) <= ds^2/dX^2、乘积态 QFI 可加性、酉演化 QFI 上界 <= 4 <(Delta h)^2>（纯态饱和）及 N-副本广义 Mandelstam-Tamm 不确定关系 <(delta X)^2> <(Delta h)^2> >= 1/(4N)。"
+    },
+    {
+      "field": "D08",
+      "field_ordinal": 68,
+      "batch": 9,
+      "field_name": "不相容观测、联合可测性与不确定关系",
+      "paper_id": "UnivMemEUR13",
+      "arxiv_id": "1302.1011",
+      "source_version": "1302.1011v1",
+      "source_url": "https://arxiv.org/pdf/1302.1011v1",
+      "qatlas_id": "qa_01m0qv2a8f849330zw58n3n76h",
+      "source_pdf_sha256": "5dd15a372f91d78296182fe065261419a6d8875fcf4afc0a811f0228da522132",
+      "title": "A universal, memory-assisted entropic uncertainty relation",
+      "authors": [
+        "Z.-H. Ma",
+        "C.-M. Yao",
+        "Z.-H. Chen",
+        "S. Severini",
+        "A. Serafini"
+      ],
+      "year": "2013",
+      "locators": "Sec. 2, Lemma 1, Theorem 1, Eqs. (6)-(12), Secs. 2.1.1-2.1.2",
+      "target": "无条件证明测量熵单调性 Lemma 1（Eqs. 6-9）、对接 DiscordUpper12 建立条件熵-Holevo-失协恒等式 Eq. (11) 与普适记忆-失协辅助熵不确定关系 Theorem 1（Eqs. 10, 12），并证明两比特与两 qutrit Werner 态相对 Berta 界与 Pati 界的严格紧致分离。"
+    },
+    {
+      "field": "D08",
+      "field_ordinal": 69,
+      "batch": 9,
+      "field_name": "不相容观测、联合可测性与不确定关系",
+      "paper_id": "QubitIncompNL25",
+      "arxiv_id": "2403.10564",
+      "source_version": "2403.10564v4",
+      "source_url": "https://arxiv.org/pdf/2403.10564v4",
+      "qatlas_id": "qa_01m0qvfve251wt1qcemd1h8xqj",
+      "doi": "10.1103/physrevlett.134.200201",
+      "source_pdf_sha256": "c1a4c9d37e0d596854d3d56cad3c43062639d00cdc898593fc829013bd9e23a1",
+      "title": "All incompatible measurements on qubits lead to multiparticle Bell nonlocality",
+      "authors": [
+        "Martin Plávala",
+        "Otfried Gühne",
+        "Marco Túlio Quintino"
+      ],
+      "year": "2025",
+      "locators": "Defs. 1-2, 5, Theorems 3-4, Corollary 6, Appendices B-C, F",
+      "target": "形式化多体 Bell 局域性与可分映射等价（Prop. C.1）、联合可测蕴含多体 Bell 局域、测量不相容与非完全正/局域纠缠湮灭映射引理（Lemmas B.1, B.2, B.4）、任意维 Theorem 3 与量子比特全不相容测量多体非局域性 Theorem 4、可见度阈值单调性与极限 Corollary 6（lim_{k->inf} eta_Bell^(k) = eta_JM）及 Appendix F Pauli X/Z CHSH 精确 Tsirelson 界与阈值 eta > 2^{-1/4}。"
+    },
+    {
+      "field": "D08",
+      "field_ordinal": 71,
+      "batch": 9,
+      "field_name": "不相容观测、联合可测性与不确定关系",
+      "paper_id": "OperMeasUR14",
+      "arxiv_id": "1402.6711",
+      "source_version": "1402.6711v1",
+      "source_url": "https://arxiv.org/pdf/1402.6711v1",
+      "qatlas_id": "qa_01m0qv359kxs9htkd029xkcerf",
+      "source_pdf_sha256": "9fb4c4beec18d04bd77538c71d4c1bb7fb866b14e0ba4efca0af8afdb6edf046",
+      "title": "Operationally-Motivated Uncertainty Relations for Joint Measurability and the Error-Disturbance Tradeoff",
+      "authors": [
+        "Joseph M. Renes",
+        "Volkher B. Scholz"
+      ],
+      "year": "2014",
+      "locators": "Secs. II-VI, Theorems 1-2, 4, Corollary 1, Eqs. (7)-(10), (34)-(39), (52)-(54)",
+      "target": "证明操作区分度与联合可测性不确定关系 Theorem 1（揭示并给出原文 Eqs. 34-36 反向最小值步骤的 Fin 3 显式反例，同时证明修正调和均值下界及均匀重叠/MUB 原式 Eq. 7）、pinch 与均匀态 TV 界 Eqs. (52)-(54)、Stinespring 连续性误差-扰动 Theorem 4 (Eq. 39)、Theorem 2 (Eq. 10) 与互补通道信息泄露推论 Corollary 1。"
+    },
+    {
+      "field": "D08",
+      "field_ordinal": 72,
+      "batch": 9,
+      "field_name": "不相容观测、联合可测性与不确定关系",
+      "paper_id": "StatePolyUR24",
+      "arxiv_id": "2310.00612",
+      "source_version": "2310.00612v4",
+      "source_url": "https://arxiv.org/pdf/2310.00612v4",
+      "qatlas_id": "qa_01m0qvf68a0hvazr2snm0zs5ka",
+      "doi": "10.1103/physrevlett.132.200202",
+      "source_pdf_sha256": "bdbe5efd6d9a1b4dc16bcc32df60a0901b14f8307bbee6db0320345ae02f86cd",
+      "title": "Uncertainty relations from state polynomial optimization",
+      "authors": [
+        "Moisés Bermejo Morán",
+        "Felix Huber"
+      ],
+      "year": "2024",
+      "locators": "Eqs. (1)-(17), (22)-(24), Tables I-II",
+      "target": "证明反交换图方差和恒等式、团 SOS 上界、独立集下界 alpha(G) <= beta(G)、Lovasz theta 1-阶松弛与一般 k-阶单调 SDP 层次 beta <= ... <= theta_{k+1} <= theta_k <= ... <= theta_1 = theta（Eqs. 1-17）、非 Hermitian 算符复-实 PSD 块嵌入等价（Eq. 22）、任意奇圈 C_{2m+1} 精确上界 m（Eq. 23）、五边形严格分离 beta(C_5) <= 2 < sqrt(5) <= theta(C_5)（Tables I-II）及纠缠见证 Eq. (24)。"
     }
   ]
 }

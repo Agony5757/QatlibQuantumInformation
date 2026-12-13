@@ -1,0 +1,102 @@
+{
+  "batch": 9,
+  "field": "D08",
+  "field_name": "不相容观测、联合可测性与不确定关系",
+  "ordinal_range": [65, 72],
+  "short_term_plan_issue": 20,
+  "screened_at_main": "ac3f9996f3ac8a1821aec8f7601f528bb13dc408",
+  "entries": [
+    {
+      "field_ordinal": 65,
+      "arxiv_id": "2603.07293",
+      "source_version": "2603.07293v1",
+      "qatlas_id": "qa_01m0qvm7xtjfne3mc62s9mhjqa",
+      "doi": "10.1590/1806-9126-rbef-2025-0252",
+      "title": "Uncertainty relations: a small zoo of remarkable inequalities discovered since 1927",
+      "source_pdf_sha256": "5462f13dc2f17621480f63979375960cdc5b826825f37a761264d22000921a8e",
+      "decision": "screened_out",
+      "reason": "综述/回顾论文（Dodonov 2026 mini-review；原文摘要明确陈述 'A concise review of various mathematical formulations of the uncertainty relations in quantum mechanics discovered since 1927 is given'）。"
+    },
+    {
+      "field_ordinal": 66,
+      "arxiv_id": "1709.03780",
+      "source_version": "1709.03780v2",
+      "qatlas_id": "qa_01m0qv67xg5tz0me7jwgge620g",
+      "doi": "10.1007/s11128-018-1855-4",
+      "title": "State-independent Uncertainty Relations and Entanglement Detection",
+      "source_pdf_sha256": "f79e211c031f2a36801a5c55624ee63c9f8d624ae5bc39ba7504070b0624ba1a",
+      "decision": "admitted",
+      "paper_id": "StateIndepUR18",
+      "reason": "在 SU(N) Bloch 表示中严格证明任意 M 个观测量方差和的态无关上下界（Theorem 1, Eqs. 7-12）、qubit 特征值上下界与 Horn 严格不等式（Corollaries 1-2）、完备正交观测量恒等式（Corollary 3）及可分态局域不确定关系与 Ky Fan 范数纠缠判据（Corollary 4, Eqs. 28-33）。"
+    },
+    {
+      "field_ordinal": 67,
+      "arxiv_id": "quant-ph/9507004",
+      "source_version": "quant-ph/9507004v1",
+      "qatlas_id": "qa_01m0qvmkmn72bm7n1ajk2m4p1r",
+      "doi": "10.1006/aphy.1996.0040",
+      "title": "Generalized uncertainty relations: Theory, examples, and Lorentz invariance",
+      "source_pdf_sha256": "482e3791627364fa920ff531e95b901a7399d9e8fa0a1b2017957e1df5018b1c",
+      "decision": "admitted",
+      "paper_id": "GenMandelTamm96",
+      "reason": "经典量子估计理论论文（Braunstein-Caves-Milburn, Ann. Phys. 1996）：建立对称对数导数（SLD）、量子 Fisher 信息、经典/量子 Cramér-Rao 界及生成元驱动的广义 Mandelstam-Tamm 不确定关系与 N 副本可加性。"
+    },
+    {
+      "field_ordinal": 68,
+      "arxiv_id": "1302.1011",
+      "source_version": "1302.1011v1",
+      "qatlas_id": "qa_01m0qv2a8f849330zw58n3n76h",
+      "title": "A universal, memory-assisted entropic uncertainty relation",
+      "source_pdf_sha256": "5dd15a372f91d78296182fe065261419a6d8875fcf4afc0a811f0228da522132",
+      "decision": "admitted",
+      "paper_id": "UnivMemEUR13",
+      "reason": "严格证明普适（与观测量无关）的量子记忆与失协辅助熵不确定关系 Lemma 1 与 Theorem 1（S(X|B)+S(Z|B) >= 2 S(A|B) + 2 D_A(rho_AB)），并与已有 DiscordUpper12 量子失协定义直接衔接。"
+    },
+    {
+      "field_ordinal": 69,
+      "arxiv_id": "2403.10564",
+      "source_version": "2403.10564v4",
+      "qatlas_id": "qa_01m0qvfve251wt1qcemd1h8xqj",
+      "doi": "10.1103/physrevlett.134.200201",
+      "title": "All incompatible measurements on qubits lead to multiparticle Bell nonlocality",
+      "source_pdf_sha256": "c1a4c9d37e0d596854d3d56cad3c43062639d00cdc898593fc829013bd9e23a1",
+      "decision": "admitted",
+      "paper_id": "QubitIncompNL25",
+      "reason": "PRL 2025 核心结果：建立多体 Bell 局域性与 GPT 可分映射等价、测量不相容与纠缠湮灭正映射联系、k-体 Bell 联合可测性单调性与极限（Theorems 3-4, Corollary 6）及 Pauli 测量精确两体可见度界（Appendix F）。"
+    },
+    {
+      "field_ordinal": 70,
+      "arxiv_id": "2104.02848",
+      "source_version": "2104.02848v2",
+      "qatlas_id": "qa_01m0qvav0ypw56k7xsxnafzgfg",
+      "doi": "10.1016/j.physleta.2022.128105",
+      "title": "Experimental test of the majorization uncertainty relation with mixed states",
+      "source_pdf_sha256": "ba0af763ffbf95bf59ec2a9cea2264a4688695c63a4c7a2e4d9f464338960a5a",
+      "decision": "screened_out",
+      "reason": "纯光学实验验证论文：利用线性光学装置制备不同混合度的量子态实验检验既有三观测量主化不确定关系，无新原创数学定理。"
+    },
+    {
+      "field_ordinal": 71,
+      "arxiv_id": "1402.6711",
+      "source_version": "1402.6711v1",
+      "qatlas_id": "qa_01m0qv359kxs9htkd029xkcerf",
+      "title": "Operationally-Motivated Uncertainty Relations for Joint Measurability and the Error-Disturbance Tradeoff",
+      "source_pdf_sha256": "9fb4c4beec18d04bd77538c71d4c1bb7fb866b14e0ba4efca0af8afdb6edf046",
+      "decision": "admitted",
+      "paper_id": "OperMeasUR14",
+      "reason": "基于操作区分度与 Stinespring 连续性严格证明有限维联合可测性不确定关系（Theorem 1, Eq. 7）、误差-扰动权衡（Theorem 2 & Theorem 4, Eqs. 8-10）及互补通道信息泄露推论（Corollary 1）。"
+    },
+    {
+      "field_ordinal": 72,
+      "arxiv_id": "2310.00612",
+      "source_version": "2310.00612v4",
+      "qatlas_id": "qa_01m0qvf68a0hvazr2snm0zs5ka",
+      "doi": "10.1103/physrevlett.132.200202",
+      "title": "Uncertainty relations from state polynomial optimization",
+      "source_pdf_sha256": "bdbe5efd6d9a1b4dc16bcc32df60a0901b14f8307bbee6db0320345ae02f86cd",
+      "decision": "admitted",
+      "paper_id": "StatePolyUR24",
+      "reason": "PRL 2024 态多项式优化不确定关系：证明反交换图独立数下界、1-阶 Lovász 界与 k-阶单调 SDP 松弛层次（Eqs. 3-17）、五边形图 C_5 严格分离（beta = theta_2 = 2 < sqrt(5) <= theta_1）及非 Hermitian 算符的复-实正半定嵌入等价（Eq. 22）。"
+    }
+  ]
+}

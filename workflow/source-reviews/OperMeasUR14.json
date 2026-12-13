@@ -1,0 +1,71 @@
+{
+  "paper_id": "OperMeasUR14",
+  "source_sha256": "9fb4c4beec18d04bd77538c71d4c1bb7fb866b14e0ba4efca0af8afdb6edf046",
+  "library_commit": "92d8420e62188096cfe93226d0cf61a8704cc143",
+  "dimensions": {
+    "math": {
+      "target": "Operational joint-measurability uncertainty relation Theorem 1 (Eq. 7, Eqs. 32-36), pinching vs. uniform total-variation bound Eqs. (52)-(54), approximate-measurement complementary channel Theorem 4 (Eq. 39), error-disturbance tradeoff Theorem 2 (Eq. 10), and complementary-channel leakage Corollary 1.",
+      "boundary": "Unconditionally proves the matrix-level pinching vs. uniform TV bound (Eqs. 52-54), discovers and formally proves an explicit Fin 3 counterexample refuting the paper's non-uniform minimum step in Eqs. (34)-(36) (LHS = 5/9 < 2/3 = RHS), and proves the tight repaired harmonic-compatibility Theorem 1 (which coincides verbatim with Eq. 7 whenever rowMaxOverlap is constant, including all qubit bases and MUBs). Operational channel distinguishability is modeled via an abstract metric interface ChannelDistModel and Kretschmann-Schlingemann-Werner Stinespring continuity is taken as an explicit hypothesis in Theorems 4, 2, and Corollary 1 rather than reproved in concrete diamond-norm form.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "note": "Repaired Theorem 1 proved unconditionally (recovering exact Eq. 7 for constant rowMaxOverlap / MUBs / qubits) together with a formal Fin 3 counterexample to the erroneous step in Eqs. (34)-(36).",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.OperMeasUR14.erratum_eq34_36_counterexample": {
+              "coverage": "full",
+              "note": "Explicit Fin 3 counterexample to Eqs. (34)-(36)."
+            },
+            "QatlibQuantumInformation.Papers.OperMeasUR14.joint_meas_harmonic_lower_bound": {
+              "coverage": "full",
+              "note": "Unconditional repaired Choi lower bound."
+            },
+            "QatlibQuantumInformation.Papers.OperMeasUR14.theorem1_joint_measurability_eq7": {
+              "coverage": "full",
+              "note": "Theorem 1 repaired general form."
+            },
+            "QatlibQuantumInformation.Papers.OperMeasUR14.theorem1_joint_measurability_uniform_eq7": {
+              "coverage": "full",
+              "note": "Theorem 1 exact Eq. (7) for constant rowMaxOverlap and MUBs."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "substantial",
+          "note": "Eqs. (52)-(54) are proved unconditionally on concrete matrices; Theorems 4, 2, and Corollary 1 are derived over the abstract ChannelDistModel assuming Stinespring continuity as an explicit hypothesis.",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.OperMeasUR14.pinch_vs_uniform_tv_bound_eq52_54": {
+              "coverage": "full",
+              "note": "Concrete matrix proof of Eqs. (52)-(54)."
+            },
+            "QatlibQuantumInformation.Papers.OperMeasUR14.theorem4_approx_meas_prepare_eq39": {
+              "coverage": "restricted",
+              "note": "Theorem 4 (Eq. 39) from explicit Stinespring continuity hypothesis."
+            },
+            "QatlibQuantumInformation.Papers.OperMeasUR14.theorem2_error_disturbance_eq10": {
+              "coverage": "restricted",
+              "note": "Theorem 2 (Eq. 10) over ChannelDistModel."
+            },
+            "QatlibQuantumInformation.Papers.OperMeasUR14.corollary1_complementary_leakage": {
+              "coverage": "restricted",
+              "note": "Corollary 1 over ChannelDistModel."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "No asymptotic limit claims appear in the paper."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  }
+}
