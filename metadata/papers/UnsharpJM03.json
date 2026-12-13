@@ -1,0 +1,386 @@
+{
+  "id": "UnsharpJM03",
+  "cite_key": "UnsharpJM03",
+  "title": "Uncertainty reconciles complementarity with joint measurability",
+  "authors": [
+    "Paul Busch",
+    "Christopher R. Shilladay"
+  ],
+  "year": "2003",
+  "arxiv_id": "quant-ph/0207081",
+  "doi": "10.1103/physreva.68.034102",
+  "venue": "Physical Review A 68, 034102 (2003); arXiv:quant-ph/0207081v2",
+  "summary": "Constructs an explicit two-qubit entangled-probe 4-effect joint POVM realizing simultaneous unsharp measurements of complementary qubit spin observables (Eqs. 1-8), proves the exact sharpness/contrast identity C_3^2 = (1 - C_1^2)(1 - C_2^2) (Eq. 9), intrinsic unsharpness variance decomposition (Eq. 10), and complementarity-unsharpness payoff U_1 + U_3 >= 1 (Eqs. 11-13), and proves the necessary and sufficient unbiased qubit coexistence criterion |a + b|/2 + |a - b|/2 <= 1 with orthogonal specialization |a|^2 + |b|^2 <= 1 (Eq. 14) bridged to Concepts.POVM.JointMeasurability.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/quant-ph/0207081v2",
+    "version": "v2",
+    "sha256": "78ceccfe5bd8d2dee9d7414aa6f9148655e98c9fc317feebacea7c9261ddb37c"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (1)-(8), pp. 1-3",
+      "statement": "The entangled-probe coupling defines a valid 4-effect joint POVM whose marginals realize unsharp qubit spin observables along complementary axes (Eqs. 1-7), and sharpness of one marginal trivializes the complementary marginal (Eq. 8).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eqs. (9)-(13), pp. 3-4",
+      "statement": "The probe marginal contrasts obey C_3^2 = (1 - C_1^2)(1 - C_2^2) (Eq. 9), the unsharp observable variance splits into sharp variance plus intrinsic unsharpness (Eq. 10), and complementary unsharpness satisfies the Heisenberg payoff U_1 + U_3 >= 1 (Eqs. 11-13).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Eq. (14), p. 4",
+      "statement": "Two unbiased qubit effects with Bloch vectors a, b are jointly measurable iff |a + b|/2 + |a - b|/2 <= 1, reducing for orthogonal vectors to |a|^2 + |b|^2 <= 1 (Eq. 14).",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.SchemeParams.contrast_identity_eq9",
+      "claims": [
+        "c002"
+      ],
+      "note": "Contrast identity / intrinsic unsharpness variance decomposition / payoff (SchemeParams.contrast_identity_eq9)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.SchemeParams.contrast_unsharpness_payoff_eq11_13",
+      "claims": [
+        "c002"
+      ],
+      "note": "Contrast identity / intrinsic unsharpness variance decomposition / payoff (SchemeParams.contrast_unsharpness_payoff_eq11_13)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.SchemeParams.marginal1_eq5",
+      "claims": [
+        "c001"
+      ],
+      "note": "Two-qubit entangled-probe joint POVM construction and marginals Eqs. (1)-(8) (SchemeParams.marginal1_eq5)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.SchemeParams.marginal1_prob_eq6",
+      "claims": [
+        "c001"
+      ],
+      "note": "Two-qubit entangled-probe joint POVM construction and marginals Eqs. (1)-(8) (SchemeParams.marginal1_prob_eq6)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.SchemeParams.marginal1_variance_decomp_eq10",
+      "claims": [
+        "c002"
+      ],
+      "note": "Contrast identity / intrinsic unsharpness variance decomposition / payoff (SchemeParams.marginal1_variance_decomp_eq10)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.SchemeParams.marginal2_eq5",
+      "claims": [
+        "c001"
+      ],
+      "note": "Two-qubit entangled-probe joint POVM construction and marginals Eqs. (1)-(8) (SchemeParams.marginal2_eq5)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.SchemeParams.marginal3_eq5",
+      "claims": [
+        "c001"
+      ],
+      "note": "Two-qubit entangled-probe joint POVM construction and marginals Eqs. (1)-(8) (SchemeParams.marginal3_eq5)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.SchemeParams.marginal3_prob_eq7",
+      "claims": [
+        "c001"
+      ],
+      "note": "Two-qubit entangled-probe joint POVM construction and marginals Eqs. (1)-(8) (SchemeParams.marginal3_prob_eq7)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.SchemeParams.phase_eq_exp",
+      "claims": [
+        "c001"
+      ],
+      "note": "Two-qubit entangled-probe joint POVM construction and marginals Eqs. (1)-(8) (SchemeParams.phase_eq_exp)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.SchemeParams.probeIsometry_isometry",
+      "claims": [
+        "c001"
+      ],
+      "note": "Two-qubit entangled-probe joint POVM construction and marginals Eqs. (1)-(8) (SchemeParams.probeIsometry_isometry)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.SchemeParams.schemeEffect_eq_pullback_eq4",
+      "claims": [
+        "c001"
+      ],
+      "note": "Two-qubit entangled-probe joint POVM construction and marginals Eqs. (1)-(8) (SchemeParams.schemeEffect_eq_pullback_eq4)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.SchemeParams.schemeEffect_posSemidef",
+      "claims": [
+        "c001"
+      ],
+      "note": "Two-qubit entangled-probe joint POVM construction and marginals Eqs. (1)-(8) (SchemeParams.schemeEffect_posSemidef)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.SchemeParams.schemeEffect_sum_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Two-qubit entangled-probe joint POVM construction and marginals Eqs. (1)-(8) (SchemeParams.schemeEffect_sum_one)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.SchemeParams.sharp_marginal_trivializes_complementary_eq8",
+      "claims": [
+        "c001"
+      ],
+      "note": "Two-qubit entangled-probe joint POVM construction and marginals Eqs. (1)-(8) (SchemeParams.sharp_marginal_trivializes_complementary_eq8)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.SchemeParams.vecO_normSq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Two-qubit entangled-probe joint POVM construction and marginals Eqs. (1)-(8) (SchemeParams.vecO_normSq)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.SchemeParams.vecP_normSq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Two-qubit entangled-probe joint POVM construction and marginals Eqs. (1)-(8) (SchemeParams.vecP_normSq)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.herm_eq_qubitOp_bloch",
+      "claims": [
+        "c003"
+      ],
+      "note": "Unbiased qubit coexistence criterion and Bloch-ball operator geometry (herm_eq_qubitOp_bloch)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.orthogonal_qubit_jointlyMeasurable_iff_eq14",
+      "claims": [
+        "c003"
+      ],
+      "note": "Unbiased qubit coexistence criterion and Bloch-ball operator geometry (orthogonal_qubit_jointlyMeasurable_iff_eq14)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.pauliDot_herm",
+      "claims": [
+        "c003"
+      ],
+      "note": "Unbiased qubit coexistence criterion and Bloch-ball operator geometry (pauliDot_herm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.posSemidef_r3Norm_blochVec_le",
+      "claims": [
+        "c003"
+      ],
+      "note": "Unbiased qubit coexistence criterion and Bloch-ball operator geometry (posSemidef_r3Norm_blochVec_le)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.qubitOp_blochScalar",
+      "claims": [
+        "c003"
+      ],
+      "note": "Unbiased qubit coexistence criterion and Bloch-ball operator geometry (qubitOp_blochScalar)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.qubitOp_blochVec",
+      "claims": [
+        "c003"
+      ],
+      "note": "Unbiased qubit coexistence criterion and Bloch-ball operator geometry (qubitOp_blochVec)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.qubitOp_herm",
+      "claims": [
+        "c003"
+      ],
+      "note": "Unbiased qubit coexistence criterion and Bloch-ball operator geometry (qubitOp_herm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.qubitOp_posSemidef_iff",
+      "claims": [
+        "c003"
+      ],
+      "note": "Unbiased qubit coexistence criterion and Bloch-ball operator geometry (qubitOp_posSemidef_iff)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.qubitOp_trace",
+      "claims": [
+        "c003"
+      ],
+      "note": "Unbiased qubit coexistence criterion and Bloch-ball operator geometry (qubitOp_trace)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.r3NormSq_nonneg",
+      "claims": [
+        "c003"
+      ],
+      "note": "Unbiased qubit coexistence criterion and Bloch-ball operator geometry (r3NormSq_nonneg)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.r3Norm_neg",
+      "claims": [
+        "c003"
+      ],
+      "note": "Unbiased qubit coexistence criterion and Bloch-ball operator geometry (r3Norm_neg)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.r3Norm_nonneg",
+      "claims": [
+        "c003"
+      ],
+      "note": "Unbiased qubit coexistence criterion and Bloch-ball operator geometry (r3Norm_nonneg)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.r3Norm_smul_nonneg",
+      "claims": [
+        "c003"
+      ],
+      "note": "Unbiased qubit coexistence criterion and Bloch-ball operator geometry (r3Norm_smul_nonneg)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.r3Norm_sq",
+      "claims": [
+        "c003"
+      ],
+      "note": "Unbiased qubit coexistence criterion and Bloch-ball operator geometry (r3Norm_sq)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.r3Norm_triangle",
+      "claims": [
+        "c003"
+      ],
+      "note": "Unbiased qubit coexistence criterion and Bloch-ball operator geometry (r3Norm_triangle)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.trace_mul_qubitOp",
+      "claims": [
+        "c003"
+      ],
+      "note": "Unbiased qubit coexistence criterion and Bloch-ball operator geometry (trace_mul_qubitOp)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.unbiased_qubit_concepts_jointlyMeasurable",
+      "claims": [
+        "c003"
+      ],
+      "note": "Unbiased qubit coexistence criterion and Bloch-ball operator geometry (unbiased_qubit_concepts_jointlyMeasurable)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.unbiased_qubit_jointlyMeasurable_iff",
+      "claims": [
+        "c003"
+      ],
+      "note": "Unbiased qubit coexistence criterion and Bloch-ball operator geometry (unbiased_qubit_jointlyMeasurable_iff)."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [
+    {
+      "target": "JointMeasEUR15",
+      "kind": "related",
+      "locator": "Eq. (14)",
+      "note": "Both formalize unbiased qubit joint measurability and unsharp spin coexistence."
+    }
+  ],
+  "coverage_claims": {
+    "math": {
+      "rank": "A",
+      "target": "Two-qubit entangled-probe 4-effect joint POVM and marginal equations (Eqs. 1-8), contrast identity and complementarity-unsharpness payoff (Eqs. 9-13), and necessary and sufficient unbiased qubit coexistence criterion with orthogonal specialization (Eq. 14).",
+      "boundary": "All mathematical identities, inequalities, and coexistence iff characterizations in the paper (Eqs. 1-14) are proved unconditionally in 2-dimensional complex Hilbert space and connected to QatlibQuantumInformation.Concepts.POVM.JointMeasurability.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.SchemeParams.contrast_identity_eq9",
+          "coverage": "full",
+          "note": "Contrast identity Eq. (9)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.SchemeParams.contrast_unsharpness_payoff_eq11_13",
+          "coverage": "full",
+          "note": "Complementarity-unsharpness payoff Eqs. (11)-(13)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.SchemeParams.marginal1_eq5",
+          "coverage": "full",
+          "note": "Marginal 1 Eq. (5)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.SchemeParams.marginal1_variance_decomp_eq10",
+          "coverage": "full",
+          "note": "Intrinsic unsharpness variance decomposition Eq. (10)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.SchemeParams.marginal3_eq5",
+          "coverage": "full",
+          "note": "Marginal 3 Eq. (5)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.SchemeParams.probeIsometry_isometry",
+          "coverage": "full",
+          "note": "Entangled probe isometry Eqs. (1)-(3)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.SchemeParams.schemeEffect_eq_pullback_eq4",
+          "coverage": "full",
+          "note": "4-effect joint POVM pullback Eq. (4)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.SchemeParams.schemeEffect_posSemidef",
+          "coverage": "full",
+          "note": "Effect positivity."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.SchemeParams.schemeEffect_sum_one",
+          "coverage": "full",
+          "note": "POVM completeness."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.SchemeParams.sharp_marginal_trivializes_complementary_eq8",
+          "coverage": "full",
+          "note": "Complementarity trivialization Eq. (8)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.orthogonal_qubit_jointlyMeasurable_iff_eq14",
+          "coverage": "full",
+          "note": "Orthogonal specialization Eq. (14)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.unbiased_qubit_concepts_jointlyMeasurable",
+          "coverage": "full",
+          "note": "Bridge to Concepts.POVM.JointMeasurability."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.UnsharpJM03.unbiased_qubit_jointlyMeasurable_iff",
+          "coverage": "full",
+          "note": "General unbiased qubit coexistence iff."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No asymptotic scaling claims appear in the paper (fixed 2D qubit system)."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No gate-level quantum circuit synthesis claims appear in the paper."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "No quantum resource cost claims appear in the paper."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "fe2a9afe364321cd60dc9a0da697eacce996881f"
+  }
+}

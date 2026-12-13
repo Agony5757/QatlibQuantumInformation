@@ -1,0 +1,97 @@
+{
+  "paper_id": "OpenDynUR24",
+  "source_sha256": "af455795298fab4aef939a0ce6dfd9e727d065df5d55317988a954193496ca83",
+  "library_commit": "fe2a9afe364321cd60dc9a0da697eacce996881f",
+  "dimensions": {
+    "math": {
+      "target": "Pure-state Robertson/Maccone-Pati/Robertson-Schrödinger URs and projector identities (Eqs. 1, 21-22, 36, 41), Table 1 open-dynamics TURs and QSLs with tightening hierarchy (Eqs. 18-19, 30-31, 34-35, 38, 40, 42-43), closed-system Mandelstam-Tamm limit (Eqs. 2, 44), and bosonic Fock-space scaled-cMPS derivation of Var(H_eff) = B(t)/(4t^2) (Eqs. 5-17).",
+      "boundary": "All pure-state uncertainty relations (Eqs. 1, 21-22, 36, 41), all Table 1 TUR/QSL bounds and tightening inequalities (Eqs. 18-19, 30-31, 34-35, 38, 40, 42-43), and the closed-system Mandelstam-Tamm limit (Eqs. 2, 44) are proved unconditionally given the ScaledCMPSInstant representation (`hVarH : variance H Ψ = B / (4 * t^2)`). The infinite-dimensional bosonic Fock-space cMPS construction deriving `hVarH` from Lindblad jump operators (Secs. 2.1-2.2, Eqs. 5-17) remains open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.OpenDynUR24.robertson_eq1": {
+              "coverage": "full",
+              "note": "Robertson UR Eq. (1)."
+            },
+            "QatlibQuantumInformation.Papers.OpenDynUR24.maccone_pati_sum_eq21": {
+              "coverage": "full",
+              "note": "Maccone-Pati sum UR Eq. (21)."
+            },
+            "QatlibQuantumInformation.Papers.OpenDynUR24.maccone_pati_prod_eq22": {
+              "coverage": "full",
+              "note": "Maccone-Pati product UR Eq. (22)."
+            },
+            "QatlibQuantumInformation.Papers.OpenDynUR24.robertson_schrodinger_eq36": {
+              "coverage": "full",
+              "note": "Robertson-Schrödinger UR Eq. (36)."
+            },
+            "QatlibQuantumInformation.Papers.OpenDynUR24.ketProj_identities": {
+              "coverage": "full",
+              "note": "Initial-state projector identities Eq. (41)."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.OpenDynUR24.robertson_tur_eq18": {
+              "coverage": "full",
+              "note": "Robertson TUR Eq. (18)."
+            },
+            "QatlibQuantumInformation.Papers.OpenDynUR24.maccone_pati_sum_tur_eq30": {
+              "coverage": "full",
+              "note": "Maccone-Pati sum TUR Eq. (30)."
+            },
+            "QatlibQuantumInformation.Papers.OpenDynUR24.maccone_pati_prod_tur_eq31": {
+              "coverage": "full",
+              "note": "Maccone-Pati product TUR Eq. (31)."
+            },
+            "QatlibQuantumInformation.Papers.OpenDynUR24.robertson_schrodinger_tur_eq38_eq40": {
+              "coverage": "full",
+              "note": "Robertson-Schrödinger TUR Eqs. (38), (40)."
+            },
+            "QatlibQuantumInformation.Papers.OpenDynUR24.qsl_instantaneous_rates_eq19_eq34_eq42": {
+              "coverage": "full",
+              "note": "Instantaneous QSL rates Eqs. (19), (34), (42)."
+            },
+            "QatlibQuantumInformation.Papers.OpenDynUR24.qsl_integral_tightening_eq34_eq42": {
+              "coverage": "full",
+              "note": "Integrated QSLs and tightening Eqs. (34)-(35), (42)-(43)."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.OpenDynUR24.closed_limit_mandelstam_tamm_eq2_eq44": {
+              "coverage": "full",
+              "note": "Closed-system Mandelstam-Tamm limit Eqs. (2), (44)."
+            }
+          }
+        },
+        "c004": {
+          "core": false,
+          "extent": "open",
+          "evidence": {},
+          "note": "Infinite-dimensional bosonic Fock-space cMPS derivation of Var(H_eff) = B(t)/(4t^2) from Lindblad master equations is abstracted in ScaledCMPSInstant."
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "No asymptotic scaling theorems appear in the paper (finite evolution interval [0, tau])."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No quantum gate/qubit resource cost analysis appears in the paper."
+    }
+  }
+}

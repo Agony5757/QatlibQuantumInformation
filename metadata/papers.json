@@ -351,6 +351,26 @@
     "title": "A Tight High-Order Entropic Quantum Uncertainty Relation With Applications",
     "year": "2007"
   },
+  "IncompDisturb24": {
+    "arxiv_id": "2305.16931",
+    "authors": [
+      "Marco Erba",
+      "Paolo Perinotti",
+      "Davide Rolino",
+      "Alessandro Tosini"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "doi": "10.1103/physreva.109.022239",
+    "file": "metadata/papers/IncompDisturb24.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.IncompDisturb24.IncompatibilityVsDisturbance"
+    ],
+    "supplemental_results": 0,
+    "theorems": 41,
+    "title": "Measurement incompatibility is strictly stronger than disturbance",
+    "year": "2024"
+  },
   "IncompatGMS26": {
     "arxiv_id": "2603.25345",
     "authors": [
@@ -463,6 +483,44 @@
     "title": "Joint measurability structures realizable with qubit measurements: incompatibility via marginal surgery",
     "year": "2020"
   },
+  "MetricUR13": {
+    "arxiv_id": "1010.3007",
+    "authors": [
+      "Omar Fawzi",
+      "Patrick Hayden",
+      "Pranab Sen"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "doi": "10.1145/2518131",
+    "file": "metadata/papers/MetricUR13.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.MetricUR13.MetricUncertaintyLocking"
+    ],
+    "supplemental_results": 0,
+    "theorems": 41,
+    "title": "From Low-Distortion Norm Embeddings to Explicit Uncertainty Relations and Efficient Information Locking",
+    "year": "2013"
+  },
+  "MultiMeasEUR15": {
+    "arxiv_id": "1410.5177",
+    "authors": [
+      "Shang Liu",
+      "Liang-Zhu Mu",
+      "Heng Fan"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "doi": "10.1103/physreva.91.042133",
+    "file": "metadata/papers/MultiMeasEUR15.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.MultiMeasEUR15.MultipleMeasurementEUR"
+    ],
+    "supplemental_results": 0,
+    "theorems": 49,
+    "title": "Entropic uncertainty relations for multiple measurements",
+    "year": "2015"
+  },
   "MultiQMAEUR23": {
     "arxiv_id": "2307.13202",
     "authors": [
@@ -497,6 +555,24 @@
     "theorems": 45,
     "title": "Measurement Incompatibility Based In-equivalence Between Bell and Network Nonlocality",
     "year": "2025"
+  },
+  "OpenDynUR24": {
+    "arxiv_id": "2402.09680",
+    "authors": [
+      "Tomohiro Nishiyama",
+      "Yoshihiko Hasegawa"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "doi": "10.1088/1751-8121/ad79cd",
+    "file": "metadata/papers/OpenDynUR24.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.OpenDynUR24.OpenDynUncertainty"
+    ],
+    "supplemental_results": 0,
+    "theorems": 41,
+    "title": "Tradeoff relations in open quantum dynamics via Robertson, Maccone-Pati, and Robertson-Schrödinger uncertainty relations",
+    "year": "2024"
   },
   "OperMeasUR14": {
     "arxiv_id": "1402.6711",
@@ -855,6 +931,26 @@
     "title": "Trivializing Entropic Uncertainty Relations via Quantum Walks",
     "year": "2023"
   },
+  "UnifiedUR18": {
+    "arxiv_id": "1803.08720",
+    "authors": [
+      "Xiao Zheng",
+      "Shao-Qiang Ma",
+      "Guo-Feng Zhang",
+      "Heng Fan",
+      "Wu-Ming Liu"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "file": "metadata/papers/UnifiedUR18.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.UnifiedUR18.UnifiedUncertainty"
+    ],
+    "supplemental_results": 0,
+    "theorems": 33,
+    "title": "A Unified and Strengthened Framework for the Uncertainty Relation",
+    "year": "2018"
+  },
   "UnitaryUR18": {
     "arxiv_id": "1711.08112",
     "authors": [
@@ -896,6 +992,24 @@
     "theorems": 24,
     "title": "A universal, memory-assisted entropic uncertainty relation",
     "year": "2013"
+  },
+  "UnsharpJM03": {
+    "arxiv_id": "quant-ph/0207081",
+    "authors": [
+      "Paul Busch",
+      "Christopher R. Shilladay"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "doi": "10.1103/physreva.68.034102",
+    "file": "metadata/papers/UnsharpJM03.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.UnsharpJM03.UnsharpJointMeas"
+    ],
+    "supplemental_results": 0,
+    "theorems": 34,
+    "title": "Uncertainty reconciles complementarity with joint measurability",
+    "year": "2003"
   },
   "WYDInfoUR09": {
     "arxiv_id": "0902.3729",
