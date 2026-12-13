@@ -1,0 +1,154 @@
+{
+  "paper_id": "QCAssistUR19",
+  "source_sha256": "f8b83debcabaa6d6b0bb3e007da1d098fe72302178bacce16442e232e0780926",
+  "library_commit": "76b4124457eda0b450e9adaa2585eed21f1c26c5",
+  "dimensions": {
+    "math": {
+      "target": "Quantum-control-assisted multi-observable variance uncertainty relation and multiparticle entanglement resolution: the conditional variance E[V(Q|O)] (Eq. 3), its reduction theorem (Eq. 4), the multi-observable relation for sequential controls (Eq. 5), the entanglement resolution lines (Eqs. 6-7) and the GHZ state witness of Figs. 2-3.",
+      "boundary": "Eqs. (2)-(7) are proved unconditionally for finite-dimensional bipartite states, POVMs and sequential control filtrations: measurement conditioning and no-signaling recovery, the law of total variance and conditional-variance reduction with the counterexample, the telescoping identity behind Eq. (5) and the monotonicity and collapse of the resolution lines. The state-specific resolution lines of the GHZ state witness (Figs. 2-3) for four spin-1/2 and spin-1 particles are not computed.",
+      "claims": {
+        "c001": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.QCAssistUR19.expVal_sum_smul": {
+              "coverage": "full",
+              "note": "Measurement conditioning on a bipartite state (Eqs. 1-3) (expVal_sum_smul)."
+            },
+            "QatlibQuantumInformation.Papers.QCAssistUR19.sum_unnormCondState_eq_partialTraceB": {
+              "coverage": "full",
+              "note": "No-signaling: the post-measurement ensemble averages to Tr_B(rho)."
+            },
+            "QatlibQuantumInformation.Papers.QCAssistUR19.sum_outcomeProb_eq_one": {
+              "coverage": "full",
+              "note": "Outcome probabilities of the measurement ensemble sum to one."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.QCAssistUR19.varOfCondExp_nonneg": {
+              "coverage": "full",
+              "note": "Conditional variance, law of total variance and reduction (Eq. 4) (varOfCondExp_nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.QCAssistUR19.law_of_total_variance": {
+              "coverage": "full",
+              "note": "Law of total variance V(Q) = E[V(Q|O)] + V[E(Q|O)]."
+            },
+            "QatlibQuantumInformation.Papers.QCAssistUR19.condVar_le_var_eq4": {
+              "coverage": "full",
+              "note": "Conditional variance reduction E[V(Q|O)] <= V(Q) (Eq. 4)."
+            },
+            "QatlibQuantumInformation.Papers.QCAssistUR19.condVar_eq_var_iff": {
+              "coverage": "full",
+              "note": "Equality in Eq. (4) exactly for constant conditional means."
+            },
+            "QatlibQuantumInformation.Papers.QCAssistUR19.traditional_condVar_counterexample": {
+              "coverage": "full",
+              "note": "Two-qubit counterexample to variance reduction by the traditional conditional variance."
+            },
+            "QatlibQuantumInformation.Papers.QCAssistUR19.StateEnsemble.prob_nonneg": {
+              "coverage": "full",
+              "note": "Conditional variance, law of total variance and reduction (Eq. 4) (structure field StateEnsemble.prob_nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.QCAssistUR19.StateEnsemble.prob_sum_one": {
+              "coverage": "full",
+              "note": "Conditional variance, law of total variance and reduction (Eq. 4) (structure field StateEnsemble.prob_sum_one)."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.QCAssistUR19.filtStepGain_nonneg": {
+              "coverage": "full",
+              "note": "Sequential control filtration and the quantum-control-assisted uncertainty relation (Eq. 5) (filtStepGain_nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.QCAssistUR19.filt_step_total_variance": {
+              "coverage": "full",
+              "note": "Sequential control filtration and the quantum-control-assisted uncertainty relation (Eq. 5) (filt_step_total_variance)."
+            },
+            "QatlibQuantumInformation.Papers.QCAssistUR19.filt_telescoping_variance": {
+              "coverage": "full",
+              "note": "Telescoping law of iterated conditional variances along the control filtration."
+            },
+            "QatlibQuantumInformation.Papers.QCAssistUR19.quantum_control_ur_eq5": {
+              "coverage": "full",
+              "note": "Quantum-control-assisted multi-observable uncertainty relation (Eq. 5)."
+            },
+            "QatlibQuantumInformation.Papers.QCAssistUR19.ControlFiltration.prob_consistent": {
+              "coverage": "full",
+              "note": "Sequential control filtration and the quantum-control-assisted uncertainty relation (Eq. 5) (structure field ControlFiltration.prob_consistent)."
+            },
+            "QatlibQuantumInformation.Papers.QCAssistUR19.ControlFiltration.prob_nonneg": {
+              "coverage": "full",
+              "note": "Sequential control filtration and the quantum-control-assisted uncertainty relation (Eq. 5) (structure field ControlFiltration.prob_nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.QCAssistUR19.ControlFiltration.prob_sum_one": {
+              "coverage": "full",
+              "note": "Sequential control filtration and the quantum-control-assisted uncertainty relation (Eq. 5) (structure field ControlFiltration.prob_sum_one)."
+            },
+            "QatlibQuantumInformation.Papers.QCAssistUR19.ControlFiltration.state_consistent": {
+              "coverage": "full",
+              "note": "Sequential control filtration and the quantum-control-assisted uncertainty relation (Eq. 5) (structure field ControlFiltration.state_consistent)."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.QCAssistUR19.merl_zero": {
+              "coverage": "full",
+              "note": "Multiparticle entanglement resolution lines (Eqs. 6-7) (merl_zero)."
+            },
+            "QatlibQuantumInformation.Papers.QCAssistUR19.merl_recurrence_eq7": {
+              "coverage": "full",
+              "note": "Multiparticle entanglement resolution lines (Eqs. 6-7) (merl_recurrence_eq7)."
+            },
+            "QatlibQuantumInformation.Papers.QCAssistUR19.merl_antitone_eq7": {
+              "coverage": "full",
+              "note": "MERLs are nonincreasing: L_0 >= L_1 >= ... >= L_N (Eq. 7)."
+            },
+            "QatlibQuantumInformation.Papers.QCAssistUR19.merl_eq_condVar_of_tight": {
+              "coverage": "full",
+              "note": "Multiparticle entanglement resolution lines (Eqs. 6-7) (merl_eq_condVar_of_tight)."
+            },
+            "QatlibQuantumInformation.Papers.QCAssistUR19.merl_eq_of_independent_control": {
+              "coverage": "full",
+              "note": "MERL collapse for a conditionally independent control (product or separable states)."
+            },
+            "QatlibQuantumInformation.Papers.QCAssistUR19.merl_split_witnesses_correlation": {
+              "coverage": "full",
+              "note": "A split L_0 > L_N witnesses correlation (contrapositive)."
+            },
+            "QatlibQuantumInformation.Papers.QCAssistUR19.bell_maximal_prediction_zero_condVar": {
+              "coverage": "full",
+              "note": "Bell (maximally entangled) ensembles give zero conditional variance."
+            }
+          }
+        },
+        "c005": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "No asymptotic scaling claims appear in the paper."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  }
+}

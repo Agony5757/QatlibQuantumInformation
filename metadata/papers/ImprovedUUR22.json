@@ -1,0 +1,451 @@
+{
+  "id": "ImprovedUUR22",
+  "cite_key": "ImprovedUUR22",
+  "title": "Improved unitary uncertainty relations",
+  "authors": [
+    "Xiaoli Hu",
+    "Naihuan Jing"
+  ],
+  "year": "2022",
+  "arxiv_id": "2201.08886",
+  "doi": "10.1007/s11128-021-03396-3",
+  "venue": "Quantum Information Processing 21, 52 (2022); arXiv:2201.08886v1",
+  "summary": "Formalizes the improved unitary uncertainty relations of Hu and Jing (2022): the bracket Cauchy-Schwarz inequality (Eq. 6), Theorem 1 (Eq. 7: |<A^dagger B> - <A^dagger><B>|^2 <= K_m <= K_m^v <= (Delta A)^2 (Delta B)^2), the permutation-symmetrized bounds of Theorem 2 (Eqs. 8-10), the pure-state Lemma 1 for product and sum variance uncertainty relations (Eqs. 15-16), and the three- and multi-operator generalizations of Propositions 1-2 and Theorem 3 (Eqs. 23-25). Lemma 1 is proved unconditionally because the paper's intermediate step (14) drops off-diagonal terms.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2201.08886v1",
+    "version": "v1",
+    "sha256": "bf7da4bec97ca60ecb98b3b425208fecf12aa788dbe1dd137283f4ea39ced597"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (6), Sec. 2",
+      "statement": "For nonnegative vectors x, y and every index subset S, the bracket Cauchy-Schwarz inequality (sqrt(sum_{i in S} x_i^2) sqrt(sum_{i in S} y_i^2) + sqrt(sum_{i not in S} x_i^2) sqrt(sum_{i not in S} y_i^2))^2 <= (sum_i x_i^2)(sum_i y_i^2) (Eq. 6) strengthens the Cauchy-Schwarz inequality.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 1, Eq. (7)",
+      "statement": "For any pure state and operators A, B (in particular unitary), |<A^dagger B> - <A^dagger><B>|^2 <= K_m <= K_m^v <= (Delta A)^2 (Delta B)^2 for every v in [0,1] and every m (Eq. 7).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Theorem 2, Eqs. (8)-(10)",
+      "statement": "The permutation-symmetrized bounds K~_m = max_sigma sigma(K_m) and K~ = max_m K~_m satisfy K~_m = K~_{n-m} and |<A^dagger B> - <A^dagger><B>|^2 <= K_m <= K~_m <= K~ <= (Delta A)^2 (Delta B)^2, likewise with K~_m^v (Eqs. 8-10).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Lemma 1, Eqs. (11)-(17)",
+      "statement": "For every density matrix and operators A, B there are eigenstates u, v of rho with (Delta A)_rho^2 (Delta B)_rho^2 >= (Delta A)_u^2 (Delta B)_u^2 and (Delta A)_rho^2 + (Delta B)_rho^2 >= (Delta A)_v^2 + (Delta B)_v^2 (Eqs. 15-16): product and sum variance uncertainty relations attain their minimum on pure states.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Propositions 1-2 and Theorem 3, Eqs. (23)-(25)",
+      "statement": "For three operators, (Delta A)^2 (Delta B)^2 (Delta C)^2 >= (K_m^v (K_m^v)' (K_m^v)'')^(1/2) >= (K_m K_m' K_m'')^(1/2) (Eqs. 23-24), and for any l >= 2 operators (prod_{i<j} K_m^{ij})^(1/(l-1)) <= prod_i (Delta A_i)^2, likewise for the symmetrized bounds (Eq. 25).",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.subNormSq_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Bracket Cauchy-Schwarz inequality (Eq. 6) (subNormSq_nonneg)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.subNormSq_add_compl",
+      "claims": [
+        "c001"
+      ],
+      "note": "Bracket Cauchy-Schwarz inequality (Eq. 6) (subNormSq_add_compl)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.bracketBound_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Bracket Cauchy-Schwarz inequality (Eq. 6) (bracketBound_nonneg)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.bracketBound_compl",
+      "claims": [
+        "c001"
+      ],
+      "note": "Bracket Cauchy-Schwarz inequality (Eq. 6) (bracketBound_compl)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.bracket_cauchy_schwarz_eq6",
+      "claims": [
+        "c001"
+      ],
+      "note": "Bracket Cauchy-Schwarz inequality (Eq. 6)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.pureVar_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Bracket Cauchy-Schwarz inequality (Eq. 6) (pureVar_nonneg)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.deltaVec_inner_eq_cov",
+      "claims": [
+        "c001"
+      ],
+      "note": "Bracket Cauchy-Schwarz inequality (Eq. 6) (deltaVec_inner_eq_cov)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.cov_norm_sq_le_dot_sq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Bracket Cauchy-Schwarz inequality (Eq. 6) (cov_norm_sq_le_dot_sq)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.K_m_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Bracket Cauchy-Schwarz inequality (Eq. 6) (K_m_nonneg)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.K_m_le_var_mul",
+      "claims": [
+        "c001"
+      ],
+      "note": "K_m <= (Delta A)^2 (Delta B)^2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.theorem1_improved_uur_eq7",
+      "claims": [
+        "c002"
+      ],
+      "note": "Theorem 1: |<A^dagger B> - <A^dagger><B>|^2 <= K_m <= K_m^v <= (Delta A)^2 (Delta B)^2 (Eq. 7)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.permBracketBound_one",
+      "claims": [
+        "c003"
+      ],
+      "note": "Theorem 2: permutation-symmetrized bounds (Eqs. 8-10) (permBracketBound_one)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.K_tilde_m_symm",
+      "claims": [
+        "c003"
+      ],
+      "note": "Symmetry K~_m = K~_{n-m} (Eq. 8)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.K_tilde_m_le_var_mul",
+      "claims": [
+        "c003"
+      ],
+      "note": "K~_m <= (Delta A)^2 (Delta B)^2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.K_m_le_K_tilde_m",
+      "claims": [
+        "c003"
+      ],
+      "note": "Theorem 2: permutation-symmetrized bounds (Eqs. 8-10) (K_m_le_K_tilde_m)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.K_tilde_m_le_K_tilde",
+      "claims": [
+        "c003"
+      ],
+      "note": "Theorem 2: permutation-symmetrized bounds (Eqs. 8-10) (K_tilde_m_le_K_tilde)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.K_tilde_le_var_mul",
+      "claims": [
+        "c003"
+      ],
+      "note": "K~ <= (Delta A)^2 (Delta B)^2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.theorem2_perm_symm_uur_eq9",
+      "claims": [
+        "c003"
+      ],
+      "note": "Theorem 2: |<A^dagger B> - <A^dagger><B>|^2 <= K_m <= K~_m <= K~ <= (Delta A)^2 (Delta B)^2 (Eqs. 9-10)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.mixedVar_ge_spectral_sum",
+      "claims": [
+        "c004"
+      ],
+      "note": "Lemma 1: pure states minimize the variance uncertainty relations (Eqs. 11-17) (mixedVar_ge_spectral_sum)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.lemma1_pure_state_product_eq15",
+      "claims": [
+        "c004"
+      ],
+      "note": "Lemma 1, product form: some eigenstate u of rho has (Delta A)_u^2 (Delta B)_u^2 <= (Delta A)_rho^2 (Delta B)_rho^2 (Eq. 15), proved unconditionally."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.lemma1_pure_state_sum_eq16",
+      "claims": [
+        "c004"
+      ],
+      "note": "Lemma 1, sum form: some eigenstate v of rho has (Delta A)_v^2 + (Delta B)_v^2 <= (Delta A)_rho^2 + (Delta B)_rho^2 (Eq. 16)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.prop1_three_unitary_uur_eq23",
+      "claims": [
+        "c005"
+      ],
+      "note": "Proposition 1: three-operator bound (Eq. 23)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.prop2_three_unitary_perm_uur_eq24",
+      "claims": [
+        "c005"
+      ],
+      "note": "Proposition 2: symmetrized three-operator bound (Eq. 24)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.pairwise_prod_rpow_le",
+      "claims": [
+        "c005"
+      ],
+      "note": "Three- and multi-operator unitary uncertainty relations (Eqs. 23-25) (pairwise_prod_rpow_le)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.theorem3_multi_unitary_uur_eq25",
+      "claims": [
+        "c005"
+      ],
+      "note": "Theorem 3: multi-operator bound (Eq. 25)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.theorem3_multi_unitary_perm_uur_eq25",
+      "claims": [
+        "c005"
+      ],
+      "note": "Theorem 3: symmetrized multi-operator bound (Eq. 25)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.PureState.norm_sq",
+      "claims": [
+        "c002"
+      ],
+      "note": "Theorem 1: improved unitary uncertainty relation (Eq. 7) (structure field PureState.norm_sq)."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c004"
+      ],
+      "classification": "boundary",
+      "summary": "The derivation of Eq. (15) from Eqs. (13)-(14) is incomplete: after dropping the nonnegative off-diagonal terms the right-hand side is sum_j lambda_j^2 (Delta A)^2_{u_j} (Delta B)^2_{u_j}, which cannot be bounded below by the minimum of (Delta A)^2_{u_j} (Delta B)^2_{u_j} when sum_j lambda_j^2 < 1 (mixed states).",
+      "source": {
+        "locator": "Sec. 3, Eqs. (13)-(15), p. 4",
+        "evidence_urls": [
+          "https://arxiv.org/abs/2201.08886v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Direct inspection of arXiv:2201.08886v1 (Eqs. 13-15): the step '(14) >= sum_j lambda_j^2 (Delta A)^2_{u_j} (Delta B)^2_{u_j}' followed by choosing the minimizer u requires the false inequality sum_j lambda_j^2 a_j >= min_j a_j. The conclusion (15) is nevertheless true and is proved unconditionally via Cauchy-Schwarz: (sum_j lambda_j a_j)(sum_k lambda_k b_k) >= (sum_j lambda_j sqrt(a_j b_j))^2 >= (min_j a_j b_j)(sum_j lambda_j)^2."
+      },
+      "repair": {
+        "status": "unrepaired"
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.lemma1_pure_state_product_eq15",
+          "file": "QatlibQuantumInformation/Papers/ImprovedUUR22/ImprovedUnitaryUR.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "target": "UnitaryUR18",
+      "kind": "related",
+      "locator": "Eqs. (5)-(7), (25)",
+      "note": "Both derive variance-based uncertainty relations for unitary operators; the bounds here are strengthened by a bracketed Cauchy-Schwarz inequality."
+    }
+  ],
+  "coverage_claims": {
+    "math": {
+      "rank": "A",
+      "target": "Improved unitary uncertainty relations: the bracket Cauchy-Schwarz inequality (Eq. 6), Theorem 1 (Eq. 7), the permutation-symmetrized Theorem 2 (Eqs. 8-10), the pure-state Lemma 1 for product and sum variance uncertainty relations (Eqs. 15-16), and the three- and multi-operator Propositions 1-2 and Theorem 3 (Eqs. 23-25).",
+      "boundary": "All six main results (Eqs. 6-10, 15-16, 23-25) are proved unconditionally for arbitrary finite-dimensional operators (unitary or not), pure and mixed states, and every number of operators l >= 2. Lemma 1 is established directly by a Cauchy-Schwarz argument; the paper's intermediate step (14) is not reproduced because it is invalid for mixed states.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.K_m_le_K_tilde_m",
+          "coverage": "full",
+          "note": "Theorem 2: permutation-symmetrized bounds (Eqs. 8-10) (K_m_le_K_tilde_m)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.K_m_le_var_mul",
+          "coverage": "full",
+          "note": "K_m <= (Delta A)^2 (Delta B)^2."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.K_m_nonneg",
+          "coverage": "full",
+          "note": "Bracket Cauchy-Schwarz inequality (Eq. 6) (K_m_nonneg)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.K_tilde_le_var_mul",
+          "coverage": "full",
+          "note": "K~ <= (Delta A)^2 (Delta B)^2."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.K_tilde_m_le_K_tilde",
+          "coverage": "full",
+          "note": "Theorem 2: permutation-symmetrized bounds (Eqs. 8-10) (K_tilde_m_le_K_tilde)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.K_tilde_m_le_var_mul",
+          "coverage": "full",
+          "note": "K~_m <= (Delta A)^2 (Delta B)^2."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.K_tilde_m_symm",
+          "coverage": "full",
+          "note": "Symmetry K~_m = K~_{n-m} (Eq. 8)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.PureState.norm_sq",
+          "coverage": "full",
+          "note": "Theorem 1: improved unitary uncertainty relation (Eq. 7) (structure field PureState.norm_sq)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.bracketBound_compl",
+          "coverage": "full",
+          "note": "Bracket Cauchy-Schwarz inequality (Eq. 6) (bracketBound_compl)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.bracketBound_nonneg",
+          "coverage": "full",
+          "note": "Bracket Cauchy-Schwarz inequality (Eq. 6) (bracketBound_nonneg)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.bracket_cauchy_schwarz_eq6",
+          "coverage": "full",
+          "note": "Bracket Cauchy-Schwarz inequality (Eq. 6)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.cov_norm_sq_le_dot_sq",
+          "coverage": "full",
+          "note": "Bracket Cauchy-Schwarz inequality (Eq. 6) (cov_norm_sq_le_dot_sq)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.deltaVec_inner_eq_cov",
+          "coverage": "full",
+          "note": "Bracket Cauchy-Schwarz inequality (Eq. 6) (deltaVec_inner_eq_cov)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.lemma1_pure_state_product_eq15",
+          "coverage": "full",
+          "note": "Lemma 1, product form: some eigenstate u of rho has (Delta A)_u^2 (Delta B)_u^2 <= (Delta A)_rho^2 (Delta B)_rho^2 (Eq. 15), proved unconditionally."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.lemma1_pure_state_sum_eq16",
+          "coverage": "full",
+          "note": "Lemma 1, sum form: some eigenstate v of rho has (Delta A)_v^2 + (Delta B)_v^2 <= (Delta A)_rho^2 + (Delta B)_rho^2 (Eq. 16)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.mixedVar_ge_spectral_sum",
+          "coverage": "full",
+          "note": "Lemma 1: pure states minimize the variance uncertainty relations (Eqs. 11-17) (mixedVar_ge_spectral_sum)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.pairwise_prod_rpow_le",
+          "coverage": "full",
+          "note": "Three- and multi-operator unitary uncertainty relations (Eqs. 23-25) (pairwise_prod_rpow_le)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.permBracketBound_one",
+          "coverage": "full",
+          "note": "Theorem 2: permutation-symmetrized bounds (Eqs. 8-10) (permBracketBound_one)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.prop1_three_unitary_uur_eq23",
+          "coverage": "full",
+          "note": "Proposition 1: three-operator bound (Eq. 23)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.prop2_three_unitary_perm_uur_eq24",
+          "coverage": "full",
+          "note": "Proposition 2: symmetrized three-operator bound (Eq. 24)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.pureVar_nonneg",
+          "coverage": "full",
+          "note": "Bracket Cauchy-Schwarz inequality (Eq. 6) (pureVar_nonneg)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.subNormSq_add_compl",
+          "coverage": "full",
+          "note": "Bracket Cauchy-Schwarz inequality (Eq. 6) (subNormSq_add_compl)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.subNormSq_nonneg",
+          "coverage": "full",
+          "note": "Bracket Cauchy-Schwarz inequality (Eq. 6) (subNormSq_nonneg)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.theorem1_improved_uur_eq7",
+          "coverage": "full",
+          "note": "Theorem 1: |<A^dagger B> - <A^dagger><B>|^2 <= K_m <= K_m^v <= (Delta A)^2 (Delta B)^2 (Eq. 7)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.theorem2_perm_symm_uur_eq9",
+          "coverage": "full",
+          "note": "Theorem 2: |<A^dagger B> - <A^dagger><B>|^2 <= K_m <= K~_m <= K~ <= (Delta A)^2 (Delta B)^2 (Eqs. 9-10)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.theorem3_multi_unitary_perm_uur_eq25",
+          "coverage": "full",
+          "note": "Theorem 3: symmetrized multi-operator bound (Eq. 25)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ImprovedUUR22.theorem3_multi_unitary_uur_eq25",
+          "coverage": "full",
+          "note": "Theorem 3: multi-operator bound (Eq. 25)."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No asymptotic scaling claims appear in the paper."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "76b4124457eda0b450e9adaa2585eed21f1c26c5"
+  }
+}

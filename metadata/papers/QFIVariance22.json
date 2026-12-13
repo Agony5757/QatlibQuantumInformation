@@ -1,0 +1,823 @@
+{
+  "id": "QFIVariance22",
+  "cite_key": "QFIVariance22",
+  "title": "Uncertainty relations with the variance and the quantum Fisher information based on convex decompositions of density matrices",
+  "authors": [
+    "Géza Tóth",
+    "Florian Fröwis"
+  ],
+  "year": "2022",
+  "arxiv_id": "2109.06893",
+  "doi": "10.1103/physrevresearch.4.013075",
+  "venue": "Physical Review Research 4, 013075 (2022); arXiv:2109.06893v5",
+  "summary": "Formalizes the variance-quantum Fisher information uncertainty relations of Toth and Frowis (Phys. Rev. Research 4, 013075 (2022)) based on convex decompositions of density matrices: F_Q <= 4 (Delta B)^2 and the SLD identities (Eqs. 8, 13-14), the Robertson-Schrodinger inequality in terms of L_rho (Eqs. 23-24), the improved Heisenberg-Robertson inequality (Delta A)^2 F_Q >= <C>^2 (Eq. 38) with its saturation condition (Observation 2), concavity of the variance and the Appendix A weighted Cauchy-Schwarz inequality (Eq. 31), the concave-roof improvement of Robertson-Schrodinger (Eqs. 57-58, 63-65) with the single-qubit saturation examples, and the weighted sum bound (Eqs. 99-101). The convex-roof representation of the QFI (Eq. 16), the K bounds (Eqs. 72-73) and the spin-j and entanglement relations (Eqs. 76-95) are not formalized.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2109.06893v5",
+    "version": "v5",
+    "sha256": "5cd5bed0fde7f3acd4d943698f2f6caca6832b1d6d9af78c2ce12d759c4a0b38"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (8), (13)-(14), (23)-(25), (31), Appendix A, Secs. II-III",
+      "statement": "The quantum Fisher information obeys F_Q[rho, B] <= 4 (Delta B)_rho^2 (Eq. 8); the symmetric logarithmic derivative generator L has <L>_rho = 0 and F_Q[rho, B] = (Delta L)_rho^2 (Eqs. 13-14); with C = i[A,B] the bound L_rho^2 = |<{A,B}>_rho - 2<A>_rho<B>_rho|^2 + <C>_rho^2 (Eq. 24) writes the Robertson-Schrodinger inequality as (Delta A)_rho^2 (Delta B)_rho^2 >= L_rho^2/4 (Eq. 23); the variance is concave over decompositions (Eq. 31) and the weighted Cauchy-Schwarz inequality of Appendix A holds.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eq. (38), Observation 2, Eqs. (50)-(52), Sec. IV",
+      "statement": "The improved Heisenberg-Robertson inequality (Delta A)_rho^2 F_Q[rho, B] >= <C>_rho^2 (Eq. 38) holds for every state, and it is saturated whenever i[rho, B] = {rho, cA}/2 with c != 0 real (Observation 2), in which case F_Q[rho, B] = c^2 (Delta A)_rho^2 and <A>_rho = 0 (Eqs. 50-52).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Observation 3, Eqs. (57)-(58), (62)-(65), Sec. V",
+      "statement": "For every decomposition rho = sum_k p_k rho_k, (Delta A)_rho^2 (Delta B)_rho^2 >= (1/4)(sum_k p_k L_{rho_k})^2 (Eq. 58), which is never smaller than the Robertson-Schrodinger bound (Eq. 64) and tightens it for the completely mixed qubit state (Eq. 65); all pure qubit states saturate Eq. (23) for A = sigma_x and B = cos(alpha) sigma_x + sin(alpha) sigma_y (Eq. 62), and every single-qubit mixed state saturates Eq. (58) through the vertical-line decomposition.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Eqs. (99)-(101)",
+      "statement": "For alpha, beta >= 0, alpha (Delta A)_rho^2 + beta (Delta B)_rho^2 >= sqrt(alpha beta) L_rho >= sqrt(alpha beta) sum_k p_k L_{rho_k} (Eqs. 99-101).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Eqs. (16), (18), (72)-(95), Observations 1, 4-14, Secs. VI-VIII",
+      "statement": "The convex-roof representation F_Q[rho, B] = 4 min_{p_k, psi_k} sum_k p_k (Delta B)_{psi_k}^2 (Eq. 16) and the concave roof of the variance (Eq. 18); the necessary saturation conditions of Eq. (38) (Observation 1); bounds K_rho never weaker than Robertson-Schrodinger (Eqs. 72-73); spin-j quantum Fisher information bounds (Observations 4-5, Eqs. 82, 95) and uncertainty relations for sums of variances with the quantum Fisher information (Eqs. 76-95, Observations 6-14), including entanglement criteria.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.expC_smul",
+      "claims": [
+        "c001"
+      ],
+      "note": "Quantum Fisher information, SLD and Robertson-Schrodinger infrastructure (Eqs. 8, 13-14, 23-25, 31, Appendix A) (expC_smul)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.expC_add",
+      "claims": [
+        "c001"
+      ],
+      "note": "Quantum Fisher information, SLD and Robertson-Schrodinger infrastructure (Eqs. 8, 13-14, 23-25, 31, Appendix A) (expC_add)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.expC_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Quantum Fisher information, SLD and Robertson-Schrodinger infrastructure (Eqs. 8, 13-14, 23-25, 31, Appendix A) (expC_one)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.expC_herm_real",
+      "claims": [
+        "c001"
+      ],
+      "note": "Expectation values of Hermitian operators are real."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.expC_conj",
+      "claims": [
+        "c001"
+      ],
+      "note": "Quantum Fisher information, SLD and Robertson-Schrodinger infrastructure (Eqs. 8, 13-14, 23-25, 31, Appendix A) (expC_conj)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.centeredGen_herm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Quantum Fisher information, SLD and Robertson-Schrodinger infrastructure (Eqs. 8, 13-14, 23-25, 31, Appendix A) (centeredGen_herm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.genVar_eq_expC",
+      "claims": [
+        "c001"
+      ],
+      "note": "Variance as an expectation value: (Delta A)^2 = <A^2> - <A>^2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.rho_weighted_norm_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Quantum Fisher information, SLD and Robertson-Schrodinger infrastructure (Eqs. 8, 13-14, 23-25, 31, Appendix A) (rho_weighted_norm_nonneg)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.genVar_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Nonnegativity of the variance."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.rho_weighted_cs",
+      "claims": [
+        "c001"
+      ],
+      "note": "rho-weighted Cauchy-Schwarz inequality used for the bound L_rho."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.rho_weighted_cs_complex",
+      "claims": [
+        "c001"
+      ],
+      "note": "Complex rho-weighted Cauchy-Schwarz inequality used for the bound L_rho."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.sld_mean_zero_eq14",
+      "claims": [
+        "c001"
+      ],
+      "note": "<L>_rho = 0 for the SLD generator (Eq. 14)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.qfi_eq_var_sld_eq13",
+      "claims": [
+        "c001"
+      ],
+      "note": "F_Q[rho, B] = (Delta L)_rho^2 (Eq. 13)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.qfi_le_four_var_eq8",
+      "claims": [
+        "c001"
+      ],
+      "note": "F_Q[rho, B] <= 4 (Delta B)_rho^2 (Eq. 8)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.qfi_pure_eq_four_var",
+      "claims": [
+        "c001"
+      ],
+      "note": "Equality F_Q = 4 (Delta B)^2 for pure states."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.centered_cov_expansion",
+      "claims": [
+        "c001"
+      ],
+      "note": "Quantum Fisher information, SLD and Robertson-Schrodinger infrastructure (Eqs. 8, 13-14, 23-25, 31, Appendix A) (centered_cov_expansion)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.rsBound_eq_eq24",
+      "claims": [
+        "c001"
+      ],
+      "note": "Expectation-value form L_rho^2 = |<{A,B}> - 2<A><B>|^2 + <C>^2 (Eq. 24)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.robertson_schrodinger_eq23",
+      "claims": [
+        "c001"
+      ],
+      "note": "Robertson-Schrodinger inequality (Delta A)^2 (Delta B)^2 >= L_rho^2/4 (Eq. 23)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.rsBound_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Quantum Fisher information, SLD and Robertson-Schrodinger infrastructure (Eqs. 8, 13-14, 23-25, 31, Appendix A) (rsBound_nonneg)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.rsBound_le_two_sqrt",
+      "claims": [
+        "c001"
+      ],
+      "note": "L_rho <= 2 sqrt((Delta A)^2 (Delta B)^2), used to compare with the concave-roof bound."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.weighted_re_comm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Quantum Fisher information, SLD and Robertson-Schrodinger infrastructure (Eqs. 8, 13-14, 23-25, 31, Appendix A) (weighted_re_comm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.weighted_cross_re",
+      "claims": [
+        "c001"
+      ],
+      "note": "Quantum Fisher information, SLD and Robertson-Schrodinger infrastructure (Eqs. 8, 13-14, 23-25, 31, Appendix A) (weighted_cross_re)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.lyapunov_cross_moment",
+      "claims": [
+        "c001"
+      ],
+      "note": "Quantum Fisher information, SLD and Robertson-Schrodinger infrastructure (Eqs. 8, 13-14, 23-25, 31, Appendix A) (lyapunov_cross_moment)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.comm_sld_identity",
+      "claims": [
+        "c001"
+      ],
+      "note": "Quantum Fisher information, SLD and Robertson-Schrodinger infrastructure (Eqs. 8, 13-14, 23-25, 31, Appendix A) (comm_sld_identity)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.improved_heisenberg_robertson_eq38",
+      "claims": [
+        "c002"
+      ],
+      "note": "Improved Heisenberg-Robertson inequality (Delta A)_rho^2 F_Q[rho, B] >= <C>_rho^2 (Eq. 38)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.sld_second_moment_unique",
+      "claims": [
+        "c002"
+      ],
+      "note": "Uniqueness of the SLD second-moment solution of the Lyapunov equation (Eqs. 50-51)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.obs2_sufficient_condition_eq51",
+      "claims": [
+        "c002"
+      ],
+      "note": "Observation 2: i[rho, B] = {rho, cA}/2 implies F_Q = c^2 (Delta A)^2, <A>_rho = 0 and saturation of Eq. (38) (Eqs. 50-52)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.genVar_deco_le_eq31",
+      "claims": [
+        "c001"
+      ],
+      "note": "Concavity of the variance over decompositions (Eq. 31)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.weighted_cs_sqrt_appendixA",
+      "claims": [
+        "c001"
+      ],
+      "note": "Weighted Cauchy-Schwarz inequality of Appendix A."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.concave_roof_bound_eq57_eq58",
+      "claims": [
+        "c003"
+      ],
+      "note": "Concave-roof bound (Delta A)_rho^2 (Delta B)_rho^2 >= (1/4)(sum_k p_k L_{rho_k})^2 (Eqs. 57-58)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.concave_roof_ge_robertson_eq64",
+      "claims": [
+        "c003"
+      ],
+      "note": "The concave-roof bound is never smaller than the Robertson-Schrodinger bound (Eq. 64)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.concave_roof_eq_of_eq63",
+      "claims": [
+        "c003"
+      ],
+      "note": "Equality criterion (Eq. 63): subensemble variances equal the total variances."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.weighted_sum_eq99_eq101",
+      "claims": [
+        "c004"
+      ],
+      "note": "alpha (Delta A)^2 + beta (Delta B)^2 >= sqrt(alpha beta) L_rho >= sqrt(alpha beta) sum_k p_k L_{rho_k} (Eqs. 99-101)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.pauliX_herm",
+      "claims": [
+        "c003"
+      ],
+      "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (pauliX_herm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.pauliY_herm",
+      "claims": [
+        "c003"
+      ],
+      "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (pauliY_herm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.pauliZ_herm",
+      "claims": [
+        "c003"
+      ],
+      "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (pauliZ_herm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.pauliX_sq",
+      "claims": [
+        "c003"
+      ],
+      "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (pauliX_sq)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.pauliY_sq",
+      "claims": [
+        "c003"
+      ],
+      "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (pauliY_sq)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.pauliX_mul_pauliY",
+      "claims": [
+        "c003"
+      ],
+      "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (pauliX_mul_pauliY)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.pauliY_mul_pauliX",
+      "claims": [
+        "c003"
+      ],
+      "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (pauliY_mul_pauliX)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.Bmat_herm",
+      "claims": [
+        "c003"
+      ],
+      "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (Bmat_herm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.Bmat_sq",
+      "claims": [
+        "c003"
+      ],
+      "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (Bmat_sq)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.pauliX_anticommutator_Bmat",
+      "claims": [
+        "c003"
+      ],
+      "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (pauliX_anticommutator_Bmat)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.pauliX_commutator_Bmat",
+      "claims": [
+        "c003"
+      ],
+      "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (pauliX_commutator_Bmat)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.blochMat_herm",
+      "claims": [
+        "c003"
+      ],
+      "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (blochMat_herm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.blochMat_combination",
+      "claims": [
+        "c003"
+      ],
+      "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (blochMat_combination)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.blochMat_psd",
+      "claims": [
+        "c003"
+      ],
+      "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (blochMat_psd)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.blochState_exp_pauli",
+      "claims": [
+        "c003"
+      ],
+      "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (blochState_exp_pauli)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.blochState_var_pauliX",
+      "claims": [
+        "c003"
+      ],
+      "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (blochState_var_pauliX)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.blochState_exp_B",
+      "claims": [
+        "c003"
+      ],
+      "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (blochState_exp_B)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.blochState_var_B",
+      "claims": [
+        "c003"
+      ],
+      "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (blochState_var_B)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.blochState_rsBound_sq",
+      "claims": [
+        "c003"
+      ],
+      "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (blochState_rsBound_sq)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.pure_qubit_saturates_eq62",
+      "claims": [
+        "c003"
+      ],
+      "note": "All pure qubit states saturate Eq. (23) for A = sigma_x, B = cos(alpha) sigma_x + sin(alpha) sigma_y (Eq. 62)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.qubit_concave_roof_eq58",
+      "claims": [
+        "c003"
+      ],
+      "note": "Every single-qubit state saturates Eq. (58) through the vertical-line decomposition."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.completely_mixed_separates_eq65",
+      "claims": [
+        "c003"
+      ],
+      "note": "The completely mixed qubit state separates Eq. (58) from Eq. (23) (Eq. 65)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.Deco.mix",
+      "claims": [
+        "c003"
+      ],
+      "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (structure field Deco.mix)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.Deco.prob_nonneg",
+      "claims": [
+        "c003"
+      ],
+      "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (structure field Deco.prob_nonneg)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.Deco.prob_sum",
+      "claims": [
+        "c003"
+      ],
+      "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (structure field Deco.prob_sum)."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c002"
+      ],
+      "classification": "typo",
+      "summary": "Eq. (52) states <i[A,B]>_rho = c (Delta A)_rho^2; with C = i[A,B] as defined in Eq. (25) and L = cA from Eq. (50), the SLD equation i[rho, B] = {rho, L}/2 gives <C>_rho = -c (Delta A)_rho^2. Only <C>_rho^2 enters Eq. (38), so the saturation statement of Observation 2 is unaffected.",
+      "source": {
+        "locator": "Sec. IV A, Eqs. (25), (50)-(52), pp. 5-6",
+        "evidence_urls": [
+          "https://arxiv.org/abs/2109.06893v5"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Direct inspection of arXiv:2109.06893v5 (Eqs. 25, 50-52) and the Lean statement obs2_sufficient_condition_eq51, in which the commutator expectation follows with the opposite sign from the SLD Lyapunov equation."
+      },
+      "repair": {
+        "status": "unrepaired"
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.obs2_sufficient_condition_eq51",
+          "file": "QatlibQuantumInformation/Papers/QFIVariance22/QFIVarianceUR.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "target": "GenMandelTamm96",
+      "kind": "cites",
+      "locator": "Eqs. (11)-(14)",
+      "note": "Reuses the symmetric logarithmic derivative, Lyapunov equation and spectral quantum Fisher information infrastructure of GenMandelTamm96."
+    }
+  ],
+  "coverage_claims": {
+    "math": {
+      "rank": "B",
+      "target": "Uncertainty relations with the variance and the quantum Fisher information based on convex decompositions: the improved Heisenberg-Robertson inequality (Delta A)^2 F_Q >= <C>^2 with its saturation conditions (Eq. 38, Observations 1-2), the concave-roof improvement of the Robertson-Schrodinger inequality (Observation 3, Eqs. 57-58, 63-65), the weighted sum bound (Eqs. 99-101), the convex-roof representation of the QFI (Eq. 16), and the spin-j, sum and entanglement relations (Eqs. 72-95, Observations 4-14).",
+      "boundary": "The central objectives are proved unconditionally for finite-dimensional states: Eq. (38) and the sufficient saturation condition of Observation 2 (Eqs. 50-52), the concave-roof bound of Observation 3 with its comparison to Robertson-Schrodinger and the single-qubit saturation and separation examples (Eqs. 57-58, 62-65), and the weighted sum bound (Eqs. 99-101), together with the QFI and SLD identities (Eqs. 8, 13-14, 23-25, 31) and Appendix A. The necessary saturation conditions of Observation 1, the convex-roof representation of the QFI (Eq. 16, joint convexity), the K bounds (Eqs. 72-73) and the spin-j, sum and entanglement relations (Eqs. 76-95) are not formalized. With C = i[A,B] the sign in Eq. (52) is opposite to the paper's.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.Bmat_herm",
+          "coverage": "full",
+          "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (Bmat_herm)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.Bmat_sq",
+          "coverage": "full",
+          "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (Bmat_sq)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.Deco.mix",
+          "coverage": "full",
+          "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (structure field Deco.mix)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.Deco.prob_nonneg",
+          "coverage": "full",
+          "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (structure field Deco.prob_nonneg)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.Deco.prob_sum",
+          "coverage": "full",
+          "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (structure field Deco.prob_sum)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.blochMat_combination",
+          "coverage": "full",
+          "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (blochMat_combination)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.blochMat_herm",
+          "coverage": "full",
+          "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (blochMat_herm)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.blochMat_psd",
+          "coverage": "full",
+          "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (blochMat_psd)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.blochState_exp_B",
+          "coverage": "full",
+          "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (blochState_exp_B)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.blochState_exp_pauli",
+          "coverage": "full",
+          "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (blochState_exp_pauli)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.blochState_rsBound_sq",
+          "coverage": "full",
+          "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (blochState_rsBound_sq)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.blochState_var_B",
+          "coverage": "full",
+          "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (blochState_var_B)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.blochState_var_pauliX",
+          "coverage": "full",
+          "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (blochState_var_pauliX)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.centeredGen_herm",
+          "coverage": "full",
+          "note": "Quantum Fisher information, SLD and Robertson-Schrodinger infrastructure (Eqs. 8, 13-14, 23-25, 31, Appendix A) (centeredGen_herm)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.centered_cov_expansion",
+          "coverage": "full",
+          "note": "Quantum Fisher information, SLD and Robertson-Schrodinger infrastructure (Eqs. 8, 13-14, 23-25, 31, Appendix A) (centered_cov_expansion)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.comm_sld_identity",
+          "coverage": "full",
+          "note": "Quantum Fisher information, SLD and Robertson-Schrodinger infrastructure (Eqs. 8, 13-14, 23-25, 31, Appendix A) (comm_sld_identity)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.completely_mixed_separates_eq65",
+          "coverage": "full",
+          "note": "The completely mixed qubit state separates Eq. (58) from Eq. (23) (Eq. 65)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.concave_roof_bound_eq57_eq58",
+          "coverage": "full",
+          "note": "Concave-roof bound (Delta A)_rho^2 (Delta B)_rho^2 >= (1/4)(sum_k p_k L_{rho_k})^2 (Eqs. 57-58)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.concave_roof_eq_of_eq63",
+          "coverage": "full",
+          "note": "Equality criterion (Eq. 63): subensemble variances equal the total variances."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.concave_roof_ge_robertson_eq64",
+          "coverage": "full",
+          "note": "The concave-roof bound is never smaller than the Robertson-Schrodinger bound (Eq. 64)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.expC_add",
+          "coverage": "full",
+          "note": "Quantum Fisher information, SLD and Robertson-Schrodinger infrastructure (Eqs. 8, 13-14, 23-25, 31, Appendix A) (expC_add)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.expC_conj",
+          "coverage": "full",
+          "note": "Quantum Fisher information, SLD and Robertson-Schrodinger infrastructure (Eqs. 8, 13-14, 23-25, 31, Appendix A) (expC_conj)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.expC_herm_real",
+          "coverage": "full",
+          "note": "Expectation values of Hermitian operators are real."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.expC_one",
+          "coverage": "full",
+          "note": "Quantum Fisher information, SLD and Robertson-Schrodinger infrastructure (Eqs. 8, 13-14, 23-25, 31, Appendix A) (expC_one)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.expC_smul",
+          "coverage": "full",
+          "note": "Quantum Fisher information, SLD and Robertson-Schrodinger infrastructure (Eqs. 8, 13-14, 23-25, 31, Appendix A) (expC_smul)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.genVar_deco_le_eq31",
+          "coverage": "full",
+          "note": "Concavity of the variance over decompositions (Eq. 31)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.genVar_eq_expC",
+          "coverage": "full",
+          "note": "Variance as an expectation value: (Delta A)^2 = <A^2> - <A>^2."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.genVar_nonneg",
+          "coverage": "full",
+          "note": "Nonnegativity of the variance."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.improved_heisenberg_robertson_eq38",
+          "coverage": "full",
+          "note": "Improved Heisenberg-Robertson inequality (Delta A)_rho^2 F_Q[rho, B] >= <C>_rho^2 (Eq. 38)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.lyapunov_cross_moment",
+          "coverage": "full",
+          "note": "Quantum Fisher information, SLD and Robertson-Schrodinger infrastructure (Eqs. 8, 13-14, 23-25, 31, Appendix A) (lyapunov_cross_moment)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.obs2_sufficient_condition_eq51",
+          "coverage": "full",
+          "note": "Observation 2: i[rho, B] = {rho, cA}/2 implies F_Q = c^2 (Delta A)^2, <A>_rho = 0 and saturation of Eq. (38) (Eqs. 50-52)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.pauliX_anticommutator_Bmat",
+          "coverage": "full",
+          "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (pauliX_anticommutator_Bmat)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.pauliX_commutator_Bmat",
+          "coverage": "full",
+          "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (pauliX_commutator_Bmat)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.pauliX_herm",
+          "coverage": "full",
+          "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (pauliX_herm)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.pauliX_mul_pauliY",
+          "coverage": "full",
+          "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (pauliX_mul_pauliY)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.pauliX_sq",
+          "coverage": "full",
+          "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (pauliX_sq)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.pauliY_herm",
+          "coverage": "full",
+          "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (pauliY_herm)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.pauliY_mul_pauliX",
+          "coverage": "full",
+          "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (pauliY_mul_pauliX)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.pauliY_sq",
+          "coverage": "full",
+          "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (pauliY_sq)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.pauliZ_herm",
+          "coverage": "full",
+          "note": "Concave-roof improvement of Robertson-Schrodinger and single-qubit saturation (Eqs. 57-58, 62-65) (pauliZ_herm)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.pure_qubit_saturates_eq62",
+          "coverage": "full",
+          "note": "All pure qubit states saturate Eq. (23) for A = sigma_x, B = cos(alpha) sigma_x + sin(alpha) sigma_y (Eq. 62)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.qfi_eq_var_sld_eq13",
+          "coverage": "full",
+          "note": "F_Q[rho, B] = (Delta L)_rho^2 (Eq. 13)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.qfi_le_four_var_eq8",
+          "coverage": "full",
+          "note": "F_Q[rho, B] <= 4 (Delta B)_rho^2 (Eq. 8)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.qfi_pure_eq_four_var",
+          "coverage": "full",
+          "note": "Equality F_Q = 4 (Delta B)^2 for pure states."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.qubit_concave_roof_eq58",
+          "coverage": "full",
+          "note": "Every single-qubit state saturates Eq. (58) through the vertical-line decomposition."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.rho_weighted_cs",
+          "coverage": "full",
+          "note": "rho-weighted Cauchy-Schwarz inequality used for the bound L_rho."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.rho_weighted_cs_complex",
+          "coverage": "full",
+          "note": "Complex rho-weighted Cauchy-Schwarz inequality used for the bound L_rho."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.rho_weighted_norm_nonneg",
+          "coverage": "full",
+          "note": "Quantum Fisher information, SLD and Robertson-Schrodinger infrastructure (Eqs. 8, 13-14, 23-25, 31, Appendix A) (rho_weighted_norm_nonneg)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.robertson_schrodinger_eq23",
+          "coverage": "full",
+          "note": "Robertson-Schrodinger inequality (Delta A)^2 (Delta B)^2 >= L_rho^2/4 (Eq. 23)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.rsBound_eq_eq24",
+          "coverage": "full",
+          "note": "Expectation-value form L_rho^2 = |<{A,B}> - 2<A><B>|^2 + <C>^2 (Eq. 24)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.rsBound_le_two_sqrt",
+          "coverage": "full",
+          "note": "L_rho <= 2 sqrt((Delta A)^2 (Delta B)^2), used to compare with the concave-roof bound."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.rsBound_nonneg",
+          "coverage": "full",
+          "note": "Quantum Fisher information, SLD and Robertson-Schrodinger infrastructure (Eqs. 8, 13-14, 23-25, 31, Appendix A) (rsBound_nonneg)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.sld_mean_zero_eq14",
+          "coverage": "full",
+          "note": "<L>_rho = 0 for the SLD generator (Eq. 14)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.sld_second_moment_unique",
+          "coverage": "full",
+          "note": "Uniqueness of the SLD second-moment solution of the Lyapunov equation (Eqs. 50-51)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.weighted_cross_re",
+          "coverage": "full",
+          "note": "Quantum Fisher information, SLD and Robertson-Schrodinger infrastructure (Eqs. 8, 13-14, 23-25, 31, Appendix A) (weighted_cross_re)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.weighted_cs_sqrt_appendixA",
+          "coverage": "full",
+          "note": "Weighted Cauchy-Schwarz inequality of Appendix A."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.weighted_re_comm",
+          "coverage": "full",
+          "note": "Quantum Fisher information, SLD and Robertson-Schrodinger infrastructure (Eqs. 8, 13-14, 23-25, 31, Appendix A) (weighted_re_comm)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QFIVariance22.weighted_sum_eq99_eq101",
+          "coverage": "full",
+          "note": "alpha (Delta A)^2 + beta (Delta B)^2 >= sqrt(alpha beta) L_rho >= sqrt(alpha beta) sum_k p_k L_{rho_k} (Eqs. 99-101)."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No asymptotic scaling claims appear in the paper."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "76b4124457eda0b450e9adaa2585eed21f1c26c5"
+  }
+}

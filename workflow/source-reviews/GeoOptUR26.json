@@ -1,0 +1,288 @@
+{
+  "paper_id": "GeoOptUR26",
+  "source_sha256": "906b5ed35c3ac48aa64334582c933052f73c38c2c00bd5ee6c66ccc3e2f74ba8",
+  "library_commit": "76b4124457eda0b450e9adaa2585eed21f1c26c5",
+  "dimensions": {
+    "math": {
+      "target": "Convexity of the measurement-induced Bloch space (MIBS) and the spectral support-function identity with certified bounds (Eqs. 4, 9-16), the concave quadratic representation of variance objectives (Eqs. 26-28), effective-POVM Tsallis/Renyi/Shannon multi-measurement uncertainty relations (Eqs. 17-19, S1-S17), KL-divergence convexity and the tetrahedral POVM for certifiable athermality (Eqs. 22-24, S22-S25), and the affine isomorphism between MIBS and the quantum probability space (Lemma 1, Eqs. S30-S42).",
+      "boundary": "All theorem-level objectives are proved unconditionally for finite-dimensional POVMs and density matrices: MIBS convexity, the support-function identity and certified bounds (Eqs. 4, 9-16), the concave variance objective (Eqs. 26-28), effective-POVM Tsallis/Renyi/Shannon relations (Eqs. 17-19, S1-S17), KL-divergence convexity with the tetrahedral POVM (Eqs. 22-24, S22-S25) and the affine isomorphism of Lemma 1 (Eqs. S30-S42). The numerical convergence and tightness of Algorithm 1 (no theorem in the paper) are not formalized.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.GeoOptUR26.IsDensityMatrix.isHermitian": {
+              "coverage": "full",
+              "note": "Density-matrix, spectral-extremum and MIBS infrastructure for the support function and certified bounds (Eqs. 4, 9-16) (IsDensityMatrix.isHermitian)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.pureDensity_posSemidef": {
+              "coverage": "full",
+              "note": "Density-matrix, spectral-extremum and MIBS infrastructure for the support function and certified bounds (Eqs. 4, 9-16) (pureDensity_posSemidef)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.pureDensity_isDensityMatrix": {
+              "coverage": "full",
+              "note": "Density-matrix, spectral-extremum and MIBS infrastructure for the support function and certified bounds (Eqs. 4, 9-16) (pureDensity_isDensityMatrix)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.trace_pureDensity_mul": {
+              "coverage": "full",
+              "note": "Density-matrix, spectral-extremum and MIBS infrastructure for the support function and certified bounds (Eqs. 4, 9-16) (trace_pureDensity_mul)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.trace_mul_hermitian_im_zero": {
+              "coverage": "full",
+              "note": "Density-matrix, spectral-extremum and MIBS infrastructure for the support function and certified bounds (Eqs. 4, 9-16) (trace_mul_hermitian_im_zero)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.trace_mul_hermitian_ofReal": {
+              "coverage": "full",
+              "note": "Density-matrix, spectral-extremum and MIBS infrastructure for the support function and certified bounds (Eqs. 4, 9-16) (trace_mul_hermitian_ofReal)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.expVal_nonneg_of_posSemidef": {
+              "coverage": "full",
+              "note": "Density-matrix, spectral-extremum and MIBS infrastructure for the support function and certified bounds (Eqs. 4, 9-16) (expVal_nonneg_of_posSemidef)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.eigenvalue_le_lambdaMax": {
+              "coverage": "full",
+              "note": "Density-matrix, spectral-extremum and MIBS infrastructure for the support function and certified bounds (Eqs. 4, 9-16) (eigenvalue_le_lambdaMax)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.lambdaMin_le_eigenvalue": {
+              "coverage": "full",
+              "note": "Density-matrix, spectral-extremum and MIBS infrastructure for the support function and certified bounds (Eqs. 4, 9-16) (lambdaMin_le_eigenvalue)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.lambdaMax_sub_posSemidef": {
+              "coverage": "full",
+              "note": "Density-matrix, spectral-extremum and MIBS infrastructure for the support function and certified bounds (Eqs. 4, 9-16) (lambdaMax_sub_posSemidef)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.sub_lambdaMin_posSemidef": {
+              "coverage": "full",
+              "note": "Density-matrix, spectral-extremum and MIBS infrastructure for the support function and certified bounds (Eqs. 4, 9-16) (sub_lambdaMin_posSemidef)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.expVal_le_lambdaMax": {
+              "coverage": "full",
+              "note": "Density-matrix, spectral-extremum and MIBS infrastructure for the support function and certified bounds (Eqs. 4, 9-16) (expVal_le_lambdaMax)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.lambdaMin_le_expVal": {
+              "coverage": "full",
+              "note": "Density-matrix, spectral-extremum and MIBS infrastructure for the support function and certified bounds (Eqs. 4, 9-16) (lambdaMin_le_expVal)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.exists_densityMatrix_expVal_eq_lambdaMax": {
+              "coverage": "full",
+              "note": "Density-matrix, spectral-extremum and MIBS infrastructure for the support function and certified bounds (Eqs. 4, 9-16) (exists_densityMatrix_expVal_eq_lambdaMax)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.exists_densityMatrix_expVal_eq_lambdaMin": {
+              "coverage": "full",
+              "note": "Density-matrix, spectral-extremum and MIBS infrastructure for the support function and certified bounds (Eqs. 4, 9-16) (exists_densityMatrix_expVal_eq_lambdaMin)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.isDensityMatrix_convex_comb": {
+              "coverage": "full",
+              "note": "Density-matrix, spectral-extremum and MIBS infrastructure for the support function and certified bounds (Eqs. 4, 9-16) (isDensityMatrix_convex_comb)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.convex_mibs": {
+              "coverage": "full",
+              "note": "Convexity of MIBS (Eq. 4)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.effObs_isHermitian": {
+              "coverage": "full",
+              "note": "Density-matrix, spectral-extremum and MIBS infrastructure for the support function and certified bounds (Eqs. 4, 9-16) (effObs_isHermitian)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.realDot_expVec_eq_expVal_effObs": {
+              "coverage": "full",
+              "note": "Density-matrix, spectral-extremum and MIBS infrastructure for the support function and certified bounds (Eqs. 4, 9-16) (realDot_expVec_eq_expVal_effObs)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.supportFunction_mibs_eq_lambdaMax_eq10": {
+              "coverage": "full",
+              "note": "Support function identity sigma_C(u) = lambda_max[Omega(u)] (Eq. 10) with the dual half-space representation (Eqs. 11-12)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.mibs_box_bounds_eq13": {
+              "coverage": "full",
+              "note": "Box constraints on MIBS (Eq. 13)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.concave_lower_bound_vertices_eq14": {
+              "coverage": "full",
+              "note": "Certified concave lower bound from vertices (Eq. 14)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.upper_bound_physical_state_eq15": {
+              "coverage": "full",
+              "note": "Certified upper bound from physical states (Eq. 15)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.cutting_plane_contains_mibs_eq16": {
+              "coverage": "full",
+              "note": "Validity of cutting-plane outer approximations (Eq. 16)."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.GeoOptUR26.sum_variance_eq_augmented_eq26": {
+              "coverage": "full",
+              "note": "Exact augmented-MIBS representation of the sum of variances (Eq. 26)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.concaveOn_variance_objective_eq28": {
+              "coverage": "full",
+              "note": "Concavity of the variance objective on the augmented MIBS (Eq. 28)."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.GeoOptUR26.bornProb_isProbDist": {
+              "coverage": "full",
+              "note": "Effective-POVM and entropy infrastructure for the multi-measurement uncertainty relations (Eqs. 17-19, S1-S17) (bornProb_isProbDist)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.effectivePOVM_isPOVM_eqS3": {
+              "coverage": "full",
+              "note": "The scaled concatenation is an effective POVM (Eq. S3)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.bornProb_effectivePOVM_eq_concatDist": {
+              "coverage": "full",
+              "note": "Outcome distribution of the effective POVM is the concatenated distribution."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.tsallis_sum_eq_effective_eqS11": {
+              "coverage": "full",
+              "note": "Exact Tsallis decomposition over the measurements (Eq. S11)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.tsallis_eur_from_effective_eqS12": {
+              "coverage": "full",
+              "note": "Multi-measurement Tsallis uncertainty relation from the effective POVM (Eq. S12)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.renyi_eq_tsallis_eqS13": {
+              "coverage": "full",
+              "note": "Renyi-Tsallis identity (Eq. S13)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.sum_rpow_pos_of_isProbDist": {
+              "coverage": "full",
+              "note": "Effective-POVM and entropy infrastructure for the multi-measurement uncertainty relations (Eqs. 17-19, S1-S17) (sum_rpow_pos_of_isProbDist)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.renyi_mono_tsallis": {
+              "coverage": "full",
+              "note": "Strict monotonicity of the Renyi-Tsallis relation (Eq. S14)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.renyi_eur_from_tsallis_eqS15": {
+              "coverage": "full",
+              "note": "Renyi uncertainty relation from Tsallis relations (Eq. S15)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.shannon_sum_eq_effective": {
+              "coverage": "full",
+              "note": "Exact Shannon decomposition over the measurements."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.shannon_eur_from_effective_eq17": {
+              "coverage": "full",
+              "note": "Shannon uncertainty relation from the effective POVM (Eqs. 17-19)."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.GeoOptUR26.klDiv_nonneg": {
+              "coverage": "full",
+              "note": "Gibbs inequality: nonnegativity of the KL divergence."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.convexOn_klDiv": {
+              "coverage": "full",
+              "note": "Convexity of the KL divergence."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.concaveOn_neg_klDiv_eq24": {
+              "coverage": "full",
+              "note": "Concavity of the negative KL divergence on MIBS (Eq. 24)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.tetraDir_norm_sq": {
+              "coverage": "full",
+              "note": "Athermality certification via KL divergence and the tetrahedral POVM (Eqs. 22-24, S22-S25) (tetraDir_norm_sq)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.tetraDir_dot_ne": {
+              "coverage": "full",
+              "note": "Athermality certification via KL divergence and the tetrahedral POVM (Eqs. 22-24, S22-S25) (tetraDir_dot_ne)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.tetraDir_sum_zero": {
+              "coverage": "full",
+              "note": "Athermality certification via KL divergence and the tetrahedral POVM (Eqs. 22-24, S22-S25) (tetraDir_sum_zero)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.tetraComb_isHermitian": {
+              "coverage": "full",
+              "note": "Athermality certification via KL divergence and the tetrahedral POVM (Eqs. 22-24, S22-S25) (tetraComb_isHermitian)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.tetraComb_sum_zero": {
+              "coverage": "full",
+              "note": "Athermality certification via KL divergence and the tetrahedral POVM (Eqs. 22-24, S22-S25) (tetraComb_sum_zero)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.tetraPOVM_isPOVM_eqS24": {
+              "coverage": "full",
+              "note": "The tetrahedral four-outcome POVM is a POVM (Eq. S24)."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.GeoOptUR26.shiftedOp_posSemidef": {
+              "coverage": "full",
+              "note": "Construction underlying the affine isomorphism of Lemma 1 (Eqs. S30-S42) (shiftedOp_posSemidef)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.shiftedSum_posSemidef": {
+              "coverage": "full",
+              "note": "Construction underlying the affine isomorphism of Lemma 1 (Eqs. S30-S42) (shiftedSum_posSemidef)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.kappaConst_nonneg": {
+              "coverage": "full",
+              "note": "Construction underlying the affine isomorphism of Lemma 1 (Eqs. S30-S42) (kappaConst_nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.lemma1_kappa_eq_zero_iff": {
+              "coverage": "full",
+              "note": "Degenerate criterion kappa = 0 of Lemma 1."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.lemma1_isPOVM_eqS33": {
+              "coverage": "full",
+              "note": "Explicit POVM construction of Lemma 1 (Eq. S33)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.lemma1Inv_comp_map": {
+              "coverage": "full",
+              "note": "Affine bijection between MIBS and QPS: left inverse."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.lemma1Map_comp_inv": {
+              "coverage": "full",
+              "note": "Affine bijection between MIBS and QPS: right inverse."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.lemma1Map_affine": {
+              "coverage": "full",
+              "note": "Affinity of the MIBS-to-QPS map."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.lemma1_bornProb_eq_map_expVec": {
+              "coverage": "full",
+              "note": "The MIBS-to-QPS map preserves Born probabilities."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.lemma1_mibs_qps_image_eqS40": {
+              "coverage": "full",
+              "note": "Affine bijection between MIBS and the quantum probability space (Eq. S40)."
+            },
+            "QatlibQuantumInformation.Papers.GeoOptUR26.lemma1_optimization_equiv_eqS42": {
+              "coverage": "full",
+              "note": "Equivalence of the MIBS and QPS optimization problems (Eq. S42)."
+            }
+          }
+        },
+        "c006": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "No asymptotic scaling claims appear in the paper."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  }
+}
