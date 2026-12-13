@@ -1,0 +1,103 @@
+{
+  "paper_id": "StatePolyUR24",
+  "source_sha256": "bdbe5efd6d9a1b4dc16bcc32df60a0901b14f8307bbee6db0320345ae02f86cd",
+  "library_commit": "92d8420e62188096cfe93226d0cf61a8704cc143",
+  "dimensions": {
+    "math": {
+      "target": "Anticommutation-graph variance-sum identity, clique SOS bound, and independence-number lower bound (Eqs. 1-4), level-1 Lovasz theta and general level-k monotone SDP hierarchy (Eqs. 5-17), complex-to-real PSD block equivalence (Eq. 22), odd-cycle bound C_{2m+1} <= m (Eq. 23), strict pentagon separation beta(C_5) <= 2 < sqrt(5) <= theta(C_5) (Tables I-II), and entanglement witness (Eq. 24).",
+      "boundary": "Formally proves all finite-level mathematical theorems (Eqs. 1-17, 22-24, and Tables I-II pentagon strict separation) unconditionally from first principles. Asymptotic completeness lim_{k -> infty} theta_k(G) = beta(G) (citing Klep et al.'s noncommutative Positivstellensatz) is tracked separately in the asymptotic dimension; the 1292-graph numerical SDP survey is computational.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.StatePolyUR24.variance_sum_eq_n_sub_sq_sum": {
+              "coverage": "full",
+              "note": "Eqs. (3)-(4)."
+            },
+            "QatlibQuantumInformation.Papers.StatePolyUR24.anticomm_clique_sq_sum_le_one": {
+              "coverage": "full",
+              "note": "Eqs. (1)-(2)."
+            },
+            "QatlibQuantumInformation.Papers.StatePolyUR24.indep_set_lower_bound": {
+              "coverage": "full",
+              "note": "alpha(G) <= beta(G)."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.StatePolyUR24.momentMatrix1_feasible": {
+              "coverage": "full",
+              "note": "Eqs. (7)-(8)."
+            },
+            "QatlibQuantumInformation.Papers.StatePolyUR24.sq_sum_le_lovaszTheta_eq5": {
+              "coverage": "full",
+              "note": "Eq. (5)."
+            },
+            "QatlibQuantumInformation.Papers.StatePolyUR24.momentMatrixLevel_feasible": {
+              "coverage": "full",
+              "note": "Eqs. (14)-(17)."
+            },
+            "QatlibQuantumInformation.Papers.StatePolyUR24.sq_sum_le_lovaszThetaLevel": {
+              "coverage": "full",
+              "note": "Eq. (17)."
+            },
+            "QatlibQuantumInformation.Papers.StatePolyUR24.lovaszThetaLevel_antitone": {
+              "coverage": "full",
+              "note": "Hierarchy monotonicity Eqs. (13), (17)."
+            },
+            "QatlibQuantumInformation.Papers.StatePolyUR24.lovaszThetaLevel_zero_eq_lovaszTheta": {
+              "coverage": "full",
+              "note": "Level-1 coincidence Eqs. (6), (17)."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.StatePolyUR24.complex_psd_iff_realBlock_psd": {
+              "coverage": "full",
+              "note": "Eq. (22)."
+            },
+            "QatlibQuantumInformation.Papers.StatePolyUR24.odd_cycle_sq_sum_le_eq23": {
+              "coverage": "full",
+              "note": "Eq. (23)."
+            },
+            "QatlibQuantumInformation.Papers.StatePolyUR24.pentagon_strict_separation_table1_2": {
+              "coverage": "full",
+              "note": "Tables I-II strict pentagon separation."
+            },
+            "QatlibQuantumInformation.Papers.StatePolyUR24.entanglement_witness_sep_nonneg_eq24": {
+              "coverage": "full",
+              "note": "Eq. (24)."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Asymptotic completeness of the state-polynomial SDP relaxation hierarchy: lim_{k -> infty} theta_k(G) = beta(G) via the Archimedean state-polynomial Positivstellensatz.",
+      "boundary": "Monotonicity and finite-level soundness are proved for all k, while asymptotic convergence lim_{k -> infty} theta_k(G) = beta(G) (requiring GNS/Archimedean Positivstellensatz completeness) remains open.",
+      "claims": {
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {},
+          "note": "Asymptotic completeness via Klep et al.'s state-polynomial Positivstellensatz is not yet formalized."
+        }
+      }
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  }
+}

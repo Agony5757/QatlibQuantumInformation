@@ -1,0 +1,268 @@
+{
+  "id": "GenMandelTamm96",
+  "cite_key": "GenMandelTamm96",
+  "title": "Generalized uncertainty relations: Theory, examples, and Lorentz invariance",
+  "authors": [
+    "Samuel L. Braunstein",
+    "Carlton M. Caves",
+    "G. J. Milburn"
+  ],
+  "year": "1996",
+  "arxiv_id": "quant-ph/9507004",
+  "doi": "10.1006/aphy.1996.0040",
+  "venue": "Annals of Physics 247, 135-173 (1996); arXiv:quant-ph/9507004v1",
+  "summary": "Develops parameter-estimation generalized Mandelstam-Tamm uncertainty relations from classical and quantum Fisher information: proves the unit-corrected classical Cramer-Rao bound and N-replica i.i.d. Fisher additivity (Eqs. 8-10), constructs the symmetric logarithmic derivative (SLD) satisfying the Lyapunov equation (Eqs. 11-12), proves the Braunstein-Caves quantum Cramer-Rao bound F(E) <= ds^2/dX^2 (Eq. 9) and product-state QFI additivity (Eq. 14), derives the unitary-evolution QFI formula and upper bound ds^2/dX^2 <= 4 <(Delta h)^2> with pure-state saturation (Eqs. 15-17, 25-26), and establishes the N-replica generalized Mandelstam-Tamm uncertainty relation <(delta X)^2> <(Delta h)^2> >= 1/(4N) (Eqs. 18-19, 31).",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/quant-ph/9507004v1",
+    "version": "v1",
+    "sha256": "482e3791627364fa920ff531e95b901a7399d9e8fa0a1b2017957e1df5018b1c"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. 2.1, Eqs. (8)-(10), pp. 5-7",
+      "statement": "For any measurement outcome distribution p(xi|X) and estimator X_est, the unit-corrected mean-squared error satisfies the classical Cramer-Rao bound <(delta X)^2> >= 1 / F(X), and N independent identical replicas have additive Fisher information F^(N)(X) = N F(X) yielding <(delta X)^2> >= 1 / (N F(X)).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. 2.2, Eqs. (9), (11)-(14), pp. 7-10",
+      "statement": "The symmetric logarithmic derivative L solves (1/2)(rho L + L rho) = rho', determines the quantum Fisher information line element ds^2/dX^2 = Tr(rho L^2) = Tr(rho' L) (Eqs. 11-12), upper-bounds every POVM classical Fisher information F(E) <= ds^2/dX^2 (Eq. 9), and is additive on product states (Eq. 14).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Secs. 2.3-2.4, Eqs. (15)-(19), (25)-(26), (31), pp. 10-16",
+      "statement": "Under unitary parameter displacement rho' = -i[h, rho], the QFI satisfies ds^2/dX^2 <= 4 <(Delta h)^2> with exact mixed-state gap and pure-state saturation ds^2/dX^2 = 4 <(Delta h)^2>, yielding the N-replica generalized Mandelstam-Tamm uncertainty relation <(delta X)^2> <(Delta h)^2> >= 1/(4N).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Secs. 3-4, pp. 16-39",
+      "statement": "Applies the parameter-estimation formalism to continuous-spectrum nonrelativistic examples (spatial displacement/momentum, harmonic-oscillator phase/number, elapsed time/energy) and establishes Lorentz-invariant generalized uncertainty relations for Poincare-group generators.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.classicalFisherInfo_iid",
+      "claims": [
+        "c001"
+      ],
+      "note": "N-replica i.i.d. Fisher information additivity F^(N) = N F."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.classicalFisherInfo_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Nonnegativity of classical Fisher information."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.classicalFisherInfo_prod_additive",
+      "claims": [
+        "c001"
+      ],
+      "note": "Additivity of classical Fisher information on product distributions."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.cramer_rao_n_replicas_eq9",
+      "claims": [
+        "c001"
+      ],
+      "note": "Eq. (9) first inequality: N-replica classical Cramer-Rao bound."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.cramer_rao_single_eq9",
+      "claims": [
+        "c001"
+      ],
+      "note": "Eq. (9) first inequality: single-replica unit-corrected classical Cramer-Rao bound."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.generalized_mandelstam_tamm_eq18_19_31",
+      "claims": [
+        "c003"
+      ],
+      "note": "Eqs. (18), (19), (31): N-replica generalized Mandelstam-Tamm uncertainty relation."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.qfiLineElement_eq_sld_second_moment",
+      "claims": [
+        "c002"
+      ],
+      "note": "Eq. (11): three equivalent forms of the QFI line element ds^2/dX^2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.qfi_kron_additive_eq14",
+      "claims": [
+        "c002"
+      ],
+      "note": "Eq. (14): additivity of QFI on tensor-product states."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.qfi_pure_state_eq25_26",
+      "claims": [
+        "c003"
+      ],
+      "note": "Eqs. (25)-(26): pure-state QFI saturation ds^2/dX^2 = 4 <(Delta h)^2>."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.qfi_unitary_formula_and_bound_eq17",
+      "claims": [
+        "c003"
+      ],
+      "note": "Eqs. (16)-(17): unitary QFI formula, upper bound <= 4 <(Delta h)^2>, and exact mixed-state gap."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.quantum_cramer_rao_eq9",
+      "claims": [
+        "c002"
+      ],
+      "note": "Eq. (9) second inequality: Braunstein-Caves quantum Cramer-Rao bound F(E) <= ds^2/dX^2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.sldOp_herm",
+      "claims": [
+        "c002"
+      ],
+      "note": "Hermiticity of the symmetric logarithmic derivative SLD."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.sldOp_lyapunov",
+      "claims": [
+        "c002"
+      ],
+      "note": "Eq. (12): SLD Lyapunov defining equation (1/2)(rho L + L rho) = rho'."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.trace_re_cauchy_schwarz",
+      "claims": [
+        "c002"
+      ],
+      "note": "Matrix trace Cauchy-Schwarz helper used for the quantum Cramer-Rao bound."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.unitaryTangent_centeredGen",
+      "claims": [
+        "c003"
+      ],
+      "note": "Invariance of unitary tangent under centering h -> h - <h> I."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.unitaryTangent_hasSupport",
+      "claims": [
+        "c003"
+      ],
+      "note": "Support condition for unitary tangent -i[h, rho]."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.unitaryTangent_herm",
+      "claims": [
+        "c003"
+      ],
+      "note": "Hermiticity of unitary tangent -i[h, rho]."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.unitaryTangent_trace_zero",
+      "claims": [
+        "c003"
+      ],
+      "note": "Zero trace of unitary tangent -i[h, rho]."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [
+    {
+      "target": "DissTimeUR06",
+      "kind": "related",
+      "locator": "Sec. 2.4",
+      "note": "Both develop generalized Mandelstam-Tamm time-energy and parameter-generator uncertainty relations."
+    }
+  ],
+  "coverage_claims": {
+    "math": {
+      "rank": "B",
+      "target": "Classical Fisher information and N-replica Cramer-Rao bound (Eqs. 8-10), SLD Lyapunov equation, QFI line element, quantum Cramer-Rao bound, and product-state QFI additivity (Eqs. 9, 11-14), unitary QFI upper bound <= 4 <(Delta h)^2>, pure-state saturation, and N-replica generalized Mandelstam-Tamm uncertainty relation (Eqs. 15-19, 25-26, 31), plus infinite-dimensional examples and Poincare-group Lorentz-invariant uncertainty relations (Secs. 3-4).",
+      "boundary": "Formally proves the entire finite-dimensional core theory of Sec. 2 (Eqs. 8-31) unconditionally from first principles using matrix spectral decomposition and trace Cauchy-Schwarz. Infinite-dimensional continuous-spectrum physical examples (Sec. 3) and Poincare-group relativistic field-theoretic applications (Sec. 4) remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.classicalFisherInfo_iid",
+          "coverage": "full",
+          "note": "N-replica Fisher additivity."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.cramer_rao_n_replicas_eq9",
+          "coverage": "full",
+          "note": "N-replica classical Cramer-Rao bound."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.cramer_rao_single_eq9",
+          "coverage": "full",
+          "note": "Single-replica classical Cramer-Rao bound."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.generalized_mandelstam_tamm_eq18_19_31",
+          "coverage": "full",
+          "note": "Generalized Mandelstam-Tamm UR Eqs. (18), (19), (31)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.qfiLineElement_eq_sld_second_moment",
+          "coverage": "full",
+          "note": "Three equivalent QFI line elements Eq. (11)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.qfi_kron_additive_eq14",
+          "coverage": "full",
+          "note": "Product-state QFI additivity Eq. (14)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.qfi_pure_state_eq25_26",
+          "coverage": "full",
+          "note": "Pure-state saturation Eqs. (25)-(26)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.qfi_unitary_formula_and_bound_eq17",
+          "coverage": "full",
+          "note": "Unitary QFI bound and exact gap Eqs. (16)-(17)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.quantum_cramer_rao_eq9",
+          "coverage": "full",
+          "note": "Quantum Cramer-Rao bound Eq. (9)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GenMandelTamm96.sldOp_lyapunov",
+          "coverage": "full",
+          "note": "SLD Lyapunov equation Eq. (12)."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper derives exact finite-N inequalities rather than asymptotic limit theorems."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "92d8420e62188096cfe93226d0cf61a8704cc143"
+  }
+}

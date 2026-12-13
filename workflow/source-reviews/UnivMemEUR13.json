@@ -1,0 +1,85 @@
+{
+  "paper_id": "UnivMemEUR13",
+  "source_sha256": "5dd15a372f91d78296182fe065261419a6d8875fcf4afc0a811f0228da522132",
+  "library_commit": "92d8420e62188096cfe93226d0cf61a8704cc143",
+  "dimensions": {
+    "math": {
+      "target": "Measurement entropy lower bound Lemma 1 (Eqs. 6-9), post-measurement conditional entropy identity Eq. (11), universal memory- and discord-assisted entropic uncertainty relation Theorem 1 (Eqs. 10, 12), analytical two-qubit/two-qutrit Werner state comparisons (Secs. 2.1.1-2.1.2), and noisy two-qubit channel dynamics plots (Sec. 3).",
+      "boundary": "Formally proves all theoretical theorems (Lemma 1, Eq. 11, Theorem 1 in general POVM and non-degenerate nat/bit forms, and the exact Werner-state strict separation theorems of Secs. 2.1.1-2.1.2) unconditionally from first principles. Note that on p. 5 of arXiv:1302.1011v1, the displayed final line of Eq. (12) has a typographical omission of '2 S(A|B) +' which is restored in Theorem 1 (Eq. 10). Sec. 3 consists of numerical dynamical curves under Markovian/non-Markovian noise channels.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.UnivMemEUR13.povm_shannonNat_ge_entropy_add_log_inv_c": {
+              "coverage": "full",
+              "note": "Single-POVM inequality Eq. (7)."
+            },
+            "QatlibQuantumInformation.Papers.UnivMemEUR13.lemma1_povm_eur_bits_eq6_8": {
+              "coverage": "full",
+              "note": "Lemma 1 Eqs. (6), (8)."
+            },
+            "QatlibQuantumInformation.Papers.UnivMemEUR13.lemma1_nondegenerate_bits_eq9": {
+              "coverage": "full",
+              "note": "Lemma 1 Eq. (9)."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.UnivMemEUR13.measCondEntropyNat_eq_shannon_sub_holevo_eq11": {
+              "coverage": "full",
+              "note": "Eq. (11)."
+            },
+            "QatlibQuantumInformation.Papers.UnivMemEUR13.theorem1_general_povm_universal_eur_nat": {
+              "coverage": "full",
+              "note": "Generalized POVM Theorem 1."
+            },
+            "QatlibQuantumInformation.Papers.UnivMemEUR13.theorem1_universal_memory_eur_bits_eq10": {
+              "coverage": "full",
+              "note": "Theorem 1 Eqs. (10), (12) in bits."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.UnivMemEUR13.werner2_univBound_ge_bertaBound": {
+              "coverage": "full",
+              "note": "Sec. 2.1.1 two-qubit Werner comparison."
+            },
+            "QatlibQuantumInformation.Papers.UnivMemEUR13.werner2_univBound_gt_bertaBound": {
+              "coverage": "full",
+              "note": "Sec. 2.1.1 strict improvement."
+            },
+            "QatlibQuantumInformation.Papers.UnivMemEUR13.werner3_univBound_gt_patiBound": {
+              "coverage": "full",
+              "note": "Sec. 2.1.2 two-qutrit Werner strict improvement over Pati bound."
+            }
+          }
+        },
+        "c004": {
+          "core": false,
+          "extent": "open",
+          "evidence": {},
+          "note": "Sec. 3 presents numerical plots of Markovian and non-Markovian noisy two-qubit channel dynamics rather than new analytical theorems."
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "No asymptotic limit claims appear in the paper."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  }
+}

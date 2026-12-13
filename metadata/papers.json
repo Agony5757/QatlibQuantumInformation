@@ -228,7 +228,9 @@
       "Xiaoguang Wang",
       "Yongming Li"
     ],
-    "cited_by": [],
+    "cited_by": [
+      "UnivMemEUR13"
+    ],
     "claims": 5,
     "doi": "10.1103/PhysRevA.85.032109",
     "file": "metadata/papers/DiscordUpper12.json",
@@ -293,6 +295,25 @@
     "theorems": 34,
     "title": "Entropic Uncertainty Relations in a Class of Generalized Probabilistic Theories",
     "year": "2020"
+  },
+  "GenMandelTamm96": {
+    "arxiv_id": "quant-ph/9507004",
+    "authors": [
+      "Samuel L. Braunstein",
+      "Carlton M. Caves",
+      "G. J. Milburn"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "doi": "10.1006/aphy.1996.0040",
+    "file": "metadata/papers/GenMandelTamm96.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.GenMandelTamm96.GeneralizedMandelstamTamm"
+    ],
+    "supplemental_results": 0,
+    "theorems": 18,
+    "title": "Generalized uncertainty relations: Theory, examples, and Lorentz invariance",
+    "year": "1996"
   },
   "GenSchwarzUR26": {
     "arxiv_id": "2604.12410",
@@ -477,6 +498,23 @@
     "title": "Measurement Incompatibility Based In-equivalence Between Bell and Network Nonlocality",
     "year": "2025"
   },
+  "OperMeasUR14": {
+    "arxiv_id": "1402.6711",
+    "authors": [
+      "Joseph M. Renes",
+      "Volkher B. Scholz"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "file": "metadata/papers/OperMeasUR14.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.OperMeasUR14.OperationalMeasUR"
+    ],
+    "supplemental_results": 0,
+    "theorems": 29,
+    "title": "Operationally-Motivated Uncertainty Relations for Joint Measurability and the Error-Disturbance Tradeoff",
+    "year": "2014"
+  },
   "ParamMultiUR23": {
     "arxiv_id": "2211.03301",
     "authors": [
@@ -525,6 +563,25 @@
     "theorems": 10,
     "title": "Experimental investigation of direct non-Hermitian measurement and uncertainty relation towards high-dimensional quantum domain",
     "year": "2024"
+  },
+  "QubitIncompNL25": {
+    "arxiv_id": "2403.10564",
+    "authors": [
+      "Martin Plávala",
+      "Otfried Gühne",
+      "Marco Túlio Quintino"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "doi": "10.1103/physrevlett.134.200201",
+    "file": "metadata/papers/QubitIncompNL25.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.QubitIncompNL25.QubitIncompNonlocality"
+    ],
+    "supplemental_results": 0,
+    "theorems": 26,
+    "title": "All incompatible measurements on qubits lead to multiparticle Bell nonlocality",
+    "year": "2025"
   },
   "RevMultiUR23": {
     "arxiv_id": "2308.13332",
@@ -579,6 +636,43 @@
     "theorems": 64,
     "title": "Entropic uncertainty relations and the stabilizer formalism",
     "year": "2012"
+  },
+  "StateIndepUR18": {
+    "arxiv_id": "1709.03780",
+    "authors": [
+      "Chen Qian",
+      "Jun-Li Li",
+      "Cong-Feng Qiao"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "doi": "10.1007/s11128-018-1855-4",
+    "file": "metadata/papers/StateIndepUR18.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.StateIndepUR18.StateIndependentUR"
+    ],
+    "supplemental_results": 0,
+    "theorems": 29,
+    "title": "State-independent Uncertainty Relations and Entanglement Detection",
+    "year": "2018"
+  },
+  "StatePolyUR24": {
+    "arxiv_id": "2310.00612",
+    "authors": [
+      "Moisés Bermejo Morán",
+      "Felix Huber"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "doi": "10.1103/physrevlett.132.200202",
+    "file": "metadata/papers/StatePolyUR24.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.StatePolyUR24.StatePolynomialUR"
+    ],
+    "supplemental_results": 0,
+    "theorems": 45,
+    "title": "Uncertainty relations from state polynomial optimization",
+    "year": "2024"
   },
   "StrongSchrod16": {
     "arxiv_id": "1504.01137",
@@ -782,6 +876,26 @@
     "theorems": 20,
     "title": "Strong unitary and overlap uncertainty relations: theory and experiment",
     "year": "2018"
+  },
+  "UnivMemEUR13": {
+    "arxiv_id": "1302.1011",
+    "authors": [
+      "Z.-H. Ma",
+      "C.-M. Yao",
+      "Z.-H. Chen",
+      "S. Severini",
+      "A. Serafini"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "file": "metadata/papers/UnivMemEUR13.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.UnivMemEUR13.UniversalMemoryEUR"
+    ],
+    "supplemental_results": 0,
+    "theorems": 24,
+    "title": "A universal, memory-assisted entropic uncertainty relation",
+    "year": "2013"
   },
   "WYDInfoUR09": {
     "arxiv_id": "0902.3729",

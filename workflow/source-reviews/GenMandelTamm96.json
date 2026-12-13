@@ -1,0 +1,89 @@
+{
+  "paper_id": "GenMandelTamm96",
+  "source_sha256": "482e3791627364fa920ff531e95b901a7399d9e8fa0a1b2017957e1df5018b1c",
+  "library_commit": "92d8420e62188096cfe93226d0cf61a8704cc143",
+  "dimensions": {
+    "math": {
+      "target": "Classical Fisher information and N-replica Cramer-Rao bound (Eqs. 8-10), SLD Lyapunov equation, QFI line element, quantum Cramer-Rao bound, and product-state QFI additivity (Eqs. 9, 11-14), unitary QFI upper bound <= 4 <(Delta h)^2>, pure-state saturation, and N-replica generalized Mandelstam-Tamm uncertainty relation (Eqs. 15-19, 25-26, 31), plus infinite-dimensional examples and Poincare-group Lorentz-invariant uncertainty relations (Secs. 3-4).",
+      "boundary": "Formally proves the entire finite-dimensional core theory of Sec. 2 (Eqs. 8-31) unconditionally from first principles using matrix spectral decomposition and trace Cauchy-Schwarz. Infinite-dimensional continuous-spectrum physical examples (Sec. 3) and Poincare-group relativistic field-theoretic applications (Sec. 4) remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.GenMandelTamm96.cramer_rao_single_eq9": {
+              "coverage": "full",
+              "note": "Single-replica classical Cramer-Rao bound."
+            },
+            "QatlibQuantumInformation.Papers.GenMandelTamm96.classicalFisherInfo_iid": {
+              "coverage": "full",
+              "note": "N-replica Fisher additivity."
+            },
+            "QatlibQuantumInformation.Papers.GenMandelTamm96.cramer_rao_n_replicas_eq9": {
+              "coverage": "full",
+              "note": "N-replica classical Cramer-Rao bound."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.GenMandelTamm96.sldOp_lyapunov": {
+              "coverage": "full",
+              "note": "SLD Lyapunov equation Eq. (12)."
+            },
+            "QatlibQuantumInformation.Papers.GenMandelTamm96.qfiLineElement_eq_sld_second_moment": {
+              "coverage": "full",
+              "note": "Three equivalent QFI line elements Eq. (11)."
+            },
+            "QatlibQuantumInformation.Papers.GenMandelTamm96.quantum_cramer_rao_eq9": {
+              "coverage": "full",
+              "note": "Quantum Cramer-Rao bound Eq. (9)."
+            },
+            "QatlibQuantumInformation.Papers.GenMandelTamm96.qfi_kron_additive_eq14": {
+              "coverage": "full",
+              "note": "Product-state QFI additivity Eq. (14)."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.GenMandelTamm96.qfi_unitary_formula_and_bound_eq17": {
+              "coverage": "full",
+              "note": "Unitary QFI bound and exact gap Eqs. (16)-(17)."
+            },
+            "QatlibQuantumInformation.Papers.GenMandelTamm96.qfi_pure_state_eq25_26": {
+              "coverage": "full",
+              "note": "Pure-state saturation Eqs. (25)-(26)."
+            },
+            "QatlibQuantumInformation.Papers.GenMandelTamm96.generalized_mandelstam_tamm_eq18_19_31": {
+              "coverage": "full",
+              "note": "Generalized Mandelstam-Tamm UR Eqs. (18), (19), (31)."
+            }
+          }
+        },
+        "c004": {
+          "core": false,
+          "extent": "open",
+          "evidence": {},
+          "note": "Continuous-spectrum nonrelativistic examples (Sec. 3) and Poincare-group Lorentz-invariant uncertainty relations (Sec. 4) require infinite-dimensional unbounded-operator and relativistic representation infrastructure."
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "The paper derives exact finite-N inequalities rather than asymptotic limit theorems."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  }
+}

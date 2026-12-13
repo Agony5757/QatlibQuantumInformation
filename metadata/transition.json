@@ -1,6 +1,6 @@
 {
-  "base_metadata_commit": "c382281ff4f24a9f9349b400825be3abfacbcb47",
-  "candidate_library_commit": "41fc59d6bc85c7114809e6ff43657a8bf2572bac",
+  "base_metadata_commit": "ac3f9996f3ac8a1821aec8f7601f528bb13dc408",
+  "candidate_library_commit": "92d8420e62188096cfe93226d0cf61a8704cc143",
   "retained_papers": {
     "AccelMultiEUR20": "25b7f3846f0a2423a4646997ac1c50814bb5d38025159eeb0cd8f0cb8e5dac4b",
     "AntiCommEUR08": "cc228ac829a5b21596f06277cc7a897c99cc7f70544a8a40d18172bd4de92722",
@@ -10,6 +10,7 @@
     "BiasedEUR23": "9f561dca75f15b500bdf404f79ad92e496e9cfaad20928097e89a7312d7f5cb4",
     "ChannelCohUR24": "c97dbbed5efd06a06e0cd4cd7594da3001ffd40b7cafb84d7970e13274a199b2",
     "CoherentTUR25": "bbc5431b1d948952c6496305081153752acd9a4273608cd89e9fb56b51f2a1e4",
+    "ControlRevUR25": "bd523193766eefb7b3ad560cc0295d586dadf4fd08ccbec976009b1731befa70",
     "CuriositiesUR20": "799e7322626ac8cfeb6617587fdd33fcfa70c0eb4fcf531891a3a6c0fa6ce521",
     "DFTUncert08": "cdbcde22ab2921e7f739b158c5c7a1c2e87f5d2ed7f4abc93b7b441d1a61dbde",
     "DirectTestMUR15": "2da010bf734f571e7beef0c0492b2608175bba8d3f920e32955a06c4510df3de",
@@ -17,6 +18,7 @@
     "DissTimeUR06": "1d59594704b06f578ec396df5f51a0bb71738e40947be19d262d1867e9ed026c",
     "FineGrainEUR12": "a4b7254c484beb5a778ddc602fe06350cf140b2b2d210ba2016feabe0ccc2ae3",
     "GPTEUR20": "047cdea98f8b42ef7c2325e1c7f1519f982af982b6f90c4c7c8c5de746715c33",
+    "GenSchwarzUR26": "4e4631534cbf08133feeeb942da2adfed4fe46cdce2bca291b892e174a00ccbf",
     "HighOrderEUR07": "931aa3e485d932c68eb0533e07af686d4685f96dd348c1ab344385ec456d8c0e",
     "IncompatGMS26": "96bc7cffc8b259b1965870f8b342933b62bd127538a86f5345cee46f9386a39b",
     "InfDimWSU25": "c729057164bfc6530fbca3841f02b09a6aa22427438186cc347cc5cd59f16222",
@@ -30,6 +32,8 @@
     "PseudoHermUR24": "427f8c47591e9b667070f2d6939a5e92cc5f9ce5ab66bd32782783eaa5d01b20",
     "RevMultiUR23": "fb52a5b88d6919276066e79d75d12d809d393c6e6b8d9cdf2c55d13ad725b46b",
     "SkewInfoUR24": "0688ec5fb6616fdda550dd9a94986021490ca49f2c3bed4b55e04178480830dd",
+    "StabilizerEUR12": "afed80c5a047e2ba1c599b7397b39c0999705e34ecc6605f7598f7ac72d58bd4",
+    "StrongSchrod16": "b029beae8619cf7433201c9b1efbd6468cff8e7aa3c8ceb53309499f4b1fffe0",
     "StrongerUR25": "25d85e1c44f31323e6fb98f16e1beed2b4da4070b69025069b396e997d41c843",
     "SumURMUS26": "7c8d5a5816d7196568addae19c0182b68d3c7844f0b6671a4d2a2a3f8dee5d7a",
     "SumUncertWeak26": "895f7597a78e3bf968fa65092e948de8c65ac2985c969a9ae8127caa7dac2694",
@@ -38,6 +42,7 @@
     "TimeEnergyEUR19": "bbfb00b4f9d2203e1b41da4b32dd83a5387397da979a57135d49ccfdd41e2b52",
     "TripartEUR20": "51248cc8bfdffb9cec0f03059452501c97e5ff13753cea3030bfc1289c8c3d22",
     "TripleCanonUR14": "b6226d7c36a8031ce06d34f61790d8de553698b3d84837b16bfece044c560014",
+    "TrivialEUR23": "c3bf0957b66186b1c25c54f489cec8509618f97f15eb3b9fab4debc4080e5684",
     "UnitaryUR18": "d41cc2a399d0d59ddbdd2e76f6d7fa5421bc3faaceb956e0ce085ea83ee1917c",
     "WYDInfoUR09": "0087a9ae34bec8d1db4455d6ca8dfc63a903f2be6aa8d3be2d9b83651ab9eace",
     "WignerPermSym16": "666ea4f427166aa00b3c3475cd50fa7999f07a0d987862aaa555a5137b32d6a4"
