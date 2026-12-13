@@ -303,7 +303,9 @@
       "Carlton M. Caves",
       "G. J. Milburn"
     ],
-    "cited_by": [],
+    "cited_by": [
+      "QFIVariance22"
+    ],
     "claims": 4,
     "doi": "10.1006/aphy.1996.0040",
     "file": "metadata/papers/GenMandelTamm96.json",
@@ -331,6 +333,23 @@
     "title": "Generalized Schwarz and Jensen inequalities and the resulting uncertainty relations and correlations",
     "year": "2026"
   },
+  "GeoOptUR26": {
+    "arxiv_id": "2602.00595",
+    "authors": [
+      "Ma-Cheng Yang",
+      "Cong-Feng Qiao"
+    ],
+    "cited_by": [],
+    "claims": 6,
+    "file": "metadata/papers/GeoOptUR26.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.GeoOptUR26.GeometricOptUR"
+    ],
+    "supplemental_results": 0,
+    "theorems": 57,
+    "title": "Geometric Optimization over Quantum State Spaces: Tight Uncertainty Relations and Resource Certification",
+    "year": "2026"
+  },
   "HighOrderEUR07": {
     "arxiv_id": "quant-ph/0612014",
     "authors": [
@@ -350,6 +369,24 @@
     "theorems": 16,
     "title": "A Tight High-Order Entropic Quantum Uncertainty Relation With Applications",
     "year": "2007"
+  },
+  "ImprovedUUR22": {
+    "arxiv_id": "2201.08886",
+    "authors": [
+      "Xiaoli Hu",
+      "Naihuan Jing"
+    ],
+    "cited_by": [],
+    "claims": 5,
+    "doi": "10.1007/s11128-021-03396-3",
+    "file": "metadata/papers/ImprovedUUR22.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.ImprovedUUR22.ImprovedUnitaryUR"
+    ],
+    "supplemental_results": 0,
+    "theorems": 27,
+    "title": "Improved unitary uncertainty relations",
+    "year": "2022"
   },
   "IncompDisturb24": {
     "arxiv_id": "2305.16931",
@@ -556,6 +593,46 @@
     "title": "Measurement Incompatibility Based In-equivalence Between Bell and Network Nonlocality",
     "year": "2025"
   },
+  "NumPhaseSpin23": {
+    "arxiv_id": "2104.05663",
+    "authors": [
+      "Giuseppe Vitagliano",
+      "Matteo Fadel",
+      "Iagoba Apellaniz",
+      "Matthias Kleinmann",
+      "Bernd Lücke",
+      "Carsten Klempt",
+      "Géza Tóth"
+    ],
+    "cited_by": [],
+    "claims": 6,
+    "doi": "10.22331/q-2023-02-09-914",
+    "file": "metadata/papers/NumPhaseSpin23.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.NumPhaseSpin23.NumPhaseSpinUncertainty"
+    ],
+    "supplemental_results": 0,
+    "theorems": 34,
+    "title": "Number-phase uncertainty relations and bipartite entanglement detection in spin ensembles",
+    "year": "2023"
+  },
+  "NumRadiusUR16": {
+    "arxiv_id": "1601.06338",
+    "authors": [
+      "Jinchuan Hou",
+      "Kan He"
+    ],
+    "cited_by": [],
+    "claims": 7,
+    "file": "metadata/papers/NumRadiusUR16.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.NumRadiusUR16.NumericalRadiusUR"
+    ],
+    "supplemental_results": 0,
+    "theorems": 44,
+    "title": "Uncertainty relations for any multi observables",
+    "year": "2016"
+  },
   "OpenDynUR24": {
     "arxiv_id": "2402.09680",
     "authors": [
@@ -640,6 +717,48 @@
     "title": "Experimental investigation of direct non-Hermitian measurement and uncertainty relation towards high-dimensional quantum domain",
     "year": "2024"
   },
+  "QCAssistUR19": {
+    "arxiv_id": "1901.11245",
+    "authors": [
+      "Shao-Qiang Ma",
+      "Xiao Zheng",
+      "Guo-Feng Zhang",
+      "Heng Fan",
+      "Wu-Ming Liu",
+      "Leong-Chuan Kwek"
+    ],
+    "cited_by": [],
+    "claims": 5,
+    "doi": "10.1002/andp.202100014",
+    "file": "metadata/papers/QCAssistUR19.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.QCAssistUR19.QuantumControlUR"
+    ],
+    "supplemental_results": 0,
+    "theorems": 25,
+    "title": "Multiparticle Entanglement Resolution Analyzer based on Quantum-Control-Assisted Uncertainty Relation",
+    "year": "2019"
+  },
+  "QFIVariance22": {
+    "arxiv_id": "2109.06893",
+    "authors": [
+      "Géza Tóth",
+      "Florian Fröwis"
+    ],
+    "cited_by": [
+      "NumPhaseSpin23"
+    ],
+    "claims": 5,
+    "doi": "10.1103/physrevresearch.4.013075",
+    "file": "metadata/papers/QFIVariance22.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.QFIVariance22.QFIVarianceUR"
+    ],
+    "supplemental_results": 0,
+    "theorems": 58,
+    "title": "Uncertainty relations with the variance and the quantum Fisher information based on convex decompositions of density matrices",
+    "year": "2022"
+  },
   "QubitIncompNL25": {
     "arxiv_id": "2403.10564",
     "authors": [
@@ -658,6 +777,23 @@
     "theorems": 26,
     "title": "All incompatible measurements on qubits lead to multiparticle Bell nonlocality",
     "year": "2025"
+  },
+  "RenyiEUR06": {
+    "arxiv_id": "quant-ph/0608116",
+    "authors": [
+      "Iwo Białynicki-Birula"
+    ],
+    "cited_by": [],
+    "claims": 5,
+    "doi": "10.1103/physreva.74.052101",
+    "file": "metadata/papers/RenyiEUR06.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.RenyiEUR06.RenyiEntropies"
+    ],
+    "supplemental_results": 0,
+    "theorems": 31,
+    "title": "Formulation of the uncertainty relations in terms of the Rényi entropies",
+    "year": "2006"
   },
   "RevMultiUR23": {
     "arxiv_id": "2308.13332",

@@ -1,0 +1,178 @@
+{
+  "paper_id": "RenyiEUR06",
+  "source_sha256": "0ae53f65e1a020abeed38599a59085242f1c8b38e53e44313b221b6be31d00af",
+  "library_commit": "76b4124457eda0b450e9adaa2585eed21f1c26c5",
+  "dimensions": {
+    "math": {
+      "target": "Formulation of uncertainty relations in terms of Renyi entropies: the continuous position-momentum, angle-angular momentum and phi-M_z relations based on the Babenko-Beckner inequality (Eqs. 7, 9, 16, 25-26, 38-46), the N-level relation for conjugate observables under the discrete Fourier transform (Eq. 31) with its symmetrized form (Eqs. 42-43), and the extension to mixtures (Eqs. 34-37).",
+      "boundary": "The complete discrete theory is proved unconditionally: for amplitudes related by the discrete Fourier transform on ZMod N, Eq. (31) for alpha > 1, for every admissible alpha and in symmetrized form, saturation by localized states, and the binary-mixture extension by the Minkowski inequalities (Eqs. 34-37). The sharp (p, q)-norm bound (33) of the discrete Fourier transform is an explicit hypothesis, as in the paper. The continuous position-momentum, angle-angular momentum and phi-M_z relations (Eqs. 7, 9, 25-26, 38-41, 44-46), which rest on the Babenko-Beckner inequality (16), are not formalized.",
+      "claims": {
+        "c001": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.RenyiEUR06.rpow_one_le_of_le_one": {
+              "coverage": "full",
+              "note": "Renyi and Shannon entropies and the alpha -> 1 limit (Eqs. 1-2) (rpow_one_le_of_le_one)."
+            },
+            "QatlibQuantumInformation.Papers.RenyiEUR06.one_le_sum_rpow": {
+              "coverage": "full",
+              "note": "Renyi and Shannon entropies and the alpha -> 1 limit (Eqs. 1-2) (one_le_sum_rpow)."
+            },
+            "QatlibQuantumInformation.Papers.RenyiEUR06.hasDerivAt_log_sum_rpow": {
+              "coverage": "full",
+              "note": "Differentiability of alpha ↦ ln sum_k p_k^alpha at alpha = 1 with derivative H."
+            },
+            "QatlibQuantumInformation.Papers.RenyiEUR06.renyiEntropy_tendsto_shannon": {
+              "coverage": "full",
+              "note": "H_alpha -> H as alpha -> 1 (Eq. 2)."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.RenyiEUR06.conj_beta_eq": {
+              "coverage": "full",
+              "note": "Conjugate exponent beta = alpha/(2 alpha - 1)."
+            },
+            "QatlibQuantumInformation.Papers.RenyiEUR06.conj_beta_pos": {
+              "coverage": "full",
+              "note": "Positivity of the conjugate exponent beta for alpha > 1."
+            },
+            "QatlibQuantumInformation.Papers.RenyiEUR06.conj_beta_le_one": {
+              "coverage": "full",
+              "note": "The conjugate exponent beta <= 1 for alpha > 1."
+            },
+            "QatlibQuantumInformation.Papers.RenyiEUR06.conj_beta_ne_zero": {
+              "coverage": "full",
+              "note": "Discrete Fourier-transform Renyi entropy uncertainty relation (Eqs. 31-33, 42-43) (conj_beta_ne_zero)."
+            },
+            "QatlibQuantumInformation.Papers.RenyiEUR06.renyi_entropy_ge_log_of_norm_bound": {
+              "coverage": "full",
+              "note": "Taking logarithms of the (alpha, beta)-norm bound yields H_alpha(P) + H_beta(Q) >= ln N."
+            },
+            "QatlibQuantumInformation.Papers.RenyiEUR06.abs_sq_rpow": {
+              "coverage": "full",
+              "note": "Discrete Fourier-transform Renyi entropy uncertainty relation (Eqs. 31-33, 42-43) (abs_sq_rpow)."
+            },
+            "QatlibQuantumInformation.Papers.RenyiEUR06.norm_bound_sq_of_hy": {
+              "coverage": "full",
+              "note": "Squared form of the sharp (p, q)-norm bound (33) of the discrete Fourier transform."
+            },
+            "QatlibQuantumInformation.Papers.RenyiEUR06.fourier_prob_nonzero": {
+              "coverage": "full",
+              "note": "Discrete Fourier-transform Renyi entropy uncertainty relation (Eqs. 31-33, 42-43) (fourier_prob_nonzero)."
+            },
+            "QatlibQuantumInformation.Papers.RenyiEUR06.renyi_ur_eq31_of_gt": {
+              "coverage": "full",
+              "note": "Eq. (31) for alpha > 1: H_alpha(rho~) + H_beta(rho) >= ln N, from the norm bound (33)."
+            },
+            "QatlibQuantumInformation.Papers.RenyiEUR06.renyi_ur_eq31": {
+              "coverage": "full",
+              "note": "Eq. (31) for every admissible alpha (1/2 < alpha != 1), via the inverse Fourier transform."
+            },
+            "QatlibQuantumInformation.Papers.RenyiEUR06.symmetrizedRenyi_symm": {
+              "coverage": "full",
+              "note": "Symmetry H_{-s} = H_s of the symmetrized Renyi entropy."
+            },
+            "QatlibQuantumInformation.Papers.RenyiEUR06.symmetrized_exponents_conj": {
+              "coverage": "full",
+              "note": "The symmetrized exponents 1/(1-s), 1/(1+s) are conjugate."
+            },
+            "QatlibQuantumInformation.Papers.RenyiEUR06.symmetrized_renyi_ur_eq31": {
+              "coverage": "full",
+              "note": "Symmetrized form of Eq. (31) (Eqs. 42-43)."
+            },
+            "QatlibQuantumInformation.Papers.RenyiEUR06.DFTNormPair.hy": {
+              "coverage": "full",
+              "note": "Discrete Fourier-transform Renyi entropy uncertainty relation (Eqs. 31-33, 42-43) (structure field DFTNormPair.hy)."
+            },
+            "QatlibQuantumInformation.Papers.RenyiEUR06.DFTNormPair.hyInv": {
+              "coverage": "full",
+              "note": "Discrete Fourier-transform Renyi entropy uncertainty relation (Eqs. 31-33, 42-43) (structure field DFTNormPair.hyInv)."
+            },
+            "QatlibQuantumInformation.Papers.RenyiEUR06.DFTNormPair.norm_sq": {
+              "coverage": "full",
+              "note": "Discrete Fourier-transform Renyi entropy uncertainty relation (Eqs. 31-33, 42-43) (structure field DFTNormPair.norm_sq)."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.RenyiEUR06.lnorm_nonneg": {
+              "coverage": "full",
+              "note": "Minkowski inequalities and mixture extension (Eqs. 34-37) (lnorm_nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.RenyiEUR06.lnorm_smul": {
+              "coverage": "full",
+              "note": "Homogeneity of the quasi-norm."
+            },
+            "QatlibQuantumInformation.Papers.RenyiEUR06.rpow_convex_pointwise": {
+              "coverage": "full",
+              "note": "Convexity of x ↦ x^p for p >= 1."
+            },
+            "QatlibQuantumInformation.Papers.RenyiEUR06.rpow_concave_pointwise": {
+              "coverage": "full",
+              "note": "Concavity of x ↦ x^p for 0 <= p <= 1."
+            },
+            "QatlibQuantumInformation.Papers.RenyiEUR06.lnorm_add_le_of_convex": {
+              "coverage": "full",
+              "note": "Minkowski inequality for the p-quasi-norm, p >= 1 (Eqs. 34a, 35a)."
+            },
+            "QatlibQuantumInformation.Papers.RenyiEUR06.lnorm_add_ge_of_concave": {
+              "coverage": "full",
+              "note": "Reverse Minkowski inequality for the p-quasi-norm, 0 < p <= 1 (Eqs. 34b, 35b)."
+            },
+            "QatlibQuantumInformation.Papers.RenyiEUR06.fourier_exists_pos": {
+              "coverage": "full",
+              "note": "Minkowski inequalities and mixture extension (Eqs. 34-37) (fourier_exists_pos)."
+            },
+            "QatlibQuantumInformation.Papers.RenyiEUR06.renyi_ur_eq31_mixed_of_gt": {
+              "coverage": "full",
+              "note": "Mixture extension of Eq. (31) for alpha > 1 (Eqs. 34-37)."
+            },
+            "QatlibQuantumInformation.Papers.RenyiEUR06.renyi_ur_eq31_mixed": {
+              "coverage": "full",
+              "note": "Mixture extension of Eq. (31) for every admissible alpha."
+            }
+          }
+        },
+        "c004": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.RenyiEUR06.renyi_entropy_uniform_add_delta": {
+              "coverage": "full",
+              "note": "Localized and uniform distributions: H_alpha + H_beta = ln N."
+            },
+            "QatlibQuantumInformation.Papers.RenyiEUR06.renyi_ur_eq31_eq_of_localized": {
+              "coverage": "full",
+              "note": "Saturation of Eq. (31) by states localized in position space."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "No asymptotic scaling claims appear in the paper."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  }
+}

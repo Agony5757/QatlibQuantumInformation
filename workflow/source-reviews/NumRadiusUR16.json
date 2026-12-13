@@ -1,0 +1,243 @@
+{
+  "paper_id": "NumRadiusUR16",
+  "source_sha256": "70123963359e889f5e7df7c974e089452076b1e55e11af62db7d80fb2b8b84b5",
+  "library_commit": "76b4124457eda0b450e9adaa2585eed21f1c26c5",
+  "dimensions": {
+    "math": {
+      "target": "Uncertainty relations for any number of observables through the numerical radius: Lemma 2.1 (Delta A = w([A, |x><x|])), the operator product and permutation bounds (Eqs. 2.1-2.2), Lemma A1, Theorem 3.1 (Eqs. 3.1-3.2), the universal even/odd product uncertainty relations of Theorem 2.2 (Eqs. 2.4-2.5, 3.3-3.4), Theorems 4.1 and 4.3 (Eqs. 4.1-4.2, 4.7) and Example 4.2 (Eqs. 1.6, 4.3-4.6).",
+      "boundary": "All results are proved unconditionally in finite dimension: Lemma 2.1, Eqs. (2.1)-(2.2), Lemma A1, the Hilbert-Schmidt lift, Theorem 3.1, Theorem 2.2 for every even and odd number of Hermitian observables and every density matrix, Theorems 4.1 and 4.3, and the Pauli example with tightness witnesses. The remark after Eq. (4.5) claiming (1 - r_1^2)(1 - r_2^2)(1 - r_3^2) >= 8/27 for all states is false for mixed states; the bound is proved on the pure-state sphere.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.vecNormSq_nonneg": {
+              "coverage": "full",
+              "note": "Operator norm, numerical radius and Lemma 2.1 (vecNormSq_nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.dot_self_eq_vecNormSq": {
+              "coverage": "full",
+              "note": "Operator norm, numerical radius and Lemma 2.1 (dot_self_eq_vecNormSq)."
+            },
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.dot_cauchy_schwarz": {
+              "coverage": "full",
+              "note": "Operator norm, numerical radius and Lemma 2.1 (dot_cauchy_schwarz)."
+            },
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.opNorm_bddAbove": {
+              "coverage": "full",
+              "note": "Operator norm, numerical radius and Lemma 2.1 (opNorm_bddAbove)."
+            },
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.numRadius_bddAbove": {
+              "coverage": "full",
+              "note": "Operator norm, numerical radius and Lemma 2.1 (numRadius_bddAbove)."
+            },
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.opNorm_nonneg": {
+              "coverage": "full",
+              "note": "Operator norm, numerical radius and Lemma 2.1 (opNorm_nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.numRadius_le_opNorm": {
+              "coverage": "full",
+              "note": "w(A) <= |A|."
+            },
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.mulVec_norm_le_opNorm": {
+              "coverage": "full",
+              "note": "Operator norm, numerical radius and Lemma 2.1 (mulVec_norm_le_opNorm)."
+            },
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.opNorm_mul_le": {
+              "coverage": "full",
+              "note": "Submultiplicativity of the operator norm."
+            },
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.pureExp_hermitian_conj": {
+              "coverage": "full",
+              "note": "Operator norm, numerical radius and Lemma 2.1 (pureExp_hermitian_conj)."
+            },
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.pureVar_eq_exp_sq_sub": {
+              "coverage": "full",
+              "note": "Operator norm, numerical radius and Lemma 2.1 (pureVar_eq_exp_sq_sub)."
+            },
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.comm_proj_mulVec": {
+              "coverage": "full",
+              "note": "Operator norm, numerical radius and Lemma 2.1 (comm_proj_mulVec)."
+            },
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.lemma2_1_stdDev_eq_opNorm_eq_numRadius": {
+              "coverage": "full",
+              "note": "Lemma 2.1: Delta A = |[A, |x><x|]| = w([A, |x><x|])."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.opNorm_matProd_le": {
+              "coverage": "full",
+              "note": "Operator norm of a product of commutators."
+            },
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.eq2_1_prod_stdDev_ge_numRadius": {
+              "coverage": "full",
+              "note": "Eq. (2.1): prod_j Delta A_j >= w(prod_j [A_j, |x><x|])."
+            },
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.eq2_2_prod_stdDev_ge_perm_max": {
+              "coverage": "full",
+              "note": "Eq. (2.2): prod_j Delta A_j >= max_pi w(prod_j [A_{pi(j)}, |x><x|])."
+            }
+          }
+        },
+        "c003": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.lemmaA1_E2_numRadius": {
+              "coverage": "full",
+              "note": "Lemma A1: w(E_2) = (|a| + |c|)/2."
+            },
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.lemmaA1_E1_numRadius": {
+              "coverage": "full",
+              "note": "Lemma A1: w(E_1) = (1/2) sqrt(|b|^2 + (|a| + |c|)^2)."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.matSqrt_isHermitian": {
+              "coverage": "full",
+              "note": "Density matrices, Hilbert-Schmidt lift and Theorem 3.1 (Eqs. 3.1-3.2) (matSqrt_isHermitian)."
+            },
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.matSqrt_mul_self": {
+              "coverage": "full",
+              "note": "Density matrices, Hilbert-Schmidt lift and Theorem 3.1 (Eqs. 3.1-3.2) (matSqrt_mul_self)."
+            },
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.hs_lift_exp": {
+              "coverage": "full",
+              "note": "Hilbert-Schmidt purification lift: Tr(rho A) = <sqrt(rho), A sqrt(rho)>."
+            },
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.hs_lift_unit": {
+              "coverage": "full",
+              "note": "sqrt(rho) is a unit vector in Hilbert-Schmidt space."
+            },
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.mixedExpC_hermitian_conj": {
+              "coverage": "full",
+              "note": "Density matrices, Hilbert-Schmidt lift and Theorem 3.1 (Eqs. 3.1-3.2) (mixedExpC_hermitian_conj)."
+            },
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.mixedExpC_hermitian_mul_conj": {
+              "coverage": "full",
+              "note": "Density matrices, Hilbert-Schmidt lift and Theorem 3.1 (Eqs. 3.1-3.2) (mixedExpC_hermitian_mul_conj)."
+            },
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.mixedVar_nonneg": {
+              "coverage": "full",
+              "note": "Density matrices, Hilbert-Schmidt lift and Theorem 3.1 (Eqs. 3.1-3.2) (mixedVar_nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.mixedStdDev_sq": {
+              "coverage": "full",
+              "note": "(Delta A)^2 = <A^2> - <A>^2 for density matrices."
+            },
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.theorem3_1_schrodinger_eq3_1": {
+              "coverage": "full",
+              "note": "Theorem 3.1: Delta A Delta B >= |<AB> - <A><B>| (Eq. 3.1)."
+            },
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.theorem3_1_equiv_schrodinger_eq3_2": {
+              "coverage": "full",
+              "note": "Theorem 3.1: equivalence with the Schrodinger uncertainty principle (Eq. 3.2)."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.theorem2_2_even_eq2_4": {
+              "coverage": "full",
+              "note": "Theorem 2.2 for an even number of observables (Eq. 2.4)."
+            },
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.theorem2_2_odd_eq2_5": {
+              "coverage": "full",
+              "note": "Theorem 2.2 for an odd number of observables (Eq. 2.5)."
+            },
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.theorem2_2_even_dominates_eq3_3": {
+              "coverage": "full",
+              "note": "The even bound dominates the alternative of Eq. (3.3)."
+            },
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.theorem2_2_odd_dominates_eq3_4": {
+              "coverage": "full",
+              "note": "The odd bound dominates the alternative of Eq. (3.4)."
+            }
+          }
+        },
+        "c006": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.theorem4_1_three_obs_eq4_1": {
+              "coverage": "full",
+              "note": "Theorem 4.1: three-observable product uncertainty relation (Eq. 4.1)."
+            },
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.theorem4_1_three_obs_eq4_2": {
+              "coverage": "full",
+              "note": "Theorem 4.1: three-observable bound (Eq. 4.2)."
+            },
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.theorem4_3_four_obs_eq4_7": {
+              "coverage": "full",
+              "note": "Theorem 4.3: four-observable product uncertainty relation (Eq. 4.7)."
+            }
+          }
+        },
+        "c007": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.pauliX_isHermitian": {
+              "coverage": "full",
+              "note": "Pauli matrix example (Eqs. 1.6, 4.3-4.6) (pauliX_isHermitian)."
+            },
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.pauliY_isHermitian": {
+              "coverage": "full",
+              "note": "Pauli matrix example (Eqs. 1.6, 4.3-4.6) (pauliY_isHermitian)."
+            },
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.pauliZ_isHermitian": {
+              "coverage": "full",
+              "note": "Pauli matrix example (Eqs. 1.6, 4.3-4.6) (pauliZ_isHermitian)."
+            },
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.blochDensity_isDensityMatrix": {
+              "coverage": "full",
+              "note": "Pauli matrix example (Eqs. 1.6, 4.3-4.6) (blochDensity_isDensityMatrix)."
+            },
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.bloch_pauli_expectations": {
+              "coverage": "full",
+              "note": "Expectation values and variances of the Pauli operators for a qubit Bloch state."
+            },
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.example4_2_pauli_eq4_3": {
+              "coverage": "full",
+              "note": "Example 4.2: Delta X Delta Y Delta Z >= (1/2)(sqrt((1 - r_1^2)(r_1^2 + r_2^2 r_3^2)) + sqrt((1 - r_3^2)(r_3^2 + r_1^2 r_2^2))) (Eq. 4.3)."
+            },
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.example4_2_pauli_eq4_3_tight": {
+              "coverage": "full",
+              "note": "Eq. (4.3) is tight at r = (1/sqrt 2, 0, 1/sqrt 2)."
+            },
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.example4_2_pauli_bounds_eq4_6": {
+              "coverage": "full",
+              "note": "Chain of bounds sharpening Eq. (4.5) to Eq. (4.6)."
+            },
+            "QatlibQuantumInformation.Papers.NumRadiusUR16.example4_2_pauli_pure_max_and_tight": {
+              "coverage": "full",
+              "note": "On pure states (1 - r_1^2)(1 - r_2^2)(1 - r_3^2) <= 8/27 with equality at r = (1,1,1)/sqrt 3, where Eqs. (4.6) and (1.6) are tight."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "No asymptotic scaling claims appear in the paper."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  }
+}

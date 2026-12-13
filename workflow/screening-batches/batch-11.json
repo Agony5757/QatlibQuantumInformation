@@ -1,0 +1,106 @@
+{
+  "batch": 11,
+  "field": "D08",
+  "field_name": "不相容观测、联合可测性与不确定关系",
+  "ordinal_range": [
+    81,
+    88
+  ],
+  "short_term_plan_issue": 24,
+  "screened_at_main": "7fba6e0b630d3a41b330a9dd793dd0a450ac632c",
+  "entries": [
+    {
+      "field_ordinal": 81,
+      "arxiv_id": "2104.05663",
+      "source_version": "2104.05663v3",
+      "qatlas_id": "qa_01m0qvav2kpjj0ga93rs55ch27",
+      "doi": "10.22331/q-2023-02-09-914",
+      "title": "Number-phase uncertainty relations and bipartite entanglement detection in spin ensembles",
+      "source_pdf_sha256": "b9a1d20d59d2fce3f03e55682c058b9a798d9cfad1dce3a6765e55197e094ecb",
+      "decision": "admitted",
+      "paper_id": "NumPhaseSpin23",
+      "reason": "Quantum 2023 理论论文（Vitagliano-Fadel-Apellaniz-Kleinmann-Lücke-Klempt-Toth）：证明自旋系综数-相型不确定关系 Observation 1（Eq. 12，含粒子数涨落情形 Eq. 21）、局域隐态模型 EPR 导向判据 Observation 2（Eq. 13，推断方差下界 Eq. 32 与级联不等式 Eq. 35）、可分态纠缠判据 Observation 3-6（Eqs. 18, 43-47, 54-55, 59-62，含 Giovannetti 型不等式 Eq. 45 与线性化技巧 Eqs. 52-54）。"
+    },
+    {
+      "field_ordinal": 82,
+      "arxiv_id": "2602.00595",
+      "source_version": "2602.00595v3",
+      "qatlas_id": "qa_01m0qvm2gdsvdq375e1b49sqey",
+      "title": "Geometric Optimization over Quantum State Spaces: Tight Uncertainty Relations and Resource Certification",
+      "source_pdf_sha256": "906b5ed35c3ac48aa64334582c933052f73c38c2c00bd5ee6c66ccc3e2f74ba8",
+      "decision": "admitted",
+      "paper_id": "GeoOptUR26",
+      "reason": "数值优化框架论文（Yang-Qiao 2026），其严格可形式化部分为：测量诱导 Bloch 空间 MIBS 的支撑函数恒等式 sigma_C(u) = lambda_max[Omega(u)] 与对偶半空间表示（Eqs. 9-12）、多 POVM 熵不确定关系的有效 POVM 拼接等价形式与 Tsallis/Renyi/Shannon 界 Eqs. (S2)-(S17)、MIBS 与量子概率空间的仿射同构 Lemma 1（Eqs. S30-S42）；Algorithm 1 割平面外逼近的数值紧界与收敛性无定理，作为开放项登记。"
+    },
+    {
+      "field_ordinal": 83,
+      "arxiv_id": "1012.0361",
+      "source_version": "1012.0361v2",
+      "qatlas_id": "qa_01m0qv0qhs2y33azdqwbfnqdb8",
+      "doi": "10.1038/nphys2047",
+      "title": "Experimental investigation of the entanglement-assisted entropic uncertainty principle",
+      "source_pdf_sha256": "48a5f94685073c3a8d167a6c8f8971f169e5110b13b5a1bcd30bc45ec7db2484",
+      "decision": "screened_out",
+      "reason": "纯光学实验验证论文（Li-Xu-Xu-Li-Guo，Nat. Phys. 2012）：在全光 setups 中实验检验既有 Berta 量子记忆辅助熵不确定关系（Eq. 3），Methods 仅计算给定 Bell 对角态的条件熵，无新原创数学定理。"
+    },
+    {
+      "field_ordinal": 84,
+      "arxiv_id": "2109.06893",
+      "source_version": "2109.06893v5",
+      "qatlas_id": "qa_01m0qvbhczv1yxktgj6676j37a",
+      "doi": "10.1103/physrevresearch.4.013075",
+      "title": "Uncertainty relations with the variance and the quantum Fisher information based on convex decompositions of density matrices",
+      "source_pdf_sha256": "5cd5bed0fde7f3acd4d943698f2f6caca6832b1d6d9af78c2ce12d759c4a0b38",
+      "decision": "admitted",
+      "paper_id": "QFIVariance22",
+      "reason": "Phys. Rev. Research 4, 013075 (2022) 理论论文（Toth-Frowis）：基于 QFI 的方差凸顶（Eq. 16）与方差的凹顶（Eq. 18），证明改进 Heisenberg-Robertson 不等式 (sigma_A)^2 F_Q[rho,B] >= |<C>_rho|^2（Eq. 38）及其饱和条件 Observation 1-2、凹顶改进 Robertson-Schrodinger 不等式 Observation 3（Eq. 58）、永不弱于 RS 的 K 界 Eqs. (72)-(73)、方差与 QFI 和式界 Eqs. (76), (80), (82), (95)。"
+    },
+    {
+      "field_ordinal": 85,
+      "arxiv_id": "quant-ph/0608116",
+      "source_version": "quant-ph/0608116v2",
+      "qatlas_id": "qa_01m0qty2tse5fz6cd801mjyvhy",
+      "doi": "10.1103/physreva.74.052101",
+      "title": "Formulation of the uncertainty relations in terms of the Rényi entropies",
+      "source_pdf_sha256": "0ae53f65e1a020abeed38599a59085242f1c8b38e53e44313b221b6be31d00af",
+      "decision": "admitted",
+      "paper_id": "RenyiEUR06",
+      "reason": "Phys. Rev. A 74, 052101 (2006) 理论论文（Bialynicki-Birula）：以 Babenko-Beckner (p,q)-范数不等式证明位置-动量 Renyi 熵不确定关系（Eqs. 7-9，含分箱分辨率 delta x delta p）、角度-角动量关系（Eq. 26）与 N 能级互补观测关系（Eqs. 31, 40-41, 44），以及混合态推广（Sec. VI）。"
+    },
+    {
+      "field_ordinal": 86,
+      "arxiv_id": "1601.06338",
+      "source_version": "1601.06338v1",
+      "qatlas_id": "qa_01m0qv4mptfa5tvhr9hr8vxqzx",
+      "title": "Uncertainty relations for any multi observables",
+      "source_pdf_sha256": "70123963359e889f5e7df7c974e089452076b1e55e11af62db7d80fb2b8b84b5",
+      "decision": "admitted",
+      "paper_id": "NumRadiusUR16",
+      "reason": "理论论文（Hou-He 2016）：证明 Lemma 2.1（Delta A = |[A,|x><x|]| = w([A,|x><x|])）、任意 k 个观测量的普适乘积不确定关系 Theorem 2.2（按 k 奇偶分形式 Eqs. 2.4-2.5）、k=2 时等价于 Schrodinger 不确定原理 Theorem 3.1（Eqs. 3.1-3.2）、三/四观测量紧界 Theorems 4.1, 4.3（Eqs. 4.1-4.7）与 Pauli 矩阵紧性示例（Eqs. 4.3-4.6）。"
+    },
+    {
+      "field_ordinal": 87,
+      "arxiv_id": "2201.08886",
+      "source_version": "2201.08886v1",
+      "qatlas_id": "qa_01m0qvc1vbtc3hz9p4cypwpdq2",
+      "doi": "10.1007/s11128-021-03396-3",
+      "title": "Improved unitary uncertainty relations",
+      "source_pdf_sha256": "bf7da4bec97ca60ecb98b3b425208fecf12aa788dbe1dd137283f4ea39ced597",
+      "decision": "admitted",
+      "paper_id": "ImprovedUUR22",
+      "reason": "理论论文（Hu-Jing，Quantum Inf. Process. 2022）：以分段 Cauchy-Schwarz 不等式（Eq. 6）加强酉算符不确定关系，证明 Theorem 1（Eq. 7：|<A^dag B>-<A^dag><B>|^2 <= K_m <= K_m^v <= (Delta A)^2(B)^2）、置换对称化 Theorem 2（Eqs. 8-10）与纯态引理 Lemma 1（Eqs. 13-17：乘积式与和式方差不确定关系的最小值均在纯态取得）。"
+    },
+    {
+      "field_ordinal": 88,
+      "arxiv_id": "1901.11245",
+      "source_version": "1901.11245v1",
+      "qatlas_id": "qa_01m0qv7jh0w6gpgkdc4wm40e8m",
+      "doi": "10.1002/andp.202100014",
+      "title": "Multiparticle Entanglement Resolution Analyzer based on Quantum-Control-Assisted Uncertainty Relation",
+      "source_pdf_sha256": "f8b83debcabaa6d6b0bb3e007da1d098fe72302178bacce16442e232e0780926",
+      "decision": "admitted",
+      "paper_id": "QCAssistUR19",
+      "reason": "理论论文（Ma-Zheng-Zhang-Fan-Liu-Kwek，Ann. Phys. 2019）：定义基于非选择测量的新条件方差 E[V(Q|O)]（Eq. 3），证明 E[V(Q|O)] <= V(Q)（Eq. 4）与量子控制辅助多观测量方差不确定关系（Eq. 5）及多粒子纠缠分辨线 MERLs（Eq. 7）；固定版 v1 未附补充材料证明，形式化时由全方差公式独立重建证明并如实登记。"
+    }
+  ]
+}
