@@ -1,0 +1,105 @@
+{
+  "batch": 12,
+  "field": "D08",
+  "field_name": "不相容观测、联合可测性与不确定关系",
+  "ordinal_range": [
+    89,
+    96
+  ],
+  "short_term_plan_issue": 26,
+  "screened_at_main": "e7b048e7b32cecc1027e77b50a918a34cb8a1844",
+  "entries": [
+    {
+      "field_ordinal": 89,
+      "arxiv_id": "2312.09765",
+      "source_version": "2312.09765v1",
+      "qatlas_id": "qa_01m0qvfen0h9rkxcj98pwe4jn1",
+      "title": "Entropic uncertainty relations and entanglement detection from quantum designs",
+      "source_pdf_sha256": "48d1160126d85f28f53fd5ae5578a45d2e12a3d39c3058d730c77880df0a662e",
+      "decision": "admitted",
+      "paper_id": "DesignEUR23",
+      "reason": "理论论文（Zhao-Huang-Wu 2023）：以 a 阶信息完备度（重合指数）I_a(P) 构造下界函数 Q_α(L, c_a)（Eq. 12），在 Appendix B 证明 (B4)–(B5) 单调比值不等式与 H_α(P_x^L) ≥ Q_α(L, c_a)，经 Jensen 不等式导出多测量平均 Rényi 熵不确定关系 Theorem 2（Eq. 13）；Theorem 1（Lagrange 乘子 + 离散计数连续化）与凸性 (B3) 标明为显式假设，量子设计重合指数界 Eq. (7) 与纠缠判据 Theorems 3–4 记为开放项。"
+    },
+    {
+      "field_ordinal": 90,
+      "arxiv_id": "0909.2395",
+      "source_version": "0909.2395v1",
+      "qatlas_id": "qa_01m0qtzzpqrm7b0xspe2tmn5tz",
+      "doi": "10.1016/j.physleta.2009.08.055",
+      "title": "Number-phase entropic uncertainty relations and Wigner functions for solvable quantum systems with discrete spectra",
+      "source_pdf_sha256": "9164d6913e450b6460e4748e8bafb3ed4c8c52505cf76ab058c31a075a4aaccf",
+      "decision": "screened_out",
+      "reason": "物理模型数值/解析算例应用论文（Rastoskuev-Ramos，Phys. Lett. A 2009）：针对无穷深势阱与 Pöschl-Teller 等可解离散谱系统数值计算既有 Bialynicki-Birula 熵不确定关系与离散 Wigner 函数曲线，无新原创数学定理或普适界。"
+    },
+    {
+      "field_ordinal": 91,
+      "arxiv_id": "1407.2224",
+      "source_version": "1407.2224v1",
+      "qatlas_id": "qa_01m0qv3e9t6ygrwv92aax26bw2",
+      "doi": "10.1103/physrevlett.113.160403",
+      "title": "Joint measurability of generalized measurements implies classicality",
+      "source_pdf_sha256": "5f210682c3bb9083a367853752410d6df8f17156a1f2fc012603fa08ec772c3f",
+      "decision": "admitted",
+      "paper_id": "JMClassical14",
+      "reason": "Phys. Rev. Lett. 113, 160403 (2014) 理论论文（Uola-Moroder-Gühne）：证明 Observation 1（Eqs. 2–8：POVMs 不联合可测当且仅当可用于量子导向）、Observation 2（三维 qutrit 共存但不联合可测 POVM 对的显式反例）、Eqs. (9)–(11) 白噪声在态与测量间的等价转移及 Observation 3（PVM 白噪声兼容阈值 λ* = (H_d − 1)/(d − 1)）。"
+    },
+    {
+      "field_ordinal": 92,
+      "arxiv_id": "2508.02036",
+      "source_version": "2508.02036v1",
+      "qatlas_id": "qa_01m0qvjsnp72d14jmc5wt061nj",
+      "title": "Strengthening the Uncertainty and the Reverse Uncertainty Relation Limits",
+      "source_pdf_sha256": "0983ac87ca2c4e117729bd36e300d29b100c39c037ff45875005870498760a6c",
+      "decision": "admitted",
+      "paper_id": "MaligrandaUR25",
+      "reason": "理论论文（Abd-Rabbou-Qiao 2025）：由 Maligranda 精细三角不等式（Eq. 5）导出四族协方差/对易子敏感的正向与逆向方差和不确定关系（Eqs. 6–25，含正交态投影加强与 min/max 合并形式），并由 Kato-Saito-Tamura 不等式推广至多观测量情形（Eqs. 32–36，含 Eq. 36 上界 U^⊥ 中 min 印刷勘误与反例见证）。"
+    },
+    {
+      "field_ordinal": 93,
+      "arxiv_id": "2511.05042",
+      "source_version": "2511.05042v1",
+      "qatlas_id": "qa_01m0qvkgtregwy8478yp0nzwsc",
+      "doi": "10.21468/scipostphys.20.6.177",
+      "title": "Bounds on quantum Fisher information and uncertainty relations for thermodynamically conjugate variables",
+      "source_pdf_sha256": "789653ec877bd1840b3678d01e43d02c5a1e8495a5f4781a4fcc1c295ffd1edb",
+      "decision": "admitted",
+      "paper_id": "ThermoQFI25",
+      "reason": "SciPost Phys. 20, 177 (2026) 理论论文（Meng-Shi 2025）：建立平衡 Gibbs 态量子 Fisher 信息 F_θ 的离散谱/涨落耗散表示（Eqs. 2, 4, 7, 10, 11），经核不等式与 Cauchy-Schwarz（Eq. 12）证明普适界链 LB ≤ F_θ ≤ UB₁ ≤ UB₂（Eq. 5）与几何平均关系 UB₁² = UB₂·LB，进而导出响应型热力学不确定关系 Δθ·ΔO_resp ≥ 1/β（Eq. 13）及间接测量精度优势 ΔO_resp ≤ ΔO（Eq. 14）。"
+    },
+    {
+      "field_ordinal": 94,
+      "arxiv_id": "1105.6212",
+      "source_version": "1105.6212v2",
+      "qatlas_id": "qa_01m0qv0z7zjkpdrn5c95ngfs9d",
+      "title": "An All-But-One Entropic Uncertainty Relation, and Application to Password-based Identification",
+      "source_pdf_sha256": "87934342cf51a0032ec59a3558d193b31497aaa280e4f9502da04d042578156e",
+      "decision": "admitted",
+      "paper_id": "AllButOneEUR11",
+      "reason": "理论论文（Bouman-Fehr-González-Guillén-Schaffner 2012）：证明 Appendix A 正交投影和算子范数界 Proposition 26、多基子集概率界 Theorem 7、好事件最小熵界 Corollary 8 及独立虚拟猜测 All-But-One 最小熵不确定关系 Theorem 9（同时发现并见证 p. 14 α>0 膨胀步 Pr[E_∘|J=j]=α/m 在 Pr[E|J=j]=1 时导致概率超 1 的证明勘误，改以比例膨胀给出严格证明）；Secs. 4–5 量子身份认证协议应用记为开放项。"
+    },
+    {
+      "field_ordinal": 95,
+      "arxiv_id": "2207.11779",
+      "source_version": "2207.11779v2",
+      "qatlas_id": "qa_01m0qvcw5ybjx42xssryc36k78",
+      "doi": "10.1103/physrevlett.129.240401",
+      "title": "What is nonclassical about uncertainty relations?",
+      "source_pdf_sha256": "5b0d53204320c109376506d819426b72b7d7c798bae2dc9e7250b6ccfb832b3c",
+      "decision": "admitted",
+      "paper_id": "NonclassUR22",
+      "reason": "Phys. Rev. Lett. 129, 240401 (2022) 理论论文（Catani-Leifer-Scala-Schmid-Spekkens）：证明具备 A₂₁ 轨道与制备非语境性操作等价（Eqs. 10–11）的有限本体态模型满足 |⟨X⟩₁| + |⟨Z⟩₁| ≤ 1（Eq. 12，含四本体态细粒化归约与饱和族 Eqs. A35–A38），同时量子比特态达到 √2 违背从而排除制备非语境模型，并形式化 Eqs. (1)–(2), (4) 与方差界。"
+    },
+    {
+      "field_ordinal": 96,
+      "arxiv_id": "0704.1939",
+      "source_version": "0704.1939v2",
+      "qatlas_id": "qa_01m0qtymp9xy57yeqcta6r7qzh",
+      "doi": "10.1103/physreva.76.014305",
+      "title": "Entanglement condition via su(2) and su(1,1) algebra using Schrödinger-Robertson uncertainty relation",
+      "source_pdf_sha256": "ebae44d37a6ce1bb34765a18c0bf2154d572d7841d3649909e96e777ec5a0562",
+      "decision": "admitted",
+      "paper_id": "SRsu2Ent07",
+      "reason": "Phys. Rev. A 76, 014305 (2007) 理论论文（Nha）：结合部分转置与 su(1,1) Schrödinger-Robertson 关系导出比 HUR 条件 (9) 更强的可分态判据 (12)、协方差矩阵局部相移不变形式 (13)–(15)、对角化相移与操作等价性 (18)–(19)、线性光学 50:50 分束器测量恒等式 (16)–(17)，以及两光子态 cos θ|2,0⟩ + i sin θ|0,2⟩ 精确检验（违背 (12) 当且仅当 sin(2θ) ≠ 0，指出原文 'regardless of θ' 隐含排除可分边界点）。"
+    }
+  ]
+}

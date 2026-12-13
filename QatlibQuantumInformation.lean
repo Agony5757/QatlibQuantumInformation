@@ -5,6 +5,7 @@ public import QatlibQuantumInformation.Concepts.OperatorFrame.SymmetryOrbits
 public import QatlibQuantumInformation.Concepts.POVM.JointMeasurability
 public import QatlibQuantumInformation.Concepts.ShannonEntropy.ConditionalEntropy
 public import QatlibQuantumInformation.Papers.AccelMultiEUR20.AcceleratedMultipleEUR
+public import QatlibQuantumInformation.Papers.AllButOneEUR11.AllButOneEUR
 public import QatlibQuantumInformation.Papers.AntiCommEUR08.AntiCommutingEUR
 public import QatlibQuantumInformation.Papers.AsympEUR15.MajorizationEUR
 public import QatlibQuantumInformation.Papers.AxisymClone10.AxisymmetricIsometry
@@ -17,6 +18,7 @@ public import QatlibQuantumInformation.Papers.CoherentTUR25.CoherentIncoherentTU
 public import QatlibQuantumInformation.Papers.ControlRevUR25.ControlReverseUR
 public import QatlibQuantumInformation.Papers.CuriositiesUR20.UncertaintyCuriosities
 public import QatlibQuantumInformation.Papers.DFTUncert08.DFTUncertainty
+public import QatlibQuantumInformation.Papers.DesignEUR23.CoincidenceEUR
 public import QatlibQuantumInformation.Papers.DirectTestMUR15.DirectMeasurementUR
 public import QatlibQuantumInformation.Papers.DiscordUpper12.QuantumDiscord
 public import QatlibQuantumInformation.Papers.DiscordUpper12.UpperBoundSaturation
@@ -32,15 +34,18 @@ public import QatlibQuantumInformation.Papers.IncompDisturb24.IncompatibilityVsD
 public import QatlibQuantumInformation.Papers.IncompatGMS26.IncompatibilityGMS
 public import QatlibQuantumInformation.Papers.InfDimWSU25.InfiniteDimWSU
 public import QatlibQuantumInformation.Papers.InferredVarUR22.InferredVarianceUR
+public import QatlibQuantumInformation.Papers.JMClassical14.JMClassicality
 public import QatlibQuantumInformation.Papers.JointLocMeas11.DistanceBounds
 public import QatlibQuantumInformation.Papers.JointLocMeas11.WidthBridge
 public import QatlibQuantumInformation.Papers.JointMeasEUR15.EntropicSteering
 public import QatlibQuantumInformation.Papers.JointMeasEUR15.QubitUnsharpExample
+public import QatlibQuantumInformation.Papers.MaligrandaUR25.MaligrandaUR
 public import QatlibQuantumInformation.Papers.MargSurgJM20.MarginalSurgeryJM
 public import QatlibQuantumInformation.Papers.MetricUR13.MetricUncertaintyLocking
 public import QatlibQuantumInformation.Papers.MultiMeasEUR15.MultipleMeasurementEUR
 public import QatlibQuantumInformation.Papers.MultiQMAEUR23.MultipartiteQMAEUR
 public import QatlibQuantumInformation.Papers.NetIncompat25.NetworkIncompatibility
+public import QatlibQuantumInformation.Papers.NonclassUR22.NonclassUR
 public import QatlibQuantumInformation.Papers.NumPhaseSpin23.NumPhaseSpinUncertainty
 public import QatlibQuantumInformation.Papers.NumRadiusUR16.NumericalRadiusUR
 public import QatlibQuantumInformation.Papers.OpenDynUR24.OpenDynUncertainty
@@ -52,6 +57,7 @@ public import QatlibQuantumInformation.Papers.QFIVariance22.QFIVarianceUR
 public import QatlibQuantumInformation.Papers.QubitIncompNL25.QubitIncompNonlocality
 public import QatlibQuantumInformation.Papers.RenyiEUR06.RenyiEntropies
 public import QatlibQuantumInformation.Papers.RevMultiUR23.ReverseMultipleUR
+public import QatlibQuantumInformation.Papers.SRsu2Ent07.SRsu2Entanglement
 public import QatlibQuantumInformation.Papers.SkewInfoUR24.MixedUncertaintyEqualities
 public import QatlibQuantumInformation.Papers.SkewInfoUR24.StateIndependentBounds
 public import QatlibQuantumInformation.Papers.StabilizerEUR12.StabilizerEUR
@@ -62,6 +68,7 @@ public import QatlibQuantumInformation.Papers.StrongerUR25.WeakPoint
 public import QatlibQuantumInformation.Papers.SumURMUS26.MinimumUncertaintyStates
 public import QatlibQuantumInformation.Papers.SumUncertWeak26.SumAndReverseUR
 public import QatlibQuantumInformation.Papers.ThermoFlowUR24.EnergyFlowUR
+public import QatlibQuantumInformation.Papers.ThermoQFI25.ThermalQFIBounds
 public import QatlibQuantumInformation.Papers.TightSkewUR20.TightSkewUR
 public import QatlibQuantumInformation.Papers.TimeEnergyEUR19.EntropicEnergyTimeUR
 public import QatlibQuantumInformation.Papers.TripartEUR20.TripartiteQMAEUR
