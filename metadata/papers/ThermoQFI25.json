@@ -1,0 +1,324 @@
+{
+  "doi": "10.21468/scipostphys.20.6.177",
+  "id": "ThermoQFI25",
+  "cite_key": "ThermoQFI25",
+  "title": "Bounds on quantum Fisher information and uncertainty relations for thermodynamically conjugate variables",
+  "authors": [
+    "Ye-Ming Meng",
+    "Zhe-Yu Shi"
+  ],
+  "year": "2025",
+  "arxiv_id": "2511.05042",
+  "venue": "SciPost Phys. 20, 177 (2026)",
+  "summary": "Formalizes the hyperbolic-tangent kernel chain, the exact discrete spectral representation of finite-dimensional Gibbs QFI and variance (Eqs. 2, 4, 7, 11), the Cauchy-Schwarz inequality (Eq. 12), the universal chain LB <= F_theta <= UB_1 <= UB_2 (Eq. 5) with geometric mean (Fig. 1), and the thermodynamic uncertainty relations (Eqs. 3, 13-14); continuous distributional Kubo integrals (Eqs. 8-9) and 1D TFIM numerics (Eq. 15) remain open.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2511.05042v1",
+    "version": "v1",
+    "sha256": "789653ec877bd1840b3678d01e43d02c5a1e8495a5f4781a4fcc1c295ffd1edb"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. 'Upper and lower bounds on F_theta', Eqs. (4)-(5), (10)-(12), Fig. 1",
+      "statement": "The kernel k(beta, omega) = tanh(beta*omega/2)/omega satisfies 0 < k^2 <= (beta/2)k <= beta^2/4; for any nonnegative fluctuation spectrum w >= 0 and beta > 0, this yields the universal chain LB <= F_theta <= UB_1 <= UB_2 (Eq. 5), the Cauchy-Schwarz inequality F_theta * UB_2 >= UB_1^2 (Eq. 12), the geometric-mean identity UB_1^2 = UB_2 * LB (Fig. 1), and exact collapse at omega = 0.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eqs. (2), (4), (7), (10)-(11)",
+      "statement": "For any finite-dimensional Gibbs ensemble p_n = exp(-beta E_n)/Z and Hermitian observable O (diagonal on degenerate energy blocks), (p_m - p_n)/(p_m + p_n) = -tanh(beta(E_m - E_n)/2), identifying the Lehmann QFI formula (Eq. 7) and variance UB_2 (Eq. 11) with the discrete spectral sums.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Eqs. (1), (3), (13)-(14)",
+      "statement": "From the quantum Cramer-Rao bound Delta theta^2 >= F_theta^{-1} (Eq. 1) together with Eq. (5), one obtains both the variance TUR Delta theta * Delta O >= 1/beta (Eq. 3), the tighter response-based TUR Delta theta * Delta O_resp >= 1/beta (Eq. 13), and the indirect-measurement advantage Delta O_resp <= Delta O at Cramer-Rao saturation (Eq. 14).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Eqs. (8)-(9), (15), Figs. 2-3",
+      "statement": "Continuous-frequency Kubo-response Lehmann integral representation (Eqs. 8-9) and numerical verification on the 1D transverse-field Ising chain (Eq. 15, Figs. 2-3).",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.sinh_le_mul_cosh",
+      "claims": [
+        "c001"
+      ],
+      "note": "Thermal kernel chain, spectral QFI chain (Eq. 5), Cauchy-Schwarz (Eq. 12), and collapse (sinh_le_mul_cosh)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.tanh_le_self_of_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Thermal kernel chain, spectral QFI chain (Eq. 5), Cauchy-Schwarz (Eq. 12), and collapse (tanh_le_self_of_nonneg)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.tanh_pos_of_pos",
+      "claims": [
+        "c001"
+      ],
+      "note": "Thermal kernel chain, spectral QFI chain (Eq. 5), Cauchy-Schwarz (Eq. 12), and collapse (tanh_pos_of_pos)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.qfiKernel_pos",
+      "claims": [
+        "c001"
+      ],
+      "note": "Thermal kernel chain, spectral QFI chain (Eq. 5), Cauchy-Schwarz (Eq. 12), and collapse (qfiKernel_pos)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.qfiKernel_le_half_beta",
+      "claims": [
+        "c001"
+      ],
+      "note": "Thermal kernel chain, spectral QFI chain (Eq. 5), Cauchy-Schwarz (Eq. 12), and collapse (qfiKernel_le_half_beta)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.qfiKernel_chain",
+      "claims": [
+        "c001"
+      ],
+      "note": "Pointwise kernel chain 0 < k(beta,omega)^2 <= (beta/2)k(beta,omega) <= beta^2/4."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.spectral_cauchy_schwarz_eq12",
+      "claims": [
+        "c001"
+      ],
+      "note": "Cauchy-Schwarz inequality UB_1^2 <= F_theta * UB_2 (Eq. 12)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.spectral_qfi_chain_eq5",
+      "claims": [
+        "c001"
+      ],
+      "note": "Universal QFI bound chain LB <= F_theta <= UB_1 <= UB_2 (Eq. 5)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.ub1_geometric_mean",
+      "claims": [
+        "c001"
+      ],
+      "note": "Geometric-mean relation UB_1^2 = UB_2 * LB (Fig. 1)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.zero_freq_collapse",
+      "claims": [
+        "c001"
+      ],
+      "note": "Degeneracy LB = F_theta = UB_1 = UB_2 for zero-frequency spectra."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.partitionFn_pos",
+      "claims": [
+        "c002"
+      ],
+      "note": "Finite-dimensional Gibbs-ensemble Lehmann-to-spectral identities (Eqs. 2, 4, 7, 11) (partitionFn_pos)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.gibbsProb_pos",
+      "claims": [
+        "c002"
+      ],
+      "note": "Finite-dimensional Gibbs-ensemble Lehmann-to-spectral identities (Eqs. 2, 4, 7, 11) (gibbsProb_pos)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.gibbsProb_sum_one",
+      "claims": [
+        "c002"
+      ],
+      "note": "Finite-dimensional Gibbs-ensemble Lehmann-to-spectral identities (Eqs. 2, 4, 7, 11) (gibbsProb_sum_one)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.gibbs_tanh_identity",
+      "claims": [
+        "c002"
+      ],
+      "note": "Fluctuation-dissipation population ratio (p_m - p_n)/(p_m + p_n) = -tanh(beta(E_m-E_n)/2)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.gibbsSpectrum_nonneg",
+      "claims": [
+        "c002"
+      ],
+      "note": "Finite-dimensional Gibbs-ensemble Lehmann-to-spectral identities (Eqs. 2, 4, 7, 11) (gibbsSpectrum_nonneg)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.gibbsQFI_eq_spectralQFI",
+      "claims": [
+        "c002"
+      ],
+      "note": "Exact equality between Lehmann Gibbs QFI (Eq. 7) and discrete spectral sum (Eq. 4)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.gibbsVar_eq_spectralUB2",
+      "claims": [
+        "c002"
+      ],
+      "note": "Exact equality between beta^2 Var(O) and discrete spectral UB_2 (Eq. 11)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.tur_variance_eq3",
+      "claims": [
+        "c003"
+      ],
+      "note": "Variance thermodynamic uncertainty relation Delta theta * Delta O >= 1/beta (Eq. 3)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.tur_response_eq13",
+      "claims": [
+        "c003"
+      ],
+      "note": "Response-based thermodynamic uncertainty relation Delta theta * Delta O_resp >= 1/beta (Eq. 13)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.indirect_precision_eq14",
+      "claims": [
+        "c003"
+      ],
+      "note": "Indirect-measurement precision advantage Delta O_resp <= Delta O at Cramer-Rao saturation (Eq. 14)."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "B",
+      "target": "Pointwise hyperbolic-tangent kernel chain tanh^2(beta*omega/2)/omega^2 <= (beta/(2*omega))tanh(beta*omega/2) <= beta^2/4; exact discrete spectral / fluctuation-dissipation representation of finite-dimensional Gibbs QFI (Eqs. 2, 4, 7, 10-11); Cauchy-Schwarz inequality (Eq. 12), universal bound chain LB <= F_theta <= UB_1 <= UB_2 (Eq. 5), geometric mean UB_1^2 = UB_2 * LB (Fig. 1), and zero-frequency collapse; and both the variance and response-based thermodynamic uncertainty relations (Eqs. 1, 3, 13-14).",
+      "boundary": "The kernel chain, discrete finite-dimensional Gibbs Lehmann-to-spectral identities, Eq. (5), Eq. (12), Fig. 1 geometric mean, zero-frequency collapse, and TURs (Eqs. 3, 13-14) are proved in full. Distributional continuous-frequency Kubo integrals (Eqs. 8-9) and the 1D TFIM numerical study (Eq. 15, Figs. 2-3) are open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.gibbsProb_pos",
+          "coverage": "full",
+          "note": "Finite-dimensional Gibbs-ensemble Lehmann-to-spectral identities (Eqs. 2, 4, 7, 11) (gibbsProb_pos)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.gibbsProb_sum_one",
+          "coverage": "full",
+          "note": "Finite-dimensional Gibbs-ensemble Lehmann-to-spectral identities (Eqs. 2, 4, 7, 11) (gibbsProb_sum_one)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.gibbsQFI_eq_spectralQFI",
+          "coverage": "full",
+          "note": "Exact equality between Lehmann Gibbs QFI (Eq. 7) and discrete spectral sum (Eq. 4)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.gibbsSpectrum_nonneg",
+          "coverage": "full",
+          "note": "Finite-dimensional Gibbs-ensemble Lehmann-to-spectral identities (Eqs. 2, 4, 7, 11) (gibbsSpectrum_nonneg)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.gibbsVar_eq_spectralUB2",
+          "coverage": "full",
+          "note": "Exact equality between beta^2 Var(O) and discrete spectral UB_2 (Eq. 11)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.gibbs_tanh_identity",
+          "coverage": "full",
+          "note": "Fluctuation-dissipation population ratio (p_m - p_n)/(p_m + p_n) = -tanh(beta(E_m-E_n)/2)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.indirect_precision_eq14",
+          "coverage": "full",
+          "note": "Indirect-measurement precision advantage Delta O_resp <= Delta O at Cramer-Rao saturation (Eq. 14)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.partitionFn_pos",
+          "coverage": "full",
+          "note": "Finite-dimensional Gibbs-ensemble Lehmann-to-spectral identities (Eqs. 2, 4, 7, 11) (partitionFn_pos)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.qfiKernel_chain",
+          "coverage": "full",
+          "note": "Pointwise kernel chain 0 < k(beta,omega)^2 <= (beta/2)k(beta,omega) <= beta^2/4."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.qfiKernel_le_half_beta",
+          "coverage": "full",
+          "note": "Thermal kernel chain, spectral QFI chain (Eq. 5), Cauchy-Schwarz (Eq. 12), and collapse (qfiKernel_le_half_beta)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.qfiKernel_pos",
+          "coverage": "full",
+          "note": "Thermal kernel chain, spectral QFI chain (Eq. 5), Cauchy-Schwarz (Eq. 12), and collapse (qfiKernel_pos)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.sinh_le_mul_cosh",
+          "coverage": "full",
+          "note": "Thermal kernel chain, spectral QFI chain (Eq. 5), Cauchy-Schwarz (Eq. 12), and collapse (sinh_le_mul_cosh)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.spectral_cauchy_schwarz_eq12",
+          "coverage": "full",
+          "note": "Cauchy-Schwarz inequality UB_1^2 <= F_theta * UB_2 (Eq. 12)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.spectral_qfi_chain_eq5",
+          "coverage": "full",
+          "note": "Universal QFI bound chain LB <= F_theta <= UB_1 <= UB_2 (Eq. 5)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.tanh_le_self_of_nonneg",
+          "coverage": "full",
+          "note": "Thermal kernel chain, spectral QFI chain (Eq. 5), Cauchy-Schwarz (Eq. 12), and collapse (tanh_le_self_of_nonneg)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.tanh_pos_of_pos",
+          "coverage": "full",
+          "note": "Thermal kernel chain, spectral QFI chain (Eq. 5), Cauchy-Schwarz (Eq. 12), and collapse (tanh_pos_of_pos)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.tur_response_eq13",
+          "coverage": "full",
+          "note": "Response-based thermodynamic uncertainty relation Delta theta * Delta O_resp >= 1/beta (Eq. 13)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.tur_variance_eq3",
+          "coverage": "full",
+          "note": "Variance thermodynamic uncertainty relation Delta theta * Delta O >= 1/beta (Eq. 3)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.ub1_geometric_mean",
+          "coverage": "full",
+          "note": "Geometric-mean relation UB_1^2 = UB_2 * LB (Fig. 1)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.ThermoQFI25.zero_freq_collapse",
+          "coverage": "full",
+          "note": "Degeneracy LB = F_theta = UB_1 = UB_2 for zero-frequency spectra."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No asymptotic scaling claims appear in the paper."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "dff43de46416f68a496760f46e1d6fd76dcd5620"
+  }
+}

@@ -20,6 +20,25 @@
     "title": "Multiple uncertainty relation for accelerated quantum information",
     "year": "2020"
   },
+  "AllButOneEUR11": {
+    "arxiv_id": "1105.6212",
+    "authors": [
+      "Niek J. Bouman",
+      "Serge Fehr",
+      "Carlos González-Guillén",
+      "Christian Schaffner"
+    ],
+    "cited_by": [],
+    "claims": 5,
+    "file": "metadata/papers/AllButOneEUR11.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.AllButOneEUR11.AllButOneEUR"
+    ],
+    "supplemental_results": 0,
+    "theorems": 16,
+    "title": "An All-But-One Entropic Uncertainty Relation, and Application to Password-based Identification",
+    "year": "2012"
+  },
   "AntiCommEUR08": {
     "arxiv_id": "0710.1185",
     "authors": [
@@ -201,6 +220,24 @@
     "theorems": 15,
     "title": "Uncertainty Relation for the Discrete Fourier Transform",
     "year": "2008"
+  },
+  "DesignEUR23": {
+    "arxiv_id": "2312.09765",
+    "authors": [
+      "Yundu Zhao",
+      "Shan Huang",
+      "Shengjun Wu"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "file": "metadata/papers/DesignEUR23.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.DesignEUR23.CoincidenceEUR"
+    ],
+    "supplemental_results": 0,
+    "theorems": 16,
+    "title": "Entropic uncertainty relations and entanglement detection from quantum designs",
+    "year": "2023"
   },
   "DirectTestMUR15": {
     "arxiv_id": "1407.7752",
@@ -464,6 +501,25 @@
     "title": "Inferred-variance uncertainty relations in the presence of quantum entanglement",
     "year": "2022"
   },
+  "JMClassical14": {
+    "arxiv_id": "1407.2224",
+    "authors": [
+      "Roope Uola",
+      "Tobias Moroder",
+      "Otfried Gühne"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "doi": "10.1103/physrevlett.113.160403",
+    "file": "metadata/papers/JMClassical14.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.JMClassical14.JMClassicality"
+    ],
+    "supplemental_results": 0,
+    "theorems": 21,
+    "title": "Joint measurability of generalized measurements implies classicality",
+    "year": "2014"
+  },
   "JointLocMeas11": {
     "arxiv_id": "1104.2096",
     "authors": [
@@ -501,6 +557,23 @@
     "theorems": 13,
     "title": "Joint measurability, steering and entropic uncertainty",
     "year": "2015"
+  },
+  "MaligrandaUR25": {
+    "arxiv_id": "2508.02036",
+    "authors": [
+      "M. Y. Abd-Rabbou",
+      "Cong-Feng Qiao"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "file": "metadata/papers/MaligrandaUR25.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.MaligrandaUR25.MaligrandaUR"
+    ],
+    "supplemental_results": 0,
+    "theorems": 15,
+    "title": "Strengthening the Uncertainty and the Reverse Uncertainty Relation Limits",
+    "year": "2025"
   },
   "MargSurgJM20": {
     "arxiv_id": "2003.00785",
@@ -592,6 +665,27 @@
     "theorems": 45,
     "title": "Measurement Incompatibility Based In-equivalence Between Bell and Network Nonlocality",
     "year": "2025"
+  },
+  "NonclassUR22": {
+    "arxiv_id": "2207.11779",
+    "authors": [
+      "Lorenzo Catani",
+      "Matthew Leifer",
+      "Giovanni Scala",
+      "David Schmid",
+      "Robert W. Spekkens"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "doi": "10.1103/physrevlett.129.240401",
+    "file": "metadata/papers/NonclassUR22.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.NonclassUR22.NonclassUR"
+    ],
+    "supplemental_results": 0,
+    "theorems": 56,
+    "title": "What is nonclassical about uncertainty relations?",
+    "year": "2022"
   },
   "NumPhaseSpin23": {
     "arxiv_id": "2104.05663",
@@ -813,6 +907,23 @@
     "title": "Stronger Reverse Uncertainty Relation for Multiple Incompatible Observables",
     "year": "2023"
   },
+  "SRsu2Ent07": {
+    "arxiv_id": "0704.1939",
+    "authors": [
+      "Hyunchul Nha"
+    ],
+    "cited_by": [],
+    "claims": 5,
+    "doi": "10.1103/physreva.76.014305",
+    "file": "metadata/papers/SRsu2Ent07.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.SRsu2Ent07.SRsu2Entanglement"
+    ],
+    "supplemental_results": 0,
+    "theorems": 25,
+    "title": "Entanglement condition via su(2) and su(1,1) algebra using Schrödinger-Robertson uncertainty relation",
+    "year": "2007"
+  },
   "SkewInfoUR24": {
     "arxiv_id": "2402.03159",
     "authors": [
@@ -972,6 +1083,24 @@
     "theorems": 10,
     "title": "Quantum Uncertainty Relations for Thermodynamic Energy Flows",
     "year": "2026"
+  },
+  "ThermoQFI25": {
+    "arxiv_id": "2511.05042",
+    "authors": [
+      "Ye-Ming Meng",
+      "Zhe-Yu Shi"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "doi": "10.21468/scipostphys.20.6.177",
+    "file": "metadata/papers/ThermoQFI25.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.ThermoQFI25.ThermalQFIBounds"
+    ],
+    "supplemental_results": 0,
+    "theorems": 20,
+    "title": "Bounds on quantum Fisher information and uncertainty relations for thermodynamically conjugate variables",
+    "year": "2025"
   },
   "TightSkewUR20": {
     "arxiv_id": "2002.11884",

@@ -1,0 +1,132 @@
+{
+  "paper_id": "JMClassical14",
+  "source_sha256": "5f210682c3bb9083a367853752410d6df8f17156a1f2fc012603fa08ec772c3f",
+  "library_commit": "dff43de46416f68a496760f46e1d6fd76dcd5620",
+  "dimensions": {
+    "math": {
+      "target": "Alice-side steered assemblage and unsteerability (Eqs. 4-5); complete bidirectional proof of Observation 1 (Eqs. 2-8: generalized measurements are not jointly measurable iff they can demonstrate quantum steering, via the maximally entangled state); complete constructive proof of Observation 2 (explicit coexistent yet incompatible qutrit POVM pair in C^3); exact white-noise state/POVM transfer identity Eqs. (9)-(11); and reduction of Observation 3 (white-noise PVM threshold lambda* = (H_d-1)/(d-1)) from the Wiseman-Jones-Doherty isotropic-state steerability threshold.",
+      "boundary": "Observations 1 and 2 and Eqs. (9)-(11) are proved unconditionally on finite-dimensional Hilbert spaces. Observation 3 is proved conditionally on the cited Wiseman-Jones-Doherty isotropic-state steerability threshold. The Fermat-Torricelli steering inequality (Eq. 12) and the SDP-based Bell-nonlocality examples (Eqs. 13-14, Fig. 1) are outside this module.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.JMClassical14.aliceSteeredOp_nonneg": {
+              "coverage": "full",
+              "note": "Alice-side steered operators and Observation 1 equivalence (Eqs. 2-8) (aliceSteeredOp_nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.JMClassical14.aliceSteeredOp_mat_eq_leftSteerOp": {
+              "coverage": "full",
+              "note": "Alice-side steered operators and Observation 1 equivalence (Eqs. 2-8) (aliceSteeredOp_mat_eq_leftSteerOp)."
+            },
+            "QatlibQuantumInformation.Papers.JMClassical14.leftSteerOp_finset_sum": {
+              "coverage": "full",
+              "note": "Alice-side steered operators and Observation 1 equivalence (Eqs. 2-8) (leftSteerOp_finset_sum)."
+            },
+            "QatlibQuantumInformation.Papers.JMClassical14.aliceSteeredOp_finset_sum": {
+              "coverage": "full",
+              "note": "Alice-side steered operators and Observation 1 equivalence (Eqs. 2-8) (aliceSteeredOp_finset_sum)."
+            },
+            "QatlibQuantumInformation.Papers.JMClassical14.aliceSteeredOp_one": {
+              "coverage": "full",
+              "note": "Alice-side steered operators and Observation 1 equivalence (Eqs. 2-8) (aliceSteeredOp_one)."
+            },
+            "QatlibQuantumInformation.Papers.JMClassical14.sum_trace_aliceSteeredOp_povm": {
+              "coverage": "full",
+              "note": "Alice-side steered operators and Observation 1 equivalence (Eqs. 2-8) (sum_trace_aliceSteeredOp_povm)."
+            },
+            "QatlibQuantumInformation.Papers.JMClassical14.aliceSteeredOp_maxEntangled": {
+              "coverage": "full",
+              "note": "Steering the maximally entangled state yields (1/d) E^T (Eq. 7)."
+            },
+            "QatlibQuantumInformation.Papers.JMClassical14.hermTranspose_nonneg": {
+              "coverage": "full",
+              "note": "Alice-side steered operators and Observation 1 equivalence (Eqs. 2-8) (hermTranspose_nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.JMClassical14.jointlyMeasurable_implies_unsteerable": {
+              "coverage": "full",
+              "note": "Forward direction of Observation 1 (Eq. 6)."
+            },
+            "QatlibQuantumInformation.Papers.JMClassical14.unsteerable_maxEntangled_implies_jointlyMeasurable": {
+              "coverage": "full",
+              "note": "Converse of Observation 1 from |Phi^+> (Eqs. 7-8)."
+            },
+            "QatlibQuantumInformation.Papers.JMClassical14.observation1_jm_iff_unsteerable": {
+              "coverage": "full",
+              "note": "Observation 1: JointlyMeasurable iff Unsteerable for all bipartite states."
+            },
+            "QatlibQuantumInformation.Papers.JMClassical14.observation1_incompat_iff_steerable": {
+              "coverage": "full",
+              "note": "Observation 1 (contrapositive): incompatibility iff steerability."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.JMClassical14.realVecProj3_nonneg": {
+              "coverage": "full",
+              "note": "Qutrit coexistent-but-incompatible construction for Observation 2 (realVecProj3_nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.JMClassical14.uniformProj3_mat_apply": {
+              "coverage": "full",
+              "note": "Qutrit coexistent-but-incompatible construction for Observation 2 (uniformProj3_mat_apply)."
+            },
+            "QatlibQuantumInformation.Papers.JMClassical14.basisProj3_sum": {
+              "coverage": "full",
+              "note": "Qutrit coexistent-but-incompatible construction for Observation 2 (basisProj3_sum)."
+            },
+            "QatlibQuantumInformation.Papers.JMClassical14.one_sub_uniformProj3_nonneg": {
+              "coverage": "full",
+              "note": "Qutrit coexistent-but-incompatible construction for Observation 2 (one_sub_uniformProj3_nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.JMClassical14.qutrit_coexistent": {
+              "coverage": "full",
+              "note": "The qutrit pair (qutritA1, qutritA2) lies in the range of qutritG."
+            },
+            "QatlibQuantumInformation.Papers.JMClassical14.qutrit_not_jointlyMeasurable": {
+              "coverage": "full",
+              "note": "Kernel proof that (qutritA1, qutritA2) is not jointly measurable."
+            },
+            "QatlibQuantumInformation.Papers.JMClassical14.observation2_coexistent_not_jm": {
+              "coverage": "full",
+              "note": "Observation 2: explicit coexistent yet incompatible qutrit POVM pair."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.JMClassical14.eq9_noise_transfer": {
+              "coverage": "full",
+              "note": "Eqs. (9)-(11): exact equivalence between noisy bipartite state and depolarized POVM."
+            },
+            "QatlibQuantumInformation.Papers.JMClassical14.observation3_pvm_noise_threshold": {
+              "coverage": "full",
+              "note": "Observation 3: PVM white-noise compatibility threshold from WJD steering threshold."
+            }
+          }
+        },
+        "c004": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "No asymptotic scaling claims appear in the paper."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  }
+}

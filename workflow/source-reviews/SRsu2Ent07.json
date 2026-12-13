@@ -1,0 +1,154 @@
+{
+  "paper_id": "SRsu2Ent07",
+  "source_sha256": "ebae44d37a6ce1bb34765a18c0bf2154d572d7841d3649909e96e777ec5a0562",
+  "library_commit": "dff43de46416f68a496760f46e1d6fd76dcd5620",
+  "dimensions": {
+    "math": {
+      "target": "Derivation of the HUR (Eq. 9) and stricter Schrodinger-Robertson (Eq. 12) su(2)/su(1,1) separability conditions from PT moment identities (Eqs. 8, 11); covariance-matrix equivalence (Eq. 14) and invariance under local phase shifts (Eq. 15); off-diagonal rotation formula (Eq. 18), existence of a diagonalizing phase shift (Eq. 19), and operational equivalence of Eq. (12) with phase-optimized Eq. (9); linear-optical 50:50 beam-splitter measurement identities (Eqs. 16-17); and exact two-photon subspace verification for cos(theta)|2,0> + i sin(theta)|0,2> witnessing the boundary condition sin(2*theta) != 0.",
+      "boundary": "Eqs. (6)-(19) and the exact two-photon Fock subspace example are proved in full, with the infinite-dimensional bosonic PT moment identities (Eqs. 8, 11) packaged as the explicit hypothesis SatisfiesPTIdentities rather than constructed on unbounded bosonic Fock operators.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.eq9_hur_separability": {
+              "coverage": "full",
+              "note": "Derivation of HUR separability condition Eq. (9) from Eq. (7) and PT identities."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.eq12_srr_separability": {
+              "coverage": "full",
+              "note": "Derivation of stricter SRR separability condition Eq. (12) from Eq. (10) and PT identities."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.eq12_strictly_stronger_than_eq9": {
+              "coverage": "full",
+              "note": "Eq. (12) implies Eq. (9) and strictly strengthens it when Cov != 0."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.covMat_det": {
+              "coverage": "full",
+              "note": "Covariance-matrix form (14), local phase-shift invariance (15), and diagonalization (18-19) (covMat_det)."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.covMat_trace": {
+              "coverage": "full",
+              "note": "Covariance-matrix form (14), local phase-shift invariance (15), and diagonalization (18-19) (covMat_trace)."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.eq14_covMat_equiv": {
+              "coverage": "full",
+              "note": "Algebraic equivalence between Eq. (12) and covariance-matrix form Eq. (14)."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.rotMat_det": {
+              "coverage": "full",
+              "note": "Covariance-matrix form (14), local phase-shift invariance (15), and diagonalization (18-19) (rotMat_det)."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.rotMat_mul_transpose": {
+              "coverage": "full",
+              "note": "Covariance-matrix form (14), local phase-shift invariance (15), and diagonalization (18-19) (rotMat_mul_transpose)."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.rotatedCovMat_det": {
+              "coverage": "full",
+              "note": "Covariance-matrix form (14), local phase-shift invariance (15), and diagonalization (18-19) (rotatedCovMat_det)."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.rotatedCovMat_trace": {
+              "coverage": "full",
+              "note": "Covariance-matrix form (14), local phase-shift invariance (15), and diagonalization (18-19) (rotatedCovMat_trace)."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.eq14_phase_shift_invariant": {
+              "coverage": "full",
+              "note": "Invariance of Eq. (14) under all local phase shifts R(phi) (Eq. 15)."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.eq18_rotated_offdiag": {
+              "coverage": "full",
+              "note": "Off-diagonal covariance transformation under local phase shift (Eq. 18)."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.rotatedCovMat_eq_covMat_rotatedMoments": {
+              "coverage": "full",
+              "note": "Covariance-matrix form (14), local phase-shift invariance (15), and diagonalization (18-19) (rotatedCovMat_eq_covMat_rotatedMoments)."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.eq19_diagonalizing_phase": {
+              "coverage": "full",
+              "note": "Existence of a local phase shift zeroing the off-diagonal covariance (Eq. 19)."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.eq19_eq12_equiv_rotated_eq9": {
+              "coverage": "full",
+              "note": "Operational equivalence of Eq. (12) with Eq. (9) over all local phase shifts."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.eq16_Nminus_zero": {
+              "coverage": "full",
+              "note": "Linear-optical 50:50 beam-splitter measurement identities (Eqs. 16-17) (eq16_Nminus_zero)."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.eq16_Nminus_pi_div_two": {
+              "coverage": "full",
+              "note": "Linear-optical 50:50 beam-splitter measurement identities (Eqs. 16-17) (eq16_Nminus_pi_div_two)."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.eq17_anticomm_from_beam_splitter": {
+              "coverage": "full",
+              "note": "Anticommutator J_x J_y + J_y J_x from N_{-,+-pi/4}^2 (Eq. 17)."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.psi2_comm_Jx_Jy": {
+              "coverage": "full",
+              "note": "Verification of [J_x, J_y] = i J_z on the two-photon Fock subspace."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.psi2_norm": {
+              "coverage": "full",
+              "note": "Exact two-photon Fock subspace verification of |Psi(theta)> = cos(theta)|2,0> + i sin(theta)|0,2> (psi2_norm)."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.Jx2_mulVec_psi2": {
+              "coverage": "full",
+              "note": "Exact two-photon Fock subspace verification of |Psi(theta)> = cos(theta)|2,0> + i sin(theta)|0,2> (Jx2_mulVec_psi2)."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.Jy2_mulVec_psi2": {
+              "coverage": "full",
+              "note": "Exact two-photon Fock subspace verification of |Psi(theta)> = cos(theta)|2,0> + i sin(theta)|0,2> (Jy2_mulVec_psi2)."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.psi2_moments_exact": {
+              "coverage": "full",
+              "note": "Exact expectation values, variances, covariance, and <N_+> of |Psi(theta)>."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.psi2_satisfies_eq9": {
+              "coverage": "full",
+              "note": "|Psi(theta)> saturates Eq. (9) for every theta."
+            },
+            "QatlibQuantumInformation.Papers.SRsu2Ent07.psi2_violates_eq12_iff": {
+              "coverage": "full",
+              "note": "|Psi(theta)> violates Eq. (12) iff sin(2*theta) != 0 (boundary erratum witness)."
+            }
+          }
+        },
+        "c005": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "No asymptotic scaling claims appear in the paper."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  }
+}

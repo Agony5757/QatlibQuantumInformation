@@ -1,0 +1,291 @@
+{
+  "id": "MaligrandaUR25",
+  "cite_key": "MaligrandaUR25",
+  "title": "Strengthening the Uncertainty and the Reverse Uncertainty Relation Limits",
+  "authors": [
+    "M. Y. Abd-Rabbou",
+    "Cong-Feng Qiao"
+  ],
+  "year": "2025",
+  "arxiv_id": "2508.02036",
+  "venue": "arXiv:2508.02036v1",
+  "summary": "Proves unconditionally Maligranda's inequality (Eq. 5), all four two-observable forward and reverse uncertainty families (Eqs. 13-25), and Kato-Saito-Tamura's multi-observable generalization (Eqs. 32-36) on arbitrary complex inner product spaces, while identifying and witnessing a printed min->max typo in Eq. (36)'s upper bound U^perp; illustrative Sec. 3 plots remain outside scope.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2508.02036v1",
+    "version": "v1",
+    "sha256": "0983ac87ca2c4e117729bd36e300d29b100c39c037ff45875005870498760a6c"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (5)-(12), Sec. 2",
+      "statement": "For nonzero vectors x_1, x_2 in any normed space with angular distance D = ||x_1/||x_1|| + x_2/||x_2||||, min(||x_1||,||x_2||)(2-D) <= ||x_1|| + ||x_2|| - ||x_1+x_2|| <= max(||x_1||,||x_2||)(2-D) (Eq. 5), implying (1/2) F_R <= ||x_1||^2 + ||x_2||^2 <= F_L - 2||x_1|| ||x_2|| (Eqs. 6-12), and likewise after projection onto any vector u with ||u|| <= 1.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eqs. (13)-(25), Secs. 2.1-2.3",
+      "statement": "Four families of covariance-sensitive (Eqs. 14-15, 18-19) and commutator-sensitive (Eqs. 21-24) forward and reverse variance-sum uncertainty relations hold for any pair of symmetric observables with nonzero standard deviations and any orthogonal state |psi^perp>, together with their combined min/max form (Eq. 25).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Eqs. (32)-(36), Sec. 4",
+      "statement": "Kato-Saito-Tamura's multi-vector triangle refinement (Eq. 32) implies multi-vector and multi-observable forward and reverse uncertainty bounds (Eqs. 33, 35) and (after correcting min to max in U^perp) the orthogonal-state multi-observable relation (Eq. 36).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Sec. 3, Eqs. (26)-(31), Figs. 1-3",
+      "statement": "Comparative numerical plots for number-quadrature, spin-1 SU(2), and two-mode SU(1,1) examples illustrating tightness against Maccone-Pati and prior reverse uncertainty bounds.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.maligranda_inequality",
+      "claims": [
+        "c001"
+      ],
+      "note": "Maligranda's refinement of the triangle inequality in any real normed space (Eq. 5)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.maligranda_norm_sq_bounds",
+      "claims": [
+        "c001"
+      ],
+      "note": "Forward and reverse norm-squared bounds from Maligranda's inequality (Eqs. 6-12)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.projected_maligranda_bounds",
+      "claims": [
+        "c001"
+      ],
+      "note": "Projected Maligranda forward and reverse bounds onto any sub-unit vector u."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.cov_angular_dist_eq",
+      "claims": [
+        "c002"
+      ],
+      "note": "Covariance- and commutator-sensitive two-observable bounds (Eqs. 13-25) (cov_angular_dist_eq)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.cov_bounds_eq14",
+      "claims": [
+        "c002"
+      ],
+      "note": "First (covariance-sensitive) uncertainty and reverse uncertainty relation (Eqs. 14-15)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.cov_orth_bounds_eq18",
+      "claims": [
+        "c002"
+      ],
+      "note": "Second (covariance-sensitive, orthogonal-state) relation (Eqs. 18-19)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.two_re_inner_comm",
+      "claims": [
+        "c002"
+      ],
+      "note": "Covariance- and commutator-sensitive two-observable bounds (Eqs. 13-25) (two_re_inner_comm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.comm_bounds_eq21",
+      "claims": [
+        "c002"
+      ],
+      "note": "Third (commutator-sensitive) relation (Eqs. 21-22)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.comm_orth_bounds_eq23",
+      "claims": [
+        "c002"
+      ],
+      "note": "Fourth (commutator-sensitive, orthogonal-state) relation (Eqs. 23-24)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.combined_bounds_eq25",
+      "claims": [
+        "c002"
+      ],
+      "note": "Combined min/max tightening of signed forward and reverse bounds (Eq. 25)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.kato_inequality",
+      "claims": [
+        "c003"
+      ],
+      "note": "Kato-Saito-Tamura n-vector refinement of the triangle inequality (Eq. 32)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.kato_norm_sq_bounds",
+      "claims": [
+        "c003"
+      ],
+      "note": "Multi-vector sum-of-squares forward and reverse bounds (Eq. 33)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.multi_observable_bounds_eq35",
+      "claims": [
+        "c003"
+      ],
+      "note": "Multi-observable uncertainty and reverse uncertainty relation (Eq. 35)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.multi_observable_orth_bounds_eq36_corrected",
+      "claims": [
+        "c003"
+      ],
+      "note": "Orthogonal-state multi-observable relation (Eq. 36, with min corrected to max in U^perp)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.eq36_min_typo_counterexample",
+      "claims": [
+        "c003"
+      ],
+      "note": "Counterexample (0 < 5 for n=2, d1=1, d2=2) witnessing the min typo in printed Eq. (36) U^perp."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c003"
+      ],
+      "classification": "typo",
+      "summary": "Printed Eq. (36) writes min_k {Delta A_k} instead of max_k {Delta A_k} in the reverse upper bound U^perp; for n = 2 with Delta A_1 = 1, Delta A_2 = 2 and F^perp = G^perp = 0 this yields 0 < 5 = 1^2 + 2^2, whereas replacing min with max yields a valid bound.",
+      "source": {
+        "locator": "Sec. 4, Eq. (36), p. 11",
+        "evidence_urls": [
+          "https://arxiv.org/abs/2508.02036v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Direct arithmetic counterexample for n=2, d1=1, d2=2, F^perp=G^perp=0 gives (0 + 2*1)^2 - 4 = 0 < 5; replacing min with max in U^perp makes the proof go through via the triangle inequality."
+      },
+      "repair": {
+        "status": "unrepaired"
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.eq36_min_typo_counterexample",
+          "file": "QatlibQuantumInformation/Papers/MaligrandaUR25/MaligrandaUR.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "B",
+      "target": "Complete proofs of Maligranda's refinement of the triangle inequality (Eq. 5), the resulting forward and reverse sum-of-squares bounds (Eqs. 6-12) and their orthogonal-state projection; all four covariance- and commutator-sensitive two-observable families and their combined min/max form (Eqs. 13-25); and the Kato-Saito-Tamura multi-observable generalization (Eqs. 32-36) together with a counterexample witnessing the min->max typo in Eq. (36)'s upper bound U^perp.",
+      "boundary": "All mathematical inequalities of Secs. 2 and 4 (Eqs. 5-25 and 32-36, with the confirmed min->max correction in Eq. 36 U^perp) are proved unconditionally on general complex inner product spaces. The illustrative comparative plots of Sec. 3 (Eqs. 26-31, Figs. 1-3) are non-core numerical figures left open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.combined_bounds_eq25",
+          "coverage": "full",
+          "note": "Combined min/max tightening of signed forward and reverse bounds (Eq. 25)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.comm_bounds_eq21",
+          "coverage": "full",
+          "note": "Third (commutator-sensitive) relation (Eqs. 21-22)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.comm_orth_bounds_eq23",
+          "coverage": "full",
+          "note": "Fourth (commutator-sensitive, orthogonal-state) relation (Eqs. 23-24)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.cov_angular_dist_eq",
+          "coverage": "full",
+          "note": "Covariance- and commutator-sensitive two-observable bounds (Eqs. 13-25) (cov_angular_dist_eq)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.cov_bounds_eq14",
+          "coverage": "full",
+          "note": "First (covariance-sensitive) uncertainty and reverse uncertainty relation (Eqs. 14-15)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.cov_orth_bounds_eq18",
+          "coverage": "full",
+          "note": "Second (covariance-sensitive, orthogonal-state) relation (Eqs. 18-19)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.eq36_min_typo_counterexample",
+          "coverage": "full",
+          "note": "Counterexample (0 < 5 for n=2, d1=1, d2=2) witnessing the min typo in printed Eq. (36) U^perp."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.kato_inequality",
+          "coverage": "full",
+          "note": "Kato-Saito-Tamura n-vector refinement of the triangle inequality (Eq. 32)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.kato_norm_sq_bounds",
+          "coverage": "full",
+          "note": "Multi-vector sum-of-squares forward and reverse bounds (Eq. 33)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.maligranda_inequality",
+          "coverage": "full",
+          "note": "Maligranda's refinement of the triangle inequality in any real normed space (Eq. 5)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.maligranda_norm_sq_bounds",
+          "coverage": "full",
+          "note": "Forward and reverse norm-squared bounds from Maligranda's inequality (Eqs. 6-12)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.multi_observable_bounds_eq35",
+          "coverage": "full",
+          "note": "Multi-observable uncertainty and reverse uncertainty relation (Eq. 35)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.multi_observable_orth_bounds_eq36_corrected",
+          "coverage": "full",
+          "note": "Orthogonal-state multi-observable relation (Eq. 36, with min corrected to max in U^perp)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.projected_maligranda_bounds",
+          "coverage": "full",
+          "note": "Projected Maligranda forward and reverse bounds onto any sub-unit vector u."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MaligrandaUR25.two_re_inner_comm",
+          "coverage": "full",
+          "note": "Covariance- and commutator-sensitive two-observable bounds (Eqs. 13-25) (two_re_inner_comm)."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No asymptotic scaling claims appear in the paper."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "dff43de46416f68a496760f46e1d6fd76dcd5620"
+  }
+}

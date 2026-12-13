@@ -1,0 +1,118 @@
+{
+  "paper_id": "AllButOneEUR11",
+  "source_sha256": "87934342cf51a0032ec59a3558d193b31497aaa280e4f9502da04d042578156e",
+  "library_commit": "dff43de46416f68a496760f46e1d6fd76dcd5620",
+  "dimensions": {
+    "math": {
+      "target": "Complete proofs of the entire uncertainty-relation core (Sec. 3 and Appendix A): the orthogonal-projector norm bound Proposition 26, the multi-basis subset probability bound Theorem 7, the good-event min-entropy bound Corollary 8, and the independent virtual-guess construction of Theorem 9 across all three regimes (alpha = 0, alpha < 0 deflation, and alpha > 0 proportional inflation), together with a witness to the p. 14 uniform-inflation proof erratum.",
+      "boundary": "The entire entropic uncertainty relation core (Appendix A Proposition 26, Theorem 7, Corollary 8, and Theorem 9 with the repaired alpha > 0 inflation step) is proved unconditionally. The title-level cryptographic application (Secs. 4-5: quantum identification protocol Q-ID and Appendices B-C) is open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.AllButOneEUR11.vecNormSq_nonneg": {
+              "coverage": "full",
+              "note": "Orthogonal projector norm bound Proposition 26 (Appendix A) (vecNormSq_nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.AllButOneEUR11.vecNormSq_eq_re_dot": {
+              "coverage": "full",
+              "note": "Orthogonal projector norm bound Proposition 26 (Appendix A) (vecNormSq_eq_re_dot)."
+            },
+            "QatlibQuantumInformation.Papers.AllButOneEUR11.vecNormSq_eq_dot_complex": {
+              "coverage": "full",
+              "note": "Orthogonal projector norm bound Proposition 26 (Appendix A) (vecNormSq_eq_dot_complex)."
+            },
+            "QatlibQuantumInformation.Papers.AllButOneEUR11.dotProduct_cauchy_schwarz": {
+              "coverage": "full",
+              "note": "Orthogonal projector norm bound Proposition 26 (Appendix A) (dotProduct_cauchy_schwarz)."
+            },
+            "QatlibQuantumInformation.Papers.AllButOneEUR11.projector_quad_eq_vecNormSq": {
+              "coverage": "full",
+              "note": "Orthogonal projector norm bound Proposition 26 (Appendix A) (projector_quad_eq_vecNormSq)."
+            },
+            "QatlibQuantumInformation.Papers.AllButOneEUR11.proposition26_quad_bound": {
+              "coverage": "full",
+              "note": "Proposition 26 (quadratic form): <psi|sum A_j|psi> <= (1 + (m-1)M) ||psi||^2."
+            },
+            "QatlibQuantumInformation.Papers.AllButOneEUR11.proposition26_trace_bound": {
+              "coverage": "full",
+              "note": "Proposition 26 (density matrix): sum_j Tr(A_j rho) <= 1 + (m-1)M."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.AllButOneEUR11.subsetProj_mulVec": {
+              "coverage": "full",
+              "note": "Subset projector norm bound and Theorem 7 (subsetProj_mulVec)."
+            },
+            "QatlibQuantumInformation.Papers.AllButOneEUR11.subsetProj_idem": {
+              "coverage": "full",
+              "note": "Subset projector norm bound and Theorem 7 (subsetProj_idem)."
+            },
+            "QatlibQuantumInformation.Papers.AllButOneEUR11.subsetProj_prod_norm_le": {
+              "coverage": "full",
+              "note": "Pairwise projector product norm bound ||A^j A^k|| <= c sqrt(|L_j||L_k|)."
+            },
+            "QatlibQuantumInformation.Papers.AllButOneEUR11.theorem7_subset_prob_bound": {
+              "coverage": "full",
+              "note": "Theorem 7: sum_j Q_j(L_j) <= 1 + c(m-1) M_L."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.AllButOneEUR11.corollary8_good_event": {
+              "coverage": "full",
+              "note": "Corollary 8: good event probability sum and conditional min-entropy bound."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.AllButOneEUR11.theorem9_zero_case": {
+              "coverage": "full",
+              "note": "Theorem 9 (alpha = 0): exact independent J' construction with P_{J,J'} = P_J P_{J'}."
+            },
+            "QatlibQuantumInformation.Papers.AllButOneEUR11.theorem9_deflation_case": {
+              "coverage": "full",
+              "note": "Theorem 9 (alpha < 0): deflation factor r >= 1/2 losing at most 1 bit of min-entropy."
+            },
+            "QatlibQuantumInformation.Papers.AllButOneEUR11.theorem9_inflation_case": {
+              "coverage": "full",
+              "note": "Theorem 9 (alpha > 0): valid proportional inflation preserving e'_j <= 1."
+            },
+            "QatlibQuantumInformation.Papers.AllButOneEUR11.p14_uniform_inflation_erratum": {
+              "coverage": "full",
+              "note": "Witness that p. 14's Pr[E_o|J=j]=alpha/m exceeds 1 when Pr[E|J=j]=1 and alpha>0."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "No asymptotic scaling claims appear in the paper."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  }
+}

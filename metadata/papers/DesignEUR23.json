@@ -1,0 +1,283 @@
+{
+  "id": "DesignEUR23",
+  "cite_key": "DesignEUR23",
+  "title": "Entropic uncertainty relations and entanglement detection from quantum designs",
+  "authors": [
+    "Yundu Zhao",
+    "Shan Huang",
+    "Shengjun Wu"
+  ],
+  "year": "2023",
+  "arxiv_id": "2312.09765",
+  "venue": "arXiv:2312.09765v1",
+  "summary": "Formalizes the coincidence-index Renyi entropy lower bound Q_alpha(L, c_a) (Eq. 12), the complete analytic proof of Appendix B Eqs. (B4)-(B5), and Theorem 2 (Eq. 13) via Jensen's inequality from Theorem 1 and convexity (B3) taken as explicit hypotheses; quantum-design IC bounds (Eq. 7) and entanglement criteria (Theorems 3-4) remain open.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2312.09765v1",
+    "version": "v1",
+    "sha256": "48d1160126d85f28f53fd5ae5578a45d2e12a3d39c3058d730c77880df0a662e"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eq. (9), Sec. II",
+      "statement": "The a-th order coincidence index I_a(P) = sum_i p_i^a and boundary distribution P_x^L of length L = n + 1 satisfy P_x^L >= 0, sum P_x^L = 1, I_a(P_x^L) = p^a + n((1-p)/n)^a, and H_alpha(P) = log(I_alpha(P)) / (1 - alpha).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Appendix B, Eqs. (B4)-(B5)",
+      "statement": "For M >= 1, x in [0, 1] and alpha >= a >= 1, the ratio log(1 + M x^alpha) / log(1 + M^a x^a) is nondecreasing on (0, 1], giving log(1 + M x^alpha) log(1 + M^a) <= log(1 + M^a x^a) log(1 + M) (B5) and consequently H_alpha(P_x^L[p]) >= Q_alpha(L, c_a(p)) (B4) for p in [1/L, 1] and alpha >= a > 1.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Theorem 2, Eqs. (12)-(13)",
+      "statement": "Assuming the extremal lower bound Theorem 1 (Eq. 11) and convexity of Q_alpha in c_a (Eq. B3), the average Renyi alpha-entropy over any Theta length-L probability distributions is at least Q_alpha(L, c_bar_a) with c_bar_a the average a-th order coincidence index.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Eq. (7), Theorem 1 (Eq. 11), Eqs. (16)-(18), Appendix C, Theorems 3-4",
+      "statement": "Quantum t-design coincidence-index upper bounds (Eq. 7), unconditional proof of Theorem 1 (Eq. 11) and convexity (B3), state-independent bounds (Eqs. 16-18), comparison q_2 >= q_Ras >= q_Ket (Appendix C), and bipartite/multipartite entanglement detection criteria (Theorems 3-4).",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.PxL_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Boundary distribution P_x^L and coincidence index I_a (Eq. 9) (PxL_nonneg)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.PxL_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "Boundary distribution P_x^L and coincidence index I_a (Eq. 9) (PxL_sum)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.PxL_isProb",
+      "claims": [
+        "c001"
+      ],
+      "note": "Boundary distribution P_x^L and coincidence index I_a (Eq. 9) (PxL_isProb)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.ic_PxL",
+      "claims": [
+        "c001"
+      ],
+      "note": "Boundary distribution P_x^L and coincidence index I_a (Eq. 9) (ic_PxL)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.renyiEntropy_eq_ic",
+      "claims": [
+        "c001"
+      ],
+      "note": "Boundary distribution P_x^L and coincidence index I_a (Eq. 9) (renyiEntropy_eq_ic)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.renyiEntropy_PxL",
+      "claims": [
+        "c001"
+      ],
+      "note": "Boundary distribution P_x^L and coincidence index I_a (Eq. 9) (renyiEntropy_PxL)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.softplusRatio_hasDerivAt",
+      "claims": [
+        "c002"
+      ],
+      "note": "Monotonicity inequality (B5) and lower bound (B4) on H_alpha(P_x^L) (softplusRatio_hasDerivAt)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.softplusRatio_mono",
+      "claims": [
+        "c002"
+      ],
+      "note": "Monotonicity inequality (B5) and lower bound (B4) on H_alpha(P_x^L) (softplusRatio_mono)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.logRatio_continuousAt",
+      "claims": [
+        "c002"
+      ],
+      "note": "Monotonicity inequality (B5) and lower bound (B4) on H_alpha(P_x^L) (logRatio_continuousAt)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.logRatio_hasDerivAt",
+      "claims": [
+        "c002"
+      ],
+      "note": "Monotonicity inequality (B5) and lower bound (B4) on H_alpha(P_x^L) (logRatio_hasDerivAt)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.logRatio_deriv_nonneg",
+      "claims": [
+        "c002"
+      ],
+      "note": "Monotonicity inequality (B5) and lower bound (B4) on H_alpha(P_x^L) (logRatio_deriv_nonneg)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.logRatio_mono",
+      "claims": [
+        "c002"
+      ],
+      "note": "Monotonicity of x -> log(1 + M x^alpha) / log(1 + M^a x^a) on (0, 1] (Appendix B)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.log_ratio_le",
+      "claims": [
+        "c002"
+      ],
+      "note": "Log-ratio inequality Eq. (B5)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.Qbound_le_renyiEntropy_PxL",
+      "claims": [
+        "c002"
+      ],
+      "note": "Lower bound H_alpha(P_x^L[p]) >= Q_alpha(L, c_a(p)) (Eq. B4)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.Qbound_jensen",
+      "claims": [
+        "c003"
+      ],
+      "note": "Multi-point Jensen inequality for Q_alpha in c_a from two-point convexity (Eq. B3)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.avg_renyi_ge_Qbound",
+      "claims": [
+        "c003"
+      ],
+      "note": "Theorem 2 (Eq. 13): average Renyi entropy >= Q_alpha(L, c_bar_a)."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [
+    {
+      "target": "RenyiEUR06",
+      "kind": "related",
+      "locator": "Sec. II",
+      "note": "Reuses renyiEntropy from QatlibQuantumInformation.Papers.RenyiEUR06."
+    }
+  ],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Finite-dimensional a-th order information completeness (coincidence index) I_a(P), the boundary distribution P_x^L (Eq. 9) and lower-bound function Q_alpha(L, c_a) (Eq. 12); complete proof of the monotonicity inequality (B5) and H_alpha(P_x^L) >= Q_alpha(L, c_a) (B4) for alpha >= a > 1; and derivation of the multi-measurement average Renyi entropy uncertainty relation Theorem 2 (Eq. 13) via Jensen's inequality from Theorem 1 and convexity (B3) taken as explicit hypotheses.",
+      "boundary": "Eqs. (B4)-(B5) and the Jensen reduction to Theorem 2 (Eq. 13) are proved in full; Theorem 1 (Eq. 11) and convexity of Q_alpha in c_a (Eq. B3) are explicit hypotheses (the paper treats discrete integer counts N, N_t as continuous in Lagrange multipliers); quantum t-design IC bounds (Eq. 7), Appendix C, and entanglement detection Theorems 3-4 are open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.PxL_isProb",
+          "coverage": "full",
+          "note": "Boundary distribution P_x^L and coincidence index I_a (Eq. 9) (PxL_isProb)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.PxL_nonneg",
+          "coverage": "full",
+          "note": "Boundary distribution P_x^L and coincidence index I_a (Eq. 9) (PxL_nonneg)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.PxL_sum",
+          "coverage": "full",
+          "note": "Boundary distribution P_x^L and coincidence index I_a (Eq. 9) (PxL_sum)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.Qbound_jensen",
+          "coverage": "restricted",
+          "note": "Multi-point Jensen inequality for Q_alpha in c_a from two-point convexity (Eq. B3)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.Qbound_le_renyiEntropy_PxL",
+          "coverage": "full",
+          "note": "Lower bound H_alpha(P_x^L[p]) >= Q_alpha(L, c_a(p)) (Eq. B4)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.avg_renyi_ge_Qbound",
+          "coverage": "restricted",
+          "note": "Theorem 2 (Eq. 13): average Renyi entropy >= Q_alpha(L, c_bar_a)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.ic_PxL",
+          "coverage": "full",
+          "note": "Boundary distribution P_x^L and coincidence index I_a (Eq. 9) (ic_PxL)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.logRatio_continuousAt",
+          "coverage": "full",
+          "note": "Monotonicity inequality (B5) and lower bound (B4) on H_alpha(P_x^L) (logRatio_continuousAt)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.logRatio_deriv_nonneg",
+          "coverage": "full",
+          "note": "Monotonicity inequality (B5) and lower bound (B4) on H_alpha(P_x^L) (logRatio_deriv_nonneg)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.logRatio_hasDerivAt",
+          "coverage": "full",
+          "note": "Monotonicity inequality (B5) and lower bound (B4) on H_alpha(P_x^L) (logRatio_hasDerivAt)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.logRatio_mono",
+          "coverage": "full",
+          "note": "Monotonicity of x -> log(1 + M x^alpha) / log(1 + M^a x^a) on (0, 1] (Appendix B)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.log_ratio_le",
+          "coverage": "full",
+          "note": "Log-ratio inequality Eq. (B5)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.renyiEntropy_PxL",
+          "coverage": "full",
+          "note": "Boundary distribution P_x^L and coincidence index I_a (Eq. 9) (renyiEntropy_PxL)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.renyiEntropy_eq_ic",
+          "coverage": "full",
+          "note": "Boundary distribution P_x^L and coincidence index I_a (Eq. 9) (renyiEntropy_eq_ic)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.softplusRatio_hasDerivAt",
+          "coverage": "full",
+          "note": "Monotonicity inequality (B5) and lower bound (B4) on H_alpha(P_x^L) (softplusRatio_hasDerivAt)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DesignEUR23.softplusRatio_mono",
+          "coverage": "full",
+          "note": "Monotonicity inequality (B5) and lower bound (B4) on H_alpha(P_x^L) (softplusRatio_mono)."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No asymptotic scaling claims appear in the paper."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "dff43de46416f68a496760f46e1d6fd76dcd5620"
+  }
+}
