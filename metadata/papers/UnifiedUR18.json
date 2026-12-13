@@ -1,0 +1,377 @@
+{
+  "id": "UnifiedUR18",
+  "cite_key": "UnifiedUR18",
+  "title": "A Unified and Strengthened Framework for the Uncertainty Relation",
+  "authors": [
+    "Xiao Zheng",
+    "Shao-Qiang Ma",
+    "Guo-Feng Zhang",
+    "Heng Fan",
+    "Wu-Ming Liu"
+  ],
+  "year": "2018",
+  "arxiv_id": "1803.08720",
+  "venue": "arXiv:1803.08720v3 [quant-ph] (2018)",
+  "summary": "Unconditionally formalizes the unified variance uncertainty framework for arbitrary (possibly non-Hermitian) operators via information operators: proves the generalized commutator/anticommutator unified equality and inequality (Eqs. 3-4) together with exact reductions to Schrödinger (Eq. 1) and Maccone-Pati (Eq. 2), proves Gram matrix positive semidefiniteness (Eq. 5), proves the information-operator moment bound (Eq. 6) and PSD matrix strengthening D >= V (Eq. 7), proves the two-information-operator sum uncertainty relation with exact saturation condition (Eq. 8), and proves the orthogonal information-operator Bessel bound and Gram-Schmidt exact decomposition D = sum_k V_k (Eq. 9).",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/1803.08720v3",
+    "version": "v3",
+    "sha256": "551cb4cf051c6a05d4cb6196a71042b174562f69266674436f76a38ab726af22"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (1)-(4), pp. 1-2",
+      "statement": "For arbitrary finite-dimensional (possibly non-Hermitian) operators A, B, the generalized commutator/anticommutator identity and inequality (Eqs. 3-4) unify and imply both the Schrödinger product relation (Eq. 1) and the Maccone-Pati sum relation (Eq. 2).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Eqs. (5)-(8), pp. 2-3",
+      "statement": "The operator Gram matrix D is positive semidefinite (Eq. 5); every normalized information operator yields moment lower bound Eq. (6) and matrix strengthening D - V >= 0 (Eq. 7); two information operators yield the strengthened sum uncertainty relation with saturation characterization (Eq. 8).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Eq. (9), p. 3",
+      "statement": "Any orthonormal family of information operators obeys the Bessel matrix inequality D - sum_k V_k >= 0, and a complete orthonormal basis of the operator Hilbert space yields the exact decomposition D = sum_k V_k (Eq. 9).",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.bessel_gramMat_sub_sum_posSemidef",
+      "claims": [
+        "c003"
+      ],
+      "note": "Gram-Schmidt orthogonal information-operator Bessel bound and exact decomposition Eq. (9) (bessel_gramMat_sub_sum_posSemidef)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.gInner_add_left",
+      "claims": [
+        "c002"
+      ],
+      "note": "Gram matrix PSD Eq. (5), information-operator matrix strengthening Eqs. (6)-(7), and two-operator sum bound Eq. (8) (gInner_add_left)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.gInner_add_right",
+      "claims": [
+        "c002"
+      ],
+      "note": "Gram matrix PSD Eq. (5), information-operator matrix strengthening Eqs. (6)-(7), and two-operator sum bound Eq. (8) (gInner_add_right)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.gInner_conj_symm",
+      "claims": [
+        "c002"
+      ],
+      "note": "Gram matrix PSD Eq. (5), information-operator matrix strengthening Eqs. (6)-(7), and two-operator sum bound Eq. (8) (gInner_conj_symm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.gInner_self_eq_ofReal",
+      "claims": [
+        "c002"
+      ],
+      "note": "Gram matrix PSD Eq. (5), information-operator matrix strengthening Eqs. (6)-(7), and two-operator sum bound Eq. (8) (gInner_self_eq_ofReal)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.gInner_self_im_zero",
+      "claims": [
+        "c002"
+      ],
+      "note": "Gram matrix PSD Eq. (5), information-operator matrix strengthening Eqs. (6)-(7), and two-operator sum bound Eq. (8) (gInner_self_im_zero)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.gInner_smul_left",
+      "claims": [
+        "c002"
+      ],
+      "note": "Gram matrix PSD Eq. (5), information-operator matrix strengthening Eqs. (6)-(7), and two-operator sum bound Eq. (8) (gInner_smul_left)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.gInner_smul_right",
+      "claims": [
+        "c002"
+      ],
+      "note": "Gram matrix PSD Eq. (5), information-operator matrix strengthening Eqs. (6)-(7), and two-operator sum bound Eq. (8) (gInner_smul_right)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.gInner_sub_left",
+      "claims": [
+        "c002"
+      ],
+      "note": "Gram matrix PSD Eq. (5), information-operator matrix strengthening Eqs. (6)-(7), and two-operator sum bound Eq. (8) (gInner_sub_left)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.gInner_sub_right",
+      "claims": [
+        "c002"
+      ],
+      "note": "Gram matrix PSD Eq. (5), information-operator matrix strengthening Eqs. (6)-(7), and two-operator sum bound Eq. (8) (gInner_sub_right)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.gInner_sum_left",
+      "claims": [
+        "c002"
+      ],
+      "note": "Gram matrix PSD Eq. (5), information-operator matrix strengthening Eqs. (6)-(7), and two-operator sum bound Eq. (8) (gInner_sum_left)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.gInner_sum_right",
+      "claims": [
+        "c002"
+      ],
+      "note": "Gram matrix PSD Eq. (5), information-operator matrix strengthening Eqs. (6)-(7), and two-operator sum bound Eq. (8) (gInner_sum_right)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.genAntiComm_herm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Unified product/sum uncertainty equality & inequality for non-Hermitian operators and Schrödinger/Maccone-Pati reductions Eqs. (1)-(4) (genAntiComm_herm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.genAntiComm_of_herm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Unified product/sum uncertainty equality & inequality for non-Hermitian operators and Schrödinger/Maccone-Pati reductions Eqs. (1)-(4) (genAntiComm_of_herm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.genComm_mul_I_herm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Unified product/sum uncertainty equality & inequality for non-Hermitian operators and Schrödinger/Maccone-Pati reductions Eqs. (1)-(4) (genComm_mul_I_herm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.genComm_of_herm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Unified product/sum uncertainty equality & inequality for non-Hermitian operators and Schrödinger/Maccone-Pati reductions Eqs. (1)-(4) (genComm_of_herm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.gramMat_eq_sum_infoMat_eq9",
+      "claims": [
+        "c003"
+      ],
+      "note": "Gram-Schmidt orthogonal information-operator Bessel bound and exact decomposition Eq. (9) (gramMat_eq_sum_infoMat_eq9)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.gramMat_posSemidef_eq5",
+      "claims": [
+        "c002"
+      ],
+      "note": "Gram matrix PSD Eq. (5), information-operator matrix strengthening Eqs. (6)-(7), and two-operator sum bound Eq. (8) (gramMat_posSemidef_eq5)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.gramMat_sub_infoMat_posSemidef_eq7",
+      "claims": [
+        "c002"
+      ],
+      "note": "Gram matrix PSD Eq. (5), information-operator matrix strengthening Eqs. (6)-(7), and two-operator sum bound Eq. (8) (gramMat_sub_infoMat_posSemidef_eq7)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.infoMat_herm",
+      "claims": [
+        "c002"
+      ],
+      "note": "Gram matrix PSD Eq. (5), information-operator matrix strengthening Eqs. (6)-(7), and two-operator sum bound Eq. (8) (infoMat_herm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.infoOp_moment_bound_eq6",
+      "claims": [
+        "c002"
+      ],
+      "note": "Gram matrix PSD Eq. (5), information-operator matrix strengthening Eqs. (6)-(7), and two-operator sum bound Eq. (8) (infoOp_moment_bound_eq6)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.ketBra_posSemidef",
+      "claims": [
+        "c002"
+      ],
+      "note": "Gram matrix PSD Eq. (5), information-operator matrix strengthening Eqs. (6)-(7), and two-operator sum bound Eq. (8) (ketBra_posSemidef)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.maccone_pati_from_unified_eq2",
+      "claims": [
+        "c001"
+      ],
+      "note": "Unified product/sum uncertainty equality & inequality for non-Hermitian operators and Schrödinger/Maccone-Pati reductions Eqs. (1)-(4) (maccone_pati_from_unified_eq2)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.norm_sq_genComm_add_genAntiComm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Unified product/sum uncertainty equality & inequality for non-Hermitian operators and Schrödinger/Maccone-Pati reductions Eqs. (1)-(4) (norm_sq_genComm_add_genAntiComm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.orthogonal_infoOps_card_bound",
+      "claims": [
+        "c003"
+      ],
+      "note": "Gram-Schmidt orthogonal information-operator Bessel bound and exact decomposition Eq. (9) (orthogonal_infoOps_card_bound)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.quadForm_infoMat",
+      "claims": [
+        "c002"
+      ],
+      "note": "Gram matrix PSD Eq. (5), information-operator matrix strengthening Eqs. (6)-(7), and two-operator sum bound Eq. (8) (quadForm_infoMat)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.schrodinger_from_unified_eq1",
+      "claims": [
+        "c001"
+      ],
+      "note": "Unified product/sum uncertainty equality & inequality for non-Hermitian operators and Schrödinger/Maccone-Pati reductions Eqs. (1)-(4) (schrodinger_from_unified_eq1)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.secondMoment_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Unified product/sum uncertainty equality & inequality for non-Hermitian operators and Schrödinger/Maccone-Pati reductions Eqs. (1)-(4) (secondMoment_nonneg)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.trace_mul_psd_nonneg_and_im_zero",
+      "claims": [
+        "c002"
+      ],
+      "note": "Gram matrix PSD Eq. (5), information-operator matrix strengthening Eqs. (6)-(7), and two-operator sum bound Eq. (8) (trace_mul_psd_nonneg_and_im_zero)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.two_infoOp_sum_ur_eq8",
+      "claims": [
+        "c002"
+      ],
+      "note": "Gram matrix PSD Eq. (5), information-operator matrix strengthening Eqs. (6)-(7), and two-operator sum bound Eq. (8) (two_infoOp_sum_ur_eq8)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.two_infoOp_sum_ur_eq8_saturation",
+      "claims": [
+        "c002"
+      ],
+      "note": "Gram matrix PSD Eq. (5), information-operator matrix strengthening Eqs. (6)-(7), and two-operator sum bound Eq. (8) (two_infoOp_sum_ur_eq8_saturation)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.unified_uncertainty_equality_eq4",
+      "claims": [
+        "c001"
+      ],
+      "note": "Unified product/sum uncertainty equality & inequality for non-Hermitian operators and Schrödinger/Maccone-Pati reductions Eqs. (1)-(4) (unified_uncertainty_equality_eq4)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.unified_uncertainty_inequality_eq4",
+      "claims": [
+        "c001"
+      ],
+      "note": "Unified product/sum uncertainty equality & inequality for non-Hermitian operators and Schrödinger/Maccone-Pati reductions Eqs. (1)-(4) (unified_uncertainty_inequality_eq4)."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [
+    {
+      "target": "StrongSchrod16",
+      "kind": "related",
+      "locator": "Eqs. (1)-(2)",
+      "note": "Both strengthen Schrödinger and Maccone-Pati variance uncertainty relations."
+    },
+    {
+      "target": "OpenDynUR24",
+      "kind": "related",
+      "locator": "Eqs. (1)-(2)",
+      "note": "Both use pure-state Robertson-Schrödinger and Maccone-Pati uncertainty relations."
+    }
+  ],
+  "coverage_claims": {
+    "math": {
+      "rank": "A",
+      "target": "Unified non-Hermitian commutator/anticommutator uncertainty equality & inequality and Schrödinger/Maccone-Pati reductions (Eqs. 1-4), Gram matrix PSD and information-operator matrix strengthening (Eqs. 5-7), two-information-operator sum bound with saturation (Eq. 8), and orthogonal Bessel bound / exact Gram-Schmidt decomposition (Eq. 9).",
+      "boundary": "All mathematical identities, inequalities, matrix PSD strengthenings, saturation criteria, and exact orthogonal decompositions (Eqs. 1-9) are proved unconditionally for arbitrary finite-dimensional complex matrices (both Hermitian and non-Hermitian) and mixed density states.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.bessel_gramMat_sub_sum_posSemidef",
+          "coverage": "full",
+          "note": "Bessel matrix inequality."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.gramMat_eq_sum_infoMat_eq9",
+          "coverage": "full",
+          "note": "Exact Gram-Schmidt decomposition Eq. (9)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.gramMat_posSemidef_eq5",
+          "coverage": "full",
+          "note": "Gram matrix PSD Eq. (5)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.gramMat_sub_infoMat_posSemidef_eq7",
+          "coverage": "full",
+          "note": "Matrix strengthening D >= V Eq. (7)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.infoOp_moment_bound_eq6",
+          "coverage": "full",
+          "note": "Information-operator moment bound Eq. (6)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.maccone_pati_from_unified_eq2",
+          "coverage": "full",
+          "note": "Maccone-Pati reduction Eq. (2)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.schrodinger_from_unified_eq1",
+          "coverage": "full",
+          "note": "Schrödinger reduction Eq. (1)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.two_infoOp_sum_ur_eq8",
+          "coverage": "full",
+          "note": "Two-information-operator sum UR Eq. (8)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.two_infoOp_sum_ur_eq8_saturation",
+          "coverage": "full",
+          "note": "Saturation condition for Eq. (8)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.unified_uncertainty_equality_eq4",
+          "coverage": "full",
+          "note": "Unified equality Eq. (4)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.UnifiedUR18.unified_uncertainty_inequality_eq4",
+          "coverage": "full",
+          "note": "Unified inequality Eq. (4)."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No asymptotic scaling claims appear in the paper."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "fe2a9afe364321cd60dc9a0da697eacce996881f"
+  }
+}

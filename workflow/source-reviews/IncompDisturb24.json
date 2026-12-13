@@ -1,0 +1,101 @@
+{
+  "paper_id": "IncompDisturb24",
+  "source_sha256": "f83234d0d7aaa866690cffd79c0af2a65aa03b60bb5c1459029c04e1a5556415",
+  "library_commit": "fe2a9afe364321cd60dc9a0da697eacce996881f",
+  "dimensions": {
+    "math": {
+      "target": "Causal OPT implication incompatibility -> irreversibility (Lemma 1), bipartite permutation decomposition (Theorem 1, Eq. B1), explicit construction of Minimal Classical Theory (MCT) proving full compatibility, atomic identity (Eq. 5), irreversibility, no-information without disturbance, generalized no-broadcasting, closure of deterministic channels (Theorem 3, App. C.1), strict separation theorem, and full bipartite generator characterization (Theorem 2, App. C.2) / noncontextuality (App. D).",
+      "boundary": "Lemma 1, CausalOPT incompatibility -> irreversibility, Theorem 1 (Eq. B1), the complete CausalOPT instance MCT (with full composition closure), full compatibility, atomic identity (Eq. 5), intrinsic irreversibility, no-information without disturbance, generalized no-broadcasting, Theorem 3 (App. C.1) deterministic-channel closure, and the main strict separation theorem are all proved unconditionally. Appendix C.2 generator-normal-form characterization (Theorem 2) and Appendix D Spekkens noncontextuality ontological-model formalization remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.IncompDisturb24.CausalOPT.lemma1_non_exclusion_id_implies_all": {
+              "coverage": "full",
+              "note": "Lemma 1."
+            },
+            "QatlibQuantumInformation.Papers.IncompDisturb24.CausalOPT.intrinsicallyIrreversible_iff_excludes_id": {
+              "coverage": "full",
+              "note": "Irreversibility iff excludes identity."
+            },
+            "QatlibQuantumInformation.Papers.IncompDisturb24.CausalOPT.non_excluding_tests_induce_compatible_obs": {
+              "coverage": "full",
+              "note": "Non-excluding tests induce compatible observations."
+            },
+            "QatlibQuantumInformation.Papers.IncompDisturb24.CausalOPT.incompatibility_implies_irreversibility": {
+              "coverage": "full",
+              "note": "Incompatibility implies irreversibility."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.IncompDisturb24.theorem1_bipartite_perm_decomp_eqB1": {
+              "coverage": "full",
+              "note": "Theorem 1 Eq. (B1)."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.IncompDisturb24.mctIsTest_comp": {
+              "coverage": "full",
+              "note": "MCT test closure under sequential composition."
+            },
+            "QatlibQuantumInformation.Papers.IncompDisturb24.mct_all_obs_compatible": {
+              "coverage": "full",
+              "note": "MCT has no measurement incompatibility."
+            },
+            "QatlibQuantumInformation.Papers.IncompDisturb24.mct_identity_atomic": {
+              "coverage": "full",
+              "note": "Sec. IV.B Eq. (5) atomicity of identity."
+            },
+            "QatlibQuantumInformation.Papers.IncompDisturb24.mct_has_irreversibility": {
+              "coverage": "full",
+              "note": "MCT exhibits intrinsic irreversibility."
+            },
+            "QatlibQuantumInformation.Papers.IncompDisturb24.mct_no_info_without_disturbance": {
+              "coverage": "full",
+              "note": "Sec. V no-information without disturbance."
+            },
+            "QatlibQuantumInformation.Papers.IncompDisturb24.mct_no_broadcasting": {
+              "coverage": "full",
+              "note": "Sec. V generalized no-broadcasting."
+            },
+            "QatlibQuantumInformation.Papers.IncompDisturb24.mct_det_channel_closed": {
+              "coverage": "full",
+              "note": "Theorem 3 (App. C.1) closure of deterministic channels."
+            },
+            "QatlibQuantumInformation.Papers.IncompDisturb24.incompatibility_strictly_stronger_than_disturbance": {
+              "coverage": "full",
+              "note": "Main strict separation theorem."
+            }
+          }
+        },
+        "c004": {
+          "core": false,
+          "extent": "open",
+          "evidence": {},
+          "note": "Appendix C.2 generator decomposition (Theorem 2) and Appendix D Spekkens noncontextuality equivalence remain open."
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "No asymptotic scaling claims appear in the paper."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "No quantum circuit synthesis claims appear in the paper."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No quantum resource cost claims appear in the paper."
+    }
+  }
+}

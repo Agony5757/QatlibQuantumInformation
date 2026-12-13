@@ -1,0 +1,446 @@
+{
+  "id": "IncompDisturb24",
+  "cite_key": "IncompDisturb24",
+  "title": "Measurement incompatibility is strictly stronger than disturbance",
+  "authors": [
+    "Marco Erba",
+    "Paolo Perinotti",
+    "Davide Rolino",
+    "Alessandro Tosini"
+  ],
+  "year": "2024",
+  "arxiv_id": "2305.16931",
+  "doi": "10.1103/physreva.109.022239",
+  "venue": "Physical Review A 109, 022239 (2024); arXiv:2305.16931v5",
+  "summary": "Establishes within general causal operational probabilistic theories (CausalOPT) that measurement incompatibility is strictly stronger than irreversible measurement disturbance: proves Lemma 1 (any test not excluding the identity excludes no test) and that measurement incompatibility implies intrinsic irreversibility; proves the bipartite permutation decomposition Theorem 1 (App. B, Eq. B1); explicitly constructs the Minimal Classical Theory (MCT) as a full CausalOPT instance closed under sequential composition; proves all MCT observations are jointly measurable (compatible), the atomic identity is atomic (Eq. 5), MCT exhibits intrinsic irreversible disturbance, no-information without disturbance, generalized no-broadcasting, and pointwise closure of deterministic channels (Theorem 3, App. C.1), completing the strict separation theorem.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2305.16931v5",
+    "version": "v5",
+    "sha256": "f83234d0d7aaa866690cffd79c0af2a65aa03b60bb5c1459029c04e1a5556415"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Secs. II-III, Lemma 1, Eqs. (1)-(3), pp. 2-5",
+      "statement": "In every causal OPT, any test that does not exclude the identity excludes no test (Lemma 1), non-excluding tests induce compatible observations, and hence measurement incompatibility implies intrinsic irreversibility of measurement disturbance.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 1, Appendix B, Eq. (B1)",
+      "statement": "Every bipartite permutation sigma : (A + B) -> (C + D) admits a parallel-swap decomposition via four bijections S_1, S_2, S_3, S_4 (Theorem 1, Eq. B1).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Secs. IV.B-V, Eq. (5), Theorem 3 (App. C.1)",
+      "statement": "The Minimal Classical Theory (MCT) is a valid causal OPT whose observations are all jointly measurable (no incompatibility), yet on every nontrivial atomic system the identity is atomic (Eq. 5), sharp observations are intrinsically irreversible, MCT satisfies no-information without disturbance and generalized no-broadcasting, and deterministic channels are closed (Theorem 3); thus incompatibility is strictly stronger than disturbance.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Theorem 2 (App. C.2) and Sec. V / App. D noncontextuality characterization",
+      "statement": "Full semigroup generation characterization of all MCT bipartite transformations (Theorem 2, App. C.2) and generalized Spekkens noncontextuality equivalence (App. D).",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.CausalOPT.atomic_identity_implies_irreversibility",
+      "claims": [
+        "c001"
+      ],
+      "note": "General causal OPT framework, Lemma 1, and incompatibility-implies-irreversibility (CausalOPT.atomic_identity_implies_irreversibility)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.CausalOPT.comp_add_left",
+      "claims": [
+        "c001"
+      ],
+      "note": "General causal OPT framework, Lemma 1, and incompatibility-implies-irreversibility (CausalOPT.comp_add_left)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.CausalOPT.comp_add_right",
+      "claims": [
+        "c001"
+      ],
+      "note": "General causal OPT framework, Lemma 1, and incompatibility-implies-irreversibility (CausalOPT.comp_add_right)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.CausalOPT.comp_assoc",
+      "claims": [
+        "c001"
+      ],
+      "note": "General causal OPT framework, Lemma 1, and incompatibility-implies-irreversibility (CausalOPT.comp_assoc)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.CausalOPT.comp_finset_sum_left",
+      "claims": [
+        "c001"
+      ],
+      "note": "General causal OPT framework, Lemma 1, and incompatibility-implies-irreversibility (CausalOPT.comp_finset_sum_left)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.CausalOPT.comp_finset_sum_right",
+      "claims": [
+        "c001"
+      ],
+      "note": "General causal OPT framework, Lemma 1, and incompatibility-implies-irreversibility (CausalOPT.comp_finset_sum_right)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.CausalOPT.comp_id_left",
+      "claims": [
+        "c001"
+      ],
+      "note": "General causal OPT framework, Lemma 1, and incompatibility-implies-irreversibility (CausalOPT.comp_id_left)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.CausalOPT.comp_id_right",
+      "claims": [
+        "c001"
+      ],
+      "note": "General causal OPT framework, Lemma 1, and incompatibility-implies-irreversibility (CausalOPT.comp_id_right)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.CausalOPT.comp_smul_right",
+      "claims": [
+        "c001"
+      ],
+      "note": "General causal OPT framework, Lemma 1, and incompatibility-implies-irreversibility (CausalOPT.comp_smul_right)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.CausalOPT.comp_zero_left",
+      "claims": [
+        "c001"
+      ],
+      "note": "General causal OPT framework, Lemma 1, and incompatibility-implies-irreversibility (CausalOPT.comp_zero_left)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.CausalOPT.comp_zero_right",
+      "claims": [
+        "c001"
+      ],
+      "note": "General causal OPT framework, Lemma 1, and incompatibility-implies-irreversibility (CausalOPT.comp_zero_right)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.CausalOPT.detEff_par_right",
+      "claims": [
+        "c001"
+      ],
+      "note": "General causal OPT framework, Lemma 1, and incompatibility-implies-irreversibility (CausalOPT.detEff_par_right)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.CausalOPT.detEff_state",
+      "claims": [
+        "c001"
+      ],
+      "note": "General causal OPT framework, Lemma 1, and incompatibility-implies-irreversibility (CausalOPT.detEff_state)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.CausalOPT.detEff_test_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "General causal OPT framework, Lemma 1, and incompatibility-implies-irreversibility (CausalOPT.detEff_test_sum)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.CausalOPT.incompatibility_implies_irreversibility",
+      "claims": [
+        "c001"
+      ],
+      "note": "General causal OPT framework, Lemma 1, and incompatibility-implies-irreversibility (CausalOPT.incompatibility_implies_irreversibility)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.CausalOPT.intrinsicallyIrreversible_iff_excludes_id",
+      "claims": [
+        "c001"
+      ],
+      "note": "General causal OPT framework, Lemma 1, and incompatibility-implies-irreversibility (CausalOPT.intrinsicallyIrreversible_iff_excludes_id)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.CausalOPT.isTest_coarse",
+      "claims": [
+        "c001"
+      ],
+      "note": "General causal OPT framework, Lemma 1, and incompatibility-implies-irreversibility (CausalOPT.isTest_coarse)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.CausalOPT.isTest_comp",
+      "claims": [
+        "c001"
+      ],
+      "note": "General causal OPT framework, Lemma 1, and incompatibility-implies-irreversibility (CausalOPT.isTest_comp)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.CausalOPT.isTest_comp_det_left",
+      "claims": [
+        "c001"
+      ],
+      "note": "General causal OPT framework, Lemma 1, and incompatibility-implies-irreversibility (CausalOPT.isTest_comp_det_left)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.CausalOPT.isTest_detEff",
+      "claims": [
+        "c001"
+      ],
+      "note": "General causal OPT framework, Lemma 1, and incompatibility-implies-irreversibility (CausalOPT.isTest_detEff)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.CausalOPT.isTest_id",
+      "claims": [
+        "c001"
+      ],
+      "note": "General causal OPT framework, Lemma 1, and incompatibility-implies-irreversibility (CausalOPT.isTest_id)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.CausalOPT.lemma1_non_exclusion_id_implies_all",
+      "claims": [
+        "c001"
+      ],
+      "note": "General causal OPT framework, Lemma 1, and incompatibility-implies-irreversibility (CausalOPT.lemma1_non_exclusion_id_implies_all)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.CausalOPT.non_excluding_tests_induce_compatible_obs",
+      "claims": [
+        "c001"
+      ],
+      "note": "General causal OPT framework, Lemma 1, and incompatibility-implies-irreversibility (CausalOPT.non_excluding_tests_induce_compatible_obs)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.CausalOPT.prod_triv_left",
+      "claims": [
+        "c001"
+      ],
+      "note": "General causal OPT framework, Lemma 1, and incompatibility-implies-irreversibility (CausalOPT.prod_triv_left)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.CausalOPT.prod_triv_right",
+      "claims": [
+        "c001"
+      ],
+      "note": "General causal OPT framework, Lemma 1, and incompatibility-implies-irreversibility (CausalOPT.prod_triv_right)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.ThroughWires.dim_eq",
+      "claims": [
+        "c003"
+      ],
+      "note": "Minimal Classical Theory (MCT) construction, compatibility, atomicity of identity, irreversibility, no-info-without-disturbance, no-broadcasting, and closure (ThroughWires.dim_eq)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.atomicState0_ne_atomicState1",
+      "claims": [
+        "c003"
+      ],
+      "note": "Minimal Classical Theory (MCT) construction, compatibility, atomicity of identity, irreversibility, no-info-without-disturbance, no-broadcasting, and closure (atomicState0_ne_atomicState1)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.fin_singleton_eq_zero",
+      "claims": [
+        "c003"
+      ],
+      "note": "Minimal Classical Theory (MCT) construction, compatibility, atomicity of identity, irreversibility, no-info-without-disturbance, no-broadcasting, and closure (fin_singleton_eq_zero)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.incompatibility_strictly_stronger_than_disturbance",
+      "claims": [
+        "c001",
+        "c003"
+      ],
+      "note": "Main separation theorem: incompatibility strictly stronger than irreversible disturbance."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.mctComp_assoc",
+      "claims": [
+        "c003"
+      ],
+      "note": "Minimal Classical Theory (MCT) construction, compatibility, atomicity of identity, irreversibility, no-info-without-disturbance, no-broadcasting, and closure (mctComp_assoc)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.mctComp_id_left",
+      "claims": [
+        "c003"
+      ],
+      "note": "Minimal Classical Theory (MCT) construction, compatibility, atomicity of identity, irreversibility, no-info-without-disturbance, no-broadcasting, and closure (mctComp_id_left)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.mctComp_id_right",
+      "claims": [
+        "c003"
+      ],
+      "note": "Minimal Classical Theory (MCT) construction, compatibility, atomicity of identity, irreversibility, no-info-without-disturbance, no-broadcasting, and closure (mctComp_id_right)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.mctIsTest_comp",
+      "claims": [
+        "c003"
+      ],
+      "note": "Minimal Classical Theory (MCT) construction, compatibility, atomicity of identity, irreversibility, no-info-without-disturbance, no-broadcasting, and closure (mctIsTest_comp)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.mct_all_obs_compatible",
+      "claims": [
+        "c003"
+      ],
+      "note": "Minimal Classical Theory (MCT) construction, compatibility, atomicity of identity, irreversibility, no-info-without-disturbance, no-broadcasting, and closure (mct_all_obs_compatible)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.mct_det_channel_closed",
+      "claims": [
+        "c003"
+      ],
+      "note": "Minimal Classical Theory (MCT) construction, compatibility, atomicity of identity, irreversibility, no-info-without-disturbance, no-broadcasting, and closure (mct_det_channel_closed)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.mct_has_irreversibility",
+      "claims": [
+        "c003"
+      ],
+      "note": "Minimal Classical Theory (MCT) construction, compatibility, atomicity of identity, irreversibility, no-info-without-disturbance, no-broadcasting, and closure (mct_has_irreversibility)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.mct_identity_atomic",
+      "claims": [
+        "c003"
+      ],
+      "note": "Minimal Classical Theory (MCT) construction, compatibility, atomicity of identity, irreversibility, no-info-without-disturbance, no-broadcasting, and closure (mct_identity_atomic)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.mct_no_broadcasting",
+      "claims": [
+        "c003"
+      ],
+      "note": "Minimal Classical Theory (MCT) construction, compatibility, atomicity of identity, irreversibility, no-info-without-disturbance, no-broadcasting, and closure (mct_no_broadcasting)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.mct_no_info_without_disturbance",
+      "claims": [
+        "c003"
+      ],
+      "note": "Minimal Classical Theory (MCT) construction, compatibility, atomicity of identity, irreversibility, no-info-without-disturbance, no-broadcasting, and closure (mct_no_info_without_disturbance)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.mct_obs_test_iff",
+      "claims": [
+        "c003"
+      ],
+      "note": "Minimal Classical Theory (MCT) construction, compatibility, atomicity of identity, irreversibility, no-info-without-disturbance, no-broadcasting, and closure (mct_obs_test_iff)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.theorem1_bipartite_perm_decomp_eqB1",
+      "claims": [
+        "c002"
+      ],
+      "note": "Appendix B Eq. (B1): bipartite permutation decomposition Theorem 1."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [
+    {
+      "target": "GPTEUR20",
+      "kind": "related",
+      "locator": "Sec. II",
+      "note": "Both formalize measurement incompatibility within general operational / generalized probabilistic theories."
+    }
+  ],
+  "coverage_claims": {
+    "math": {
+      "rank": "B",
+      "target": "Causal OPT implication incompatibility -> irreversibility (Lemma 1), bipartite permutation decomposition (Theorem 1, Eq. B1), explicit construction of Minimal Classical Theory (MCT) proving full compatibility, atomic identity (Eq. 5), irreversibility, no-information without disturbance, generalized no-broadcasting, closure of deterministic channels (Theorem 3, App. C.1), strict separation theorem, and full bipartite generator characterization (Theorem 2, App. C.2) / noncontextuality (App. D).",
+      "boundary": "Lemma 1, CausalOPT incompatibility -> irreversibility, Theorem 1 (Eq. B1), the complete CausalOPT instance MCT (with full composition closure), full compatibility, atomic identity (Eq. 5), intrinsic irreversibility, no-information without disturbance, generalized no-broadcasting, Theorem 3 (App. C.1) deterministic-channel closure, and the main strict separation theorem are all proved unconditionally. Appendix C.2 generator-normal-form characterization (Theorem 2) and Appendix D Spekkens noncontextuality ontological-model formalization remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.CausalOPT.incompatibility_implies_irreversibility",
+          "coverage": "full",
+          "note": "Incompatibility implies irreversibility."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.CausalOPT.intrinsicallyIrreversible_iff_excludes_id",
+          "coverage": "full",
+          "note": "Irreversibility iff excludes identity."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.CausalOPT.lemma1_non_exclusion_id_implies_all",
+          "coverage": "full",
+          "note": "Lemma 1."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.CausalOPT.non_excluding_tests_induce_compatible_obs",
+          "coverage": "full",
+          "note": "Non-excluding tests induce compatible observations."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.incompatibility_strictly_stronger_than_disturbance",
+          "coverage": "full",
+          "note": "Main strict separation theorem."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.mctIsTest_comp",
+          "coverage": "full",
+          "note": "MCT test closure under sequential composition."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.mct_all_obs_compatible",
+          "coverage": "full",
+          "note": "MCT has no measurement incompatibility."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.mct_det_channel_closed",
+          "coverage": "full",
+          "note": "Theorem 3 (App. C.1) closure of deterministic channels."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.mct_has_irreversibility",
+          "coverage": "full",
+          "note": "MCT exhibits intrinsic irreversibility."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.mct_identity_atomic",
+          "coverage": "full",
+          "note": "Sec. IV.B Eq. (5) atomicity of identity."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.mct_no_broadcasting",
+          "coverage": "full",
+          "note": "Sec. V generalized no-broadcasting."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.mct_no_info_without_disturbance",
+          "coverage": "full",
+          "note": "Sec. V no-information without disturbance."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.IncompDisturb24.theorem1_bipartite_perm_decomp_eqB1",
+          "coverage": "full",
+          "note": "Theorem 1 Eq. (B1)."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No asymptotic scaling claims appear in the paper."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No quantum circuit synthesis claims appear in the paper."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "No quantum resource cost claims appear in the paper."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "fe2a9afe364321cd60dc9a0da697eacce996881f"
+  }
+}

@@ -763,6 +763,100 @@
           "rating_source": "paper_record"
         }
       ]
+    },
+    {
+      "id": "arxiv:quant-ph/0207081",
+      "aliases": [
+        "doi:10.1103/physreva.68.034102"
+      ],
+      "source_version": "quant-ph/0207081v2",
+      "source_sha256": "78ceccfe5bd8d2dee9d7414aa6f9148655e98c9fc317feebacea7c9261ddb37c",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/UnsharpJM03.json",
+          "lean_commit": "fe2a9afe364321cd60dc9a0da697eacce996881f",
+          "rating_source": "paper_record"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:1410.5177",
+      "aliases": [
+        "doi:10.1103/physreva.91.042133"
+      ],
+      "source_version": "1410.5177v3",
+      "source_sha256": "08cf9206b4eed5ce87ae55a8b267719f0eabef749bcfad9f73db278b129783e4",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/MultiMeasEUR15.json",
+          "lean_commit": "fe2a9afe364321cd60dc9a0da697eacce996881f",
+          "rating_source": "paper_record"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2402.09680",
+      "aliases": [
+        "doi:10.1088/1751-8121/ad79cd"
+      ],
+      "source_version": "2402.09680v2",
+      "source_sha256": "af455795298fab4aef939a0ce6dfd9e727d065df5d55317988a954193496ca83",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/OpenDynUR24.json",
+          "lean_commit": "fe2a9afe364321cd60dc9a0da697eacce996881f",
+          "rating_source": "paper_record"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:2305.16931",
+      "aliases": [
+        "doi:10.1103/physreva.109.022239"
+      ],
+      "source_version": "2305.16931v5",
+      "source_sha256": "f83234d0d7aaa866690cffd79c0af2a65aa03b60bb5c1459029c04e1a5556415",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/IncompDisturb24.json",
+          "lean_commit": "fe2a9afe364321cd60dc9a0da697eacce996881f",
+          "rating_source": "paper_record"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:1010.3007",
+      "aliases": [
+        "doi:10.1145/2518131"
+      ],
+      "source_version": "1010.3007v4",
+      "source_sha256": "437d2b6225d4a04fc7d24dfc309b4765bd6db0955b3605e0184a8fe78027a2ec",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/MetricUR13.json",
+          "lean_commit": "fe2a9afe364321cd60dc9a0da697eacce996881f",
+          "rating_source": "paper_record"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:1803.08720",
+      "aliases": [],
+      "source_version": "1803.08720v3",
+      "source_sha256": "551cb4cf051c6a05d4cb6196a71042b174562f69266674436f76a38ab726af22",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/UnifiedUR18.json",
+          "lean_commit": "fe2a9afe364321cd60dc9a0da697eacce996881f",
+          "rating_source": "paper_record"
+        }
+      ]
     }
   ]
 }

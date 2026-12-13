@@ -1,0 +1,444 @@
+{
+  "id": "OpenDynUR24",
+  "cite_key": "OpenDynUR24",
+  "title": "Tradeoff relations in open quantum dynamics via Robertson, Maccone-Pati, and Robertson-Schrödinger uncertainty relations",
+  "authors": [
+    "Tomohiro Nishiyama",
+    "Yoshihiko Hasegawa"
+  ],
+  "year": "2024",
+  "arxiv_id": "2402.09680",
+  "doi": "10.1088/1751-8121/ad79cd",
+  "venue": "Journal of Physics A: Mathematical and Theoretical 57, 415301 (2024); arXiv:2402.09680v2",
+  "summary": "Derives a unified hierarchy of thermodynamic uncertainty relations (TURs) and quantum speed limits (QSLs) for open quantum dynamics from pure-state Robertson (Eq. 1), Maccone-Pati sum/product (Eqs. 21-22), and Robertson-Schrödinger (Eq. 36) uncertainty relations: formalizes all pure-state uncertainty relations and initial-state projector identities (Eq. 41), proves all Table 1 instantaneous and integrated TURs (Eqs. 18, 30, 31, 38, 40) and QSLs (Eqs. 19, 34, 35, 42, 43) together with their tightening hierarchy in the ScaledCMPSInstant interface, and proves the closed-system Mandelstam-Tamm reduction (Eqs. 2, 44). The continuous-time bosonic Fock-space cMPS derivation of Var(H_eff) = B(t)/(4t^2) from Lindblad jump operators is left abstracted in the interface.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2402.09680v2",
+    "version": "v2",
+    "sha256": "af455795298fab4aef939a0ce6dfd9e727d065df5d55317988a954193496ca83"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Eqs. (1), (21)-(22), (36), (41), Secs. 1, 3-4",
+      "statement": "Pure-state Robertson (Eq. 1), Maccone-Pati sum and product (Eqs. 21-22), and Robertson-Schrödinger (Eq. 36) uncertainty relations hold for arbitrary finite-dimensional Hermitian observables, together with initial-state projector variance and covariance identities (Eq. 41).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Table 1, Eqs. (18)-(19), (30)-(31), (34)-(35), (38), (40), (42)-(43), Secs. 2-4",
+      "statement": "Within the scaled-cMPS representation with Var(H_eff) = B(t)/(4t^2), Robertson, Maccone-Pati, and Robertson-Schrödinger uncertainty relations yield all Table 1 open-dynamics TURs (Eqs. 18, 30, 31, 38, 40) and QSLs (Eqs. 19, 34, 35, 42, 43) with strict tightening over the Robertson bounds.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Eqs. (2), (44), Sec. 4",
+      "statement": "In the closed-system limit B(t) = 4 t^2 Var(H_S), the open-dynamics QSL reduces to the Mandelstam-Tamm bound tau * sigma_{H_S} >= arccos(|<psi(tau)|psi(0)>|).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Secs. 2.1-2.2, Eqs. (5)-(17)",
+      "statement": "The scaled continuous matrix product state (cMPS) representation on bosonic Fock space maps Lindblad continuous measurement trajectories to pure system-field evolution with quantum Fisher information Var(H_eff) = B(t)/(4t^2).",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.ScaledCMPSInstant.hB_nonneg",
+      "claims": [
+        "c002"
+      ],
+      "note": "Scaled-cMPS open quantum dynamics TUR/QSL bounds and tightening hierarchy (Table 1, Eqs. 18-19, 30-31, 34-35, 38, 40, 42-43) (ScaledCMPSInstant.hB_nonneg)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.ScaledCMPSInstant.hH",
+      "claims": [
+        "c002"
+      ],
+      "note": "Scaled-cMPS open quantum dynamics TUR/QSL bounds and tightening hierarchy (Table 1, Eqs. 18-19, 30-31, 34-35, 38, 40, 42-43) (ScaledCMPSInstant.hH)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.ScaledCMPSInstant.hVarH",
+      "claims": [
+        "c002"
+      ],
+      "note": "Scaled-cMPS open quantum dynamics TUR/QSL bounds and tightening hierarchy (Table 1, Eqs. 18-19, 30-31, 34-35, 38, 40, 42-43) (ScaledCMPSInstant.hVarH)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.ScaledCMPSInstant.ht_pos",
+      "claims": [
+        "c002"
+      ],
+      "note": "Scaled-cMPS open quantum dynamics TUR/QSL bounds and tightening hierarchy (Table 1, Eqs. 18-19, 30-31, 34-35, 38, 40, 42-43) (ScaledCMPSInstant.ht_pos)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.ScaledCMPSInstant.hΨ",
+      "claims": [
+        "c002"
+      ],
+      "note": "Scaled-cMPS open quantum dynamics TUR/QSL bounds and tightening hierarchy (Table 1, Eqs. 18-19, 30-31, 34-35, 38, 40, 42-43) (ScaledCMPSInstant.hΨ)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.ScaledCMPSInstant.stdDev_H",
+      "claims": [
+        "c001"
+      ],
+      "note": "Pure-state Robertson/Maccone-Pati/Robertson-Schrödinger uncertainty relations and projector identities (ScaledCMPSInstant.stdDev_H)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.centered_comm_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Pure-state Robertson/Maccone-Pati/Robertson-Schrödinger uncertainty relations and projector identities (centered_comm_eq)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.centered_inner_decomp",
+      "claims": [
+        "c001"
+      ],
+      "note": "Pure-state Robertson/Maccone-Pati/Robertson-Schrödinger uncertainty relations and projector identities (centered_inner_decomp)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.centered_isHermitian",
+      "claims": [
+        "c001"
+      ],
+      "note": "Pure-state Robertson/Maccone-Pati/Robertson-Schrödinger uncertainty relations and projector identities (centered_isHermitian)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.closed_limit_mandelstam_tamm_eq2_eq44",
+      "claims": [
+        "c003"
+      ],
+      "note": "Closed-system Mandelstam-Tamm limit Eqs. (2), (44) (closed_limit_mandelstam_tamm_eq2_eq44)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.comm_expValC_re_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "Pure-state Robertson/Maccone-Pati/Robertson-Schrödinger uncertainty relations and projector identities (comm_expValC_re_zero)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.expValC_eq_ofReal",
+      "claims": [
+        "c001"
+      ],
+      "note": "Pure-state Robertson/Maccone-Pati/Robertson-Schrödinger uncertainty relations and projector identities (expValC_eq_ofReal)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.integrated_qsl_from_rate",
+      "claims": [
+        "c002"
+      ],
+      "note": "Scaled-cMPS open quantum dynamics TUR/QSL bounds and tightening hierarchy (Table 1, Eqs. 18-19, 30-31, 34-35, 38, 40, 42-43) (integrated_qsl_from_rate)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.ketInner_add_left",
+      "claims": [
+        "c001"
+      ],
+      "note": "Pure-state Robertson/Maccone-Pati/Robertson-Schrödinger uncertainty relations and projector identities (ketInner_add_left)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.ketInner_add_right",
+      "claims": [
+        "c001"
+      ],
+      "note": "Pure-state Robertson/Maccone-Pati/Robertson-Schrödinger uncertainty relations and projector identities (ketInner_add_right)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.ketInner_bessel_unit",
+      "claims": [
+        "c001"
+      ],
+      "note": "Pure-state Robertson/Maccone-Pati/Robertson-Schrödinger uncertainty relations and projector identities (ketInner_bessel_unit)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.ketInner_cauchy_schwarz",
+      "claims": [
+        "c001"
+      ],
+      "note": "Pure-state Robertson/Maccone-Pati/Robertson-Schrödinger uncertainty relations and projector identities (ketInner_cauchy_schwarz)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.ketInner_conj_symm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Pure-state Robertson/Maccone-Pati/Robertson-Schrödinger uncertainty relations and projector identities (ketInner_conj_symm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.ketInner_herm_mulVec",
+      "claims": [
+        "c001"
+      ],
+      "note": "Pure-state Robertson/Maccone-Pati/Robertson-Schrödinger uncertainty relations and projector identities (ketInner_herm_mulVec)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.ketInner_mulVec_adj",
+      "claims": [
+        "c001"
+      ],
+      "note": "Pure-state Robertson/Maccone-Pati/Robertson-Schrödinger uncertainty relations and projector identities (ketInner_mulVec_adj)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.ketInner_self_eq_sum_norm_sq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Pure-state Robertson/Maccone-Pati/Robertson-Schrödinger uncertainty relations and projector identities (ketInner_self_eq_sum_norm_sq)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.ketInner_self_im_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "Pure-state Robertson/Maccone-Pati/Robertson-Schrödinger uncertainty relations and projector identities (ketInner_self_im_zero)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.ketInner_self_re_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Pure-state Robertson/Maccone-Pati/Robertson-Schrödinger uncertainty relations and projector identities (ketInner_self_re_nonneg)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.ketInner_smul_left",
+      "claims": [
+        "c001"
+      ],
+      "note": "Pure-state Robertson/Maccone-Pati/Robertson-Schrödinger uncertainty relations and projector identities (ketInner_smul_left)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.ketInner_smul_right",
+      "claims": [
+        "c001"
+      ],
+      "note": "Pure-state Robertson/Maccone-Pati/Robertson-Schrödinger uncertainty relations and projector identities (ketInner_smul_right)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.ketInner_sub_left",
+      "claims": [
+        "c001"
+      ],
+      "note": "Pure-state Robertson/Maccone-Pati/Robertson-Schrödinger uncertainty relations and projector identities (ketInner_sub_left)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.ketInner_sub_right",
+      "claims": [
+        "c001"
+      ],
+      "note": "Pure-state Robertson/Maccone-Pati/Robertson-Schrödinger uncertainty relations and projector identities (ketInner_sub_right)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.ketProj_identities",
+      "claims": [
+        "c001"
+      ],
+      "note": "Pure-state Robertson/Maccone-Pati/Robertson-Schrödinger uncertainty relations and projector identities (ketProj_identities)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.maccone_pati_prod_eq22",
+      "claims": [
+        "c001"
+      ],
+      "note": "Pure-state Robertson/Maccone-Pati/Robertson-Schrödinger uncertainty relations and projector identities (maccone_pati_prod_eq22)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.maccone_pati_prod_tur_eq31",
+      "claims": [
+        "c002"
+      ],
+      "note": "Scaled-cMPS open quantum dynamics TUR/QSL bounds and tightening hierarchy (Table 1, Eqs. 18-19, 30-31, 34-35, 38, 40, 42-43) (maccone_pati_prod_tur_eq31)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.maccone_pati_sum_eq21",
+      "claims": [
+        "c001"
+      ],
+      "note": "Pure-state Robertson/Maccone-Pati/Robertson-Schrödinger uncertainty relations and projector identities (maccone_pati_sum_eq21)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.maccone_pati_sum_tur_eq30",
+      "claims": [
+        "c002"
+      ],
+      "note": "Scaled-cMPS open quantum dynamics TUR/QSL bounds and tightening hierarchy (Table 1, Eqs. 18-19, 30-31, 34-35, 38, 40, 42-43) (maccone_pati_sum_tur_eq30)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.qsl_instantaneous_rates_eq19_eq34_eq42",
+      "claims": [
+        "c002"
+      ],
+      "note": "Scaled-cMPS open quantum dynamics TUR/QSL bounds and tightening hierarchy (Table 1, Eqs. 18-19, 30-31, 34-35, 38, 40, 42-43) (qsl_instantaneous_rates_eq19_eq34_eq42)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.qsl_integral_tightening_eq34_eq42",
+      "claims": [
+        "c002"
+      ],
+      "note": "Scaled-cMPS open quantum dynamics TUR/QSL bounds and tightening hierarchy (Table 1, Eqs. 18-19, 30-31, 34-35, 38, 40, 42-43) (qsl_integral_tightening_eq34_eq42)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.robertson_eq1",
+      "claims": [
+        "c001"
+      ],
+      "note": "Pure-state Robertson/Maccone-Pati/Robertson-Schrödinger uncertainty relations and projector identities (robertson_eq1)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.robertson_schrodinger_eq36",
+      "claims": [
+        "c001"
+      ],
+      "note": "Pure-state Robertson/Maccone-Pati/Robertson-Schrödinger uncertainty relations and projector identities (robertson_schrodinger_eq36)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.robertson_schrodinger_tur_eq38_eq40",
+      "claims": [
+        "c002"
+      ],
+      "note": "Scaled-cMPS open quantum dynamics TUR/QSL bounds and tightening hierarchy (Table 1, Eqs. 18-19, 30-31, 34-35, 38, 40, 42-43) (robertson_schrodinger_tur_eq38_eq40)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.robertson_tur_eq18",
+      "claims": [
+        "c002"
+      ],
+      "note": "Scaled-cMPS open quantum dynamics TUR/QSL bounds and tightening hierarchy (Table 1, Eqs. 18-19, 30-31, 34-35, 38, 40, 42-43) (robertson_tur_eq18)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.stdDev_sq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Pure-state Robertson/Maccone-Pati/Robertson-Schrödinger uncertainty relations and projector identities (stdDev_sq)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.variance_eq_centered_norm_sq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Pure-state Robertson/Maccone-Pati/Robertson-Schrödinger uncertainty relations and projector identities (variance_eq_centered_norm_sq)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.variance_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Pure-state Robertson/Maccone-Pati/Robertson-Schrödinger uncertainty relations and projector identities (variance_nonneg)."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [
+    {
+      "target": "CoherentTUR25",
+      "kind": "related",
+      "locator": "Table 1",
+      "note": "Both derive quantum thermodynamic uncertainty relations and speed limits for open quantum dynamics."
+    },
+    {
+      "target": "GenMandelTamm96",
+      "kind": "related",
+      "locator": "Eqs. (2), (44)",
+      "note": "Closed-system limit recovers the Mandelstam-Tamm speed limit."
+    }
+  ],
+  "coverage_claims": {
+    "math": {
+      "rank": "B",
+      "target": "Pure-state Robertson/Maccone-Pati/Robertson-Schrödinger URs and projector identities (Eqs. 1, 21-22, 36, 41), Table 1 open-dynamics TURs and QSLs with tightening hierarchy (Eqs. 18-19, 30-31, 34-35, 38, 40, 42-43), closed-system Mandelstam-Tamm limit (Eqs. 2, 44), and bosonic Fock-space scaled-cMPS derivation of Var(H_eff) = B(t)/(4t^2) (Eqs. 5-17).",
+      "boundary": "All pure-state uncertainty relations (Eqs. 1, 21-22, 36, 41), all Table 1 TUR/QSL bounds and tightening inequalities (Eqs. 18-19, 30-31, 34-35, 38, 40, 42-43), and the closed-system Mandelstam-Tamm limit (Eqs. 2, 44) are proved unconditionally given the ScaledCMPSInstant representation (`hVarH : variance H Ψ = B / (4 * t^2)`). The infinite-dimensional bosonic Fock-space cMPS construction deriving `hVarH` from Lindblad jump operators (Secs. 2.1-2.2, Eqs. 5-17) remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.closed_limit_mandelstam_tamm_eq2_eq44",
+          "coverage": "full",
+          "note": "Closed-system Mandelstam-Tamm limit Eqs. (2), (44)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.ketProj_identities",
+          "coverage": "full",
+          "note": "Initial-state projector identities Eq. (41)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.maccone_pati_prod_eq22",
+          "coverage": "full",
+          "note": "Maccone-Pati product UR Eq. (22)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.maccone_pati_prod_tur_eq31",
+          "coverage": "full",
+          "note": "Maccone-Pati product TUR Eq. (31)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.maccone_pati_sum_eq21",
+          "coverage": "full",
+          "note": "Maccone-Pati sum UR Eq. (21)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.maccone_pati_sum_tur_eq30",
+          "coverage": "full",
+          "note": "Maccone-Pati sum TUR Eq. (30)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.qsl_instantaneous_rates_eq19_eq34_eq42",
+          "coverage": "full",
+          "note": "Instantaneous QSL rates Eqs. (19), (34), (42)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.qsl_integral_tightening_eq34_eq42",
+          "coverage": "full",
+          "note": "Integrated QSLs and tightening Eqs. (34)-(35), (42)-(43)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.robertson_eq1",
+          "coverage": "full",
+          "note": "Robertson UR Eq. (1)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.robertson_schrodinger_eq36",
+          "coverage": "full",
+          "note": "Robertson-Schrödinger UR Eq. (36)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.robertson_schrodinger_tur_eq38_eq40",
+          "coverage": "full",
+          "note": "Robertson-Schrödinger TUR Eqs. (38), (40)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.OpenDynUR24.robertson_tur_eq18",
+          "coverage": "full",
+          "note": "Robertson TUR Eq. (18)."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No asymptotic scaling theorems appear in the paper (finite evolution interval [0, tau])."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "No quantum gate/qubit resource cost analysis appears in the paper."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "fe2a9afe364321cd60dc9a0da697eacce996881f"
+  }
+}

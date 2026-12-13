@@ -1,0 +1,87 @@
+{
+  "paper_id": "UnifiedUR18",
+  "source_sha256": "551cb4cf051c6a05d4cb6196a71042b174562f69266674436f76a38ab726af22",
+  "library_commit": "fe2a9afe364321cd60dc9a0da697eacce996881f",
+  "dimensions": {
+    "math": {
+      "target": "Unified non-Hermitian commutator/anticommutator uncertainty equality & inequality and Schrödinger/Maccone-Pati reductions (Eqs. 1-4), Gram matrix PSD and information-operator matrix strengthening (Eqs. 5-7), two-information-operator sum bound with saturation (Eq. 8), and orthogonal Bessel bound / exact Gram-Schmidt decomposition (Eq. 9).",
+      "boundary": "All mathematical identities, inequalities, matrix PSD strengthenings, saturation criteria, and exact orthogonal decompositions (Eqs. 1-9) are proved unconditionally for arbitrary finite-dimensional complex matrices (both Hermitian and non-Hermitian) and mixed density states.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.UnifiedUR18.unified_uncertainty_equality_eq4": {
+              "coverage": "full",
+              "note": "Unified equality Eq. (4)."
+            },
+            "QatlibQuantumInformation.Papers.UnifiedUR18.unified_uncertainty_inequality_eq4": {
+              "coverage": "full",
+              "note": "Unified inequality Eq. (4)."
+            },
+            "QatlibQuantumInformation.Papers.UnifiedUR18.schrodinger_from_unified_eq1": {
+              "coverage": "full",
+              "note": "Schrödinger reduction Eq. (1)."
+            },
+            "QatlibQuantumInformation.Papers.UnifiedUR18.maccone_pati_from_unified_eq2": {
+              "coverage": "full",
+              "note": "Maccone-Pati reduction Eq. (2)."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.UnifiedUR18.gramMat_posSemidef_eq5": {
+              "coverage": "full",
+              "note": "Gram matrix PSD Eq. (5)."
+            },
+            "QatlibQuantumInformation.Papers.UnifiedUR18.infoOp_moment_bound_eq6": {
+              "coverage": "full",
+              "note": "Information-operator moment bound Eq. (6)."
+            },
+            "QatlibQuantumInformation.Papers.UnifiedUR18.gramMat_sub_infoMat_posSemidef_eq7": {
+              "coverage": "full",
+              "note": "Matrix strengthening D >= V Eq. (7)."
+            },
+            "QatlibQuantumInformation.Papers.UnifiedUR18.two_infoOp_sum_ur_eq8": {
+              "coverage": "full",
+              "note": "Two-information-operator sum UR Eq. (8)."
+            },
+            "QatlibQuantumInformation.Papers.UnifiedUR18.two_infoOp_sum_ur_eq8_saturation": {
+              "coverage": "full",
+              "note": "Saturation condition for Eq. (8)."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.UnifiedUR18.bessel_gramMat_sub_sum_posSemidef": {
+              "coverage": "full",
+              "note": "Bessel matrix inequality."
+            },
+            "QatlibQuantumInformation.Papers.UnifiedUR18.gramMat_eq_sum_infoMat_eq9": {
+              "coverage": "full",
+              "note": "Exact Gram-Schmidt decomposition Eq. (9)."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "No asymptotic scaling claims appear in the paper."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  }
+}

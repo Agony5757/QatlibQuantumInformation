@@ -1,0 +1,444 @@
+{
+  "id": "MetricUR13",
+  "cite_key": "MetricUR13",
+  "title": "From Low-Distortion Norm Embeddings to Explicit Uncertainty Relations and Efficient Information Locking",
+  "authors": [
+    "Omar Fawzi",
+    "Patrick Hayden",
+    "Pranab Sen"
+  ],
+  "year": "2013",
+  "arxiv_id": "1010.3007",
+  "doi": "10.1145/2518131",
+  "venue": "Journal of the ACM 60(6), Article 44 (2013); arXiv:1010.3007v4",
+  "summary": "Formalizes the core structural foundations of metric uncertainty relations and information locking: proves Fuchs-van de Graaf (Eq. 2), uniform Fannes-Audenaert (Eq. 3 specialization) with convex-envelope monotonicity on [0,1], extension of pure-state epsilon-metric uncertainty relations (Def. 2.1) to arbitrary mixed states via spectral decomposition, Proposition 2.2 (metric UR implies entropic UR (1/t) sum_k H(p_{U_k|psi>}) >= (1 - eps) log dA - h2(eps)), exact l1(l2) norm fidelity identity and low-distortion embedding bounds (Def. 2.3, Eqs. 6-8), Definition 3.1 and Proposition 3.2 (epsilon-locking implies accessible information bound I(X; I) <= eps n + h2(eps)), and Theorem 3.3 (any epsilon-metric UR yields an orthogonal ciphertext encoding that is epsilon-locking for uniform messages and (l, 2*eps/(2^(l-n) - eps))-locking for all min-entropy >= l sources and all PSD POVM elements). Probabilistic Haar-random existence (Thm. 2.4), explicit extractor/Indyk constructions (Thm. 2.7), explicit near-linear circuits, and quantum equality-testing protocols (Sec. 4) remain open.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/1010.3007v4",
+    "version": "v4",
+    "sha256": "437d2b6225d4a04fc7d24dfc309b4765bd6db0955b3605e0184a8fe78027a2ec"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. 2, Defs. 2.1, 2.3, Prop. 2.2, Eqs. (2)-(3), (6)-(8), pp. A:6-A:10",
+      "statement": "Classical fidelity-trace distance bounds (Eq. 2) and uniform Fannes-Audenaert (Eq. 3) hold; an epsilon-metric UR (Def. 2.1) extends to all mixed states, implies the entropic UR (1/t) sum_k H(p_{U_k|psi>}) >= (1 - eps) log dA - h2(eps) (Prop. 2.2), and satisfies exact l1(l2) fidelity identity Eq. (6) and low-distortion embedding bounds Eqs. (7)-(8).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Secs. 3.1-3.2, Def. 3.1, Prop. 3.2, Theorem 3.3, Eqs. (24)-(27), pp. A:26-A:30",
+      "statement": "Every epsilon-locking scheme (Def. 3.1) satisfies the accessible-information bound I(X; I) <= eps n + h2(eps) for all POVMs (Prop. 3.2), and every epsilon-metric UR yields via E(x, k) = (1/dB) sum_b U_k^dag (|x><x| x |b><b|) U_k a valid orthogonal encoding that is epsilon-locking and (l, 2*eps/(2^(l-n) - eps))-locking for all H_min(X) >= l (Theorem 3.3).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Secs. 2.2-2.3, Theorems 2.4, 2.7, Corollaries 3.4-3.5, Sec. 4",
+      "statement": "Existence of Haar-random metric URs via measure concentration (Theorem 2.4) and explicit extractor/Indyk constructions of metric URs (Theorem 2.7) yielding key-size O(log(1/eps)) and explicit locking schemes (Corollaries 3.4-3.5) and O(log^2 n)-qubit quantum equality-testing protocols (Sec. 4).",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Secs. 2.3, 3.3, Theorem 2.7, Corollary 3.5",
+      "statement": "Explicit quantum circuits of almost-linear size O(n * polylog(n/eps)) implementing the metric UR unitaries and locking encoder/decoder.",
+      "aspects": [
+        "circuit",
+        "resource"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.PureBipartite.norm_sq_eq_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Metric UR, Fuchs-van de Graaf, uniform Fannes-Audenaert, entropic UR Prop. 2.2, and l1(l2) embedding Eqs. (2)-(8) (PureBipartite.norm_sq_eq_one)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.abs_sum_mul_sub_le_tvDist",
+      "claims": [
+        "c001"
+      ],
+      "note": "Metric UR, Fuchs-van de Graaf, uniform Fannes-Audenaert, entropic UR Prop. 2.2, and l1(l2) embedding Eqs. (2)-(8) (abs_sum_mul_sub_le_tvDist)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.avgCiphertext_isDensityMat",
+      "claims": [
+        "c002"
+      ],
+      "note": "Information locking from metric UR / accessible-information bound (Defs. 3.1, Prop. 3.2, Theorem 3.3, Eqs. 24-27) (avgCiphertext_isDensityMat)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.fannesLowerBound_at_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Metric UR, Fuchs-van de Graaf, uniform Fannes-Audenaert, entropic UR Prop. 2.2, and l1(l2) embedding Eqs. (2)-(8) (fannesLowerBound_at_one)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.fannesLowerBound_convexOn",
+      "claims": [
+        "c001"
+      ],
+      "note": "Metric UR, Fuchs-van de Graaf, uniform Fannes-Audenaert, entropic UR Prop. 2.2, and l1(l2) embedding Eqs. (2)-(8) (fannesLowerBound_convexOn)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.fannesLowerBound_le_of_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Metric UR, Fuchs-van de Graaf, uniform Fannes-Audenaert, entropic UR Prop. 2.2, and l1(l2) embedding Eqs. (2)-(8) (fannesLowerBound_le_of_le)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.fidelity_unif_eq_l1l2Norm_eq6",
+      "claims": [
+        "c001"
+      ],
+      "note": "Metric UR, Fuchs-van de Graaf, uniform Fannes-Audenaert, entropic UR Prop. 2.2, and l1(l2) embedding Eqs. (2)-(8) (fidelity_unif_eq_l1l2Norm_eq6)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.isProbDist_jointMeasDist",
+      "claims": [
+        "c001"
+      ],
+      "note": "Metric UR, Fuchs-van de Graaf, uniform Fannes-Audenaert, entropic UR Prop. 2.2, and l1(l2) embedding Eqs. (2)-(8) (isProbDist_jointMeasDist)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.isProbDist_margMeasDistA",
+      "claims": [
+        "c001"
+      ],
+      "note": "Metric UR, Fuchs-van de Graaf, uniform Fannes-Audenaert, entropic UR Prop. 2.2, and l1(l2) embedding Eqs. (2)-(8) (isProbDist_margMeasDistA)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.isProbDist_posteriorMsgDist",
+      "claims": [
+        "c002"
+      ],
+      "note": "Information locking from metric UR / accessible-information bound (Defs. 3.1, Prop. 3.2, Theorem 3.3, Eqs. 24-27) (isProbDist_posteriorMsgDist)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.isProbDist_unifDist",
+      "claims": [
+        "c001"
+      ],
+      "note": "Metric UR, Fuchs-van de Graaf, uniform Fannes-Audenaert, entropic UR Prop. 2.2, and l1(l2) embedding Eqs. (2)-(8) (isProbDist_unifDist)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.l1l2Norm_le_sqrt_card_mul_l2",
+      "claims": [
+        "c001"
+      ],
+      "note": "Metric UR, Fuchs-van de Graaf, uniform Fannes-Audenaert, entropic UR Prop. 2.2, and l1(l2) embedding Eqs. (2)-(8) (l1l2Norm_le_sqrt_card_mul_l2)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.lockingEncoding_diff_sq",
+      "claims": [
+        "c002"
+      ],
+      "note": "Information locking from metric UR / accessible-information bound (Defs. 3.1, Prop. 3.2, Theorem 3.3, Eqs. 24-27) (lockingEncoding_diff_sq)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.lockingEncoding_isDensityMat",
+      "claims": [
+        "c002"
+      ],
+      "note": "Information locking from metric UR / accessible-information bound (Defs. 3.1, Prop. 3.2, Theorem 3.3, Eqs. 24-27) (lockingEncoding_isDensityMat)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.lockingEncoding_orthogonal",
+      "claims": [
+        "c002"
+      ],
+      "note": "Information locking from metric UR / accessible-information bound (Defs. 3.1, Prop. 3.2, Theorem 3.3, Eqs. 24-27) (lockingEncoding_orthogonal)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.lockingEncoding_outcomeProbGivenMsg",
+      "claims": [
+        "c002"
+      ],
+      "note": "Information locking from metric UR / accessible-information bound (Defs. 3.1, Prop. 3.2, Theorem 3.3, Eqs. 24-27) (lockingEncoding_outcomeProbGivenMsg)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.locking_implies_accessible_info_bound_prop3_2",
+      "claims": [
+        "c002"
+      ],
+      "note": "Information locking from metric UR / accessible-information bound (Defs. 3.1, Prop. 3.2, Theorem 3.3, Eqs. 24-27) (locking_implies_accessible_info_bound_prop3_2)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.margMeasDistA_mat_posSemidef_decomp",
+      "claims": [
+        "c001"
+      ],
+      "note": "Metric UR, Fuchs-van de Graaf, uniform Fannes-Audenaert, entropic UR Prop. 2.2, and l1(l2) embedding Eqs. (2)-(8) (margMeasDistA_mat_posSemidef_decomp)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.margMeasDistA_mat_rankOne",
+      "claims": [
+        "c001"
+      ],
+      "note": "Metric UR, Fuchs-van de Graaf, uniform Fannes-Audenaert, entropic UR Prop. 2.2, and l1(l2) embedding Eqs. (2)-(8) (margMeasDistA_mat_rankOne)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.metricUR_implies_entropicUR_prop2_2",
+      "claims": [
+        "c001"
+      ],
+      "note": "Metric UR, Fuchs-van de Graaf, uniform Fannes-Audenaert, entropic UR Prop. 2.2, and l1(l2) embedding Eqs. (2)-(8) (metricUR_implies_entropicUR_prop2_2)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.metricUR_implies_minEntropy_locking_thm3_3",
+      "claims": [
+        "c002"
+      ],
+      "note": "Information locking from metric UR / accessible-information bound (Defs. 3.1, Prop. 3.2, Theorem 3.3, Eqs. 24-27) (metricUR_implies_minEntropy_locking_thm3_3)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.metricUR_implies_uniform_locking_thm3_3",
+      "claims": [
+        "c002"
+      ],
+      "note": "Information locking from metric UR / accessible-information bound (Defs. 3.1, Prop. 3.2, Theorem 3.3, Eqs. 24-27) (metricUR_implies_uniform_locking_thm3_3)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.metricUR_l1l2_embedding_bounds_eq7_eq8",
+      "claims": [
+        "c001"
+      ],
+      "note": "Metric UR, Fuchs-van de Graaf, uniform Fannes-Audenaert, entropic UR Prop. 2.2, and l1(l2) embedding Eqs. (2)-(8) (metricUR_l1l2_embedding_bounds_eq7_eq8)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.metricUR_mixed_states",
+      "claims": [
+        "c001"
+      ],
+      "note": "Metric UR, Fuchs-van de Graaf, uniform Fannes-Audenaert, entropic UR Prop. 2.2, and l1(l2) embedding Eqs. (2)-(8) (metricUR_mixed_states)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.outcomeProbGivenMsg_nonneg",
+      "claims": [
+        "c002"
+      ],
+      "note": "Information locking from metric UR / accessible-information bound (Defs. 3.1, Prop. 3.2, Theorem 3.3, Eqs. 24-27) (outcomeProbGivenMsg_nonneg)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.posterior_tvDist_le_of_minEntropy",
+      "claims": [
+        "c002"
+      ],
+      "note": "Information locking from metric UR / accessible-information bound (Defs. 3.1, Prop. 3.2, Theorem 3.3, Eqs. 24-27) (posterior_tvDist_le_of_minEntropy)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.re_trace_mul_nonneg",
+      "claims": [
+        "c002"
+      ],
+      "note": "Information locking from metric UR / accessible-information bound (Defs. 3.1, Prop. 3.2, Theorem 3.3, Eqs. 24-27) (re_trace_mul_nonneg)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.shannonEntropy_ge_of_tvDist_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Metric UR, Fuchs-van de Graaf, uniform Fannes-Audenaert, entropic UR Prop. 2.2, and l1(l2) embedding Eqs. (2)-(8) (shannonEntropy_ge_of_tvDist_le)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.shannonEntropy_ge_unif_fannes",
+      "claims": [
+        "c001"
+      ],
+      "note": "Metric UR, Fuchs-van de Graaf, uniform Fannes-Audenaert, entropic UR Prop. 2.2, and l1(l2) embedding Eqs. (2)-(8) (shannonEntropy_ge_unif_fannes)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.shannonEntropy_marginal_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Metric UR, Fuchs-van de Graaf, uniform Fannes-Audenaert, entropic UR Prop. 2.2, and l1(l2) embedding Eqs. (2)-(8) (shannonEntropy_marginal_le)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.shannonEntropy_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Metric UR, Fuchs-van de Graaf, uniform Fannes-Audenaert, entropic UR Prop. 2.2, and l1(l2) embedding Eqs. (2)-(8) (shannonEntropy_nonneg)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.shannonEntropy_unif",
+      "claims": [
+        "c001"
+      ],
+      "note": "Metric UR, Fuchs-van de Graaf, uniform Fannes-Audenaert, entropic UR Prop. 2.2, and l1(l2) embedding Eqs. (2)-(8) (shannonEntropy_unif)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.sum_outcomeProb_eq_one",
+      "claims": [
+        "c002"
+      ],
+      "note": "Information locking from metric UR / accessible-information bound (Defs. 3.1, Prop. 3.2, Theorem 3.3, Eqs. 24-27) (sum_outcomeProb_eq_one)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.tvDist_between_fidelity",
+      "claims": [
+        "c001"
+      ],
+      "note": "Metric UR, Fuchs-van de Graaf, uniform Fannes-Audenaert, entropic UR Prop. 2.2, and l1(l2) embedding Eqs. (2)-(8) (tvDist_between_fidelity)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.tvDist_convex_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "Metric UR, Fuchs-van de Graaf, uniform Fannes-Audenaert, entropic UR Prop. 2.2, and l1(l2) embedding Eqs. (2)-(8) (tvDist_convex_sum)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.tvDist_eq_sum_max_sub",
+      "claims": [
+        "c001"
+      ],
+      "note": "Metric UR, Fuchs-van de Graaf, uniform Fannes-Audenaert, entropic UR Prop. 2.2, and l1(l2) embedding Eqs. (2)-(8) (tvDist_eq_sum_max_sub)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.tvDist_le_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Metric UR, Fuchs-van de Graaf, uniform Fannes-Audenaert, entropic UR Prop. 2.2, and l1(l2) embedding Eqs. (2)-(8) (tvDist_le_one)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.tvDist_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Metric UR, Fuchs-van de Graaf, uniform Fannes-Audenaert, entropic UR Prop. 2.2, and l1(l2) embedding Eqs. (2)-(8) (tvDist_nonneg)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.tvDist_symm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Metric UR, Fuchs-van de Graaf, uniform Fannes-Audenaert, entropic UR Prop. 2.2, and l1(l2) embedding Eqs. (2)-(8) (tvDist_symm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.tvDist_triangle",
+      "claims": [
+        "c001"
+      ],
+      "note": "Metric UR, Fuchs-van de Graaf, uniform Fannes-Audenaert, entropic UR Prop. 2.2, and l1(l2) embedding Eqs. (2)-(8) (tvDist_triangle)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricUR13.unitary_sum_norm_sq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Metric UR, Fuchs-van de Graaf, uniform Fannes-Audenaert, entropic UR Prop. 2.2, and l1(l2) embedding Eqs. (2)-(8) (unitary_sum_norm_sq)."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [
+    {
+      "target": "MultiMeasEUR15",
+      "kind": "related",
+      "locator": "Prop. 2.2",
+      "note": "Both establish multi-measurement entropic uncertainty relations for families of t unitaries/bases."
+    }
+  ],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Metric uncertainty relations (Def. 2.1), mixed-state extension, implication to entropic UR (Prop. 2.2), l1(l2) norm embedding link (Def. 2.3, Eqs. 6-8), locking definition and accessible-information bound (Def. 3.1, Prop. 3.2), metric UR to locking reduction (Theorem 3.3), plus Haar-random existence (Thm. 2.4) and explicit extractor construction (Thm. 2.7).",
+      "boundary": "All structural implications and exact reductions (Eqs. 2-3, Def. 2.1 + mixed-state remark, Prop. 2.2, Def. 2.3 + Eqs. 6-8, Def. 3.1, Prop. 3.2, and Theorem 3.3 for both uniform and general min-entropy >= l sources against arbitrary PSD POVMs) are proved unconditionally from first principles. Note that our Theorem 3.3 proof establishes the exact bound directly for all H_min(X) >= l distributions (bypassing the unconditioned mixture-variable step in the paper's lines 2776-2783). Probabilistic Haar-random existence (Thm. 2.4), explicit Indyk/GUV extractor constructions (Thm. 2.7), and Sec. 4 equality-testing protocols remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricUR13.fidelity_unif_eq_l1l2Norm_eq6",
+          "coverage": "full",
+          "note": "Eq. (6) l1(l2) norm fidelity identity."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricUR13.lockingEncoding_diff_sq",
+          "coverage": "full",
+          "note": "Theorem 3.3 trace distance 1 squared-difference identity."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricUR13.lockingEncoding_isDensityMat",
+          "coverage": "full",
+          "note": "Theorem 3.3 ciphertext density matrices."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricUR13.lockingEncoding_orthogonal",
+          "coverage": "full",
+          "note": "Theorem 3.3 perfect distinguishability (orthogonality)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricUR13.locking_implies_accessible_info_bound_prop3_2",
+          "coverage": "full",
+          "note": "Proposition 3.2 accessible-information bound."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricUR13.metricUR_implies_entropicUR_prop2_2",
+          "coverage": "full",
+          "note": "Proposition 2.2."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricUR13.metricUR_implies_minEntropy_locking_thm3_3",
+          "coverage": "full",
+          "note": "Theorem 3.3 Part 2 (general min-entropy locking)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricUR13.metricUR_implies_uniform_locking_thm3_3",
+          "coverage": "full",
+          "note": "Theorem 3.3 Part 1 (uniform epsilon-locking)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricUR13.metricUR_l1l2_embedding_bounds_eq7_eq8",
+          "coverage": "full",
+          "note": "Eqs. (7)-(8) low-distortion embedding bounds."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricUR13.metricUR_mixed_states",
+          "coverage": "full",
+          "note": "Def. 2.1 mixed-state remark."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricUR13.shannonEntropy_ge_unif_fannes",
+          "coverage": "full",
+          "note": "Eq. (3) uniform Fannes-Audenaert."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricUR13.tvDist_between_fidelity",
+          "coverage": "full",
+          "note": "Eq. (2) Fuchs-van de Graaf."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Asymptotic key-size, dimension, and communication-complexity bounds in Theorems 2.4, 2.7, Corollaries 3.4-3.5, and Section 4.",
+      "boundary": "No asymptotic parameter-scaling theorems from Sections 2.2-2.3, 3.3, or 4 are formalized yet."
+    },
+    "circuit": {
+      "rank": "D",
+      "target": "Explicit almost-linear-size quantum circuits implementing metric UR unitaries and locking encoder/decoder (Sections 2.3 and 3.3).",
+      "boundary": "No gate-level quantum circuit constructions are formalized yet."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Gate-count, qubit-count, and key-bit resource costs of the explicit locking schemes and equality-testing protocols (Sections 3.3 and 4).",
+      "boundary": "No explicit gate/qubit resource-cost theorems are formalized yet."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "fe2a9afe364321cd60dc9a0da697eacce996881f"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "batch": 10,
+  "field": "D08",
+  "field_name": "不相容观测、联合可测性与不确定关系",
+  "ordinal_range": [73, 80],
+  "short_term_plan_issue": 22,
+  "screened_at_main": "3f33021e7ee2b0816811c32107acb3d1c7964b03",
+  "entries": [
+    {
+      "field_ordinal": 73,
+      "arxiv_id": "quant-ph/0207081",
+      "source_version": "quant-ph/0207081v2",
+      "qatlas_id": "qa_01m0qttvw2p7zbcyc3pfts8v0g",
+      "doi": "10.1103/physreva.68.034102",
+      "title": "Uncertainty reconciles complementarity with joint measurability",
+      "source_pdf_sha256": "78ceccfe5bd8d2dee9d7414aa6f9148655e98c9fc317feebacea7c9261ddb37c",
+      "decision": "admitted",
+      "paper_id": "UnsharpJM03",
+      "reason": "PRA 2003 经典论文（Busch & Shilladay）：构造两体纠缠探针实现互补量子比特观测量的四效应联合 POVM（Eqs. 1-5），推导锐度/对比度恒等式 C_3^2 = (1 - C_1^2)(1 - C_2^2)（Eq. 9）、内禀模糊度方差分解（Eq. 10）、互补对权衡 U_1 + U_3 >= 1（Eqs. 11-13）及无偏量子比特效应共存充要条件 |a+b|/2 + |a-b|/2 <= 1（正交情形 |a|^2 + |b|^2 <= 1, Eq. 14）。"
+    },
+    {
+      "field_ordinal": 74,
+      "arxiv_id": "1410.5177",
+      "source_version": "1410.5177v3",
+      "qatlas_id": "qa_01m0qv3nemj3t6p6az9bctg47x",
+      "doi": "10.1103/physreva.91.042133",
+      "title": "Entropic uncertainty relations for multiple measurements",
+      "source_pdf_sha256": "08cf9206b4eed5ce87ae55a8b267719f0eabef749bcfad9f73db278b129783e4",
+      "decision": "admitted",
+      "paper_id": "MultiMeasEUR15",
+      "reason": "PRA 2015 多观测量熵不确定关系核心论文（Liu-Mu-Fan）：证明任意 N 个投影测量的 Rényi 熵界 Theorem 1（Eqs. 4-6）、经相对熵单调性推广 Maassen-Uffink 的多测量 Shannon 熵界 Theorem 2（Eqs. 7-12）、三测量加权界 Corollary 1（Eq. 13）及带量子记忆的多测量不确定关系 Theorem 3 与纯态推论 Corollary 2。"
+    },
+    {
+      "field_ordinal": 75,
+      "arxiv_id": "2402.09680",
+      "source_version": "2402.09680v2",
+      "qatlas_id": "qa_01m0qvfqmawgmrd1kxsxssqecd",
+      "doi": "10.1088/1751-8121/ad79cd",
+      "title": "Tradeoff relations in open quantum dynamics via Robertson, Maccone-Pati, and Robertson-Schrödinger uncertainty relations",
+      "source_pdf_sha256": "af455795298fab4aef939a0ce6dfd9e727d065df5d55317988a954193496ca83",
+      "decision": "admitted",
+      "paper_id": "OpenDynUR24",
+      "reason": "JPA 2024 开放量子动力学权衡关系（Nishiyama & Hasegawa）：从纯态 Robertson（Eq. 1）、Maccone-Pati 和式与积式（Eqs. 21-22）及 Robertson-Schrödinger（Eq. 36）不确定关系系统推导出开放量子系统的热力学不确定关系 TUR（Eqs. 18, 30, 31, 38, 40）与量子速度极限 QSL（Eqs. 19, 34, 42）及其严格收紧层级。"
+    },
+    {
+      "field_ordinal": 76,
+      "arxiv_id": "2305.16931",
+      "source_version": "2305.16931v5",
+      "qatlas_id": "qa_01m0qvedzyhmdt8c31e1rerkqz",
+      "doi": "10.1103/physreva.109.022239",
+      "title": "Measurement incompatibility is strictly stronger than disturbance",
+      "source_pdf_sha256": "f83234d0d7aaa866690cffd79c0af2a65aa03b60bb5c1459029c04e1a5556415",
+      "decision": "admitted",
+      "paper_id": "IncompDisturb24",
+      "reason": "PRA 2024 操作概率理论核心论文（Erba-Perinotti-Rolino-Tosini）：在一般 OPT 框架下证明无扰动蕴含相容（Lemma 1，即不相容蕴含不可逆扰动），并显式构造 Minimal Classical Theory（MCT）证明其同时满足完全经典、全相容、非语境却存在不可逆测量扰动、无扰动无信息与不可广播（Theorems 1-2 及反例分离）。"
+    },
+    {
+      "field_ordinal": 77,
+      "arxiv_id": "1010.3007",
+      "source_version": "1010.3007v4",
+      "qatlas_id": "qa_01m0qv0kq3y7gx3k0z8fa9yyf8",
+      "doi": "10.1145/2518131",
+      "title": "From Low-Distortion Norm Embeddings to Explicit Uncertainty Relations and Efficient Information Locking",
+      "source_pdf_sha256": "437d2b6225d4a04fc7d24dfc309b4765bd6db0955b3605e0184a8fe78027a2ec",
+      "decision": "admitted",
+      "paper_id": "MetricUR13",
+      "reason": "JACM 2013 里程碑论文（Fawzi-Hayden-Sen）：引入度量不确定关系（Def. 2.1）与 l1(l2) 范数保真度恒等式（Def. 2.3, Eq. 6），证明度量不确定关系蕴含熵不确定关系（Prop. 2.2）、ε-锁定蕴含经典可访问信息上界（Def. 3.1, Prop. 3.2）及从度量不确定关系直接构造强信息锁定方案（Theorem 3.3）。"
+    },
+    {
+      "field_ordinal": 78,
+      "arxiv_id": "2111.11312",
+      "source_version": "2111.11312v2",
+      "qatlas_id": "qa_01m0qvbt6nxwrnxyjffs3mmzqp",
+      "title": "Quantum memory assisted entropic uncertainty and entanglement dynamics: Two qubits coupled with local fields and Ornstein Uhlenbeck noise",
+      "source_pdf_sha256": "0ef6e182596743f4b2bd236d65bf215a4fdc0c236cff2060a9a74f8fcda0c668",
+      "decision": "screened_out",
+      "reason": "纯噪声动力学数值仿真论文：针对受经典高斯 Ornstein-Uhlenbeck 退相干噪声作用的两比特 Werner 态数值模拟既有 Berta 熵不确定关系与 concurrence 随时间的演化曲线，无新原创数学定理。"
+    },
+    {
+      "field_ordinal": 79,
+      "arxiv_id": "quant-ph/9702054",
+      "source_version": "quant-ph/9702054v1",
+      "qatlas_id": "qa_01m0qvmrvavxj33x2b5xnq534h",
+      "title": "Uncertainty Relations for Two Dimensional Quantized Electromagnetic Potential",
+      "source_pdf_sha256": "e64c6e55b9265d0877b7ace4f920fbd8c29ff976ce4eec6674af7dd6293495fe",
+      "decision": "screened_out",
+      "reason": "非严格启发式物理短记（5 页未发表笔记）：通过磁通量子化类比提出 e Delta A_m Delta x_m >= hbar，缺乏严格希尔伯特空间算符域与数学证明且与标准规范势-位置对易关系存在物理争议。"
+    },
+    {
+      "field_ordinal": 80,
+      "arxiv_id": "1803.08720",
+      "source_version": "1803.08720v3",
+      "qatlas_id": "qa_01m0qv6pfwq25gxvvcwmnvmtxm",
+      "title": "A Unified and Strengthened Framework for the Uncertainty Relation",
+      "source_pdf_sha256": "551cb4cf051c6a05d4cb6196a71042b174562f69266674436f76a38ab726af22",
+      "decision": "admitted",
+      "paper_id": "UnifiedUR18",
+      "reason": "提出统一积式与和式方差不确定关系及非 Hermitian 算符的框架（Zheng-Ma-Zhang-Fan-Liu）：证明广义对易/反对易统一等式（Eqs. 3-4）、Schrödinger 与 Maccone-Pati 归约（Eqs. 1-2）、Gram 矩阵正半定性（Eq. 5）、信息算符矩阵加强 D >= V（Eqs. 6-7）、双信息算符和式界与取等条件（Eq. 8）及 Gram-Schmidt 正交信息算符精确分解等式 D = sum_k V_k（Eq. 9）。"
+    }
+  ]
+}

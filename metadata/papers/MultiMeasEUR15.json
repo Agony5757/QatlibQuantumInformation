@@ -1,0 +1,486 @@
+{
+  "id": "MultiMeasEUR15",
+  "cite_key": "MultiMeasEUR15",
+  "title": "Entropic uncertainty relations for multiple measurements",
+  "authors": [
+    "Shang Liu",
+    "Liang-Zhu Mu",
+    "Heng Fan"
+  ],
+  "year": "2015",
+  "arxiv_id": "1410.5177",
+  "doi": "10.1103/physreva.91.042133",
+  "venue": "Physical Review A 91, 042133 (2015); arXiv:1410.5177v3",
+  "summary": "Unconditionally proves entropic uncertainty relations for arbitrary N projective measurements both without and with quantum memory: Theorem 1 (Eq. 4) for min-entropy and Rényi entropies via the mixed-state pair overlap bound (Eq. 6), Lemma 2 (Eq. C18) establishing the bipartite relative-entropy pinching chain via complete positivity of basis dephasing and monotonicity of quantum relative entropy, Theorem 3 (Eq. 19) for N measurements with quantum memory, Theorem 2 (Eqs. 7-8) for N-measurement Shannon entropy including eigenstate mixing entropy, Corollary 2 (Eq. 21) pure-state Stinespring tightening, and Corollary 1 (Eq. 13) / Theorem 4 (Eq. B1) for N=3 measurements.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/1410.5177v3",
+    "version": "v3",
+    "sha256": "08cf9206b4eed5ce87ae55a8b267719f0eabef749bcfad9f73db278b129783e4"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Theorem 1, Eqs. (4)-(6), Sec. II, pp. 2-3",
+      "statement": "For N projective measurements on a d-dimensional state rho, sum_{m=1}^N H_alpha(M_m) >= -log b (Theorem 1, Eq. 4) for min-entropy and all Rényi orders alpha >= 1 (including Shannon entropy).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 2, Eqs. (7)-(8), Sec. II, p. 3",
+      "statement": "For N projective measurements on a d-dimensional state rho, sum_{m=1}^N H(M_m) >= -log b + (N - 1) S(rho) (Theorem 2, Eqs. 7-8).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Lemma 2 (Eq. C18), Theorem 3 (Eq. 19), Corollary 2 (Eq. 21), Sec. III & App. C",
+      "statement": "Via the iterated pinching relative-entropy chain (Lemma 2, Eq. C18), any bipartite state rho_{AB} satisfies sum_{m=1}^N S(M_m | B) >= -log b + (N - 1) S(A | B) (Theorem 3, Eq. 19), tightening for pure tripartite purifications to Corollary 2 (Eq. 21).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Corollary 1 (Eq. 13), Theorem 4 (Eq. B1), Sec. II & App. B",
+      "statement": "The tighter coupled overlap bound for three measurements (Corollary 1, Eq. 13) and its general-N generalized-measurement extension (Theorem 4, Eq. B1).",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.Sᵥₙ_of_diagonal_M",
+      "claims": [
+        "c003"
+      ],
+      "note": "Quantum-memory multi-measurement EUR Lemma 2 Eq. (C18) / Theorem 3 Eq. (19) / Corollary 2 Eq. (21) (Sᵥₙ_of_diagonal_M)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.blockDiag_log_isBlockDiag",
+      "claims": [
+        "c003"
+      ],
+      "note": "Quantum-memory multi-measurement EUR Lemma 2 Eq. (C18) / Theorem 3 Eq. (19) / Corollary 2 Eq. (21) (blockDiag_log_isBlockDiag)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.chainWeight_le_one",
+      "claims": [
+        "c003"
+      ],
+      "note": "Quantum-memory multi-measurement EUR Lemma 2 Eq. (C18) / Theorem 3 Eq. (19) / Corollary 2 Eq. (21) (chainWeight_le_one)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.chainWeight_nonneg",
+      "claims": [
+        "c003"
+      ],
+      "note": "Quantum-memory multi-measurement EUR Lemma 2 Eq. (C18) / Theorem 3 Eq. (19) / Corollary 2 Eq. (21) (chainWeight_nonneg)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.conj_le_conj_herm",
+      "claims": [
+        "c003"
+      ],
+      "note": "Quantum-memory multi-measurement EUR Lemma 2 Eq. (C18) / Theorem 3 Eq. (19) / Corollary 2 Eq. (21) (conj_le_conj_herm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.corollary1_three_meas_eur_eq13",
+      "claims": [
+        "c004"
+      ],
+      "note": "Three-measurement coupled bound Corollary 1 Eq. (13) / Theorem 4 Eq. (B1) (corollary1_three_meas_eur_eq13)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.corollary2_pure_bipartite_eur_eq21",
+      "claims": [
+        "c003"
+      ],
+      "note": "Quantum-memory multi-measurement EUR Lemma 2 Eq. (C18) / Theorem 3 Eq. (19) / Corollary 2 Eq. (21) (corollary2_pure_bipartite_eur_eq21)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.cyclicDeutschBound_pos",
+      "claims": [
+        "c001"
+      ],
+      "note": "Multi-measurement min-entropy/Rényi EUR and overlap bounds Theorem 1 / Eqs. (4)-(6) (cyclicDeutschBound_pos)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.dephaseCPTP_map_apply",
+      "claims": [
+        "c003"
+      ],
+      "note": "Quantum-memory multi-measurement EUR Lemma 2 Eq. (C18) / Theorem 3 Eq. (19) / Corollary 2 Eq. (21) (dephaseCPTP_map_apply)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.dephaseChoi_posSemidef",
+      "claims": [
+        "c003"
+      ],
+      "note": "Quantum-memory multi-measurement EUR Lemma 2 Eq. (C18) / Theorem 3 Eq. (19) / Corollary 2 Eq. (21) (dephaseChoi_posSemidef)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.dephaseChoi_traceLeft",
+      "claims": [
+        "c003"
+      ],
+      "note": "Quantum-memory multi-measurement EUR Lemma 2 Eq. (C18) / Theorem 3 Eq. (19) / Corollary 2 Eq. (21) (dephaseChoi_traceLeft)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.dephaseLeftCPTP_map_apply",
+      "claims": [
+        "c003"
+      ],
+      "note": "Quantum-memory multi-measurement EUR Lemma 2 Eq. (C18) / Theorem 3 Eq. (19) / Corollary 2 Eq. (21) (dephaseLeftCPTP_map_apply)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.dephaseLeft_ker_le_iff",
+      "claims": [
+        "c003"
+      ],
+      "note": "Quantum-memory multi-measurement EUR Lemma 2 Eq. (C18) / Theorem 3 Eq. (19) / Corollary 2 Eq. (21) (dephaseLeft_ker_le_iff)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.dephaseLeft_relEnt_eq",
+      "claims": [
+        "c003"
+      ],
+      "note": "Quantum-memory multi-measurement EUR Lemma 2 Eq. (C18) / Theorem 3 Eq. (19) / Corollary 2 Eq. (21) (dephaseLeft_relEnt_eq)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.inner_dephaseLeft_eq_of_isBlockDiag",
+      "claims": [
+        "c003"
+      ],
+      "note": "Quantum-memory multi-measurement EUR Lemma 2 Eq. (C18) / Theorem 3 Eq. (19) / Corollary 2 Eq. (21) (inner_dephaseLeft_eq_of_isBlockDiag)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.iterPinchLeft_le_weightedBasisTensor",
+      "claims": [
+        "c003"
+      ],
+      "note": "Quantum-memory multi-measurement EUR Lemma 2 Eq. (C18) / Theorem 3 Eq. (19) / Corollary 2 Eq. (21) (iterPinchLeft_le_weightedBasisTensor)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.leftUnitary_conj_prodPUnit_diag",
+      "claims": [
+        "c002"
+      ],
+      "note": "Multi-measurement Shannon EUR Theorem 2 Eqs. (7)-(8) (leftUnitary_conj_prodPUnit_diag)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.lemma2_bipartite_relEnt_chain_eqC18",
+      "claims": [
+        "c003"
+      ],
+      "note": "Quantum-memory multi-measurement EUR Lemma 2 Eq. (C18) / Theorem 3 Eq. (19) / Corollary 2 Eq. (21) (lemma2_bipartite_relEnt_chain_eqC18)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.measProb_le_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Multi-measurement min-entropy/Rényi EUR and overlap bounds Theorem 1 / Eqs. (4)-(6) (measProb_le_one)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.measProb_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Multi-measurement min-entropy/Rényi EUR and overlap bounds Theorem 1 / Eqs. (4)-(6) (measProb_nonneg)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.measProb_sum_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Multi-measurement min-entropy/Rényi EUR and overlap bounds Theorem 1 / Eqs. (4)-(6) (measProb_sum_one)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.minEntMeasNat_le_renyiMeasNat",
+      "claims": [
+        "c001"
+      ],
+      "note": "Multi-measurement min-entropy/Rényi EUR and overlap bounds Theorem 1 / Eqs. (4)-(6) (minEntMeasNat_le_renyiMeasNat)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.minEntMeasNat_le_shannonMeasNat",
+      "claims": [
+        "c001"
+      ],
+      "note": "Multi-measurement min-entropy/Rényi EUR and overlap bounds Theorem 1 / Eqs. (4)-(6) (minEntMeasNat_le_shannonMeasNat)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.mixed_pair_prob_prod_le_eq6",
+      "claims": [
+        "c001"
+      ],
+      "note": "Multi-measurement min-entropy/Rényi EUR and overlap bounds Theorem 1 / Eqs. (4)-(6) (mixed_pair_prob_prod_le_eq6)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.multiOverlapBound_le_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Multi-measurement min-entropy/Rényi EUR and overlap bounds Theorem 1 / Eqs. (4)-(6) (multiOverlapBound_le_one)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapAbs_le_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Multi-measurement min-entropy/Rényi EUR and overlap bounds Theorem 1 / Eqs. (4)-(6) (overlapAbs_le_one)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq_le_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Multi-measurement min-entropy/Rényi EUR and overlap bounds Theorem 1 / Eqs. (4)-(6) (overlapSq_le_one)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Multi-measurement min-entropy/Rényi EUR and overlap bounds Theorem 1 / Eqs. (4)-(6) (overlapSq_nonneg)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq_sum_left",
+      "claims": [
+        "c001"
+      ],
+      "note": "Multi-measurement min-entropy/Rényi EUR and overlap bounds Theorem 1 / Eqs. (4)-(6) (overlapSq_sum_left)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq_sum_right",
+      "claims": [
+        "c001"
+      ],
+      "note": "Multi-measurement min-entropy/Rényi EUR and overlap bounds Theorem 1 / Eqs. (4)-(6) (overlapSq_sum_right)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.overlapSq_symm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Multi-measurement min-entropy/Rényi EUR and overlap bounds Theorem 1 / Eqs. (4)-(6) (overlapSq_symm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.pinchLeftCPTP_mono_M",
+      "claims": [
+        "c003"
+      ],
+      "note": "Quantum-memory multi-measurement EUR Lemma 2 Eq. (C18) / Theorem 3 Eq. (19) / Corollary 2 Eq. (21) (pinchLeftCPTP_mono_M)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.pinchLeftCPTP_weightedBasisTensor",
+      "claims": [
+        "c003"
+      ],
+      "note": "Quantum-memory multi-measurement EUR Lemma 2 Eq. (C18) / Theorem 3 Eq. (19) / Corollary 2 Eq. (21) (pinchLeftCPTP_weightedBasisTensor)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.pinchLeft_eq_conj_dephaseLeft",
+      "claims": [
+        "c003"
+      ],
+      "note": "Quantum-memory multi-measurement EUR Lemma 2 Eq. (C18) / Theorem 3 Eq. (19) / Corollary 2 Eq. (21) (pinchLeft_eq_conj_dephaseLeft)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.pinchLeft_liftPUnit_Sᵥₙ",
+      "claims": [
+        "c002"
+      ],
+      "note": "Multi-measurement Shannon EUR Theorem 2 Eqs. (7)-(8) (pinchLeft_liftPUnit_Sᵥₙ)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.pinchLeft_pure_Sᵥₙ",
+      "claims": [
+        "c002"
+      ],
+      "note": "Multi-measurement Shannon EUR Theorem 2 Eqs. (7)-(8) (pinchLeft_pure_Sᵥₙ)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.pinchLeft_relEnt_init_eqC11",
+      "claims": [
+        "c003"
+      ],
+      "note": "Quantum-memory multi-measurement EUR Lemma 2 Eq. (C18) / Theorem 3 Eq. (19) / Corollary 2 Eq. (21) (pinchLeft_relEnt_init_eqC11)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.pinchLeft_relEnt_step",
+      "claims": [
+        "c003"
+      ],
+      "note": "Quantum-memory multi-measurement EUR Lemma 2 Eq. (C18) / Theorem 3 Eq. (19) / Corollary 2 Eq. (21) (pinchLeft_relEnt_step)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.qRelativeEnt_ofUnitary",
+      "claims": [
+        "c003"
+      ],
+      "note": "Quantum-memory multi-measurement EUR Lemma 2 Eq. (C18) / Theorem 3 Eq. (19) / Corollary 2 Eq. (21) (qRelativeEnt_ofUnitary)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.relabel_prodPUnit_m",
+      "claims": [
+        "c002"
+      ],
+      "note": "Multi-measurement Shannon EUR Theorem 2 Eqs. (7)-(8) (relabel_prodPUnit_m)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.star_leftUnitary",
+      "claims": [
+        "c003"
+      ],
+      "note": "Quantum-memory multi-measurement EUR Lemma 2 Eq. (C18) / Theorem 3 Eq. (19) / Corollary 2 Eq. (21) (star_leftUnitary)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.theorem1_minEntropy_multi_eur_eq4",
+      "claims": [
+        "c001"
+      ],
+      "note": "Multi-measurement min-entropy/Rényi EUR and overlap bounds Theorem 1 / Eqs. (4)-(6) (theorem1_minEntropy_multi_eur_eq4)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.theorem1_renyi_multi_eur",
+      "claims": [
+        "c001"
+      ],
+      "note": "Multi-measurement min-entropy/Rényi EUR and overlap bounds Theorem 1 / Eqs. (4)-(6) (theorem1_renyi_multi_eur)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.theorem2_multi_shannon_eur_eq7",
+      "claims": [
+        "c002"
+      ],
+      "note": "Multi-measurement Shannon EUR Theorem 2 Eqs. (7)-(8) (theorem2_multi_shannon_eur_eq7)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.theorem3_memory_multi_eur_eq19",
+      "claims": [
+        "c003"
+      ],
+      "note": "Quantum-memory multi-measurement EUR Lemma 2 Eq. (C18) / Theorem 3 Eq. (19) / Corollary 2 Eq. (21) (theorem3_memory_multi_eur_eq19)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.theorem4_three_meas_eur_eqB1",
+      "claims": [
+        "c004"
+      ],
+      "note": "Three-measurement coupled bound Corollary 1 Eq. (13) / Theorem 4 Eq. (B1) (theorem4_three_meas_eur_eqB1)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.traceLeft_dephaseLeft",
+      "claims": [
+        "c003"
+      ],
+      "note": "Quantum-memory multi-measurement EUR Lemma 2 Eq. (C18) / Theorem 3 Eq. (19) / Corollary 2 Eq. (21) (traceLeft_dephaseLeft)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.traceLeft_ofUnitary_leftUnitary",
+      "claims": [
+        "c003"
+      ],
+      "note": "Quantum-memory multi-measurement EUR Lemma 2 Eq. (C18) / Theorem 3 Eq. (19) / Corollary 2 Eq. (21) (traceLeft_ofUnitary_leftUnitary)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.unit_vec_pair_prob_sum_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Multi-measurement min-entropy/Rényi EUR and overlap bounds Theorem 1 / Eqs. (4)-(6) (unit_vec_pair_prob_sum_le)."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [
+    {
+      "target": "AccelMultiEUR20",
+      "kind": "related",
+      "locator": "Theorems 2-3",
+      "note": "AccelMultiEUR20 extends and tightens the multi-measurement entropic uncertainty relations of Liu-Mu-Fan (2015)."
+    },
+    {
+      "target": "MultiQMAEUR23",
+      "kind": "related",
+      "locator": "Theorem 3",
+      "note": "MultiQMAEUR23 studies multipartite memory-assisted extensions building on Theorem 3."
+    }
+  ],
+  "coverage_claims": {
+    "math": {
+      "rank": "B",
+      "target": "Multi-measurement Rényi/min-entropy EUR (Theorem 1, Eq. 4), multi-measurement Shannon EUR with von Neumann entropy (Theorem 2, Eqs. 7-8), quantum-memory multi-measurement EUR via relative-entropy pinching chain (Lemma 2 Eq. C18, Theorem 3 Eq. 19, Corollary 2 Eq. 21), and three-measurement/generalized coupled bounds (Corollary 1 Eq. 13, Theorem 4 Eq. B1).",
+      "boundary": "Theorems 1, 2, 3, Lemma 2, Corollary 1, and Corollary 2 are proved unconditionally for arbitrary finite dimension d and arbitrary N projective measurements without assumptions. Theorem 4 (Appendix B Eq. B1) is proved for the N=3 projective case (`theorem4_three_meas_eur_eqB1`); the general-N non-projective POVM Naimark extension of Eq. B1 and numerical qubit comparison plots (Figs. 1-2) are not formalized.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.corollary1_three_meas_eur_eq13",
+          "coverage": "full",
+          "note": "Corollary 1 Eq. (13) exact three-measurement bound."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.corollary2_pure_bipartite_eur_eq21",
+          "coverage": "full",
+          "note": "Corollary 2 Eq. (21) pure-state tightening."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.lemma2_bipartite_relEnt_chain_eqC18",
+          "coverage": "full",
+          "note": "Lemma 2 Eq. (C18) relative-entropy chain."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.mixed_pair_prob_prod_le_eq6",
+          "coverage": "full",
+          "note": "Eq. (6) pair overlap bound."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.theorem1_minEntropy_multi_eur_eq4",
+          "coverage": "full",
+          "note": "Theorem 1 Eq. (4) min-entropy bound."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.theorem1_renyi_multi_eur",
+          "coverage": "full",
+          "note": "Theorem 1 Rényi/Shannon multi-measurement bound."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.theorem2_multi_shannon_eur_eq7",
+          "coverage": "full",
+          "note": "Theorem 2 Eqs. (7)-(8) unconditional proof."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.theorem3_memory_multi_eur_eq19",
+          "coverage": "full",
+          "note": "Theorem 3 Eq. (19) quantum-memory multi-measurement EUR."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MultiMeasEUR15.theorem4_three_meas_eur_eqB1",
+          "coverage": "restricted",
+          "note": "Theorem 4 Eq. (B1) proved for N=3 projective case; general-N POVM Naimark extension remains open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No asymptotic scaling theorems appear in the paper (finite dimension d and finite measurement count N)."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "fe2a9afe364321cd60dc9a0da697eacce996881f"
+  }
+}

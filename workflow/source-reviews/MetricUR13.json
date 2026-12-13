@@ -1,0 +1,115 @@
+{
+  "paper_id": "MetricUR13",
+  "source_sha256": "437d2b6225d4a04fc7d24dfc309b4765bd6db0955b3605e0184a8fe78027a2ec",
+  "library_commit": "fe2a9afe364321cd60dc9a0da697eacce996881f",
+  "dimensions": {
+    "math": {
+      "target": "Metric uncertainty relations (Def. 2.1), mixed-state extension, implication to entropic UR (Prop. 2.2), l1(l2) norm embedding link (Def. 2.3, Eqs. 6-8), locking definition and accessible-information bound (Def. 3.1, Prop. 3.2), metric UR to locking reduction (Theorem 3.3), plus Haar-random existence (Thm. 2.4) and explicit extractor construction (Thm. 2.7).",
+      "boundary": "All structural implications and exact reductions (Eqs. 2-3, Def. 2.1 + mixed-state remark, Prop. 2.2, Def. 2.3 + Eqs. 6-8, Def. 3.1, Prop. 3.2, and Theorem 3.3 for both uniform and general min-entropy >= l sources against arbitrary PSD POVMs) are proved unconditionally from first principles. Note that our Theorem 3.3 proof establishes the exact bound directly for all H_min(X) >= l distributions (bypassing the unconditioned mixture-variable step in the paper's lines 2776-2783). Probabilistic Haar-random existence (Thm. 2.4), explicit Indyk/GUV extractor constructions (Thm. 2.7), and Sec. 4 equality-testing protocols remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.MetricUR13.tvDist_between_fidelity": {
+              "coverage": "full",
+              "note": "Eq. (2) Fuchs-van de Graaf."
+            },
+            "QatlibQuantumInformation.Papers.MetricUR13.shannonEntropy_ge_unif_fannes": {
+              "coverage": "full",
+              "note": "Eq. (3) uniform Fannes-Audenaert."
+            },
+            "QatlibQuantumInformation.Papers.MetricUR13.metricUR_mixed_states": {
+              "coverage": "full",
+              "note": "Def. 2.1 mixed-state remark."
+            },
+            "QatlibQuantumInformation.Papers.MetricUR13.metricUR_implies_entropicUR_prop2_2": {
+              "coverage": "full",
+              "note": "Proposition 2.2."
+            },
+            "QatlibQuantumInformation.Papers.MetricUR13.fidelity_unif_eq_l1l2Norm_eq6": {
+              "coverage": "full",
+              "note": "Eq. (6) l1(l2) norm fidelity identity."
+            },
+            "QatlibQuantumInformation.Papers.MetricUR13.metricUR_l1l2_embedding_bounds_eq7_eq8": {
+              "coverage": "full",
+              "note": "Eqs. (7)-(8) low-distortion embedding bounds."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.MetricUR13.locking_implies_accessible_info_bound_prop3_2": {
+              "coverage": "full",
+              "note": "Proposition 3.2 accessible-information bound."
+            },
+            "QatlibQuantumInformation.Papers.MetricUR13.lockingEncoding_isDensityMat": {
+              "coverage": "full",
+              "note": "Theorem 3.3 ciphertext density matrices."
+            },
+            "QatlibQuantumInformation.Papers.MetricUR13.lockingEncoding_orthogonal": {
+              "coverage": "full",
+              "note": "Theorem 3.3 perfect distinguishability (orthogonality)."
+            },
+            "QatlibQuantumInformation.Papers.MetricUR13.lockingEncoding_diff_sq": {
+              "coverage": "full",
+              "note": "Theorem 3.3 trace distance 1 squared-difference identity."
+            },
+            "QatlibQuantumInformation.Papers.MetricUR13.metricUR_implies_uniform_locking_thm3_3": {
+              "coverage": "full",
+              "note": "Theorem 3.3 Part 1 (uniform epsilon-locking)."
+            },
+            "QatlibQuantumInformation.Papers.MetricUR13.metricUR_implies_minEntropy_locking_thm3_3": {
+              "coverage": "full",
+              "note": "Theorem 3.3 Part 2 (general min-entropy locking)."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {},
+          "note": "Haar-random concentration existence (Theorem 2.4), explicit Indyk/GUV extractor constructions (Theorem 2.7), and Section 4 equality-testing protocol remain open."
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Asymptotic key-size, dimension, and communication-complexity bounds in Theorems 2.4, 2.7, Corollaries 3.4-3.5, and Section 4.",
+      "boundary": "No asymptotic parameter-scaling theorems from Sections 2.2-2.3, 3.3, or 4 are formalized yet.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {},
+          "note": "Asymptotic key-size and dimension scaling bounds remain open."
+        }
+      }
+    },
+    "circuit": {
+      "target": "Explicit almost-linear-size quantum circuits implementing metric UR unitaries and locking encoder/decoder (Sections 2.3 and 3.3).",
+      "boundary": "No gate-level quantum circuit constructions are formalized yet.",
+      "claims": {
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {},
+          "note": "Explicit O(n polylog(n/eps)) quantum circuits remain open."
+        }
+      }
+    },
+    "resource": {
+      "target": "Gate-count, qubit-count, and key-bit resource costs of the explicit locking schemes and equality-testing protocols (Sections 3.3 and 4).",
+      "boundary": "No explicit gate/qubit resource-cost theorems are formalized yet.",
+      "claims": {
+        "c004": {
+          "core": true,
+          "extent": "open",
+          "evidence": {},
+          "note": "Explicit circuit gate-count and communication qubit-count resource bounds remain open."
+        }
+      }
+    }
+  }
+}

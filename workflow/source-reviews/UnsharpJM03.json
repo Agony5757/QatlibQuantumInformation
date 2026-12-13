@@ -1,0 +1,95 @@
+{
+  "paper_id": "UnsharpJM03",
+  "source_sha256": "78ceccfe5bd8d2dee9d7414aa6f9148655e98c9fc317feebacea7c9261ddb37c",
+  "library_commit": "fe2a9afe364321cd60dc9a0da697eacce996881f",
+  "dimensions": {
+    "math": {
+      "target": "Two-qubit entangled-probe 4-effect joint POVM and marginal equations (Eqs. 1-8), contrast identity and complementarity-unsharpness payoff (Eqs. 9-13), and necessary and sufficient unbiased qubit coexistence criterion with orthogonal specialization (Eq. 14).",
+      "boundary": "All mathematical identities, inequalities, and coexistence iff characterizations in the paper (Eqs. 1-14) are proved unconditionally in 2-dimensional complex Hilbert space and connected to QatlibQuantumInformation.Concepts.POVM.JointMeasurability.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.UnsharpJM03.SchemeParams.probeIsometry_isometry": {
+              "coverage": "full",
+              "note": "Entangled probe isometry Eqs. (1)-(3)."
+            },
+            "QatlibQuantumInformation.Papers.UnsharpJM03.SchemeParams.schemeEffect_eq_pullback_eq4": {
+              "coverage": "full",
+              "note": "4-effect joint POVM pullback Eq. (4)."
+            },
+            "QatlibQuantumInformation.Papers.UnsharpJM03.SchemeParams.schemeEffect_posSemidef": {
+              "coverage": "full",
+              "note": "Effect positivity."
+            },
+            "QatlibQuantumInformation.Papers.UnsharpJM03.SchemeParams.schemeEffect_sum_one": {
+              "coverage": "full",
+              "note": "POVM completeness."
+            },
+            "QatlibQuantumInformation.Papers.UnsharpJM03.SchemeParams.marginal1_eq5": {
+              "coverage": "full",
+              "note": "Marginal 1 Eq. (5)."
+            },
+            "QatlibQuantumInformation.Papers.UnsharpJM03.SchemeParams.marginal3_eq5": {
+              "coverage": "full",
+              "note": "Marginal 3 Eq. (5)."
+            },
+            "QatlibQuantumInformation.Papers.UnsharpJM03.SchemeParams.sharp_marginal_trivializes_complementary_eq8": {
+              "coverage": "full",
+              "note": "Complementarity trivialization Eq. (8)."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.UnsharpJM03.SchemeParams.contrast_identity_eq9": {
+              "coverage": "full",
+              "note": "Contrast identity Eq. (9)."
+            },
+            "QatlibQuantumInformation.Papers.UnsharpJM03.SchemeParams.marginal1_variance_decomp_eq10": {
+              "coverage": "full",
+              "note": "Intrinsic unsharpness variance decomposition Eq. (10)."
+            },
+            "QatlibQuantumInformation.Papers.UnsharpJM03.SchemeParams.contrast_unsharpness_payoff_eq11_13": {
+              "coverage": "full",
+              "note": "Complementarity-unsharpness payoff Eqs. (11)-(13)."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.UnsharpJM03.unbiased_qubit_jointlyMeasurable_iff": {
+              "coverage": "full",
+              "note": "General unbiased qubit coexistence iff."
+            },
+            "QatlibQuantumInformation.Papers.UnsharpJM03.orthogonal_qubit_jointlyMeasurable_iff_eq14": {
+              "coverage": "full",
+              "note": "Orthogonal specialization Eq. (14)."
+            },
+            "QatlibQuantumInformation.Papers.UnsharpJM03.unbiased_qubit_concepts_jointlyMeasurable": {
+              "coverage": "full",
+              "note": "Bridge to Concepts.POVM.JointMeasurability."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "No asymptotic scaling claims appear in the paper (fixed 2D qubit system)."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "No gate-level quantum circuit synthesis claims appear in the paper."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No quantum resource cost claims appear in the paper."
+    }
+  }
+}

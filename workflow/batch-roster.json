@@ -1087,6 +1087,138 @@
       "year": "2024",
       "locators": "Eqs. (1)-(17), (22)-(24), Tables I-II",
       "target": "证明反交换图方差和恒等式、团 SOS 上界、独立集下界 alpha(G) <= beta(G)、Lovasz theta 1-阶松弛与一般 k-阶单调 SDP 层次 beta <= ... <= theta_{k+1} <= theta_k <= ... <= theta_1 = theta（Eqs. 1-17）、非 Hermitian 算符复-实 PSD 块嵌入等价（Eq. 22）、任意奇圈 C_{2m+1} 精确上界 m（Eq. 23）、五边形严格分离 beta(C_5) <= 2 < sqrt(5) <= theta(C_5)（Tables I-II）及纠缠见证 Eq. (24)。"
+    },
+    {
+      "field": "D08",
+      "field_ordinal": 73,
+      "batch": 10,
+      "field_name": "不相容观测、联合可测性与不确定关系",
+      "paper_id": "UnsharpJM03",
+      "arxiv_id": "quant-ph/0207081",
+      "source_version": "quant-ph/0207081v2",
+      "source_url": "https://arxiv.org/pdf/quant-ph/0207081v2",
+      "qatlas_id": "qa_01m0qttvw2p7zbcyc3pfts8v0g",
+      "doi": "10.1103/physreva.68.034102",
+      "source_pdf_sha256": "78ceccfe5bd8d2dee9d7414aa6f9148655e98c9fc317feebacea7c9261ddb37c",
+      "title": "Uncertainty reconciles complementarity with joint measurability",
+      "authors": [
+        "Paul Busch",
+        "Christopher R. Shilladay"
+      ],
+      "year": "2003",
+      "locators": "Eqs. (1)-(15), two-qubit probe joint POVM, sharpness identity, coexistence criterion",
+      "target": "构造两体纠缠探针四效应联合 POVM（Eqs. 1-5）、推导锐度/对比度精确恒等式 C_3^2 = (1 - C_1^2)(1 - C_2^2)（Eq. 9）、内禀模糊度方差分解（Eq. 10）、互补对权衡关系 U_1 + U_3 >= 1（Eqs. 11-13）及无偏量子比特效应共存充要条件 |a+b|/2 + |a-b|/2 <= 1（正交情形 |a|^2 + |b|^2 <= 1, Eq. 14）。"
+    },
+    {
+      "field": "D08",
+      "field_ordinal": 74,
+      "batch": 10,
+      "field_name": "不相容观测、联合可测性与不确定关系",
+      "paper_id": "MultiMeasEUR15",
+      "arxiv_id": "1410.5177",
+      "source_version": "1410.5177v3",
+      "source_url": "https://arxiv.org/pdf/1410.5177v3",
+      "qatlas_id": "qa_01m0qv3nemj3t6p6az9bctg47x",
+      "doi": "10.1103/physreva.91.042133",
+      "source_pdf_sha256": "08cf9206b4eed5ce87ae55a8b267719f0eabef749bcfad9f73db278b129783e4",
+      "title": "Entropic uncertainty relations for multiple measurements",
+      "authors": [
+        "Shang Liu",
+        "Liang-Zhu Mu",
+        "Heng Fan"
+      ],
+      "year": "2015",
+      "locators": "Theorems 1-4, Corollaries 1-2, Lemma 2, Eqs. (4)-(13), (19)-(21), Appendices A-C",
+      "target": "全无条件形式化多测量熵不确定关系：Rényi 与 Shannon 多测量主界 Theorem 1（Eq. 4）、相对熵张量链引理 Lemma 2（Eq. C18）、带量子记忆多测量熵不确定关系 Theorem 3（Eq. 19）、含本征态混合熵的多测量 Shannon 界 Theorem 2（Eqs. 7-8）、广义 POVM 推广 Theorem 4（Eq. B1）、三测量精确耦合界 Corollary 1（Eq. 13）及纯两体 Stinespring 纯化收紧 Corollary 2（Eq. 21）。"
+    },
+    {
+      "field": "D08",
+      "field_ordinal": 75,
+      "batch": 10,
+      "field_name": "不相容观测、联合可测性与不确定关系",
+      "paper_id": "OpenDynUR24",
+      "arxiv_id": "2402.09680",
+      "source_version": "2402.09680v2",
+      "source_url": "https://arxiv.org/pdf/2402.09680v2",
+      "qatlas_id": "qa_01m0qvfqmawgmrd1kxsxssqecd",
+      "doi": "10.1088/1751-8121/ad79cd",
+      "source_pdf_sha256": "af455795298fab4aef939a0ce6dfd9e727d065df5d55317988a954193496ca83",
+      "title": "Tradeoff relations in open quantum dynamics via Robertson, Maccone-Pati, and Robertson-Schrödinger uncertainty relations",
+      "authors": [
+        "Tomohiro Nishiyama",
+        "Yoshihiko Hasegawa"
+      ],
+      "year": "2024",
+      "locators": "Secs. 1-5, Table 1, Eqs. (1)-(2), (18)-(19), (21)-(22), (30)-(31), (34)-(36), (38), (40)-(44)",
+      "target": "证明纯态 Robertson-Schrödinger（Eq. 36）、Robertson（Eq. 1）、Maccone-Pati 和/积式（Eqs. 21-22）不确定关系与初始态投影恒等式（含 Eq. 41），在缩放 cMPS 框架下系统推导 Table 1 全部开放量子动力学热力学不确定关系 TUR（Eqs. 18, 30-31, 38, 40）与量子速度极限 QSL（Eqs. 19, 34-35, 42-43）及其严格收紧层级，并证明闭系统极限恢复 Mandelstam-Tamm 界（Eqs. 2, 44）。"
+    },
+    {
+      "field": "D08",
+      "field_ordinal": 76,
+      "batch": 10,
+      "field_name": "不相容观测、联合可测性与不确定关系",
+      "paper_id": "IncompDisturb24",
+      "arxiv_id": "2305.16931",
+      "source_version": "2305.16931v5",
+      "source_url": "https://arxiv.org/pdf/2305.16931v5",
+      "qatlas_id": "qa_01m0qvedzyhmdt8c31e1rerkqz",
+      "doi": "10.1103/physreva.109.022239",
+      "source_pdf_sha256": "f83234d0d7aaa866690cffd79c0af2a65aa03b60bb5c1459029c04e1a5556415",
+      "title": "Measurement incompatibility is strictly stronger than disturbance",
+      "authors": [
+        "Marco Erba",
+        "Paolo Perinotti",
+        "Davide Rolino",
+        "Alessandro Tosini"
+      ],
+      "year": "2024",
+      "locators": "Secs. II-V, Lemma 1, Theorems 1-3, Eqs. (1)-(5), Appendices B-D",
+      "target": "在一般因果操作概率理论（CausalOPT）中证明 Lemma 1（无排除恒等即全排除性）与测量不相容必然蕴含不可逆测量扰动；证明两体置换分解 Theorem 1（Eq. B1）；显式构造最小经典理论 MCT 实例并证明其复合封闭、全观测相容、恒等原子性（Eq. 5）、内禀不可逆扰动、无扰动无信息、广义不可广播及确定性通道闭性（Theorem 3），完成不相容严格强于扰动的分离定理。"
+    },
+    {
+      "field": "D08",
+      "field_ordinal": 77,
+      "batch": 10,
+      "field_name": "不相容观测、联合可测性与不确定关系",
+      "paper_id": "MetricUR13",
+      "arxiv_id": "1010.3007",
+      "source_version": "1010.3007v4",
+      "source_url": "https://arxiv.org/pdf/1010.3007v4",
+      "qatlas_id": "qa_01m0qv0kq3y7gx3k0z8fa9yyf8",
+      "doi": "10.1145/2518131",
+      "source_pdf_sha256": "437d2b6225d4a04fc7d24dfc309b4765bd6db0955b3605e0184a8fe78027a2ec",
+      "title": "From Low-Distortion Norm Embeddings to Explicit Uncertainty Relations and Efficient Information Locking",
+      "authors": [
+        "Omar Fawzi",
+        "Patrick Hayden",
+        "Pranab Sen"
+      ],
+      "year": "2013",
+      "locators": "Secs. 2, 3.1-3.2, Definitions 2.1, 2.3, 3.1, Propositions 2.2, 3.2, Theorem 3.3, Eqs. (2)-(3), (6)-(8), (24)-(27)",
+      "target": "证明经典 Fuchs-van de Graaf 界（Eq. 2）与均匀分布 Fannes-Audenaert 界（Eq. 3 特化）、度量不确定关系（Def. 2.1）向混合态的延拓及其蕴含熵不确定关系（Prop. 2.2）、l1(l2) 范数保真度精确恒等式与低失真嵌入双边夹逼（Def. 2.3, Eqs. 6-8）、信息锁定方案蕴含可访问信息上界（Def. 3.1, Prop. 3.2）以及从度量不确定关系直接构造强信息锁定方案（Theorem 3.3，覆盖任意 PSD POVM 元及任意最小熵信源 H_min >= l）。"
+    },
+    {
+      "field": "D08",
+      "field_ordinal": 80,
+      "batch": 10,
+      "field_name": "不相容观测、联合可测性与不确定关系",
+      "paper_id": "UnifiedUR18",
+      "arxiv_id": "1803.08720",
+      "source_version": "1803.08720v3",
+      "source_url": "https://arxiv.org/pdf/1803.08720v3",
+      "qatlas_id": "qa_01m0qv6pfwq25gxvvcwmnvmtxm",
+      "source_pdf_sha256": "551cb4cf051c6a05d4cb6196a71042b174562f69266674436f76a38ab726af22",
+      "title": "A Unified and Strengthened Framework for the Uncertainty Relation",
+      "authors": [
+        "Xiao Zheng",
+        "Shao-Qiang Ma",
+        "Guo-Feng Zhang",
+        "Heng Fan",
+        "Wu-Ming Liu"
+      ],
+      "year": "2018",
+      "locators": "Eqs. (1)-(10), Gram matrix PSD, information-operator strengthening, Gram-Schmidt exact decomposition",
+      "target": "形式化统一积式与和式方差不确定关系及非 Hermitian 算符框架：广义对易/反对易统一恒等式（Eqs. 3-4）、Schrödinger 与 Maccone-Pati 归约（Eqs. 1-2）、Gram 矩阵正半定性（Eq. 5）、信息算符矩阵加强 D >= V（Eqs. 6-7）、双信息算符和式界与取等条件（Eq. 8）及 Gram-Schmidt 正交信息算符精确分解等式 D = sum_k V_k（Eq. 9）。"
     }
   ]
 }

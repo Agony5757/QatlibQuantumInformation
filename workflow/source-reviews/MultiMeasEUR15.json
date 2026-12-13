@@ -1,0 +1,85 @@
+{
+  "paper_id": "MultiMeasEUR15",
+  "source_sha256": "08cf9206b4eed5ce87ae55a8b267719f0eabef749bcfad9f73db278b129783e4",
+  "library_commit": "fe2a9afe364321cd60dc9a0da697eacce996881f",
+  "dimensions": {
+    "math": {
+      "target": "Multi-measurement Rényi/min-entropy EUR (Theorem 1, Eq. 4), multi-measurement Shannon EUR with von Neumann entropy (Theorem 2, Eqs. 7-8), quantum-memory multi-measurement EUR via relative-entropy pinching chain (Lemma 2 Eq. C18, Theorem 3 Eq. 19, Corollary 2 Eq. 21), and three-measurement/generalized coupled bounds (Corollary 1 Eq. 13, Theorem 4 Eq. B1).",
+      "boundary": "Theorems 1, 2, 3, Lemma 2, Corollary 1, and Corollary 2 are proved unconditionally for arbitrary finite dimension d and arbitrary N projective measurements without assumptions. Theorem 4 (Appendix B Eq. B1) is proved for the N=3 projective case (`theorem4_three_meas_eur_eqB1`); the general-N non-projective POVM Naimark extension of Eq. B1 and numerical qubit comparison plots (Figs. 1-2) are not formalized.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.MultiMeasEUR15.theorem1_minEntropy_multi_eur_eq4": {
+              "coverage": "full",
+              "note": "Theorem 1 Eq. (4) min-entropy bound."
+            },
+            "QatlibQuantumInformation.Papers.MultiMeasEUR15.theorem1_renyi_multi_eur": {
+              "coverage": "full",
+              "note": "Theorem 1 Rényi/Shannon multi-measurement bound."
+            },
+            "QatlibQuantumInformation.Papers.MultiMeasEUR15.mixed_pair_prob_prod_le_eq6": {
+              "coverage": "full",
+              "note": "Eq. (6) pair overlap bound."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.MultiMeasEUR15.theorem2_multi_shannon_eur_eq7": {
+              "coverage": "full",
+              "note": "Theorem 2 Eqs. (7)-(8) unconditional proof."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.MultiMeasEUR15.lemma2_bipartite_relEnt_chain_eqC18": {
+              "coverage": "full",
+              "note": "Lemma 2 Eq. (C18) relative-entropy chain."
+            },
+            "QatlibQuantumInformation.Papers.MultiMeasEUR15.theorem3_memory_multi_eur_eq19": {
+              "coverage": "full",
+              "note": "Theorem 3 Eq. (19) quantum-memory multi-measurement EUR."
+            },
+            "QatlibQuantumInformation.Papers.MultiMeasEUR15.corollary2_pure_bipartite_eur_eq21": {
+              "coverage": "full",
+              "note": "Corollary 2 Eq. (21) pure-state tightening."
+            }
+          }
+        },
+        "c004": {
+          "core": false,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.MultiMeasEUR15.corollary1_three_meas_eur_eq13": {
+              "coverage": "full",
+              "note": "Corollary 1 Eq. (13) exact three-measurement bound."
+            },
+            "QatlibQuantumInformation.Papers.MultiMeasEUR15.theorem4_three_meas_eur_eqB1": {
+              "coverage": "restricted",
+              "note": "Theorem 4 Eq. (B1) proved for N=3 projective case; general-N POVM Naimark extension remains open."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "No asymptotic scaling theorems appear in the paper (finite dimension d and finite measurement count N)."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  }
+}
