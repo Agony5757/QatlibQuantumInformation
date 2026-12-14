@@ -1,0 +1,94 @@
+{
+  "batch": 13,
+  "field": "D08",
+  "field_name": "不相容观测、联合可测性与不确定关系",
+  "ordinal_range": [
+    97,
+    103
+  ],
+  "short_term_plan_issue": 28,
+  "screened_at_main": "e0fdfc891dfba60126fb4bf29bb3b97801f5b839",
+  "entries": [
+    {
+      "field_ordinal": 97,
+      "arxiv_id": "1009.2015",
+      "source_version": "1009.2015v3",
+      "qatlas_id": "qa_01m0qv0j804nfbmrcermwm9f2w",
+      "doi": "10.1103/physrevlett.106.110506",
+      "title": "The Uncertainty Relation for Smooth Entropies",
+      "source_pdf_sha256": "bdca1006c2f7f684133b531f8201985d74f87954358dbcc3f245e1a2b694783c",
+      "decision": "admitted",
+      "paper_id": "SmoothEUR11",
+      "reason": "Phys. Rev. Lett. 106, 110506 (2011) 理论论文（Tomamichel-Renner）：构造 POVM Stinespring 等距 U, V 与部分等距 W = U V†，零额外假设全证核心算子不等式 Eqs. (8)–(11)（Tr_{X'A}(W(I_Z⊗σ)W†) ≤ c I_X ⊗ σ_B）、纯态 ε = 0 最小熵对偶与 Theorem 1（Eqs. 6–7）及无记忆 POVM Rényi (∞, 1/2) 不确定关系；在平滑最小/最大熵框架接口下证一般混合态 ε-平滑 Theorem 1（Eq. 4）与 BB84 密钥长度推论 Eqs. (12)–(14)。"
+    },
+    {
+      "field_ordinal": 98,
+      "arxiv_id": "2010.08456",
+      "source_version": "2010.08456v2",
+      "qatlas_id": "qa_01m0qva212k1mc2nmrxjrbmxty",
+      "doi": "10.1103/physrevresearch.3.023143",
+      "title": "Device-independent quantification of measurement incompatibility",
+      "source_pdf_sha256": "3a7f50402816b45b509509d54a222d549cdb3dbcca1574f3e7616f6e166f03d0",
+      "decision": "admitted",
+      "paper_id": "DIIncomp21",
+      "reason": "Phys. Rev. Research 3, 023143 (2021) 理论论文（Chen-Miklin-Budroni-Chen）：证明不相容鲁棒性定义 Eq. (2) 与 SDP Eq. (3) 双向等价；构造测量矩矩阵 MMM（Eqs. 4–5）并证线性、正半定保持与目标值保持；证明设备无关松弛下界（IR_DI ≤ IR，Eqs. 7–8）及固定 IR₀ 线性化与 Bell 违背最大化等价性（Eq. 9, App. B Eqs. B2–B4）；推广至真正多体不相容鲁棒性 GMIR（Sec. VI & App. C，含 Slater 严格可行性）、不相容权重 IW（App. A）及 App. E AMM 归约（记录 Eq. E1 对 S_k = I_A ⊗ B_k 的精确因子顺序 Tr(B_i B_j† σ_M)）。"
+    },
+    {
+      "field_ordinal": 99,
+      "arxiv_id": "2512.24950",
+      "source_version": "2512.24950v2",
+      "qatlas_id": "qa_01m0qvkm9rcwkmq6c08cm9966m",
+      "title": "An uncertainty relation in the case of four observables",
+      "source_pdf_sha256": "f98501b940303b3501ffb498acb6683f913216a41757eced8a31fe1588458237",
+      "decision": "admitted",
+      "paper_id": "FourObsUR25",
+      "reason": "理论论文（Minyi Huang 2026）：借 2×2 分块算子 R 与 R R† ≥ 0（Eqs. 4–5）、积态 ρ = μ ⊗ ν 展开、Cauchy–Schwarz 与 RMS 证明四观测量方差和不确定关系 Eqs. (6)–(11)；在 Sec. III 统一退化至两观测量 Robertson 关系（Eqs. 12–14）与三观测量和/积界（Eqs. 2–3）；在 Sec. IV 证明 1/√3 非对易紧性见证、Eq. (17) 严格小于 1/√3（同时发现并见证 p. 3 原文漏绝对值与符号笔误）及 Fig. 1 混合态解析族。"
+    },
+    {
+      "field_ordinal": 100,
+      "arxiv_id": "1312.7530",
+      "source_version": "1312.7530v2",
+      "qatlas_id": "qa_01m0qv30crgsje4vc1ve5zk2ev",
+      "doi": "10.1142/s0217751x1450016x",
+      "title": "Heisenberg Uncertainty Relation Revisited",
+      "source_pdf_sha256": "aa0da19119d41c1cffcc91c59ab4fbc646ff7ae803428ab328c2d0f5e88fa341",
+      "decision": "admitted",
+      "paper_id": "HeisRevisit14",
+      "reason": "Int. J. Mod. Phys. A 29, 1450016 (2014) 理论论文（Kazuo Fujikawa）：由极化恒等式（Eq. 1.9）证无偏交叉项为零（Eq. 1.8）、方差分解（Eq. 1.10）与 Arthurs–Kelly 界（Eq. 1.13）；由 Robertson 不等式统一导出普适 Ozawa 关系（Eqs. 2.6, 2.10）、Fujikawa 普适 Heisenberg 关系（Eqs. 2.7, 2.11, 2.17–2.18）、修改版 Arthurs–Kelly 界对比（Eqs. 2.19–2.20）与精确测量证伪朴素关系（Eq. 2.16 & 自旋见证）；并在 Sec. 3 证明精确测量与无偏假设的代数不相容性（Eqs. 3.5–3.6）。"
+    },
+    {
+      "field_ordinal": 101,
+      "arxiv_id": "2203.01109",
+      "source_version": "2203.01109v2",
+      "qatlas_id": "qa_01m0qvca1tk8x28x99s951g1y9",
+      "doi": "10.1007/s11128-023-03865-x",
+      "title": "A note on uncertainty relations of metric-adjusted skew information",
+      "source_pdf_sha256": "e334c4bc83447dcad95f814173aac1b11fd8dbe32dbabc8f194859c0d19407e2",
+      "decision": "admitted",
+      "paper_id": "MetricSkewUR23",
+      "reason": "Quantum Inf. Process. 22, 115 (2023) 理论论文（Zhang-Wu-Ma-Fei）：在谱基加权内积下实例化 Hansen 度量修正偏斜信息 I_ρ^c（特化至 WYD Eqs. 9–11、QFI SLD Eqs. 12–14 与 Frobenius 方差）；证明三条内积空间范数不等式（含 Eq. 16 严格紧于 Eq. 23 的显式见证），全证 Theorem 1（Eq. 15）、强于 Ren et al. 界 Eq. (24)、Corollaries 1–4（Eqs. 18–20, 22）、Theorem 2（量子信道 Eqs. 29–32 及 Kraus 排列不变性）与 Corollary 5（酉算子 Eq. 36）。"
+    },
+    {
+      "field_ordinal": 102,
+      "arxiv_id": "quant-ph/9903100",
+      "source_version": "quant-ph/9903100v3",
+      "qatlas_id": "qa_01m0qvn8ydw6ev0pfnnpjf5wa6",
+      "title": "About Heisenberg Uncertainty Relation (by E.Schrodinger)",
+      "source_pdf_sha256": "711f76084dbccc52437c5964cee51f8f377f195c243aa47ce36fe11f3583afdb",
+      "decision": "admitted",
+      "paper_id": "SchrodingerUR30",
+      "reason": "1930 年 Schrödinger 经典原文与 1999 年 Angelow–Batoni 英译注释（Bulg. J. Phys. 26, 193–203 (1999)）：形式化 Annotation 协方差矩阵规范行列式不等式（Eqs. 1†–6†）及相空间旋转不变性（对比 Heisenberg 积的不变性缺口）；全证 §1 Schrödinger 完整不确定关系（Eqs. 4–11）、最小不确定度态协方差为零推论与正则共轭平移消去协方差；以及 §2 自由粒子最小位置展宽 √(ht/(2πm))（Eqs. 12–15）与相对论洛伦兹收缩公式（Eq. 16）。"
+    },
+    {
+      "field_ordinal": 103,
+      "arxiv_id": "1811.01155",
+      "source_version": "1811.01155v1",
+      "qatlas_id": "qa_01m0qv7dtap0mn2mmpvy3zzen8",
+      "doi": "10.1088/0031-8949/89/11/115101",
+      "title": "The quantum entropic uncertainty relation and entanglement witness in the two-atom system coupling with the non-Markovian environments",
+      "source_pdf_sha256": "fd90d3e573eac0f310ae8420b77887d4d1c056846f9710e6e3057df929fa5485",
+      "decision": "screened_out",
+      "reason": "物理模型数值应用论文（Zou-Fang-Yang-Guo-He-Zhang，Phys. Scr. 89, 115101 (2014)）：针对两原子耦合独立非马尔可夫库的二阶时间无卷积（TCL）主方程数值计算既有 Berta et al. (2010) 量子记忆熵不确定关系下界与 Wootters concurrence 演化曲线（Figs. 1–4），无新原创数学定理或普适解析界。"
+    }
+  ]
+}
