@@ -1,0 +1,529 @@
+{
+  "id": "SchrodingerUR30",
+  "cite_key": "SchrodingerUR30",
+  "title": "About Heisenberg Uncertainty Relation (by E.Schrodinger)",
+  "authors": [
+    "Erwin Schrödinger",
+    "A. Angelow",
+    "M.-C. Batoni"
+  ],
+  "year": "1999",
+  "arxiv_id": "quant-ph/9903100",
+  "venue": "Bulg. J. Phys. 26, 193-203 (1999) (transl. of Sitzungsber. Preuss. Akad. Wiss. 1930, XIX, 296-303)",
+  "summary": "Formalizes Schrodinger's 1930 paper and the Angelow-Batoni 1999 annotation on bounded symmetric operators: proves the covariance-matrix canonical determinant inequality (Eq. 6-dagger) and phase-space rotation invariance, the complete Schrodinger uncertainty relation (Eqs. 4-11) with zero-covariance saturation and shift elimination, and the Sec. 2 free-particle minimal position spread (Eq. 13) and relativistic Lorentz-contracted formula (Eq. 16).",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/quant-ph/9903100v3",
+    "version": "v3",
+    "sha256": "711f76084dbccc52437c5964cee51f8f377f195c243aa47ce36fe11f3583afdb"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Annotation, Eqs. (1-dagger)-(6-dagger)",
+      "statement": "The 2x2 symmetric covariance matrix satisfies det(Cov(A,B)) >= (1/4)|<[A,B]>|^2 (Eq. 6-dagger) and is invariant under canonical phase-space rotations (cos theta A + sin theta B, -sin theta A + cos theta B), whereas the Heisenberg variance product is not rotation-invariant.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. 1, Eqs. (4)-(11)",
+      "statement": "Every product A B decomposes into symmetric anticommutator and antisymmetric commutator parts (Eq. 4), giving the uncentered (Eqs. 7', 8) and centered Schrodinger uncertainty relation Cov_S(A,B)^2 + (1/4)|<[A,B]>|^2 <= Var(A) Var(B) (Eq. 9), canonical Heisenberg bound Eq. (11), zero covariance at Heisenberg saturation, and canonical shift elimination.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. 2, Eqs. (12)-(16)",
+      "statement": "For free-particle evolution q(t) = q_0 + (t/m) p_0 of canonically conjugate observables saturating Heisenberg's bound at t = 0, the position spread satisfies Delta q(t) >= sqrt(h t / (2 pi m)) (Eq. 13) with optimal variance doubling, and the relativistic spread obeys the Lorentz-contracted relation Eq. (16).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Historical annotation and unbounded-operator domain commentary",
+      "statement": "Historical survey of quantum mechanics textbooks omitting the covariance term and physical domain considerations for unbounded self-adjoint position and momentum operators.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.operator_product_decomposition_eq4",
+      "claims": [
+        "c002"
+      ],
+      "note": "Decomposition of A B into symmetric and antisymmetric parts (Eq. 4)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.symmProduct_isSymmetric",
+      "claims": [
+        "c002"
+      ],
+      "note": "Sec. 1 Schrodinger complete uncertainty relation, canonical bound, and covariance elimination (Eqs. 4-11) (symmProduct_isSymmetric)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.inner_comp_split",
+      "claims": [
+        "c002"
+      ],
+      "note": "Sec. 1 Schrodinger complete uncertainty relation, canonical bound, and covariance elimination (Eqs. 4-11) (inner_comp_split)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.inner_halfCommutator_re_zero",
+      "claims": [
+        "c002"
+      ],
+      "note": "Sec. 1 Schrodinger complete uncertainty relation, canonical bound, and covariance elimination (Eqs. 4-11) (inner_halfCommutator_re_zero)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.expectVal_symmProduct_eq_re",
+      "claims": [
+        "c002"
+      ],
+      "note": "Sec. 1 Schrodinger complete uncertainty relation, canonical bound, and covariance elimination (Eqs. 4-11) (expectVal_symmProduct_eq_re)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.uncentered_schrodinger_eq7p",
+      "claims": [
+        "c002"
+      ],
+      "note": "Sec. 1 Schrodinger complete uncertainty relation, canonical bound, and covariance elimination (Eqs. 4-11) (uncentered_schrodinger_eq7p)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.uncentered_schrodinger_eq8",
+      "claims": [
+        "c002"
+      ],
+      "note": "Sec. 1 Schrodinger complete uncertainty relation, canonical bound, and covariance elimination (Eqs. 4-11) (uncentered_schrodinger_eq8)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.symmCov_eq_qCov",
+      "claims": [
+        "c001"
+      ],
+      "note": "Annotation canonical covariance-matrix determinant form and phase-space rotation invariance (Eqs. 1-dagger-6-dagger) (symmCov_eq_qCov)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.symmCov_eq_centered_eq3dag",
+      "claims": [
+        "c001"
+      ],
+      "note": "Annotation canonical covariance-matrix determinant form and phase-space rotation invariance (Eqs. 1-dagger-6-dagger) (symmCov_eq_centered_eq3dag)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.symmCov_comm",
+      "claims": [
+        "c001"
+      ],
+      "note": "Annotation canonical covariance-matrix determinant form and phase-space rotation invariance (Eqs. 1-dagger-6-dagger) (symmCov_comm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.symmCov_self",
+      "claims": [
+        "c001"
+      ],
+      "note": "Annotation canonical covariance-matrix determinant form and phase-space rotation invariance (Eqs. 1-dagger-6-dagger) (symmCov_self)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.schrodinger_shifted_bound",
+      "claims": [
+        "c002"
+      ],
+      "note": "Sec. 1 Schrodinger complete uncertainty relation, canonical bound, and covariance elimination (Eqs. 4-11) (schrodinger_shifted_bound)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.norm_inner_halfCommutator_eq",
+      "claims": [
+        "c002"
+      ],
+      "note": "Sec. 1 Schrodinger complete uncertainty relation, canonical bound, and covariance elimination (Eqs. 4-11) (norm_inner_halfCommutator_eq)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.schrodinger_uncertainty_eq9",
+      "claims": [
+        "c002"
+      ],
+      "note": "Schrodinger complete uncertainty relation Eq. (9)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.covMatrix_det_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Annotation canonical covariance-matrix determinant form and phase-space rotation invariance (Eqs. 1-dagger-6-dagger) (covMatrix_det_eq)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.schrodinger_canonical_det_eq6dag",
+      "claims": [
+        "c001"
+      ],
+      "note": "Canonical determinant form det(Cov) >= (1/4)|<[A,B]>|^2 (Eq. 6-dagger)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.phaseSpaceRotA_isSymmetric",
+      "claims": [
+        "c001"
+      ],
+      "note": "Annotation canonical covariance-matrix determinant form and phase-space rotation invariance (Eqs. 1-dagger-6-dagger) (phaseSpaceRotA_isSymmetric)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.phaseSpaceRotB_isSymmetric",
+      "claims": [
+        "c001"
+      ],
+      "note": "Annotation canonical covariance-matrix determinant form and phase-space rotation invariance (Eqs. 1-dagger-6-dagger) (phaseSpaceRotB_isSymmetric)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.commutator_phaseSpaceRot",
+      "claims": [
+        "c001"
+      ],
+      "note": "Annotation canonical covariance-matrix determinant form and phase-space rotation invariance (Eqs. 1-dagger-6-dagger) (commutator_phaseSpaceRot)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.variance_linear_comb",
+      "claims": [
+        "c001"
+      ],
+      "note": "Annotation canonical covariance-matrix determinant form and phase-space rotation invariance (Eqs. 1-dagger-6-dagger) (variance_linear_comb)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.symmCov_linear_comb",
+      "claims": [
+        "c001"
+      ],
+      "note": "Annotation canonical covariance-matrix determinant form and phase-space rotation invariance (Eqs. 1-dagger-6-dagger) (symmCov_linear_comb)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.covMatrix_det_phaseSpaceRot_invariant",
+      "claims": [
+        "c001"
+      ],
+      "note": "Invariance of det(Cov(A,B)) under phase-space rotations."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.heisenberg_product_not_rotation_invariant",
+      "claims": [
+        "c001"
+      ],
+      "note": "Explicit witness that Var(A) Var(B) is not invariant under phase-space rotations."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.norm_inner_commutator_canonical",
+      "claims": [
+        "c002"
+      ],
+      "note": "Sec. 1 Schrodinger complete uncertainty relation, canonical bound, and covariance elimination (Eqs. 4-11) (norm_inner_commutator_canonical)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.heisenberg_canonical_eq11",
+      "claims": [
+        "c002"
+      ],
+      "note": "Canonical Heisenberg uncertainty bound Eq. (11)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.heisenberg_saturation_implies_cov_zero",
+      "claims": [
+        "c002"
+      ],
+      "note": "Heisenberg saturation implies zero symmetric covariance."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.commutator_shift_right",
+      "claims": [
+        "c002"
+      ],
+      "note": "Sec. 1 Schrodinger complete uncertainty relation, canonical bound, and covariance elimination (Eqs. 4-11) (commutator_shift_right)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.commutator_shift_left",
+      "claims": [
+        "c002"
+      ],
+      "note": "Sec. 1 Schrodinger complete uncertainty relation, canonical bound, and covariance elimination (Eqs. 4-11) (commutator_shift_left)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.symmCov_shift_right",
+      "claims": [
+        "c002"
+      ],
+      "note": "Sec. 1 Schrodinger complete uncertainty relation, canonical bound, and covariance elimination (Eqs. 4-11) (symmCov_shift_right)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.symmCov_shift_left",
+      "claims": [
+        "c002"
+      ],
+      "note": "Sec. 1 Schrodinger complete uncertainty relation, canonical bound, and covariance elimination (Eqs. 4-11) (symmCov_shift_left)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.exists_canonical_shift_zero_cov",
+      "claims": [
+        "c002"
+      ],
+      "note": "Existence of a canonical shift eliminating covariance."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.freePosition_variance_expansion",
+      "claims": [
+        "c003"
+      ],
+      "note": "Sec. 2 free-particle minimal position spread and relativistic formula (Eqs. 12-16) (freePosition_variance_expansion)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.freePosition_variance_optimal_init",
+      "claims": [
+        "c003"
+      ],
+      "note": "Sec. 2 free-particle minimal position spread and relativistic formula (Eqs. 12-16) (freePosition_variance_optimal_init)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.freePosition_min_spread_eq13",
+      "claims": [
+        "c003"
+      ],
+      "note": "Minimal free-particle position spread Delta q >= sqrt(h t / (2 pi m)) (Eq. 13)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.freePosition_optimal_variance_double",
+      "claims": [
+        "c003"
+      ],
+      "note": "Optimal free-particle variance doubling at the minimizing initial spread."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.relativistic_min_spread_eq16",
+      "claims": [
+        "c003"
+      ],
+      "note": "Relativistic Lorentz-contracted minimal position spread Eq. (16)."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [
+    {
+      "target": "StrongSchrod16",
+      "kind": "related",
+      "locator": "Sec. 1",
+      "note": "Maccone-Pati / stronger Schrodinger uncertainty relations build directly on Eq. (9)."
+    },
+    {
+      "target": "SRsu2Ent07",
+      "kind": "related",
+      "locator": "Annotation",
+      "note": "Applies Schrodinger-Robertson covariance-matrix determinant invariance to su(2)/su(1,1) entanglement detection."
+    }
+  ],
+  "coverage_claims": {
+    "math": {
+      "rank": "B",
+      "target": "Complete Hilbert-space formalization of Schrodinger (1930) and the Angelow-Batoni (1999) annotation on bounded symmetric operators: covariance matrix and canonical determinant uncertainty relation (Eq. 6-dagger), phase-space rotation invariance (with counterexample for the Heisenberg product), operator product decomposition (Eq. 4), uncentered and centered Schrodinger uncertainty relations (Eqs. 7', 8, 9), canonical Heisenberg bound (Eq. 11), zero-covariance saturation corollary and canonical shift elimination; plus Sec. 2 free-particle minimal position spread Delta q >= sqrt(h t / (2 pi m)) (Eqs. 12-15) and relativistic Lorentz-contracted spread formula (Eq. 16).",
+      "boundary": "All mathematical results in the Annotation (Eqs. 1-dagger-6-dagger), Sec. 1 (Eqs. 4-11), and Sec. 2 (Eqs. 12-16) are proved in full for bounded symmetric operators H ->L[C] H on any complex inner product space; unbounded self-adjoint domain technicalities for canonical position/momentum operators remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.commutator_phaseSpaceRot",
+          "coverage": "full",
+          "note": "Annotation canonical covariance-matrix determinant form and phase-space rotation invariance (Eqs. 1-dagger-6-dagger) (commutator_phaseSpaceRot)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.commutator_shift_left",
+          "coverage": "full",
+          "note": "Sec. 1 Schrodinger complete uncertainty relation, canonical bound, and covariance elimination (Eqs. 4-11) (commutator_shift_left)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.commutator_shift_right",
+          "coverage": "full",
+          "note": "Sec. 1 Schrodinger complete uncertainty relation, canonical bound, and covariance elimination (Eqs. 4-11) (commutator_shift_right)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.covMatrix_det_eq",
+          "coverage": "full",
+          "note": "Annotation canonical covariance-matrix determinant form and phase-space rotation invariance (Eqs. 1-dagger-6-dagger) (covMatrix_det_eq)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.covMatrix_det_phaseSpaceRot_invariant",
+          "coverage": "full",
+          "note": "Invariance of det(Cov(A,B)) under phase-space rotations."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.exists_canonical_shift_zero_cov",
+          "coverage": "full",
+          "note": "Existence of a canonical shift eliminating covariance."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.expectVal_symmProduct_eq_re",
+          "coverage": "full",
+          "note": "Sec. 1 Schrodinger complete uncertainty relation, canonical bound, and covariance elimination (Eqs. 4-11) (expectVal_symmProduct_eq_re)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.freePosition_min_spread_eq13",
+          "coverage": "full",
+          "note": "Minimal free-particle position spread Delta q >= sqrt(h t / (2 pi m)) (Eq. 13)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.freePosition_optimal_variance_double",
+          "coverage": "full",
+          "note": "Optimal free-particle variance doubling at the minimizing initial spread."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.freePosition_variance_expansion",
+          "coverage": "full",
+          "note": "Sec. 2 free-particle minimal position spread and relativistic formula (Eqs. 12-16) (freePosition_variance_expansion)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.freePosition_variance_optimal_init",
+          "coverage": "full",
+          "note": "Sec. 2 free-particle minimal position spread and relativistic formula (Eqs. 12-16) (freePosition_variance_optimal_init)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.heisenberg_canonical_eq11",
+          "coverage": "full",
+          "note": "Canonical Heisenberg uncertainty bound Eq. (11)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.heisenberg_product_not_rotation_invariant",
+          "coverage": "full",
+          "note": "Explicit witness that Var(A) Var(B) is not invariant under phase-space rotations."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.heisenberg_saturation_implies_cov_zero",
+          "coverage": "full",
+          "note": "Heisenberg saturation implies zero symmetric covariance."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.inner_comp_split",
+          "coverage": "full",
+          "note": "Sec. 1 Schrodinger complete uncertainty relation, canonical bound, and covariance elimination (Eqs. 4-11) (inner_comp_split)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.inner_halfCommutator_re_zero",
+          "coverage": "full",
+          "note": "Sec. 1 Schrodinger complete uncertainty relation, canonical bound, and covariance elimination (Eqs. 4-11) (inner_halfCommutator_re_zero)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.norm_inner_commutator_canonical",
+          "coverage": "full",
+          "note": "Sec. 1 Schrodinger complete uncertainty relation, canonical bound, and covariance elimination (Eqs. 4-11) (norm_inner_commutator_canonical)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.norm_inner_halfCommutator_eq",
+          "coverage": "full",
+          "note": "Sec. 1 Schrodinger complete uncertainty relation, canonical bound, and covariance elimination (Eqs. 4-11) (norm_inner_halfCommutator_eq)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.operator_product_decomposition_eq4",
+          "coverage": "full",
+          "note": "Decomposition of A B into symmetric and antisymmetric parts (Eq. 4)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.phaseSpaceRotA_isSymmetric",
+          "coverage": "full",
+          "note": "Annotation canonical covariance-matrix determinant form and phase-space rotation invariance (Eqs. 1-dagger-6-dagger) (phaseSpaceRotA_isSymmetric)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.phaseSpaceRotB_isSymmetric",
+          "coverage": "full",
+          "note": "Annotation canonical covariance-matrix determinant form and phase-space rotation invariance (Eqs. 1-dagger-6-dagger) (phaseSpaceRotB_isSymmetric)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.relativistic_min_spread_eq16",
+          "coverage": "full",
+          "note": "Relativistic Lorentz-contracted minimal position spread Eq. (16)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.schrodinger_canonical_det_eq6dag",
+          "coverage": "full",
+          "note": "Canonical determinant form det(Cov) >= (1/4)|<[A,B]>|^2 (Eq. 6-dagger)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.schrodinger_shifted_bound",
+          "coverage": "full",
+          "note": "Sec. 1 Schrodinger complete uncertainty relation, canonical bound, and covariance elimination (Eqs. 4-11) (schrodinger_shifted_bound)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.schrodinger_uncertainty_eq9",
+          "coverage": "full",
+          "note": "Schrodinger complete uncertainty relation Eq. (9)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.symmCov_comm",
+          "coverage": "full",
+          "note": "Annotation canonical covariance-matrix determinant form and phase-space rotation invariance (Eqs. 1-dagger-6-dagger) (symmCov_comm)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.symmCov_eq_centered_eq3dag",
+          "coverage": "full",
+          "note": "Annotation canonical covariance-matrix determinant form and phase-space rotation invariance (Eqs. 1-dagger-6-dagger) (symmCov_eq_centered_eq3dag)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.symmCov_eq_qCov",
+          "coverage": "full",
+          "note": "Annotation canonical covariance-matrix determinant form and phase-space rotation invariance (Eqs. 1-dagger-6-dagger) (symmCov_eq_qCov)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.symmCov_linear_comb",
+          "coverage": "full",
+          "note": "Annotation canonical covariance-matrix determinant form and phase-space rotation invariance (Eqs. 1-dagger-6-dagger) (symmCov_linear_comb)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.symmCov_self",
+          "coverage": "full",
+          "note": "Annotation canonical covariance-matrix determinant form and phase-space rotation invariance (Eqs. 1-dagger-6-dagger) (symmCov_self)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.symmCov_shift_left",
+          "coverage": "full",
+          "note": "Sec. 1 Schrodinger complete uncertainty relation, canonical bound, and covariance elimination (Eqs. 4-11) (symmCov_shift_left)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.symmCov_shift_right",
+          "coverage": "full",
+          "note": "Sec. 1 Schrodinger complete uncertainty relation, canonical bound, and covariance elimination (Eqs. 4-11) (symmCov_shift_right)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.symmProduct_isSymmetric",
+          "coverage": "full",
+          "note": "Sec. 1 Schrodinger complete uncertainty relation, canonical bound, and covariance elimination (Eqs. 4-11) (symmProduct_isSymmetric)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.uncentered_schrodinger_eq7p",
+          "coverage": "full",
+          "note": "Sec. 1 Schrodinger complete uncertainty relation, canonical bound, and covariance elimination (Eqs. 4-11) (uncentered_schrodinger_eq7p)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.uncentered_schrodinger_eq8",
+          "coverage": "full",
+          "note": "Sec. 1 Schrodinger complete uncertainty relation, canonical bound, and covariance elimination (Eqs. 4-11) (uncentered_schrodinger_eq8)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SchrodingerUR30.variance_linear_comb",
+          "coverage": "full",
+          "note": "Annotation canonical covariance-matrix determinant form and phase-space rotation invariance (Eqs. 1-dagger-6-dagger) (variance_linear_comb)."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No asymptotic scaling claims appear in the paper."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "b6afbe93a0f2bdf5006cfe44e879e0e9e73e6ff5"
+  }
+}

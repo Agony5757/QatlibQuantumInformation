@@ -1,0 +1,417 @@
+{
+  "doi": "10.1103/physrevlett.106.110506",
+  "id": "SmoothEUR11",
+  "cite_key": "SmoothEUR11",
+  "title": "The Uncertainty Relation for Smooth Entropies",
+  "authors": [
+    "Marco Tomamichel",
+    "Renato Renner"
+  ],
+  "year": "2011",
+  "arxiv_id": "1009.2015",
+  "venue": "Phys. Rev. Lett. 106, 110506 (2011)",
+  "summary": "Unconditionally proves the finite-dimensional POVM Stinespring dilation, the core operator inequality Eqs. (8)-(11), exact pure-state Theorem 1 (Eqs. 6-7), and the memoryless POVM Renyi (infinity, 1/2) uncertainty relation; derives general mixed-state epsilon-smooth Theorem 1 (Eq. 4) and the BB84 finite-key bound (Eqs. 12-14) from an explicit SmoothEntropyFramework interface.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/1009.2015v3",
+    "version": "v3",
+    "sha256": "bdca1006c2f7f684133b531f8201985d74f87954358dbcc3f245e1a2b694783c"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "p. 2, Stinespring dilations and partial trace",
+      "statement": "Sub-normalized states, partial trace monotonicity and trace preservation, POVM Stinespring isometries U, V (U^dagger U = I = V^dagger V), partial isometry W = U V^dagger satisfying W V = U, and post-measurement recovery Tr_{X'A}(U rho_{AB} U^dagger) = rho_{XB}.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Theorem 1 (pure epsilon = 0 case), Eqs. (6)-(11)",
+      "statement": "For any two POVMs M, N with overlap c > 0 and any positive semidefinite sigma_{Z'AB}, Tr_{X'A}(W (I_Z otimes sigma_{Z'AB}) W^dagger) <= c (I_X otimes sigma_B) (Eqs. 10-11), implying the min-entropy implication Eq. (8) and H_min(X|B)_rho + (-H_min(Z|Z'AB)_rho) >= q (Eqs. 6-7) unconditionally without extra assumptions.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "p. 2, memoryless Renyi (infinity, 1/2) bound",
+      "statement": "For any density matrix rho and any two POVMs M, N with overlap c > 0, p_x <= c (sum_z sqrt(q_z))^2 and hence H_infinity(X) + H_{1/2}(Z) >= log_2(1/c), generalizing Maassen-Uffink to arbitrary mixed states and POVMs.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Theorem 1 (Eq. 4) and QKD corollary (Eqs. 12-14)",
+      "statement": "Under the SmoothEntropyFramework axioms (duality H_max^eps = -H_min^eps, data processing, Uhlmann/purified-distance smoothing contraction), any tripartite state rho_{ABC} satisfies H_min^eps(X|B) + H_max^eps(Z|C) >= q (Eq. 4), and BB84 (c = 1/2, q = 1) yields the finite-key secret length lower bound Eqs. (12)-(14).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Unconditional purified-distance smoothing construction and general QKD noise discussion",
+      "statement": "Constructing SmoothEntropyFramework unconditionally from purified distance on general finite-dimensional sub-states and full experimental QKD protocol discussion beyond Eqs. (12)-(14).",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.rpow_neg_qBound",
+      "claims": [
+        "c001"
+      ],
+      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (rpow_neg_qBound)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.rpow_neg_add_qBound",
+      "claims": [
+        "c001"
+      ],
+      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (rpow_neg_add_qBound)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.partialTraceLeftMat_isHermitian",
+      "claims": [
+        "c001"
+      ],
+      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (partialTraceLeftMat_isHermitian)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.partialTraceLeftMat_posSemidef",
+      "claims": [
+        "c001"
+      ],
+      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (partialTraceLeftMat_posSemidef)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.partialTraceLeft_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (partialTraceLeft_nonneg)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.partialTraceLeft_trace",
+      "claims": [
+        "c001"
+      ],
+      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (partialTraceLeft_trace)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.stinespringU_isometry",
+      "claims": [
+        "c001"
+      ],
+      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (stinespringU_isometry)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.stinespringV_isometry",
+      "claims": [
+        "c001"
+      ],
+      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (stinespringV_isometry)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.partialIsomW_mul_V",
+      "claims": [
+        "c001"
+      ],
+      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (partialIsomW_mul_V)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.partialIsomW_apply",
+      "claims": [
+        "c001"
+      ],
+      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (partialIsomW_apply)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.traceX'AMat_isHermitian",
+      "claims": [
+        "c001"
+      ],
+      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (traceX'AMat_isHermitian)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.traceX'AMat_posSemidef",
+      "claims": [
+        "c001"
+      ],
+      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (traceX'AMat_posSemidef)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.traceX'A_conjU_eq_postMeasCQ",
+      "claims": [
+        "c001"
+      ],
+      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (traceX'A_conjU_eq_postMeasCQ)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.eq10_trace_W_idZ_sigma",
+      "claims": [
+        "c002"
+      ],
+      "note": "Exact partial trace identity Eq. (10) for Tr_{X'A}(W (I_Z otimes sigma) W^dagger)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.eq11_operator_bound",
+      "claims": [
+        "c002"
+      ],
+      "note": "Core operator inequality Eq. (11): c (I_X otimes sigma_B) - Tr_{X'A}(W (I_Z otimes sigma) W^dagger) >= 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.eq8_min_entropy_implication",
+      "claims": [
+        "c002"
+      ],
+      "note": "Min-entropy operator implication Eq. (8)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.theorem1_pure_exact_eq6_7",
+      "claims": [
+        "c002"
+      ],
+      "note": "Theorem 1 exact epsilon = 0 pure-state form (Eqs. 6-7)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.memoryless_renyi_inf_half_prob",
+      "claims": [
+        "c003"
+      ],
+      "note": "Memoryless POVM probability bound p_x <= c (sum_z sqrt(q_z))^2 (p. 2)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.memoryless_renyi_inf_half_eq_p2",
+      "claims": [
+        "c003"
+      ],
+      "note": "Memoryless POVM Renyi (infinity, 1/2) entropic uncertainty relation (p. 2)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.theorem1_smooth_mixed_eq4",
+      "claims": [
+        "c004"
+      ],
+      "note": "Theorem 1 general mixed-state epsilon-smooth uncertainty relation Eq. (4)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.bb84_secret_key_length_eq12_14",
+      "claims": [
+        "c004"
+      ],
+      "note": "BB84 secret key length lower bound Eqs. (12)-(14)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.bb84_qBound_eq_one",
+      "claims": [
+        "c004"
+      ],
+      "note": "Exact complementarity q = log_2(1/(1/2)) = 1 for BB84."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.SmoothEntropyFramework.exists_smooth_purified_witness",
+      "claims": [
+        "c004"
+      ],
+      "note": "Mixed-state epsilon-smooth Theorem 1 (Eq. 4) and BB84 key-length bound (Eqs. 12-14) (structure field SmoothEntropyFramework.exists_smooth_purified_witness)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.SmoothEntropyFramework.le_smoothHmin_of_close",
+      "claims": [
+        "c004"
+      ],
+      "note": "Mixed-state epsilon-smooth Theorem 1 (Eq. 4) and BB84 key-length bound (Eqs. 12-14) (structure field SmoothEntropyFramework.le_smoothHmin_of_close)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.SubState.nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (structure field SubState.nonneg)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.SubState.tr_le_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (structure field SubState.tr_le_one)."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [
+    {
+      "target": "RenyiEUR06",
+      "kind": "extends",
+      "locator": "p. 2",
+      "note": "Extends Maassen-Uffink / Renyi entropic uncertainty relations to POVMs and quantum side information."
+    },
+    {
+      "target": "UnivMemEUR13",
+      "kind": "related",
+      "locator": "Theorem 1",
+      "note": "Companion smooth/quantum-memory entropic uncertainty framework."
+    }
+  ],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Finite-dimensional POVM Stinespring isometries U, V and partial isometry W = U V^dagger recovering post-measurement classical-quantum states; unconditional proofs of the core operator inequality Eqs. (8)-(11) (Tr_{X'A}(W (I_Z otimes sigma) W^dagger) <= c I_X otimes sigma_B), the exact epsilon = 0 pure-state min-entropy uncertainty relation Theorem 1 (Eqs. 6-7), and the memoryless POVM Renyi (infinity, 1/2) bound (p. 2); plus general mixed-state epsilon-smooth Theorem 1 (Eq. 4) and BB84 finite-key length corollary (Eqs. 12-14) over an explicit SmoothEntropyFramework interface.",
+      "boundary": "The core finite-dimensional Stinespring operator inequality Eqs. (8)-(11), exact pure-state Theorem 1 (Eqs. 6-7), and memoryless POVM Renyi (infinity, 1/2) bound are proved unconditionally; general mixed-state epsilon-smoothing (Eq. 4) and BB84 key length (Eqs. 12-14) are proved relative to the explicit SmoothEntropyFramework axioms (purified-distance contraction, Uhlmann extension, smooth min/max duality, and data processing).",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.SmoothEntropyFramework.exists_smooth_purified_witness",
+          "coverage": "restricted",
+          "note": "Mixed-state epsilon-smooth Theorem 1 (Eq. 4) and BB84 key-length bound (Eqs. 12-14) (structure field SmoothEntropyFramework.exists_smooth_purified_witness)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.SmoothEntropyFramework.le_smoothHmin_of_close",
+          "coverage": "restricted",
+          "note": "Mixed-state epsilon-smooth Theorem 1 (Eq. 4) and BB84 key-length bound (Eqs. 12-14) (structure field SmoothEntropyFramework.le_smoothHmin_of_close)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.SubState.nonneg",
+          "coverage": "full",
+          "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (structure field SubState.nonneg)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.SubState.tr_le_one",
+          "coverage": "full",
+          "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (structure field SubState.tr_le_one)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.bb84_qBound_eq_one",
+          "coverage": "restricted",
+          "note": "Exact complementarity q = log_2(1/(1/2)) = 1 for BB84."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.bb84_secret_key_length_eq12_14",
+          "coverage": "restricted",
+          "note": "BB84 secret key length lower bound Eqs. (12)-(14)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.eq10_trace_W_idZ_sigma",
+          "coverage": "full",
+          "note": "Exact partial trace identity Eq. (10) for Tr_{X'A}(W (I_Z otimes sigma) W^dagger)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.eq11_operator_bound",
+          "coverage": "full",
+          "note": "Core operator inequality Eq. (11): c (I_X otimes sigma_B) - Tr_{X'A}(W (I_Z otimes sigma) W^dagger) >= 0."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.eq8_min_entropy_implication",
+          "coverage": "full",
+          "note": "Min-entropy operator implication Eq. (8)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.memoryless_renyi_inf_half_eq_p2",
+          "coverage": "full",
+          "note": "Memoryless POVM Renyi (infinity, 1/2) entropic uncertainty relation (p. 2)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.memoryless_renyi_inf_half_prob",
+          "coverage": "full",
+          "note": "Memoryless POVM probability bound p_x <= c (sum_z sqrt(q_z))^2 (p. 2)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.partialIsomW_apply",
+          "coverage": "full",
+          "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (partialIsomW_apply)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.partialIsomW_mul_V",
+          "coverage": "full",
+          "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (partialIsomW_mul_V)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.partialTraceLeftMat_isHermitian",
+          "coverage": "full",
+          "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (partialTraceLeftMat_isHermitian)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.partialTraceLeftMat_posSemidef",
+          "coverage": "full",
+          "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (partialTraceLeftMat_posSemidef)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.partialTraceLeft_nonneg",
+          "coverage": "full",
+          "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (partialTraceLeft_nonneg)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.partialTraceLeft_trace",
+          "coverage": "full",
+          "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (partialTraceLeft_trace)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.rpow_neg_add_qBound",
+          "coverage": "full",
+          "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (rpow_neg_add_qBound)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.rpow_neg_qBound",
+          "coverage": "full",
+          "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (rpow_neg_qBound)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.stinespringU_isometry",
+          "coverage": "full",
+          "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (stinespringU_isometry)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.stinespringV_isometry",
+          "coverage": "full",
+          "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (stinespringV_isometry)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.theorem1_pure_exact_eq6_7",
+          "coverage": "full",
+          "note": "Theorem 1 exact epsilon = 0 pure-state form (Eqs. 6-7)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.theorem1_smooth_mixed_eq4",
+          "coverage": "restricted",
+          "note": "Theorem 1 general mixed-state epsilon-smooth uncertainty relation Eq. (4)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.traceX'AMat_isHermitian",
+          "coverage": "full",
+          "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (traceX'AMat_isHermitian)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.traceX'AMat_posSemidef",
+          "coverage": "full",
+          "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (traceX'AMat_posSemidef)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SmoothEUR11.traceX'A_conjU_eq_postMeasCQ",
+          "coverage": "full",
+          "note": "Stinespring isometries U, V, partial isometry W = U V^dagger, and partial trace recovery (p. 2) (traceX'A_conjU_eq_postMeasCQ)."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No asymptotic scaling claims appear in the paper."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "b6afbe93a0f2bdf5006cfe44e879e0e9e73e6ff5"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "paper_id": "HeisRevisit14",
+  "source_sha256": "aa0da19119d41c1cffcc91c59ab4fbc646ff7ae803428ab328c2d0f5e88fa341",
+  "library_commit": "b6afbe93a0f2bdf5006cfe44e879e0e9e73e6ff5",
+  "dimensions": {
+    "math": {
+      "target": "Complete Hilbert-space formalization of Fujikawa (2014) for bounded symmetric operators: polarization identity (Eq. 1.9) yielding unbiased cross-expectation vanishing (Eq. 1.8), variance splitting (Eq. 1.10), and Arthurs-Kelly joint measurement bound (Eq. 1.13); unified derivation from Robertson's relation of unbiased error-error (Eq. 2.2), universal Ozawa (Eqs. 2.6, 2.10), universal Fujikawa-Heisenberg (Eqs. 2.7, 2.11, 2.17-2.18), conditional naive EDR (Eq. 2.12), and modified Arthurs-Kelly comparison (Eqs. 2.19-2.20); precise measurement violation of naive EDR (Eq. 2.16 & spin witness) and Sec. 3 algebraic inconsistency between precise measurements and unbiasedness (Eqs. 3.5-3.6).",
+      "boundary": "All mathematical theorems in Secs. 1-3 (Eqs. 1.8-1.13, 2.1-2.20, 3.5-3.6) are proved in full for bounded symmetric operators H ->L[C] H on any complex inner product space; unbounded operator domain issues and physical modeling of neutron-spin apparatus remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.HeisRevisit14.rmsErr_nonneg": {
+              "coverage": "full",
+              "note": "Unbiased measurement polarization identity, variance splitting, and Arthurs-Kelly relation (Sec. 1) (rmsErr_nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.HeisRevisit14.rmsDisturb_nonneg": {
+              "coverage": "full",
+              "note": "Unbiased measurement polarization identity, variance splitting, and Arthurs-Kelly relation (Sec. 1) (rmsDisturb_nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.HeisRevisit14.sub_isSymmetric": {
+              "coverage": "full",
+              "note": "Unbiased measurement polarization identity, variance splitting, and Arthurs-Kelly relation (Sec. 1) (sub_isSymmetric)."
+            },
+            "QatlibQuantumInformation.Papers.HeisRevisit14.rmsErr_sq_eq_variance_add_sq": {
+              "coverage": "full",
+              "note": "Unbiased measurement polarization identity, variance splitting, and Arthurs-Kelly relation (Sec. 1) (rmsErr_sq_eq_variance_add_sq)."
+            },
+            "QatlibQuantumInformation.Papers.HeisRevisit14.stdDev_sub_le_rmsErr": {
+              "coverage": "full",
+              "note": "Unbiased measurement polarization identity, variance splitting, and Arthurs-Kelly relation (Sec. 1) (stdDev_sub_le_rmsErr)."
+            },
+            "QatlibQuantumInformation.Papers.HeisRevisit14.stdDev_sub_le_rmsDisturb": {
+              "coverage": "full",
+              "note": "Unbiased measurement polarization identity, variance splitting, and Arthurs-Kelly relation (Sec. 1) (stdDev_sub_le_rmsDisturb)."
+            },
+            "QatlibQuantumInformation.Papers.HeisRevisit14.rmsErr_eq_stdDev_of_expect_zero": {
+              "coverage": "full",
+              "note": "Unbiased measurement polarization identity, variance splitting, and Arthurs-Kelly relation (Sec. 1) (rmsErr_eq_stdDev_of_expect_zero)."
+            },
+            "QatlibQuantumInformation.Papers.HeisRevisit14.polarization_identity_eq1_9": {
+              "coverage": "full",
+              "note": "Polarization identity Eq. (1.9) for sesquilinear expectation forms."
+            },
+            "QatlibQuantumInformation.Papers.HeisRevisit14.unbiased_offdiag_zero": {
+              "coverage": "full",
+              "note": "Unbiased measurement polarization identity, variance splitting, and Arthurs-Kelly relation (Sec. 1) (unbiased_offdiag_zero)."
+            },
+            "QatlibQuantumInformation.Papers.HeisRevisit14.unbiased_cross_eq1_8": {
+              "coverage": "full",
+              "note": "Vanishing cross-expectation Eq. (1.8) from universal unbiasedness."
+            },
+            "QatlibQuantumInformation.Papers.HeisRevisit14.unbiased_variance_split_eq1_10": {
+              "coverage": "full",
+              "note": "Variance splitting sigma(M^out)^2 = sigma(M^out - A)^2 + sigma(A)^2 (Eq. 1.10)."
+            },
+            "QatlibQuantumInformation.Papers.HeisRevisit14.arthurs_kelly_algebra": {
+              "coverage": "full",
+              "note": "Unbiased measurement polarization identity, variance splitting, and Arthurs-Kelly relation (Sec. 1) (arthurs_kelly_algebra)."
+            },
+            "QatlibQuantumInformation.Papers.HeisRevisit14.arthurs_kelly_eq1_13": {
+              "coverage": "full",
+              "note": "Arthurs-Kelly joint measurement relation Eq. (1.13)."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.HeisRevisit14.commutator_diff_identity": {
+              "coverage": "full",
+              "note": "Unified derivation of universal Ozawa, Fujikawa-Heisenberg, and modified Arthurs-Kelly bounds (Sec. 2) (commutator_diff_identity)."
+            },
+            "QatlibQuantumInformation.Papers.HeisRevisit14.unbiased_error_error_eq2_2": {
+              "coverage": "full",
+              "note": "Unified derivation of universal Ozawa, Fujikawa-Heisenberg, and modified Arthurs-Kelly bounds (Sec. 2) (unbiased_error_error_eq2_2)."
+            },
+            "QatlibQuantumInformation.Papers.HeisRevisit14.robertson_triangle_eq2_4": {
+              "coverage": "full",
+              "note": "Unified derivation of universal Ozawa, Fujikawa-Heisenberg, and modified Arthurs-Kelly bounds (Sec. 2) (robertson_triangle_eq2_4)."
+            },
+            "QatlibQuantumInformation.Papers.HeisRevisit14.universal_ozawa_stdDev_eq2_6": {
+              "coverage": "full",
+              "note": "Unified derivation of universal Ozawa, Fujikawa-Heisenberg, and modified Arthurs-Kelly bounds (Sec. 2) (universal_ozawa_stdDev_eq2_6)."
+            },
+            "QatlibQuantumInformation.Papers.HeisRevisit14.universal_factored_stdDev_eq2_7": {
+              "coverage": "full",
+              "note": "Unified derivation of universal Ozawa, Fujikawa-Heisenberg, and modified Arthurs-Kelly bounds (Sec. 2) (universal_factored_stdDev_eq2_7)."
+            },
+            "QatlibQuantumInformation.Papers.HeisRevisit14.universal_ozawa_eq2_10": {
+              "coverage": "full",
+              "note": "Universal Ozawa error-disturbance relation Eq. (2.10)."
+            },
+            "QatlibQuantumInformation.Papers.HeisRevisit14.universal_heisenberg_fujikawa_eq2_11": {
+              "coverage": "full",
+              "note": "Universal Fujikawa-Heisenberg relation Eq. (2.11)."
+            },
+            "QatlibQuantumInformation.Papers.HeisRevisit14.conditional_naive_edr_eq2_12": {
+              "coverage": "full",
+              "note": "Conditional naive error-disturbance relation Eq. (2.12)."
+            },
+            "QatlibQuantumInformation.Papers.HeisRevisit14.modified_ak_le_fujikawa_eq2_20": {
+              "coverage": "full",
+              "note": "Exact inequality comparing modified Arthurs-Kelly and Fujikawa bounds (Eq. 2.20)."
+            },
+            "QatlibQuantumInformation.Papers.HeisRevisit14.modified_arthurs_kelly_eq2_19": {
+              "coverage": "full",
+              "note": "Modified Arthurs-Kelly bound Eq. (2.19)."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.HeisRevisit14.precise_measurement_properties_eq2_16": {
+              "coverage": "full",
+              "note": "Precise-measurement properties, spin violation of naive EDR, and Sec. 3 inconsistency with unbiasedness (precise_measurement_properties_eq2_16)."
+            },
+            "QatlibQuantumInformation.Papers.HeisRevisit14.spin_witness_violates_naive_edr": {
+              "coverage": "full",
+              "note": "Explicit spin-1/2 witness violating naive error-disturbance relation."
+            },
+            "QatlibQuantumInformation.Papers.HeisRevisit14.precise_unbiased_joint_inconsistency_eq3_5": {
+              "coverage": "full",
+              "note": "Precise-measurement properties, spin violation of naive EDR, and Sec. 3 inconsistency with unbiasedness (precise_unbiased_joint_inconsistency_eq3_5)."
+            },
+            "QatlibQuantumInformation.Papers.HeisRevisit14.no_precise_and_unbiased_joint": {
+              "coverage": "full",
+              "note": "Algebraic incompatibility of precise measurement and unbiased joint measurement (Eq. 3.5)."
+            },
+            "QatlibQuantumInformation.Papers.HeisRevisit14.precise_unbiased_disturb_inconsistency_eq3_6": {
+              "coverage": "full",
+              "note": "Precise-measurement properties, spin violation of naive EDR, and Sec. 3 inconsistency with unbiasedness (precise_unbiased_disturb_inconsistency_eq3_6)."
+            },
+            "QatlibQuantumInformation.Papers.HeisRevisit14.no_precise_and_unbiased_disturb": {
+              "coverage": "full",
+              "note": "Algebraic incompatibility of precise measurement and unbiased disturbance (Eq. 3.6)."
+            }
+          }
+        },
+        "c004": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "No asymptotic scaling claims appear in the paper."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  }
+}

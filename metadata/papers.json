@@ -221,6 +221,26 @@
     "title": "Uncertainty Relation for the Discrete Fourier Transform",
     "year": "2008"
   },
+  "DIIncomp21": {
+    "arxiv_id": "2010.08456",
+    "authors": [
+      "Shin-Liang Chen",
+      "Nikolai Miklin",
+      "Costantino Budroni",
+      "Yueh-Nan Chen"
+    ],
+    "cited_by": [],
+    "claims": 5,
+    "doi": "10.1103/physrevresearch.3.023143",
+    "file": "metadata/papers/DIIncomp21.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.DIIncomp21.DIIncompatibility"
+    ],
+    "supplemental_results": 0,
+    "theorems": 71,
+    "title": "Device-independent quantification of measurement incompatibility",
+    "year": "2021"
+  },
   "DesignEUR23": {
     "arxiv_id": "2312.09765",
     "authors": [
@@ -315,6 +335,22 @@
     "title": "Fine-grained lower limit of entropic uncertainty in the presence of quantum memory",
     "year": "2013"
   },
+  "FourObsUR25": {
+    "arxiv_id": "2512.24950",
+    "authors": [
+      "Minyi Huang"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "file": "metadata/papers/FourObsUR25.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.FourObsUR25.FourObservableUR"
+    ],
+    "supplemental_results": 0,
+    "theorems": 29,
+    "title": "An uncertainty relation in the case of four observables",
+    "year": "2026"
+  },
   "GPTEUR20": {
     "arxiv_id": "2006.05671",
     "authors": [
@@ -386,6 +422,23 @@
     "theorems": 57,
     "title": "Geometric Optimization over Quantum State Spaces: Tight Uncertainty Relations and Resource Certification",
     "year": "2026"
+  },
+  "HeisRevisit14": {
+    "arxiv_id": "1312.7530",
+    "authors": [
+      "Kazuo Fujikawa"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "doi": "10.1142/s0217751x1450016x",
+    "file": "metadata/papers/HeisRevisit14.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.HeisRevisit14.HeisenbergRevisited"
+    ],
+    "supplemental_results": 0,
+    "theorems": 29,
+    "title": "Heisenberg Uncertainty Relation Revisited",
+    "year": "2014"
   },
   "HighOrderEUR07": {
     "arxiv_id": "quant-ph/0612014",
@@ -592,6 +645,26 @@
     "theorems": 28,
     "title": "Joint measurability structures realizable with qubit measurements: incompatibility via marginal surgery",
     "year": "2020"
+  },
+  "MetricSkewUR23": {
+    "arxiv_id": "2203.01109",
+    "authors": [
+      "Qing-Hua Zhang",
+      "Jing-Feng Wu",
+      "Xiaoyu Ma",
+      "Shao-Ming Fei"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "doi": "10.1007/s11128-023-03865-x",
+    "file": "metadata/papers/MetricSkewUR23.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.MetricSkewUR23.MetricSkewUR"
+    ],
+    "supplemental_results": 0,
+    "theorems": 37,
+    "title": "A note on uncertainty relations of metric-adjusted skew information",
+    "year": "2023"
   },
   "MetricUR13": {
     "arxiv_id": "1010.3007",
@@ -924,6 +997,27 @@
     "title": "Entanglement condition via su(2) and su(1,1) algebra using Schrödinger-Robertson uncertainty relation",
     "year": "2007"
   },
+  "SchrodingerUR30": {
+    "arxiv_id": "quant-ph/9903100",
+    "authors": [
+      "Erwin Schrödinger",
+      "A. Angelow",
+      "M.-C. Batoni"
+    ],
+    "cited_by": [
+      "FourObsUR25",
+      "HeisRevisit14"
+    ],
+    "claims": 4,
+    "file": "metadata/papers/SchrodingerUR30.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.SchrodingerUR30.SchrodingerUR"
+    ],
+    "supplemental_results": 0,
+    "theorems": 36,
+    "title": "About Heisenberg Uncertainty Relation (by E.Schrodinger)",
+    "year": "1999"
+  },
   "SkewInfoUR24": {
     "arxiv_id": "2402.03159",
     "authors": [
@@ -940,6 +1034,24 @@
     "theorems": 34,
     "title": "State-dependent and state-independent uncertainty relations for skew information and standard deviation",
     "year": "2024"
+  },
+  "SmoothEUR11": {
+    "arxiv_id": "1009.2015",
+    "authors": [
+      "Marco Tomamichel",
+      "Renato Renner"
+    ],
+    "cited_by": [],
+    "claims": 5,
+    "doi": "10.1103/physrevlett.106.110506",
+    "file": "metadata/papers/SmoothEUR11.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.SmoothEUR11.SmoothEntropyUR"
+    ],
+    "supplemental_results": 0,
+    "theorems": 26,
+    "title": "The Uncertainty Relation for Smooth Entropies",
+    "year": "2011"
   },
   "StabilizerEUR12": {
     "arxiv_id": "1103.2316",
