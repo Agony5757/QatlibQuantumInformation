@@ -1,0 +1,164 @@
+{
+  "paper_id": "FourObsUR25",
+  "source_sha256": "f98501b940303b3501ffb498acb6683f913216a41757eced8a31fe1588458237",
+  "library_commit": "b6afbe93a0f2bdf5006cfe44e879e0e9e73e6ff5",
+  "dimensions": {
+    "math": {
+      "target": "Matrix-theoretic derivation of the four-observable sum uncertainty relation (Eqs. 4-11) via the 2x2 block operator R, R R^dagger >= 0, product-state expansion rho = mu otimes nu, Cauchy-Schwarz, and RMS; unified Sec. III specializations to two-observable Robertson (Eqs. 12-14) and three-observable sum/product bounds (Eqs. 2-3); and Sec. IV non-commuting tightness witness saturating 1/sqrt(3), proof of k_4 < 1/sqrt(3) with confirmation of the p. 3 un-absoluted sum erratum, and exact Fig. 1 mixed-state family.",
+      "boundary": "All matrix-theoretic derivations in Secs. II-IV (Eqs. 2-17, tightness witness, p. 3 erratum confirmation, and Fig. 1 analytical family) are proved unconditionally for finite-dimensional Hermitian matrices; graphical comparisons with external four-observable bounds remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.FourObsUR25.obsVar_zero": {
+              "coverage": "full",
+              "note": "Block-operator matrix proof of the four-observable uncertainty relation (Eqs. 4-11) (obsVar_zero)."
+            },
+            "QatlibQuantumInformation.Papers.FourObsUR25.comm_centered": {
+              "coverage": "full",
+              "note": "Block-operator matrix proof of the four-observable uncertainty relation (Eqs. 4-11) (comm_centered)."
+            },
+            "QatlibQuantumInformation.Papers.FourObsUR25.centered_isHermitian": {
+              "coverage": "full",
+              "note": "Block-operator matrix proof of the four-observable uncertainty relation (Eqs. 4-11) (centered_isHermitian)."
+            },
+            "QatlibQuantumInformation.Papers.FourObsUR25.expVal_eq_ofReal": {
+              "coverage": "full",
+              "note": "Block-operator matrix proof of the four-observable uncertainty relation (Eqs. 4-11) (expVal_eq_ofReal)."
+            },
+            "QatlibQuantumInformation.Papers.FourObsUR25.trace_centered_sq_eq_obsVar": {
+              "coverage": "full",
+              "note": "Block-operator matrix proof of the four-observable uncertainty relation (Eqs. 4-11) (trace_centered_sq_eq_obsVar)."
+            },
+            "QatlibQuantumInformation.Papers.FourObsUR25.expVal_comm_re_zero": {
+              "coverage": "full",
+              "note": "Block-operator matrix proof of the four-observable uncertainty relation (Eqs. 4-11) (expVal_comm_re_zero)."
+            },
+            "QatlibQuantumInformation.Papers.FourObsUR25.ancillaMu_herm": {
+              "coverage": "full",
+              "note": "Block-operator matrix proof of the four-observable uncertainty relation (Eqs. 4-11) (ancillaMu_herm)."
+            },
+            "QatlibQuantumInformation.Papers.FourObsUR25.ancillaMu_posSemidef": {
+              "coverage": "full",
+              "note": "Block-operator matrix proof of the four-observable uncertainty relation (Eqs. 4-11) (ancillaMu_posSemidef)."
+            },
+            "QatlibQuantumInformation.Papers.FourObsUR25.trace_kronecker_RR_nonneg": {
+              "coverage": "full",
+              "note": "Block-operator matrix proof of the four-observable uncertainty relation (Eqs. 4-11) (trace_kronecker_RR_nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.FourObsUR25.trace_prod_blockR_eq5": {
+              "coverage": "full",
+              "note": "Exact product-state trace identity Tr((mu otimes nu)(R R^dagger)) (Eq. 5)."
+            },
+            "QatlibQuantumInformation.Papers.FourObsUR25.four_obs_euclid_bound_eq10": {
+              "coverage": "full",
+              "note": "Euclidean four-observable uncertainty bound Eq. (10)."
+            },
+            "QatlibQuantumInformation.Papers.FourObsUR25.four_obs_uncertainty_eq11": {
+              "coverage": "full",
+              "note": "Main four-observable sum uncertainty relation Eq. (11) with constant 1/sqrt(3)."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.FourObsUR25.two_obs_second_moment_eq12": {
+              "coverage": "full",
+              "note": "Unified Sec. III specialization to two- and three-observable uncertainty relations (Eqs. 2-3, 12-14) (two_obs_second_moment_eq12)."
+            },
+            "QatlibQuantumInformation.Papers.FourObsUR25.two_obs_var_sum_eq13": {
+              "coverage": "full",
+              "note": "Unified Sec. III specialization to two- and three-observable uncertainty relations (Eqs. 2-3, 12-14) (two_obs_var_sum_eq13)."
+            },
+            "QatlibQuantumInformation.Papers.FourObsUR25.obsVar_nonneg": {
+              "coverage": "full",
+              "note": "Unified Sec. III specialization to two- and three-observable uncertainty relations (Eqs. 2-3, 12-14) (obsVar_nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.FourObsUR25.robertson_from_four_obs_eq14": {
+              "coverage": "full",
+              "note": "Robertson uncertainty relation recovered from Eq. (11) (Eq. 14)."
+            },
+            "QatlibQuantumInformation.Papers.FourObsUR25.three_obs_sum_eq3": {
+              "coverage": "full",
+              "note": "Three-observable sum uncertainty relation Eq. (3)."
+            },
+            "QatlibQuantumInformation.Papers.FourObsUR25.three_obs_prod_eq2": {
+              "coverage": "full",
+              "note": "Three-observable product uncertainty relation Eq. (2)."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.FourObsUR25.tightObs_isHermitian": {
+              "coverage": "full",
+              "note": "Sec. IV tightness witness, Eq. (17) strict k_4 < 1/sqrt(3) with erratum witness, and Fig. 1 family (tightObs_isHermitian)."
+            },
+            "QatlibQuantumInformation.Papers.FourObsUR25.ket0Mat_herm": {
+              "coverage": "full",
+              "note": "Sec. IV tightness witness, Eq. (17) strict k_4 < 1/sqrt(3) with erratum witness, and Fig. 1 family (ket0Mat_herm)."
+            },
+            "QatlibQuantumInformation.Papers.FourObsUR25.ket0Mat_posSemidef": {
+              "coverage": "full",
+              "note": "Sec. IV tightness witness, Eq. (17) strict k_4 < 1/sqrt(3) with erratum witness, and Fig. 1 family (ket0Mat_posSemidef)."
+            },
+            "QatlibQuantumInformation.Papers.FourObsUR25.expVal_ket0": {
+              "coverage": "full",
+              "note": "Sec. IV tightness witness, Eq. (17) strict k_4 < 1/sqrt(3) with erratum witness, and Fig. 1 family (expVal_ket0)."
+            },
+            "QatlibQuantumInformation.Papers.FourObsUR25.eq11_tightness_witness": {
+              "coverage": "full",
+              "note": "Explicit non-commuting 2x2 observables saturating 1/sqrt(3) in Eq. (11)."
+            },
+            "QatlibQuantumInformation.Papers.FourObsUR25.norm_expVal_comm_offdiag_tightObs": {
+              "coverage": "full",
+              "note": "Sec. IV tightness witness, Eq. (17) strict k_4 < 1/sqrt(3) with erratum witness, and Fig. 1 family (norm_expVal_comm_offdiag_tightObs)."
+            },
+            "QatlibQuantumInformation.Papers.FourObsUR25.eq17_erratum_and_strict_k4": {
+              "coverage": "full",
+              "note": "Confirmation that the p. 3 un-absoluted sum vanishes identically while the true sum yields k_4 < 1/sqrt(3)."
+            },
+            "QatlibQuantumInformation.Papers.FourObsUR25.diagQubitMat_herm": {
+              "coverage": "full",
+              "note": "Sec. IV tightness witness, Eq. (17) strict k_4 < 1/sqrt(3) with erratum witness, and Fig. 1 family (diagQubitMat_herm)."
+            },
+            "QatlibQuantumInformation.Papers.FourObsUR25.diagQubitMat_posSemidef": {
+              "coverage": "full",
+              "note": "Sec. IV tightness witness, Eq. (17) strict k_4 < 1/sqrt(3) with erratum witness, and Fig. 1 family (diagQubitMat_posSemidef)."
+            },
+            "QatlibQuantumInformation.Papers.FourObsUR25.expVal_diagQubitState": {
+              "coverage": "full",
+              "note": "Sec. IV tightness witness, Eq. (17) strict k_4 < 1/sqrt(3) with erratum witness, and Fig. 1 family (expVal_diagQubitState)."
+            },
+            "QatlibQuantumInformation.Papers.FourObsUR25.fig1_mixed_state_family": {
+              "coverage": "full",
+              "note": "Exact analytical evaluation for the Fig. 1 diagonal qubit mixed-state family."
+            }
+          }
+        },
+        "c004": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "No asymptotic scaling claims appear in the paper."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  }
+}

@@ -1,0 +1,338 @@
+{
+  "paper_id": "DIIncomp21",
+  "source_sha256": "3a7f50402816b45b509509d54a222d549cdb3dbcca1574f3e7616f6e166f03d0",
+  "library_commit": "b6afbe93a0f2bdf5006cfe44e879e0e9e73e6ff5",
+  "dimensions": {
+    "math": {
+      "target": "Complete finite-dimensional equivalence between incompatibility robustness definition Eq. (2) and SDP Eq. (3); construction of the measurement moment matrix MMM (Eqs. 4-5) with linearity, PSD preservation, monotonicity, objective preservation, and Born entries; soundness of the device-independent SDP relaxation (Eqs. 7-8), fixed-IR0 linearization and Appendix B equivalence between minimum IR and maximum Bell violation (Eq. 9, Eqs. B2-B4); genuine multipartite incompatibility robustness GMIR (Sec. VI & App. C, including Slater strict feasibility), incompatibility weight IW (App. A), and Appendix E AMM specialization Eq. (E1).",
+      "boundary": "All analytical SDP equivalences, MMM PSD/linearity/Born properties, DI relaxation soundness reductions (IR, GMIR with Slater feasibility, IW), Appendix B Bell equivalence, and Appendix E AMM reduction are proved unconditionally in finite dimensions; numerical SDP optimization curves for specific Bell scenarios (Secs. V and VII, Figs. 2-5) remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.DIIncomp21.ir_sdp_objective_eq": {
+              "coverage": "full",
+              "note": "Incompatibility robustness definition Eq. (2) and primal SDP Eq. (3) equivalence (ir_sdp_objective_eq)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.ir_def_iff_sdp_eq3": {
+              "coverage": "full",
+              "note": "Exact equivalence between IR noise-mixture definition Eq. (2) and SDP Eq. (3)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.IRSDPFeasible.dominates": {
+              "coverage": "full",
+              "note": "Incompatibility robustness definition Eq. (2) and primal SDP Eq. (3) equivalence (structure field IRSDPFeasible.dominates)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.IRSDPFeasible.nonneg": {
+              "coverage": "full",
+              "note": "Incompatibility robustness definition Eq. (2) and primal SDP Eq. (3) equivalence (structure field IRSDPFeasible.nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.IRSDPFeasible.sum_eq": {
+              "coverage": "full",
+              "note": "Incompatibility robustness definition Eq. (2) and primal SDP Eq. (3) equivalence (structure field IRSDPFeasible.sum_eq)."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.DIIncomp21.mmmMat_add": {
+              "coverage": "full",
+              "note": "Measurement moment matrix (MMM) construction and algebraic/PSD properties (Eqs. 4-5) (mmmMat_add)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.mmmMat_smul": {
+              "coverage": "full",
+              "note": "Measurement moment matrix (MMM) construction and algebraic/PSD properties (Eqs. 4-5) (mmmMat_smul)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.mmmMat_sum": {
+              "coverage": "full",
+              "note": "Measurement moment matrix (MMM) construction and algebraic/PSD properties (Eqs. 4-5) (mmmMat_sum)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.mmmMat_isHermitian": {
+              "coverage": "full",
+              "note": "Measurement moment matrix (MMM) construction and algebraic/PSD properties (Eqs. 4-5) (mmmMat_isHermitian)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.mmm_add": {
+              "coverage": "full",
+              "note": "Measurement moment matrix (MMM) construction and algebraic/PSD properties (Eqs. 4-5) (mmm_add)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.mmm_smul": {
+              "coverage": "full",
+              "note": "Measurement moment matrix (MMM) construction and algebraic/PSD properties (Eqs. 4-5) (mmm_smul)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.mmm_sum": {
+              "coverage": "full",
+              "note": "Measurement moment matrix (MMM) construction and algebraic/PSD properties (Eqs. 4-5) (mmm_sum)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.mmm_nonneg": {
+              "coverage": "full",
+              "note": "Positive semidefiniteness of the measurement moment matrix chi[M] >= 0 for M >= 0."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.mmm_mono": {
+              "coverage": "full",
+              "note": "Measurement moment matrix (MMM) construction and algebraic/PSD properties (Eqs. 4-5) (mmm_mono)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.mmm_id_entry": {
+              "coverage": "full",
+              "note": "Measurement moment matrix (MMM) construction and algebraic/PSD properties (Eqs. 4-5) (mmm_id_entry)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.mmm_objective_eq": {
+              "coverage": "full",
+              "note": "Objective preservation Re(sum_lambda chi[G_lambda]_{i0,i0}) - 1 = t (Sec. IV)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.mmm_born_entry": {
+              "coverage": "full",
+              "note": "Measurement moment matrix (MMM) construction and algebraic/PSD properties (Eqs. 4-5) (mmm_born_entry)."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.DIIncomp21.appB_minIR_iff_maxBell": {
+              "coverage": "full",
+              "note": "Appendix B Eqs. (B2)-(B4) equivalence between minimum IR and maximum Bell violation."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.DIBellPairFeasible.bell_eq": {
+              "coverage": "full",
+              "note": "Device-independent MMM relaxation soundness and Appendix B Bell equivalence (Eqs. 7-9, App. B) (structure field DIBellPairFeasible.bell_eq)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.DIBellPairFeasible.dominates": {
+              "coverage": "full",
+              "note": "Device-independent MMM relaxation soundness and Appendix B Bell equivalence (Eqs. 7-9, App. B) (structure field DIBellPairFeasible.dominates)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.DIBellPairFeasible.obj_eq": {
+              "coverage": "full",
+              "note": "Device-independent MMM relaxation soundness and Appendix B Bell equivalence (Eqs. 7-9, App. B) (structure field DIBellPairFeasible.obj_eq)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.DIBellPairFeasible.χE_nonneg": {
+              "coverage": "full",
+              "note": "Device-independent MMM relaxation soundness and Appendix B Bell equivalence (Eqs. 7-9, App. B) (structure field DIBellPairFeasible.χE_nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.DIBellPairFeasible.χE_norm": {
+              "coverage": "full",
+              "note": "Device-independent MMM relaxation soundness and Appendix B Bell equivalence (Eqs. 7-9, App. B) (structure field DIBellPairFeasible.χE_norm)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.DIBellPairFeasible.χG_nonneg": {
+              "coverage": "full",
+              "note": "Device-independent MMM relaxation soundness and Appendix B Bell equivalence (Eqs. 7-9, App. B) (structure field DIBellPairFeasible.χG_nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.DIFixedIRFeasible.dominates": {
+              "coverage": "full",
+              "note": "Device-independent MMM relaxation soundness and Appendix B Bell equivalence (Eqs. 7-9, App. B) (structure field DIFixedIRFeasible.dominates)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.DIFixedIRFeasible.obj_eq": {
+              "coverage": "full",
+              "note": "Device-independent MMM relaxation soundness and Appendix B Bell equivalence (Eqs. 7-9, App. B) (structure field DIFixedIRFeasible.obj_eq)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.DIFixedIRFeasible.χE_nonneg": {
+              "coverage": "full",
+              "note": "Device-independent MMM relaxation soundness and Appendix B Bell equivalence (Eqs. 7-9, App. B) (structure field DIFixedIRFeasible.χE_nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.DIFixedIRFeasible.χE_norm": {
+              "coverage": "full",
+              "note": "Device-independent MMM relaxation soundness and Appendix B Bell equivalence (Eqs. 7-9, App. B) (structure field DIFixedIRFeasible.χE_norm)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.DIFixedIRFeasible.χG_nonneg": {
+              "coverage": "full",
+              "note": "Device-independent MMM relaxation soundness and Appendix B Bell equivalence (Eqs. 7-9, App. B) (structure field DIFixedIRFeasible.χG_nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.DIFixedIRFeasible.χG_sum_eq": {
+              "coverage": "full",
+              "note": "Device-independent MMM relaxation soundness and Appendix B Bell equivalence (Eqs. 7-9, App. B) (structure field DIFixedIRFeasible.χG_sum_eq)."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.DIIncomp21.mmm_bob_only_eq_amm_eqE1": {
+              "coverage": "full",
+              "note": "Appendix E Eq. (E1) exact reduction of Bob-only MMM to the AMM Tr(B_i B_j^dagger sigma_M)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.DIGMIRFixedFeasible.dom0": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field DIGMIRFixedFeasible.dom0)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.DIGMIRFixedFeasible.dom1": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field DIGMIRFixedFeasible.dom1)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.DIGMIRFixedFeasible.dom2": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field DIGMIRFixedFeasible.dom2)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.DIGMIRFixedFeasible.obj_eq": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field DIGMIRFixedFeasible.obj_eq)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.DIGMIRFixedFeasible.χE_nonneg": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field DIGMIRFixedFeasible.χE_nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.DIGMIRFixedFeasible.χE_norm": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field DIGMIRFixedFeasible.χE_norm)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.DIGMIRFixedFeasible.χG01_nonneg": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field DIGMIRFixedFeasible.χG01_nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.DIGMIRFixedFeasible.χG02_nonneg": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field DIGMIRFixedFeasible.χG02_nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.DIGMIRFixedFeasible.χG12_nonneg": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field DIGMIRFixedFeasible.χG12_nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.DIGMIRFixedFeasible.χG_total_sum": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field DIGMIRFixedFeasible.χG_total_sum)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.DIGMIRFixedFeasible.χJ01_nonneg": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field DIGMIRFixedFeasible.χJ01_nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.DIGMIRFixedFeasible.χJ01_sum": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field DIGMIRFixedFeasible.χJ01_sum)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.DIGMIRFixedFeasible.χJ02_nonneg": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field DIGMIRFixedFeasible.χJ02_nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.DIGMIRFixedFeasible.χJ02_sum": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field DIGMIRFixedFeasible.χJ02_sum)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.DIGMIRFixedFeasible.χJ12_nonneg": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field DIGMIRFixedFeasible.χJ12_nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.DIGMIRFixedFeasible.χJ12_sum": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field DIGMIRFixedFeasible.χJ12_sum)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.DIIWFeasible.obj_eq": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field DIIWFeasible.obj_eq)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.DIIWFeasible.sub_dom": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field DIIWFeasible.sub_dom)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.DIIWFeasible.χE_nonneg": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field DIIWFeasible.χE_nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.DIIWFeasible.χE_norm": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field DIIWFeasible.χE_norm)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.DIIWFeasible.χG_nonneg": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field DIIWFeasible.χG_nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.GMIRSDPFeasible.G01_nonneg": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field GMIRSDPFeasible.G01_nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.GMIRSDPFeasible.G01_sum": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field GMIRSDPFeasible.G01_sum)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.GMIRSDPFeasible.G02_nonneg": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field GMIRSDPFeasible.G02_nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.GMIRSDPFeasible.G02_sum": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field GMIRSDPFeasible.G02_sum)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.GMIRSDPFeasible.G12_nonneg": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field GMIRSDPFeasible.G12_nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.GMIRSDPFeasible.G12_sum": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field GMIRSDPFeasible.G12_sum)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.GMIRSDPFeasible.J01_nonneg": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field GMIRSDPFeasible.J01_nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.GMIRSDPFeasible.J01_sum": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field GMIRSDPFeasible.J01_sum)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.GMIRSDPFeasible.J02_nonneg": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field GMIRSDPFeasible.J02_nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.GMIRSDPFeasible.J02_sum": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field GMIRSDPFeasible.J02_sum)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.GMIRSDPFeasible.J12_nonneg": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field GMIRSDPFeasible.J12_nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.GMIRSDPFeasible.J12_sum": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field GMIRSDPFeasible.J12_sum)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.GMIRSDPFeasible.dom0": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field GMIRSDPFeasible.dom0)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.GMIRSDPFeasible.dom1": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field GMIRSDPFeasible.dom1)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.GMIRSDPFeasible.dom2": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field GMIRSDPFeasible.dom2)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.GMIRSDPFeasible.p_sum": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field GMIRSDPFeasible.p_sum)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.IWSDPFeasible.nonneg": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field IWSDPFeasible.nonneg)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.IWSDPFeasible.sub_dom": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field IWSDPFeasible.sub_dom)."
+            },
+            "QatlibQuantumInformation.Papers.DIIncomp21.IWSDPFeasible.sum_eq": {
+              "coverage": "full",
+              "note": "GMIR (Sec. VI & App. C), IW (App. A), and AMM specialization (App. E Eq. E1) (structure field IWSDPFeasible.sum_eq)."
+            }
+          }
+        },
+        "c005": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "No asymptotic scaling claims appear in the paper."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  }
+}

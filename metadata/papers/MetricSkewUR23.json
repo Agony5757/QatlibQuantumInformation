@@ -1,0 +1,549 @@
+{
+  "doi": "10.1007/s11128-023-03865-x",
+  "id": "MetricSkewUR23",
+  "cite_key": "MetricSkewUR23",
+  "title": "A note on uncertainty relations of metric-adjusted skew information",
+  "authors": [
+    "Qing-Hua Zhang",
+    "Jing-Feng Wu",
+    "Xiaoyu Ma",
+    "Shao-Ming Fei"
+  ],
+  "year": "2023",
+  "arxiv_id": "2203.01109",
+  "venue": "Quantum Inf. Process. 22, 115 (2023)",
+  "summary": "Formalizes Zhang, Wu, Ma, and Fei (2023) on metric-adjusted skew information uncertainty relations: instantiates Hansen's metric-adjusted skew information in the spectral basis (specializing to WYD, QFI, and Frobenius variance), proves the core norm inequalities and Theorem 1 with strict dominance over Ren et al. (Eqs. 15-24), and proves Theorem 2 for quantum channels (with Kraus permutation invariance) and Corollary 5 for unitary operators.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2203.01109v2",
+    "version": "v2",
+    "sha256": "e334c4bc83447dcad95f814173aac1b11fd8dbe32dbabc8f194859c0d19407e2"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. II, Eqs. (9)-(14), (27)",
+      "statement": "Hansen's metric-adjusted skew information I_rho^c(A) = ||skewVec K rho A||^2 is nonnegative for any nonnegative Morozova-Chentsov kernel K, specializes identically to the Wigner-Yanase-Dyson trace formula (Eqs. 11, 27) and the symmetric logarithmic derivative QFI formula (Eq. 14), and parallels Frobenius variance.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. III, Theorem 1 (Eq. 15), Corollaries 1-4 (Eqs. 18-20, 22), Eq. (24)",
+      "statement": "Three inner-product norm inequalities (Eqs. 16, 23, and LB1, with Eq. 16 strictly tighter than Eq. 23 on an explicit witness) yield Theorem 1 for N >= 3 observables (Eq. 15), strict dominance over Ren et al. (Eq. 24), and Corollaries 1-4 for WYD, QFI, and variance (Eqs. 18-20, 22).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. IV, Theorem 2 (Eqs. 29-32) and Corollary 5 (Eq. 36)",
+      "statement": "Channel metric-adjusted skew information I_rho^c(Phi) is invariant under Kraus-operator permutations, satisfies the three lower bounds Eqs. (30)-(32) and their maximum Theorem 2 (Eq. 29) for N >= 3 quantum channels, and specializes to Corollary 5 (Eq. 36) for unitary operators.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Secs. III-IV numerical Examples 1-3 and Figs. 1-4",
+      "statement": "Low-dimensional numerical plots comparing bounds on spin-1/2 and spin-1 examples (Figs. 1-4).",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.sum_double_symm",
+      "claims": [
+        "c002"
+      ],
+      "note": "Norm inequalities, Theorem 1 (Eq. 15), Ren et al. dominance (Eq. 24), and Corollaries 1-4 (Sec. III) (sum_double_symm)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.two_mul_card_pairSet",
+      "claims": [
+        "c002"
+      ],
+      "note": "Norm inequalities, Theorem 1 (Eq. 15), Ren et al. dominance (Eq. 24), and Corollaries 1-4 (Sec. III) (two_mul_card_pairSet)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.card_pairSet_real",
+      "claims": [
+        "c002"
+      ],
+      "note": "Norm inequalities, Theorem 1 (Eq. 15), Ren et al. dominance (Eq. 24), and Corollaries 1-4 (Sec. III) (card_pairSet_real)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.sum_pairSet_norm_sub_sq",
+      "claims": [
+        "c002"
+      ],
+      "note": "Norm inequalities, Theorem 1 (Eq. 15), Ren et al. dominance (Eq. 24), and Corollaries 1-4 (Sec. III) (sum_pairSet_norm_sub_sq)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.sum_pairSet_norm_add_sq",
+      "claims": [
+        "c002"
+      ],
+      "note": "Norm inequalities, Theorem 1 (Eq. 15), Ren et al. dominance (Eq. 24), and Corollaries 1-4 (Sec. III) (sum_pairSet_norm_add_sq)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.sum_pairSet_parallelogram",
+      "claims": [
+        "c002"
+      ],
+      "note": "Norm inequalities, Theorem 1 (Eq. 15), Ren et al. dominance (Eq. 24), and Corollaries 1-4 (Sec. III) (sum_pairSet_parallelogram)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.pairSet_add_sq_eq_sum_and_sub_sq",
+      "claims": [
+        "c002"
+      ],
+      "note": "Norm inequalities, Theorem 1 (Eq. 15), Ren et al. dominance (Eq. 24), and Corollaries 1-4 (Sec. III) (pairSet_add_sq_eq_sum_and_sub_sq)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.norm_ineq_eq16",
+      "claims": [
+        "c002"
+      ],
+      "note": "Norm inequalities, Theorem 1 (Eq. 15), Ren et al. dominance (Eq. 24), and Corollaries 1-4 (Sec. III) (norm_ineq_eq16)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.norm_ineq_eq23",
+      "claims": [
+        "c002"
+      ],
+      "note": "Norm inequalities, Theorem 1 (Eq. 15), Ren et al. dominance (Eq. 24), and Corollaries 1-4 (Sec. III) (norm_ineq_eq23)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.norm_ineq_lb1",
+      "claims": [
+        "c002"
+      ],
+      "note": "Norm inequalities, Theorem 1 (Eq. 15), Ren et al. dominance (Eq. 24), and Corollaries 1-4 (Sec. III) (norm_ineq_lb1)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.norm_ineq_eq16_tighter_eq23",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proof that norm inequality Eq. (16) dominates Eq. (23) for all N >= 3."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.stateEig_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Spectral-basis metric-adjusted skew information and WYD/QFI/variance specializations (Sec. II) (stateEig_nonneg)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.metricSkewInfo_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Spectral-basis metric-adjusted skew information and WYD/QFI/variance specializations (Sec. II) (metricSkewInfo_nonneg)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.norm_sq_skewVec",
+      "claims": [
+        "c001"
+      ],
+      "note": "Spectral-basis metric-adjusted skew information and WYD/QFI/variance specializations (Sec. II) (norm_sq_skewVec)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.norm_skewVec",
+      "claims": [
+        "c001"
+      ],
+      "note": "Spectral-basis metric-adjusted skew information and WYD/QFI/variance specializations (Sec. II) (norm_skewVec)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.skewVec_add",
+      "claims": [
+        "c001"
+      ],
+      "note": "Spectral-basis metric-adjusted skew information and WYD/QFI/variance specializations (Sec. II) (skewVec_add)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.skewVec_sub",
+      "claims": [
+        "c001"
+      ],
+      "note": "Spectral-basis metric-adjusted skew information and WYD/QFI/variance specializations (Sec. II) (skewVec_sub)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.skewVec_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "Spectral-basis metric-adjusted skew information and WYD/QFI/variance specializations (Sec. II) (skewVec_sum)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.metricSkewInfo_wyd_eq_trace",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact WYD trace specialization Eq. (11)/(27) of metric-adjusted skew information."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.metricSkewInfo_qfi_eq_sld",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact SLD quantum Fisher information specialization Eq. (14)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.frobVar_eq_sq_frobStdDev",
+      "claims": [
+        "c001"
+      ],
+      "note": "Spectral-basis metric-adjusted skew information and WYD/QFI/variance specializations (Sec. II) (frobVar_eq_sq_frobStdDev)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.theorem1_metric_skew_ur_eq15",
+      "claims": [
+        "c002"
+      ],
+      "note": "Theorem 1 (Eq. 15): multi-observable metric-adjusted skew information UR."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.corollary1_wyd_ur_eq18",
+      "claims": [
+        "c002"
+      ],
+      "note": "Corollary 1 (Eq. 18): WYD skew information uncertainty relation."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.corollary2_qfi_ur_eq19",
+      "claims": [
+        "c002"
+      ],
+      "note": "Corollary 2 (Eq. 19): QFI uncertainty relation."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.corollary3_variance_ur_eq20",
+      "claims": [
+        "c002"
+      ],
+      "note": "Corollary 3 (Eq. 20): variance uncertainty relation from Eq. (16)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.corollary4_variance_ur_eq22",
+      "claims": [
+        "c002"
+      ],
+      "note": "Corollary 4 (Eq. 22): variance uncertainty relation from Eq. (23)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.theorem1_tighter_than_ren_eq24",
+      "claims": [
+        "c002"
+      ],
+      "note": "Proof that Theorem 1 is tighter than Ren et al. (Eq. 24)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.eq16_strictly_tighter_eq23_witness",
+      "claims": [
+        "c002"
+      ],
+      "note": "Explicit witness showing Eq. (16) is strictly tighter than Eq. (23)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.norm_sq_channelSkewVec",
+      "claims": [
+        "c003"
+      ],
+      "note": "Quantum-channel skew information, Theorem 2 (Eqs. 29-32), and Corollary 5 (Eq. 36) (Sec. IV) (norm_sq_channelSkewVec)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.norm_channelSkewVec",
+      "claims": [
+        "c003"
+      ],
+      "note": "Quantum-channel skew information, Theorem 2 (Eqs. 29-32), and Corollary 5 (Eq. 36) (Sec. IV) (norm_channelSkewVec)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.channelSkewInfo_perm",
+      "claims": [
+        "c003"
+      ],
+      "note": "Invariance of channel skew information under Kraus-operator permutations."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.theorem2_channel_lb1_eq30",
+      "claims": [
+        "c003"
+      ],
+      "note": "Quantum-channel skew information, Theorem 2 (Eqs. 29-32), and Corollary 5 (Eq. 36) (Sec. IV) (theorem2_channel_lb1_eq30)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.theorem2_channel_lb2_eq31",
+      "claims": [
+        "c003"
+      ],
+      "note": "Quantum-channel skew information, Theorem 2 (Eqs. 29-32), and Corollary 5 (Eq. 36) (Sec. IV) (theorem2_channel_lb2_eq31)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.theorem2_channel_lb3_eq32",
+      "claims": [
+        "c003"
+      ],
+      "note": "Quantum-channel skew information, Theorem 2 (Eqs. 29-32), and Corollary 5 (Eq. 36) (Sec. IV) (theorem2_channel_lb3_eq32)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.theorem2_channel_ur_eq29",
+      "claims": [
+        "c003"
+      ],
+      "note": "Theorem 2 (Eq. 29): combined three-bound UR for N >= 3 quantum channels."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.corollary5_unitary_ur_eq36",
+      "claims": [
+        "c003"
+      ],
+      "note": "Corollary 5 (Eq. 36): unitary-operator metric-adjusted skew information UR."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.MetricSkewKernel.weight_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Spectral-basis metric-adjusted skew information and WYD/QFI/variance specializations (Sec. II) (structure field MetricSkewKernel.weight_nonneg)."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [],
+  "relations": [
+    {
+      "target": "WYDInfoUR09",
+      "kind": "extends",
+      "locator": "Sec. II",
+      "note": "Generalizes Wigner-Yanase-Dyson skew information uncertainty relations to arbitrary Morozova-Chentsov metrics."
+    },
+    {
+      "target": "QFIVariance22",
+      "kind": "related",
+      "locator": "Sec. II-III",
+      "note": "Specializes to QFI uncertainty relations (Corollary 2) and variance bounds (Corollaries 3-4)."
+    },
+    {
+      "target": "TightSkewUR20",
+      "kind": "extends",
+      "locator": "Sec. III",
+      "note": "Provides tighter multi-observable skew-information lower bounds via refined norm inequalities."
+    }
+  ],
+  "coverage_claims": {
+    "math": {
+      "rank": "B",
+      "target": "Spectral-basis inner-product instantiation of Hansen's metric-adjusted skew information I_rho^c(A) specializing to WYD skew information (Eqs. 9-11, 27), QFI SLD form (Eqs. 12-14), and Frobenius variance; inner-product norm inequalities including Eq. (16) strictly tighter than Eq. (23) with explicit witness; complete proofs of Theorem 1 (Eq. 15), strict dominance over Ren et al. (Eq. 24), Corollaries 1-4 (Eqs. 18-20, 22), Theorem 2 for quantum channels (Eqs. 29-32, with Kraus permutation invariance), and Corollary 5 for unitary operators (Eq. 36).",
+      "boundary": "All general theorems and corollaries (Theorems 1-2, Corollaries 1-5, WYD/QFI spectral identities, Eq. 24 dominance over Ren et al., Kraus permutation invariance, and strict tightness witness) are proved unconditionally for arbitrary finite-dimensional density matrices and nonnegative kernels; numerical plot examples (Figs. 1-4) remain open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.MetricSkewKernel.weight_nonneg",
+          "coverage": "full",
+          "note": "Spectral-basis metric-adjusted skew information and WYD/QFI/variance specializations (Sec. II) (structure field MetricSkewKernel.weight_nonneg)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.card_pairSet_real",
+          "coverage": "full",
+          "note": "Norm inequalities, Theorem 1 (Eq. 15), Ren et al. dominance (Eq. 24), and Corollaries 1-4 (Sec. III) (card_pairSet_real)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.channelSkewInfo_perm",
+          "coverage": "full",
+          "note": "Invariance of channel skew information under Kraus-operator permutations."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.corollary1_wyd_ur_eq18",
+          "coverage": "full",
+          "note": "Corollary 1 (Eq. 18): WYD skew information uncertainty relation."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.corollary2_qfi_ur_eq19",
+          "coverage": "full",
+          "note": "Corollary 2 (Eq. 19): QFI uncertainty relation."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.corollary3_variance_ur_eq20",
+          "coverage": "full",
+          "note": "Corollary 3 (Eq. 20): variance uncertainty relation from Eq. (16)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.corollary4_variance_ur_eq22",
+          "coverage": "full",
+          "note": "Corollary 4 (Eq. 22): variance uncertainty relation from Eq. (23)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.corollary5_unitary_ur_eq36",
+          "coverage": "full",
+          "note": "Corollary 5 (Eq. 36): unitary-operator metric-adjusted skew information UR."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.eq16_strictly_tighter_eq23_witness",
+          "coverage": "full",
+          "note": "Explicit witness showing Eq. (16) is strictly tighter than Eq. (23)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.frobVar_eq_sq_frobStdDev",
+          "coverage": "full",
+          "note": "Spectral-basis metric-adjusted skew information and WYD/QFI/variance specializations (Sec. II) (frobVar_eq_sq_frobStdDev)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.metricSkewInfo_nonneg",
+          "coverage": "full",
+          "note": "Spectral-basis metric-adjusted skew information and WYD/QFI/variance specializations (Sec. II) (metricSkewInfo_nonneg)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.metricSkewInfo_qfi_eq_sld",
+          "coverage": "full",
+          "note": "Exact SLD quantum Fisher information specialization Eq. (14)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.metricSkewInfo_wyd_eq_trace",
+          "coverage": "full",
+          "note": "Exact WYD trace specialization Eq. (11)/(27) of metric-adjusted skew information."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.norm_channelSkewVec",
+          "coverage": "full",
+          "note": "Quantum-channel skew information, Theorem 2 (Eqs. 29-32), and Corollary 5 (Eq. 36) (Sec. IV) (norm_channelSkewVec)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.norm_ineq_eq16",
+          "coverage": "full",
+          "note": "Norm inequalities, Theorem 1 (Eq. 15), Ren et al. dominance (Eq. 24), and Corollaries 1-4 (Sec. III) (norm_ineq_eq16)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.norm_ineq_eq16_tighter_eq23",
+          "coverage": "full",
+          "note": "Proof that norm inequality Eq. (16) dominates Eq. (23) for all N >= 3."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.norm_ineq_eq23",
+          "coverage": "full",
+          "note": "Norm inequalities, Theorem 1 (Eq. 15), Ren et al. dominance (Eq. 24), and Corollaries 1-4 (Sec. III) (norm_ineq_eq23)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.norm_ineq_lb1",
+          "coverage": "full",
+          "note": "Norm inequalities, Theorem 1 (Eq. 15), Ren et al. dominance (Eq. 24), and Corollaries 1-4 (Sec. III) (norm_ineq_lb1)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.norm_skewVec",
+          "coverage": "full",
+          "note": "Spectral-basis metric-adjusted skew information and WYD/QFI/variance specializations (Sec. II) (norm_skewVec)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.norm_sq_channelSkewVec",
+          "coverage": "full",
+          "note": "Quantum-channel skew information, Theorem 2 (Eqs. 29-32), and Corollary 5 (Eq. 36) (Sec. IV) (norm_sq_channelSkewVec)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.norm_sq_skewVec",
+          "coverage": "full",
+          "note": "Spectral-basis metric-adjusted skew information and WYD/QFI/variance specializations (Sec. II) (norm_sq_skewVec)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.pairSet_add_sq_eq_sum_and_sub_sq",
+          "coverage": "full",
+          "note": "Norm inequalities, Theorem 1 (Eq. 15), Ren et al. dominance (Eq. 24), and Corollaries 1-4 (Sec. III) (pairSet_add_sq_eq_sum_and_sub_sq)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.skewVec_add",
+          "coverage": "full",
+          "note": "Spectral-basis metric-adjusted skew information and WYD/QFI/variance specializations (Sec. II) (skewVec_add)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.skewVec_sub",
+          "coverage": "full",
+          "note": "Spectral-basis metric-adjusted skew information and WYD/QFI/variance specializations (Sec. II) (skewVec_sub)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.skewVec_sum",
+          "coverage": "full",
+          "note": "Spectral-basis metric-adjusted skew information and WYD/QFI/variance specializations (Sec. II) (skewVec_sum)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.stateEig_nonneg",
+          "coverage": "full",
+          "note": "Spectral-basis metric-adjusted skew information and WYD/QFI/variance specializations (Sec. II) (stateEig_nonneg)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.sum_double_symm",
+          "coverage": "full",
+          "note": "Norm inequalities, Theorem 1 (Eq. 15), Ren et al. dominance (Eq. 24), and Corollaries 1-4 (Sec. III) (sum_double_symm)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.sum_pairSet_norm_add_sq",
+          "coverage": "full",
+          "note": "Norm inequalities, Theorem 1 (Eq. 15), Ren et al. dominance (Eq. 24), and Corollaries 1-4 (Sec. III) (sum_pairSet_norm_add_sq)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.sum_pairSet_norm_sub_sq",
+          "coverage": "full",
+          "note": "Norm inequalities, Theorem 1 (Eq. 15), Ren et al. dominance (Eq. 24), and Corollaries 1-4 (Sec. III) (sum_pairSet_norm_sub_sq)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.sum_pairSet_parallelogram",
+          "coverage": "full",
+          "note": "Norm inequalities, Theorem 1 (Eq. 15), Ren et al. dominance (Eq. 24), and Corollaries 1-4 (Sec. III) (sum_pairSet_parallelogram)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.theorem1_metric_skew_ur_eq15",
+          "coverage": "full",
+          "note": "Theorem 1 (Eq. 15): multi-observable metric-adjusted skew information UR."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.theorem1_tighter_than_ren_eq24",
+          "coverage": "full",
+          "note": "Proof that Theorem 1 is tighter than Ren et al. (Eq. 24)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.theorem2_channel_lb1_eq30",
+          "coverage": "full",
+          "note": "Quantum-channel skew information, Theorem 2 (Eqs. 29-32), and Corollary 5 (Eq. 36) (Sec. IV) (theorem2_channel_lb1_eq30)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.theorem2_channel_lb2_eq31",
+          "coverage": "full",
+          "note": "Quantum-channel skew information, Theorem 2 (Eqs. 29-32), and Corollary 5 (Eq. 36) (Sec. IV) (theorem2_channel_lb2_eq31)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.theorem2_channel_lb3_eq32",
+          "coverage": "full",
+          "note": "Quantum-channel skew information, Theorem 2 (Eqs. 29-32), and Corollary 5 (Eq. 36) (Sec. IV) (theorem2_channel_lb3_eq32)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.theorem2_channel_ur_eq29",
+          "coverage": "full",
+          "note": "Theorem 2 (Eq. 29): combined three-bound UR for N >= 3 quantum channels."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MetricSkewUR23.two_mul_card_pairSet",
+          "coverage": "full",
+          "note": "Norm inequalities, Theorem 1 (Eq. 15), Ren et al. dominance (Eq. 24), and Corollaries 1-4 (Sec. III) (two_mul_card_pairSet)."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "No asymptotic scaling claims appear in the paper."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "No quantum circuit constructions appear in the paper."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "No quantum resource cost analysis appears in the paper."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "b6afbe93a0f2bdf5006cfe44e879e0e9e73e6ff5"
+  }
+}
