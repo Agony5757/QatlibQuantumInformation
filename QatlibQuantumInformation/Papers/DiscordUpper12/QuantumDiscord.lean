@@ -1,7 +1,7 @@
 module
 
 public import Mathlib.Analysis.SpecialFunctions.Log.NegMulLog
-public import Qatlib.Concepts.QuantumEntropy.EntropyCalculus
+public import Qatlib.Concepts.Information.Entropy.QuantumEntropy.EntropyCalculus
 public import QuantumInfo.Entropy.DPI
 public import QuantumInfo.Entropy.Relative
 public import QuantumInfo.Entropy.SSA

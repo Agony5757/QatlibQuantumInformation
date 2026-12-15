@@ -2,7 +2,7 @@
 
 Lean 4 formalizations of results in quantum information foundations, with paper-level Metadata v4, reusable domain concepts, ordinary downstream consumers, and independent axiom auditing.
 
-This domain library covers four fields from the Qatlib 10,000-paper intake plan (`QatlibQuantumInformation`: D08, D09, D13, D15; 412 tracked papers across Batches 1–53) and pins the published `Qatlib` dependency (`5d52b36c7d971c91b333adb9fa74cdfd7024288c`) and `qatlib-metadata` (`v4.0.4` / `0072e04454e57e14cbed7e3cdf62c8eeb9e83b5f`).
+This domain library covers four fields from the Qatlib 10,000-paper intake plan (`QatlibQuantumInformation`: D08, D09, D13, D15; 412 tracked papers across Batches 1–53) and pins the published `Qatlib` dependency (`5f72bfa81db6e7b64c60b39397577722c660e150`) and `qatlib-metadata` (`v4.0.6` / `d8d189276c3e11fe328f5908eab90ef652e12d97`).
 
 - **Roadmap**: [Issue #2](https://github.com/Agony5757/QatlibQuantumInformation/issues/2)
 - **Active short-term plan**: [Issue #3](https://github.com/Agony5757/QatlibQuantumInformation/issues/3)
@@ -45,8 +45,8 @@ find verification -name '*.lean' -print0 | xargs -0 -r -n 1 lake --no-build lean
 
 ## Metadata
 
-Each formalized paper has an independent record under `metadata/papers/`, reusable domain concepts live under `metadata/units/Concepts/`, and `workflow/work-identities.json` tracks bibliographic identities and fixed-edition digests. Running `scripts/export_metadata.py --reference <qatlib-metadata-v4.0.4>` rebuilds `metadata/papers.json`, `metadata/units.json`, `metadata/theorems.json`, `metadata/theorems/`, and `metadata/reader/`.
+Each formalized paper has an independent record under `metadata/papers/`, reusable domain concepts live under `metadata/units/Concepts/`, and `workflow/work-identities.json` tracks bibliographic identities and fixed-edition digests. Running `scripts/export_metadata.py --reference <qatlib-metadata-v4.0.6>` rebuilds `metadata/papers.json`, `metadata/units.json`, `metadata/theorems.json`, `metadata/theorems/`, and `metadata/reader/`.
 
 ## 中文
 
-本库是 Qatlib 领域库计划中的 **量子信息基础（`QatlibQuantumInformation`）** 独立仓，涵盖 D08（不相容观测、联合可测性与不确定关系）、D09（量子失谐及超越纠缠的关联）、D13（量子克隆、广播与可分发性）和 D15（离散 Wigner 函数与准概率表示）四个工作领域（总清册 412 篇，第 1–53 批规划见 [Issue #2](https://github.com/Agony5757/QatlibQuantumInformation/issues/2)，台账见 [Issue #4](https://github.com/Agony5757/QatlibQuantumInformation/issues/4)），锁定公开 `Qatlib`（`5d52b36c`）与 `qatlib-metadata`（`v4.0.4`），自持 Lean 源码、独立公理闭包审计、普通下游消费者、四维覆盖评审与 Metadata v4 索引/阅读分片。
+本库是 Qatlib 领域库计划中的 **量子信息基础（`QatlibQuantumInformation`）** 独立仓，涵盖 D08（不相容观测、联合可测性与不确定关系）、D09（量子失谐及超越纠缠的关联）、D13（量子克隆、广播与可分发性）和 D15（离散 Wigner 函数与准概率表示）四个工作领域（总清册 412 篇，第 1–53 批规划见 [Issue #2](https://github.com/Agony5757/QatlibQuantumInformation/issues/2)，台账见 [Issue #4](https://github.com/Agony5757/QatlibQuantumInformation/issues/4)），锁定公开 `Qatlib`（`5f72bfa8`）与 `qatlib-metadata`（`v4.0.6`），自持 Lean 源码、独立公理闭包审计、普通下游消费者、四维覆盖评审与 Metadata v4 索引/阅读分片。
