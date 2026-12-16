@@ -1,6 +1,6 @@
 {
-  "base_metadata_commit": "4f25ccb13612c20457e61d73bbd09405851ecc28",
-  "candidate_library_commit": "6394abb57f2af45398960e560b502cc57cd747fd",
+  "base_metadata_commit": "6d37186258a9c28bf5d15bdb51d51d901a5e46b9",
+  "candidate_library_commit": "b985937027e018cf5d79e21d3bab95dfb98bf34d",
   "retained_papers": {
     "AccelMultiEUR20": "25b7f3846f0a2423a4646997ac1c50814bb5d38025159eeb0cd8f0cb8e5dac4b",
     "AllButOneEUR11": "b6f9da3b32eeae8fb54b1d1b44531fcee7bda08f69b2d02980c7d5835aa59e81",
@@ -79,5 +79,5 @@
     "WYDInfoUR09": "0087a9ae34bec8d1db4455d6ca8dfc63a903f2be6aa8d3be2d9b83651ab9eace",
     "WignerPermSym16": "666ea4f427166aa00b3c3475cd50fa7999f07a0d987862aaa555a5137b32d6a4"
   },
-  "schema_version": 1
+  "transfer_sha256": "d76be28dc2412e878812190506d9f0c701e5800082bee834a100b32e36fc4488"
 }

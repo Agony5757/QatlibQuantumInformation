@@ -1,0 +1,26 @@
+{
+  "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.sign": {
+    "note": "For every signed Kraus family with natural parameters d and r and every index i, the coefficient α_i is either 1 or −1.",
+    "statement_sha256": "941eece2eabdb8f0abac905ffb2ff83bce9ccabd90ed2e6fe45a28606b544fc0"
+  },
+  "Qatlib.Papers.HermitianMap26.Construction.SignedKraus.tracePreserving": {
+    "note": "For every signed Kraus family, the sum over i of α_i scalar-multiplied by the conjugate transpose of K_i multiplied by K_i equals the identity matrix.",
+    "statement_sha256": "586c3fde69d5ef2ad4f793d6c4fc457ef2f5fc1b238cb6d1dffd22c1eac7f004"
+  },
+  "Qatlib.Papers.MUBCompletion26.Completion.Clock.IsNonproductAnchor.cross_ratio": {
+    "note": "For every complex matrix K indexed by Fin 3 × Fin 2 satisfying IsNonproductAnchor, the phase cross-ratio of K at (0,0), (0,0), (2,0), and (0,1) equals the complex conjugate of t9.",
+    "statement_sha256": "af7c0b3daf6786a94e409f2d7aba8671a9d44c271840d8c719b18eed7f4b067f"
+  },
+  "Qatlib.Papers.MUBCompletion26.Completion.UniformNonextension.CandidateAudit.edges_eq": {
+    "note": "Every CandidateAudit object has exactly 36 edges.",
+    "statement_sha256": "b6e737ae4161236d55af20726f96b418e48849e75f0fc23db84cdf8d48fe85a7"
+  },
+  "Qatlib.Papers.MUBCompletion26.Completion.UniformNonextension.CandidateAudit.pairs_eq": {
+    "note": "Every CandidateAudit object has exactly 1128 pairs.",
+    "statement_sha256": "0c671e5a6f51da4e83a197aeea04234e55e1f82ee80bdd31fc06621a24fd6dac"
+  },
+  "Qatlib.Papers.MUBSixOpenAI26.CartanBridge.CartanMUBDuality.cartanToFamily": {
+    "note": "Given CartanMUBDuality, for every natural number m, HasCartanFamily m implies HasMUBFamily m.",
+    "statement_sha256": "0b446289cb18f2d874a19b9d80563e2b3aad3a6acbd9c28af493770c2841fbbc"
+  }
+}

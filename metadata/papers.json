@@ -97,6 +97,37 @@
     "title": "Optimal cloning of qubits given by arbitrary axisymmetric distribution on Bloch sphere",
     "year": "2010"
   },
+  "BddNormSDP12": {
+    "arxiv_id": "1207.5726",
+    "authors": [
+      "John Watrous"
+    ],
+    "cited_by": [],
+    "claims": 11,
+    "file": "metadata/papers/BddNormSDP12.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.BddNormSDP12.MainResults.ChoiInterior",
+      "QatlibQuantumInformation.Papers.BddNormSDP12.MainResults.ChoiTraceBound",
+      "QatlibQuantumInformation.Papers.BddNormSDP12.MainResults.ChoiValueBounds",
+      "QatlibQuantumInformation.Papers.BddNormSDP12.MainResults.FidelityInverseDual",
+      "QatlibQuantumInformation.Papers.BddNormSDP12.MainResults.RankOneBridge",
+      "QatlibQuantumInformation.Papers.BddNormSDP12.MainResults.SourceAbstract",
+      "QatlibQuantumInformation.Papers.BddNormSDP12.MainResults.SourceChoiNorm",
+      "QatlibQuantumInformation.Papers.BddNormSDP12.MainResults.SourceComplexity",
+      "QatlibQuantumInformation.Papers.BddNormSDP12.MainResults.SourceDuality",
+      "QatlibQuantumInformation.Papers.BddNormSDP12.MainResults.SourceFidelity",
+      "QatlibQuantumInformation.Papers.BddNormSDP12.MainResults.SourceMaxOutputFidelity",
+      "QatlibQuantumInformation.Papers.BddNormSDP12.MainResults.SourceSlater",
+      "QatlibQuantumInformation.Papers.BddNormSDP12.MainResults.SourceStrictFeasibility",
+      "QatlibQuantumInformation.Papers.BddNormSDP12.MainResults.StinespringDualTrace",
+      "QatlibQuantumInformation.Papers.BddNormSDP12.MainResults.TraceAdjoint",
+      "QatlibQuantumInformation.Papers.BddNormSDP12.MainResults.TraceDual"
+    ],
+    "supplemental_results": 11,
+    "theorems": 38,
+    "title": "Simpler semidefinite programs for completely bounded norms",
+    "year": "2012"
+  },
   "BellUncert24": {
     "arxiv_id": "2305.13006",
     "authors": [
@@ -316,6 +347,21 @@
     "title": "Time-energy and time-entropy uncertainty relations in dissipative quantum dynamics",
     "year": "2006"
   },
+  "EntropyContr26": {
+    "arxiv_id": "2609.20753",
+    "authors": [
+      "Li Gao",
+      "Lijun Wang"
+    ],
+    "cited_by": [],
+    "claims": 16,
+    "file": "metadata/papers/EntropyContr26.json",
+    "modules": [],
+    "supplemental_results": 0,
+    "theorems": 0,
+    "title": "Quantum Entropy Contraction and Factorization from Hypercontractivity",
+    "year": "2026"
+  },
   "FineGrainEUR12": {
     "arxiv_id": "1205.0138",
     "authors": [
@@ -439,6 +485,38 @@
     "theorems": 29,
     "title": "Heisenberg Uncertainty Relation Revisited",
     "year": "2014"
+  },
+  "HermitianMap26": {
+    "arxiv_id": "2602.05777",
+    "authors": [
+      "Weizhou Cai",
+      "Zi-Jie Chen",
+      "Xuanqiang Zhao",
+      "Xin Wang",
+      "Guang-Can Guo",
+      "Luyan Sun",
+      "Chang-Ling Zou"
+    ],
+    "cited_by": [],
+    "claims": 9,
+    "file": "metadata/papers/HermitianMap26.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.HermitianMap26.Construction.Basic",
+      "QatlibQuantumInformation.Papers.HermitianMap26.Construction.CanonicalCompilation",
+      "QatlibQuantumInformation.Papers.HermitianMap26.Construction.CompleteCase",
+      "QatlibQuantumInformation.Papers.HermitianMap26.Construction.Definitions",
+      "QatlibQuantumInformation.Papers.HermitianMap26.Construction.HaarAverages",
+      "QatlibQuantumInformation.Papers.HermitianMap26.Construction.InverseNoise",
+      "QatlibQuantumInformation.Papers.HermitianMap26.Construction.MainResult",
+      "QatlibQuantumInformation.Papers.HermitianMap26.Construction.PostProcessing",
+      "QatlibQuantumInformation.Papers.HermitianMap26.Construction.ReusedQubit",
+      "QatlibQuantumInformation.Papers.HermitianMap26.Construction.SuccessiveMaps",
+      "QatlibQuantumInformation.Papers.HermitianMap26.Construction.Variance"
+    ],
+    "supplemental_results": 4,
+    "theorems": 67,
+    "title": "Efficient implementation of arbitrary Hermitian-preserving and trace-preserving maps",
+    "year": "2026"
   },
   "HighOrderEUR07": {
     "arxiv_id": "quant-ph/0612014",
@@ -610,6 +688,89 @@
     "theorems": 13,
     "title": "Joint measurability, steering and entropic uncertainty",
     "year": "2015"
+  },
+  "MUBCompletion26": {
+    "arxiv_id": "2610.12180",
+    "authors": [
+      "Hao-Yu Sun"
+    ],
+    "cited_by": [],
+    "claims": 25,
+    "file": "metadata/papers/MUBCompletion26.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.MUBCompletion26.Completion.Boundary.PhysicalPoints",
+      "QatlibQuantumInformation.Papers.MUBCompletion26.Completion.Boundary.SmallBlocks",
+      "QatlibQuantumInformation.Papers.MUBCompletion26.Completion.Clock.Basic",
+      "QatlibQuantumInformation.Papers.MUBCompletion26.Completion.Clock.NonproductTriple",
+      "QatlibQuantumInformation.Papers.MUBCompletion26.Completion.Examples.C13Example",
+      "QatlibQuantumInformation.Papers.MUBCompletion26.Completion.MUB6A119Certificate",
+      "QatlibQuantumInformation.Papers.MUBCompletion26.Completion.MUB6A119Data",
+      "QatlibQuantumInformation.Papers.MUBCompletion26.Completion.MUB6A119Endpoint",
+      "QatlibQuantumInformation.Papers.MUBCompletion26.Completion.MUB6DirectCenters",
+      "QatlibQuantumInformation.Papers.MUBCompletion26.Completion.MUB6GraphGramGap",
+      "QatlibQuantumInformation.Papers.MUBCompletion26.Completion.MUB6GraphLabelGap",
+      "QatlibQuantumInformation.Papers.MUBCompletion26.Completion.Prescribed.AmplitudeProfiles",
+      "QatlibQuantumInformation.Papers.MUBCompletion26.Completion.PrescribedOrbit",
+      "QatlibQuantumInformation.Papers.MUBCompletion26.Completion.UniformNonextension",
+      "QatlibQuantumInformation.Papers.MUBCompletion26.SchemeFinite.BoundaryIsolation.BoundaryEquations"
+    ],
+    "supplemental_results": 16,
+    "theorems": 62,
+    "title": "Mutually unbiased bases: common states, completion, and extension obstructions",
+    "year": "2026"
+  },
+  "MUBProduct12": {
+    "arxiv_id": "1203.6887",
+    "authors": [
+      "Daniel McNulty",
+      "Stefan Weigert"
+    ],
+    "cited_by": [],
+    "claims": 6,
+    "doi": "10.1142/S0219749912500566",
+    "file": "metadata/papers/MUBProduct12.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.MUBProduct12.TripleClassify.ConstellationModel",
+      "QatlibQuantumInformation.Papers.MUBProduct12.TripleClassify.Lemma1Classification",
+      "QatlibQuantumInformation.Papers.MUBProduct12.TripleClassify.Lemma2Constellation",
+      "QatlibQuantumInformation.Papers.MUBProduct12.TripleClassify.Lemma2Constellation.CompletionProduct",
+      "QatlibQuantumInformation.Papers.MUBProduct12.TripleClassify.Lemma2Constellation.RootOfUnityPin",
+      "QatlibQuantumInformation.Papers.MUBProduct12.TripleClassify.Lemma3PairClassification",
+      "QatlibQuantumInformation.Papers.MUBProduct12.TripleClassify.Lemma4LocalFactorization",
+      "QatlibQuantumInformation.Papers.MUBProduct12.TripleClassify.ProductModel",
+      "QatlibQuantumInformation.Papers.MUBProduct12.TripleClassify.Theorem1NoExtension",
+      "QatlibQuantumInformation.Papers.MUBProduct12.TripleClassify.Theorem2NoCompleteSet",
+      "QatlibQuantumInformation.Papers.MUBProduct12.TripleClassify.Theorem2NoCompleteSet.Reduction"
+    ],
+    "supplemental_results": 11,
+    "theorems": 34,
+    "title": "On the Impossibility to Extend Triples of Mutually Unbiased Product Bases in Dimension Six",
+    "year": "2012"
+  },
+  "MUBSixOpenAI26": {
+    "authors": [
+      "OpenAI"
+    ],
+    "cited_by": [],
+    "claims": 57,
+    "file": "metadata/papers/MUBSixOpenAI26.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.MUBSixOpenAI26.CartanBridge.AdjointCartan",
+      "QatlibQuantumInformation.Papers.MUBSixOpenAI26.CartanBridge.ArithmeticObligations",
+      "QatlibQuantumInformation.Papers.MUBSixOpenAI26.CartanBridge.Counting",
+      "QatlibQuantumInformation.Papers.MUBSixOpenAI26.CartanBridge.Definitions",
+      "QatlibQuantumInformation.Papers.MUBSixOpenAI26.CartanBridge.DistinctLabels",
+      "QatlibQuantumInformation.Papers.MUBSixOpenAI26.CartanBridge.FiniteExecution",
+      "QatlibQuantumInformation.Papers.MUBSixOpenAI26.CartanBridge.GraphConfiguration",
+      "QatlibQuantumInformation.Papers.MUBSixOpenAI26.CartanBridge.LocalCertificate",
+      "QatlibQuantumInformation.Papers.MUBSixOpenAI26.CartanBridge.MainTheorem",
+      "QatlibQuantumInformation.Papers.MUBSixOpenAI26.CartanBridge.ThreeBasis",
+      "QatlibQuantumInformation.Papers.MUBSixOpenAI26.SeedCover.HorizontalPhases"
+    ],
+    "supplemental_results": 0,
+    "theorems": 53,
+    "title": "The maximum number of mutually unbiased bases in dimension six",
+    "year": "2026"
   },
   "MaligrandaUR25": {
     "arxiv_id": "2508.02036",
@@ -853,6 +1014,32 @@
     "theorems": 41,
     "title": "Parameterized Multi-observable Sum Uncertainty Relations",
     "year": "2023"
+  },
+  "PetzRecovery26": {
+    "arxiv_id": "2602.05828",
+    "authors": [
+      "Chengkai Zhu",
+      "Ziao Tang",
+      "Guocheng Zhen",
+      "Yinan Li",
+      "Ge Bai",
+      "Xin Wang"
+    ],
+    "cited_by": [],
+    "claims": 6,
+    "file": "metadata/papers/PetzRecovery26.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.PetzRecovery26.VirtualAdjoint.BaseNorm",
+      "QatlibQuantumInformation.Papers.PetzRecovery26.VirtualAdjoint.Model",
+      "QatlibQuantumInformation.Papers.PetzRecovery26.VirtualAdjoint.NoGo",
+      "QatlibQuantumInformation.Papers.PetzRecovery26.VirtualAdjoint.PetzEstimation",
+      "QatlibQuantumInformation.Papers.PetzRecovery26.VirtualAdjoint.ProbabilisticTranspose",
+      "QatlibQuantumInformation.Papers.PetzRecovery26.VirtualAdjoint.Theorem3"
+    ],
+    "supplemental_results": 49,
+    "theorems": 59,
+    "title": "Simulation of Adjoints and Petz Recovery Maps for Unknown Quantum Channels",
+    "year": "2026"
   },
   "PseudoHermUR24": {
     "arxiv_id": "2407.05332",
@@ -1387,6 +1574,28 @@
     "theorems": 34,
     "title": "Uncertainty reconciles complementarity with joint measurability",
     "year": "2003"
+  },
+  "VirtChannel26": {
+    "arxiv_id": "2609.01419",
+    "authors": [
+      "Mingrui Jing",
+      "Mengbo Guo",
+      "Hongshun Yao",
+      "Xin Wang"
+    ],
+    "cited_by": [],
+    "claims": 28,
+    "file": "metadata/papers/VirtChannel26.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.VirtChannel26.FullCPTP.AffineProgramming",
+      "QatlibQuantumInformation.Papers.VirtChannel26.FullCPTP.ExactBellRetrieval",
+      "QatlibQuantumInformation.Papers.VirtChannel26.FullCPTP.Overhead.ProgrammingOverhead",
+      "QatlibQuantumInformation.Papers.VirtChannel26.FullCPTP.UnitarySectorOptimum"
+    ],
+    "supplemental_results": 3,
+    "theorems": 9,
+    "title": "Exact Virtual Channel Programming with Vanishing Excess Overhead",
+    "year": "2026"
   },
   "WYDInfoUR09": {
     "arxiv_id": "0902.3729",
