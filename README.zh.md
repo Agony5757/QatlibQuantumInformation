@@ -1,18 +1,30 @@
-# 量子信息基础
+<div align="center">
 
-[English](README.md) · [规划 #2](https://github.com/quantum-atlas-ai/QatlibQuantumInformation/issues/2) · [台账 #4](https://github.com/quantum-atlas-ai/QatlibQuantumInformation/issues/4) · [Apache-2.0](LICENSE)
+# Qatlib · 量子信息基础
 
-本仓研究联合可测性、熵界、量子失协和量子克隆。 [论文索引](metadata/papers.json)有 76 条登记。部分论文只覆盖选定结论，范围与缺口见各篇记录。
+[English](README.md) · [论文库](https://quantum-atlas-ai.github.io/qatlib/papers.html?repo=QatlibQuantumInformation) · [论文勘误](https://quantum-atlas-ai.github.io/qatlib/papers.html?repo=QatlibQuantumInformation&tab=errata) · [依赖与编译](https://quantum-atlas-ai.github.io/qatlib/papers.html?tab=build) · [Apache-2.0](LICENSE)
 
-新增形式化只面向原始研究论文。综述、调查文章、教程、讲义和教科书用于查找原始出处，保留引用和历史记录，不作为新的形式化目标。
+</div>
 
-各领域仓独立构建。Qatlib 提供通用定义、算法接口与 Zoo 论文。这里保留领域论文的原文主张和证明。跨论文引用可在 Metadata 查询，其他领域仓无需安装。[可选计算证书](https://github.com/quantum-atlas-ai/qatlib-certificates)按需领取。
+本库研究量子测量、量子态复制和量子关联的基本限制，涵盖联合可测性、熵界、量子失协与克隆保真度。
 
-[版本锁](workflow/baseline.json)固定 Qatlib v2026.12.10 和 Metadata v2026.12.10，数据格式为 v4。
+[论文索引](metadata/papers.json)将原文版次、Lean 声明和证明范围关联起来。复用结论前，请核对定理的前提与尚未覆盖的情形。
 
-## 实际调用
+## 使用本库
 
-安装 [elan](https://github.com/leanprover/elan)，在仓库根目录按 [lean-toolchain](lean-toolchain) 和 [Lake 锁文件](lake-manifest.json) 构建指定模块。当前直接依赖只有 [Qatlib](https://github.com/quantum-atlas-ai/qatlib)。
+安装 [elan](https://github.com/leanprover/elan) 后，在仓库根目录执行命令。[工具链](lean-toolchain)固定为 Lean 4.35.0，唯一直接的 [Lake 依赖](lakefile.toml)是 [Qatlib v2026.12.10](https://github.com/quantum-atlas-ai/qatlib/releases/tag/v2026.12.10)。无需下载其他领域仓。
+
+在给定的参数化克隆模型中，通用克隆机的最优保真度为 5/6。示例还验证了赤道态克隆的保真度上界 (2 + √2)/4。
+
+```lean
+import QatlibQuantumInformation.Papers.AxisymClone10.AxisymmetricIsometry
+
+#check QatlibQuantumInformation.Papers.AxisymClone10.universal_cloner_optimal_fidelity
+```
+
+[定理源码](QatlibQuantumInformation/Papers/AxisymClone10/AxisymmetricIsometry.lean) · [调用示例](verification/AxisymClone10Consumer.lean)
+
+只构建此模块时，先查看依赖，再获取所需缓存，最后运行 Lake。
 
 ```sh
 python3 -B scripts/check.py plan --target QatlibQuantumInformation.Papers.AxisymClone10.AxisymmetricIsometry
@@ -20,15 +32,15 @@ python3 -B scripts/check.py cache --target QatlibQuantumInformation.Papers.Axisy
 lake build +QatlibQuantumInformation.Papers.AxisymClone10.AxisymmetricIsometry
 ```
 
-```lean
-import QatlibQuantumInformation.Papers.AxisymClone10.AxisymmetricIsometry
-```
+## 论文与勘误
 
-[消费者示例](verification/AxisymClone10Consumer.lean) · 在 AxisymClone10 的参数化模型中，验证通用克隆保真度上界 5/6 和赤道态保真度上界 (2 + √2)/4。
+本库只对原始研究论文中的结果开展形式化。综述、调查文章、教程、讲义和教材用于了解背景、追溯原始出处。
 
-## 固定版论文
+每篇[论文记录](metadata/papers)的 `errata` 字段保留核查结论，区分已确认、仅记录和核查无误。发现疑点时，请[提交问题](https://github.com/quantum-atlas-ai/QatlibQuantumInformation/issues/new)，注明原文版次、页码或公式编号，并附上依据。
 
-[原文清单](workflow/batch-roster.json)记录本例所选范围。需要 Python 3.11 以上版本。先从仓库根目录列单，再按相同选择批量下载并核对 SHA-256。
+### 获取原文
+
+使用 Python 3.11 或更高版本，先列出[原文清单](workflow/batch-roster.json)中默认选取的条目，再下载对应版次。下载程序会核对每个文件的 SHA-256 摘要。
 
 ```sh
 python3 -m venv ../QatlibQuantumInformation-paper-tools
@@ -38,9 +50,11 @@ python -B scripts/fetch_papers.py --list
 python -B scripts/fetch_papers.py --download ../QatlibQuantumInformation-papers
 ```
 
-## 完整验收
+## 验证
 
-首次构建还需准备锁定的上游。以下命令用于整仓验证，完整门禁见 [GitHub Actions](.github/workflows/verify.yml)。
+[版本记录](workflow/baseline.json)将 [Qatlib v2026.12.10](https://github.com/quantum-atlas-ai/qatlib/releases/tag/v2026.12.10) 与 [Metadata v2026.12.10](https://github.com/quantum-atlas-ai/qatlib-metadata/releases/tag/v2026.12.10) 配对。[Lake 清单](lake-manifest.json)锁定间接依赖。全部检查见[验证工作流](.github/workflows/verify.yml)。
+
+如需验证整个库，依次运行静态检查、构建、公理审计和上面的调用示例。
 
 ```sh
 python3 -B scripts/check.py lint
@@ -50,4 +64,4 @@ python3 -B scripts/check.py audit
 lake --no-build lean verification/AxisymClone10Consumer.lean
 ```
 
-[工具与上游版本](workflow/baseline.json) · [Metadata v4](metadata/manifest.json) · [Qatlib](https://github.com/quantum-atlas-ai/qatlib)
+[Qatlib](https://github.com/quantum-atlas-ai/qatlib) · [Metadata v4](metadata/manifest.json) · [可选计算证书](https://github.com/quantum-atlas-ai/qatlib-certificates)
