@@ -1,52 +1,49 @@
-# Qatlib Quantum Information
+# Foundations of quantum information
 
-Lean 4 formalizations of results in quantum information foundations, with paper-level Metadata v4, reusable domain concepts, ordinary downstream consumers, and independent axiom auditing.
+[简体中文](README.zh.md) · [Plan #2](../../issues/2) · [Ledger #4](../../issues/4) · [Apache-2.0](LICENSE)
 
-This domain library covers four fields from the Qatlib 10,000-paper intake plan (`QatlibQuantumInformation`: D08, D09, D13, D15; 412 tracked papers across Batches 1–53) and pins the published `Qatlib` dependency (`5f72bfa81db6e7b64c60b39397577722c660e150`) and `qatlib-metadata` (`v4.0.6` / `d8d189276c3e11fe328f5908eab90ef652e12d97`).
+This library covers joint measurability, entropic bounds, quantum discord and cloning. The [paper index](metadata/papers.json) contains 76 records. Some cover selected results only. Each record describes its scope and open obligations.
 
-- **Roadmap**: [Issue #2](https://github.com/Agony5757/QatlibQuantumInformation/issues/2)
-- **Active short-term plan**: [Issue #3](https://github.com/Agony5757/QatlibQuantumInformation/issues/3)
-- **Verification ledger**: [Issue #4](https://github.com/Agony5757/QatlibQuantumInformation/issues/4)
+Build this domain library independently. Qatlib provides common definitions, algorithm interfaces and Zoo papers. Domain-specific results and their evidence live here. Consult Metadata for references without installing other domain repositories. [Optional certificates](https://github.com/quantum-atlas-ai/qatlib-certificates) are available separately.
 
-The frozen paper roster lives in [`workflow/batch-roster.json`](workflow/batch-roster.json), batch screening records live under `workflow/screening-batches/`, and per-paper source reviews live under `workflow/source-reviews/`.
+## Using a result
 
-## Obtain the papers
-
-[`workflow/batch-roster.json`](workflow/batch-roster.json) is the portable reading list for admitted papers. Each entry records the field, Paper ID, QAtlas registry ID, exact arXiv edition, PDF SHA-256, and source locators. Run the following from the repository root with Python 3.11+, Git, and internet access (PDF retrieval requires no QAtlas login):
+Install [elan](https://github.com/leanprover/elan) and work in the repository root. Use the pinned [Lean toolchain](lean-toolchain) and [Lake manifest](lake-manifest.json). The only direct package dependency is [Qatlib](https://github.com/quantum-atlas-ai/qatlib).
 
 ```sh
-python3 -m venv .paper-tools
-. .paper-tools/bin/activate
+python3 -B scripts/check.py plan --target QatlibQuantumInformation.Papers.AxisymClone10.AxisymmetricIsometry
+python3 -B scripts/check.py cache --target QatlibQuantumInformation.Papers.AxisymClone10.AxisymmetricIsometry
+lake build +QatlibQuantumInformation.Papers.AxisymClone10.AxisymmetricIsometry
+```
+
+```lean
+import QatlibQuantumInformation.Papers.AxisymClone10.AxisymmetricIsometry
+```
+
+[Consumer example](verification/AxisymClone10Consumer.lean) · In the parameterized model of AxisymClone10, the consumer checks the universal cloning fidelity bound 5/6 and equatorial bound (2 + √2)/4.
+
+## Pinned papers
+
+The [source roster](workflow/batch-roster.json) records the selected editions. From the repository root, use Python 3.11 or later to list and download the same selection. The downloader verifies SHA-256 digests.
+
+```sh
+python3 -m venv ../QatlibQuantumInformation-paper-tools
+. ../QatlibQuantumInformation-paper-tools/bin/activate
 python -m pip install 'qatlas-cli==0.34.0'
-python scripts/fetch_papers.py --list
-python scripts/fetch_papers.py --download .papers
+python -B scripts/fetch_papers.py --list
+python -B scripts/fetch_papers.py --download ../QatlibQuantumInformation-papers
 ```
 
-The command invokes `qatlas parser <versioned-arxiv-id> -o <directory>` for each entry and checks the PDF header and SHA-256 against [`workflow/batch-roster.json`](workflow/batch-roster.json) before saving. Re-running verifies existing files, and `.github/workflows/paper-sources.yml` repeats empty-directory retrieval on GitHub Actions whenever the roster or downloader changes.
+## Full verification
 
-To verify QAtlas work IDs or fetch reading Markdown, configure your registry login once:
+The first build also prepares locked upstream dependencies. For library-wide verification, use the commands below. The full set of checks is in [GitHub Actions](.github/workflows/verify.yml).
 
 ```sh
-qatlas config set server_url https://qatlas.chenzhaoyun.com
-qatlas auth login
-python scripts/fetch_papers.py --check-registry
-qatlas paper get markdown 1410.1148v2 --output .papers/JointMeasEUR15.md
-```
-
-## Build and Verification
-
-```bash
+python3 -B scripts/check.py lint
 python3 -B scripts/check.py cache
 lake build
-python3 -B scripts/check.py lint
 python3 -B scripts/check.py audit
-find verification -name '*.lean' -print0 | xargs -0 -r -n 1 lake --no-build lean
+lake --no-build lean verification/AxisymClone10Consumer.lean
 ```
 
-## Metadata
-
-Each formalized paper has an independent record under `metadata/papers/`, reusable domain concepts live under `metadata/units/Concepts/`, and `workflow/work-identities.json` tracks bibliographic identities and fixed-edition digests. Running `scripts/export_metadata.py --reference <qatlib-metadata-v4.0.6>` rebuilds `metadata/papers.json`, `metadata/units.json`, `metadata/theorems.json`, `metadata/theorems/`, and `metadata/reader/`.
-
-## 中文
-
-本库是 Qatlib 领域库计划中的 **量子信息基础（`QatlibQuantumInformation`）** 独立仓，涵盖 D08（不相容观测、联合可测性与不确定关系）、D09（量子失谐及超越纠缠的关联）、D13（量子克隆、广播与可分发性）和 D15（离散 Wigner 函数与准概率表示）四个工作领域（总清册 412 篇，第 1–53 批规划见 [Issue #2](https://github.com/Agony5757/QatlibQuantumInformation/issues/2)，台账见 [Issue #4](https://github.com/Agony5757/QatlibQuantumInformation/issues/4)），锁定公开 `Qatlib`（`5f72bfa8`）与 `qatlib-metadata`（`v4.0.6`），自持 Lean 源码、独立公理闭包审计、普通下游消费者、四维覆盖评审与 Metadata v4 索引/阅读分片。
+[Upstream pins](workflow/baseline.json) · [Metadata v4](metadata/manifest.json) · [Qatlib](https://github.com/quantum-atlas-ai/qatlib)
