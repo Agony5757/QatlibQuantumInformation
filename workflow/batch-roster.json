@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "library": "QatlibQuantumInformation",
-  "repository": "Agony5757/QatlibQuantumInformation",
+  "repository": "quantum-atlas-ai/QatlibQuantumInformation",
   "source_plan": "quantph-intake-10000-20261201 / domain-plan (QatlibQuantumInformation: D08, D09, D13, D15)",
   "papers": [
     {
