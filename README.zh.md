@@ -1,6 +1,6 @@
 # 量子信息基础
 
-[English](README.md) · [规划 #2](../../issues/2) · [台账 #4](../../issues/4) · [Apache-2.0](LICENSE)
+[English](README.md) · [规划 #2](https://github.com/quantum-atlas-ai/QatlibQuantumInformation/issues/2) · [台账 #4](https://github.com/quantum-atlas-ai/QatlibQuantumInformation/issues/4) · [Apache-2.0](LICENSE)
 
 本仓研究联合可测性、熵界、量子失协和量子克隆。 [论文索引](metadata/papers.json)有 76 条登记。部分论文只覆盖选定结论，范围与缺口见各篇记录。
 

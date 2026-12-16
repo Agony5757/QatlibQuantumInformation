@@ -1,6 +1,6 @@
 # Foundations of quantum information
 
-[简体中文](README.zh.md) · [Plan #2](../../issues/2) · [Ledger #4](../../issues/4) · [Apache-2.0](LICENSE)
+[简体中文](README.zh.md) · [Plan #2](https://github.com/quantum-atlas-ai/QatlibQuantumInformation/issues/2) · [Ledger #4](https://github.com/quantum-atlas-ai/QatlibQuantumInformation/issues/4) · [Apache-2.0](LICENSE)
 
 This library covers joint measurability, entropic bounds, quantum discord and cloning. The [paper index](metadata/papers.json) contains 76 records. Some cover selected results only. Each record describes its scope and open obligations.
 

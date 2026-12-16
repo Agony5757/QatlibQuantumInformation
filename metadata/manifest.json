@@ -23,7 +23,7 @@
       "commit": "82ccd7f4a76d092542c00cc3d4bd8671182e38cb",
       "lean_toolchain": "leanprover/lean4:v4.35.0",
       "namespace": "QatlibQuantumInformation",
-      "repository": "Agony5757/QatlibQuantumInformation"
+      "repository": "quantum-atlas-ai/QatlibQuantumInformation"
     }
   ],
   "schema_version": 4,
