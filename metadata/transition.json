@@ -1,6 +1,6 @@
 {
   "base_metadata_commit": "6d37186258a9c28bf5d15bdb51d51d901a5e46b9",
-  "candidate_library_commit": "b985937027e018cf5d79e21d3bab95dfb98bf34d",
+  "candidate_library_commit": "0e7d384ce4dd69f49398f0304339e3e554a75e18",
   "retained_papers": {
     "AccelMultiEUR20": "25b7f3846f0a2423a4646997ac1c50814bb5d38025159eeb0cd8f0cb8e5dac4b",
     "AllButOneEUR11": "b6f9da3b32eeae8fb54b1d1b44531fcee7bda08f69b2d02980c7d5835aa59e81",
@@ -76,8 +76,7 @@
     "UnitaryUR18": "d41cc2a399d0d59ddbdd2e76f6d7fa5421bc3faaceb956e0ce085ea83ee1917c",
     "UnivMemEUR13": "95950cdd186b307a7c6857ed58e07473f33aa584b544b077333918d4e94c9f3e",
     "UnsharpJM03": "37cbb213cf9193afa258202ac754ff9726e43518a03536828b3c97b42f47a1a3",
-    "WYDInfoUR09": "0087a9ae34bec8d1db4455d6ca8dfc63a903f2be6aa8d3be2d9b83651ab9eace",
-    "WignerPermSym16": "666ea4f427166aa00b3c3475cd50fa7999f07a0d987862aaa555a5137b32d6a4"
+    "WYDInfoUR09": "0087a9ae34bec8d1db4455d6ca8dfc63a903f2be6aa8d3be2d9b83651ab9eace"
   },
   "transfer_sha256": "d76be28dc2412e878812190506d9f0c701e5800082bee834a100b32e36fc4488"
 }

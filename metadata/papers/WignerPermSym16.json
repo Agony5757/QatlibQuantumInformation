@@ -518,7 +518,7 @@
   },
   "coverage_review": {
     "status": "reviewed",
-    "library_commit": "90a1c9773fe4121709aa04ed4b86fd895ce80f12",
-    "note": "Lemmas 1-2, Theorem 1 and Eq. (2), multi-qudit odd prime-power Wootters phase-point operators Eqs. (3)-(4), Theorem 2 odd prime-power uniqueness, and Theorem 2 single-qubit (d = 2) Clifford nonexistence are proved with zero sorry and standard Lean axioms; multi-qubit (p = 2, n >= 2) non-splitting and CFSG classification Theorems 3-5 are explicitly documented outside current coverage."
+    "library_commit": "0e7d384ce4dd69f49398f0304339e3e554a75e18",
+    "note": "Lemmas 1-2, Theorem 1 and Eq. (2), multi-qudit odd prime-power Wootters phase-point operators Eqs. (3)-(4), Theorem 2 odd prime-power uniqueness, and Theorem 2 single-qubit (d = 2) Clifford nonexistence are proved with zero sorry and standard Lean axioms; multi-qubit (p = 2, n >= 2) non-splitting and CFSG classification Theorems 3-5 are explicitly documented outside current coverage. Re-reviewed at Qatlib v2026.12.12: the four unitary-group statements now print Matrix.unitaryGroup instead of the Physlib notation, with identical sources and claims."
   }
 }

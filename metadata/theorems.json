@@ -42159,8 +42159,8 @@
         "supplemental": "s003"
       }
     ],
-    "statement": "theorem hwDisp_mem_unitaryGroup : ∀ (p n : ℕ) [inst : Fact (Nat.Prime p)],\n  Odd p →\n    ∀ (μ : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n      QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n μ ∈\n        𝐔[QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n]",
-    "statement_sha256": "6fde4b111b218c7f44eb302d474ff9b790db21f9477678c468538ac455cd4c21"
+    "statement": "theorem hwDisp_mem_unitaryGroup : ∀ (p n : ℕ) [inst : Fact (Nat.Prime p)],\n  Odd p →\n    ∀ (μ : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n      QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n μ ∈\n        Matrix.unitaryGroup (QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n) ℂ",
+    "statement_sha256": "fa290f622ba013e609ee288196c967fb6bf2a209320b6376b424657dc07e387c"
   },
   "QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp_mul": {
     "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
@@ -42294,8 +42294,8 @@
         "supplemental": "s003"
       }
     ],
-    "statement": "theorem parityOp_mem_unitaryGroup : ∀ (p n : ℕ) [inst : NeZero p],\n  QatlibQuantumInformation.Papers.WignerPermSym16.parityOp p n ∈\n    𝐔[QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n]",
-    "statement_sha256": "5f6aabbb22360c04d9557961f6a7f91ea29e6d3af4dc1163a8a8616b68d928b7"
+    "statement": "theorem parityOp_mem_unitaryGroup : ∀ (p n : ℕ) [inst : NeZero p],\n  QatlibQuantumInformation.Papers.WignerPermSym16.parityOp p n ∈\n    Matrix.unitaryGroup (QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n) ℂ",
+    "statement_sha256": "a2545790b79cc08a94ff8e10ec11a4cc4ed2bfceab469176bc2cc1833d8c0f6b"
   },
   "QatlibQuantumInformation.Papers.WignerPermSym16.parityOp_mul_self": {
     "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
@@ -42558,8 +42558,8 @@
         "paper_id": "WignerPermSym16"
       }
     ],
-    "statement": "theorem theorem2_odd_prime_power_uniqueness : ∀ {S : Type u_1} [inst : Group S] (p n : ℕ) [inst_1 : Fact (Nat.Prime p)] (hp_odd : Odd p),\n  1 ≤ n →\n    ∀\n      (B :\n        Module.Basis (QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n) ℂ\n          (Matrix (QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n)\n            (QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n) ℂ)),\n      (∀ (ν μ : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n          QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj\n              (QatlibQuantumInformation.Papers.WignerPermSym16.hwDispU p n hp_odd ν) (B μ) =\n            B (μ + ν)) →\n        ∀ (ρS : S →* ↥𝐔[QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n]),\n          B 0 ∈ QatlibQuantumInformation.Concepts.OperatorFrame.commutant ρS →\n            Module.finrank ℂ ↥(QatlibQuantumInformation.Concepts.OperatorFrame.commutant ρS) = 2 →\n              ∀ (U : ↥𝐔[QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n]),\n                (∀ (μ : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n                    QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj U\n                        (QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n μ) =\n                      QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n (-μ)) →\n                  (∀ (s : S), ∃ φ, QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj (ρS s) ↑U = φ • ↑U) →\n                    ∃ α β,\n                      β ≠ 0 ∧\n                        ∀ (μ : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n                          B μ = α • 1 + β • QatlibQuantumInformation.Papers.WignerPermSym16.phasePointOp p n hp_odd μ",
-    "statement_sha256": "2732b5a7c255a4e92500b52cb94eb7e352572fedec655e0d36422417d780049b"
+    "statement": "theorem theorem2_odd_prime_power_uniqueness : ∀ {S : Type u_1} [inst : Group S] (p n : ℕ) [inst_1 : Fact (Nat.Prime p)] (hp_odd : Odd p),\n  1 ≤ n →\n    ∀\n      (B :\n        Module.Basis (QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n) ℂ\n          (Matrix (QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n)\n            (QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n) ℂ)),\n      (∀ (ν μ : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n          QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj\n              (QatlibQuantumInformation.Papers.WignerPermSym16.hwDispU p n hp_odd ν) (B μ) =\n            B (μ + ν)) →\n        ∀ (ρS : S →* ↥(Matrix.unitaryGroup (QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n) ℂ)),\n          B 0 ∈ QatlibQuantumInformation.Concepts.OperatorFrame.commutant ρS →\n            Module.finrank ℂ ↥(QatlibQuantumInformation.Concepts.OperatorFrame.commutant ρS) = 2 →\n              ∀ (U : ↥(Matrix.unitaryGroup (QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n) ℂ)),\n                (∀ (μ : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n                    QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj U\n                        (QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n μ) =\n                      QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n (-μ)) →\n                  (∀ (s : S), ∃ φ, QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj (ρS s) ↑U = φ • ↑U) →\n                    ∃ α β,\n                      β ≠ 0 ∧\n                        ∀ (μ : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n                          B μ = α • 1 + β • QatlibQuantumInformation.Papers.WignerPermSym16.phasePointOp p n hp_odd μ",
+    "statement_sha256": "ee4565201cde04f8795a6417e7de6031d379317ee77fe03497359acec1797fe3"
   },
   "QatlibQuantumInformation.Papers.WignerPermSym16.theorem2_qubit_no_clifford_covariant_basis": {
     "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
@@ -42832,8 +42832,8 @@
         "paper_id": "WignerPermSym16"
       }
     ],
-    "statement": "theorem unitary_eq_smul_parityOp_of_conj_hwDisp : ∀ (p n : ℕ) [inst : Fact (Nat.Prime p)],\n  Odd p →\n    ∀ (U : ↥𝐔[QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n]),\n      (∀ (μ : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n          QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj U\n              (QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n μ) =\n            QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n (-μ)) →\n        ∃ c, c ≠ 0 ∧ ↑U = c • QatlibQuantumInformation.Papers.WignerPermSym16.parityOp p n",
-    "statement_sha256": "33044995a819b7d87b706247df07e389a4f3f2daea3caf1b3a7b3f7d9f42df11"
+    "statement": "theorem unitary_eq_smul_parityOp_of_conj_hwDisp : ∀ (p n : ℕ) [inst : Fact (Nat.Prime p)],\n  Odd p →\n    ∀ (U : ↥(Matrix.unitaryGroup (QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n) ℂ)),\n      (∀ (μ : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n          QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj U\n              (QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n μ) =\n            QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n (-μ)) →\n        ∃ c, c ≠ 0 ∧ ↑U = c • QatlibQuantumInformation.Papers.WignerPermSym16.parityOp p n",
+    "statement_sha256": "036a89eb449cd7c8e289674d0f5b115cc95d103410e0ec7f4d31b622170d88be"
   },
   "QatlibQuantumInformation.Papers.WignerPermSym16.wigner_expansion": {
     "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
