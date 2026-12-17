@@ -1,0 +1,133 @@
+{
+  "id": "QWalkMIDQD11",
+  "cite_key": "QWalkMIDQD11",
+  "title": "Quantumness of noisy quantum walks: a comparison between measurement-induced disturbance and quantum discord",
+  "authors": [
+    "Balaji R. Rao",
+    "R. Srikanth",
+    "C. M. Chandrashekar",
+    "Subhashish Banerjee"
+  ],
+  "year": "2011",
+  "arxiv_id": "1012.5040",
+  "doi": "10.1103/PhysRevA.83.064302",
+  "venue": "Phys. Rev. A 83, 064302 (2011)",
+  "summary": "Proves Theorem 2, QD <= MID, for every pair of local rank-one measurement bases and specializes it to eigenbases of the two marginals. Also confirms a degenerate-marginal counterexample to the unaligned statement of Theorem 1: on the Bell state, computational-basis dephasing on one side and Hadamard-basis dephasing on the other give MID = 2 log 2 while QD and entanglement entropy are log 2 (in nats).",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/1012.5040v3",
+    "version": "v3",
+    "sha256": "395f0fd97ec388f8dc4ef4f32f86dd2622dd80b53e99e2665350b37871739c38"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. III, Theorem 1 and its proof, pp. 3–4",
+      "statement": "Theorem 1 asserts that for every finite-dimensional bipartite pure state, measurement-induced disturbance Q(rho), quantum discord D(P|C), and entanglement entropy coincide: Q(rho) = D(P|C) = S(rho^P) = S(rho^C), with quantum discord symmetric on pure states.",
+      "aspects": ["math"]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. III, Theorem 2 and its proof, p. 3",
+      "statement": "For every finite-dimensional bipartite state rho, one-way quantum discord satisfies D(P|C) <= Q(rho), where Q(rho) = I(rho) - I(Pi(rho)) and Pi is local rank-one projective dephasing in eigenbases of the two reduced states.",
+      "aspects": ["math"]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QWalkMIDQD11.basisEffect_apply",
+      "claims": ["c002"],
+      "note": "Entrywise formula for the rank-one projectors used by the local measurement and dephasing definitions."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QWalkMIDQD11.dephaseRightBasis_apply",
+      "claims": ["c002"],
+      "note": "Entrywise formula for right-local basis dephasing used to verify the measurement model."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QWalkMIDQD11.theorem2_quantumDiscord_le_midWith",
+      "claims": ["c002"],
+      "note": "Proves the stronger statement QD <= MID for every pair of local rank-one projective measurement bases by two applications of data processing and the definition of classical correlation as a supremum."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QWalkMIDQD11.theorem2_quantumDiscord_le_spectralMID",
+      "claims": ["c002"],
+      "note": "Specializes the general local-basis inequality to eigenbases of the two reduced states, proving Theorem 2 in full."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.QWalkMIDQD11.erratum_theorem1_misaligned_spectral_bases",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Machine-checked Bell-state counterexample: both marginals are maximally mixed, yet computational/Hadamard spectral bases give MID = 2 log 2, QD = log 2, and MID != QD."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "For the Bell state |Phi+>, both reduced states are maximally mixed. Local rank-one dephasing with the Hadamard basis on one side and the computational basis on the other produces the two-qubit maximally mixed state. Consequently MID = 2 log 2 while quantum discord and entanglement entropy are log 2 in nats, so the unaligned pure-state equality asserted in Theorem 1 fails.",
+      "aspects": ["math"]
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": ["c001"],
+      "classification": "counterexample",
+      "summary": "Theorem 1 omits the Schmidt-alignment condition needed when the reduced states have degenerate spectra. For the Bell state, any orthonormal basis is an eigenbasis of either maximally mixed marginal. Choosing the Hadamard basis on one side and the computational basis on the other dephases the state to I_4/4 and yields MID = 2 log 2, whereas QD and entanglement entropy are log 2.",
+      "source": {
+        "locator": "Sec. III, Eq. (3.1), Theorem 1 and the sentence 'by Eq. (3.2), MID equals 2S(C) - S(C) = S(C)', pp. 3–4",
+        "evidence_urls": ["https://arxiv.org/abs/1012.5040v3"]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Exact finite-matrix computation in Lean proves dephaseBasis_mes_hadamard_computational: the two legal but misaligned local spectral bases send |Phi+> to I_4/4. The final counterexample theorem proves both marginals are I_2/2, MID = 2 log 2, QD = log 2, and MID != QD. A Schmidt-aligned basis choice avoids this particular counterexample; the general equality under that additional alignment condition is a separate repaired statement."
+      },
+      "repair": {
+        "status": "unrepaired"
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QWalkMIDQD11.erratum_theorem1_misaligned_spectral_bases",
+          "file": "QatlibQuantumInformation/Papers/QWalkMIDQD11/DegenerateCounterexample.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Theorem 1 pure-state equality of MID, QD, and entanglement entropy; Theorem 2 general inequality QD <= MID for local spectral dephasing.",
+      "boundary": "Theorem 2 is proved in full for arbitrary local rank-one projective bases and specialized to the two marginal eigenbases. The unaligned Theorem 1 is not accepted as a positive result: a confirmed Bell-state counterexample with maximally mixed marginals gives MID = 2 log 2 and QD = log 2. The Schmidt-aligned repaired form of Theorem 1 remains open, and the counterexample is recorded independently as e001/s001.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QWalkMIDQD11.theorem2_quantumDiscord_le_midWith",
+          "coverage": "full",
+          "note": "Full general local-basis form of Theorem 2, with no nondegeneracy or alignment hypothesis."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.QWalkMIDQD11.theorem2_quantumDiscord_le_spectralMID",
+          "coverage": "full",
+          "note": "The source's spectral-basis specialization of Theorem 2."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper states exact finite-dimensional identities and one exact inequality; its step and noise-parameter plots are numerical rather than asymptotic scaling theorems."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The quantum-walk unitary is physical dynamics for numerical simulations, not a circuit synthesis, correctness, or gate-complexity target."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The paper makes no algorithmic resource-count, sample-complexity, or fault-tolerance claim."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "f7f877706cc39ea48ec2ffb0fecb350834a3a22c",
+    "note": "Reviewed against arXiv:1012.5040v3. Theorem 2 receives full coverage through two data-processing steps. Theorem 1 remains open as a universal statement because of confirmed counterexample e001; the Schmidt-aligned repaired equality is not claimed. Numerical quantum-walk plots are outside the theorem targets."
+  }
+}

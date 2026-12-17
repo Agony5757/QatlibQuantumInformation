@@ -327,7 +327,7 @@
       "QatlibQuantumInformation.Papers.DiscordUpper12.UpperBoundSaturation"
     ],
     "supplemental_results": 2,
-    "theorems": 28,
+    "theorems": 32,
     "title": "Necessary and sufficient condition for saturating the upper bound of quantum discord",
     "year": "2012"
   },
@@ -1112,6 +1112,27 @@
     "theorems": 58,
     "title": "Uncertainty relations with the variance and the quantum Fisher information based on convex decompositions of density matrices",
     "year": "2022"
+  },
+  "QWalkMIDQD11": {
+    "arxiv_id": "1012.5040",
+    "authors": [
+      "Balaji R. Rao",
+      "R. Srikanth",
+      "C. M. Chandrashekar",
+      "Subhashish Banerjee"
+    ],
+    "cited_by": [],
+    "claims": 2,
+    "doi": "10.1103/PhysRevA.83.064302",
+    "file": "metadata/papers/QWalkMIDQD11.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.QWalkMIDQD11.DegenerateCounterexample",
+      "QatlibQuantumInformation.Papers.QWalkMIDQD11.MeasurementDisturbance"
+    ],
+    "supplemental_results": 1,
+    "theorems": 5,
+    "title": "Quantumness of noisy quantum walks: a comparison between measurement-induced disturbance and quantum discord",
+    "year": "2011"
   },
   "QubitIncompNL25": {
     "arxiv_id": "2403.10564",

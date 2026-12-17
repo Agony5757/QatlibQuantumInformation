@@ -1,0 +1,32 @@
+{
+  "paper_id": "QWalkMIDQD11",
+  "source_sha256": "395f0fd97ec388f8dc4ef4f32f86dd2622dd80b53e99e2665350b37871739c38",
+  "library_commit": "f7f877706cc39ea48ec2ffb0fecb350834a3a22c",
+  "scope": "c002",
+  "paper_rank": "D",
+  "claims": {
+    "c001": {
+      "rank": "D",
+      "aspects": {
+        "math": "D"
+      },
+      "errata": [
+        "e001"
+      ]
+    },
+    "c002": {
+      "rank": "A",
+      "aspects": {
+        "math": "A"
+      },
+      "errata": []
+    }
+  },
+  "open_claims": [
+    "c001"
+  ],
+  "verified_scope": [
+    "c002"
+  ],
+  "passed": true
+}

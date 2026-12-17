@@ -1,0 +1,61 @@
+{
+  "paper_id": "QWalkMIDQD11",
+  "source_sha256": "395f0fd97ec388f8dc4ef4f32f86dd2622dd80b53e99e2665350b37871739c38",
+  "library_commit": "f7f877706cc39ea48ec2ffb0fecb350834a3a22c",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "Sec. III, Theorem 1: pure-state MID/QD/entanglement equality": ["c001"],
+      "Sec. III, Theorem 2: general QD <= MID": ["c002"]
+    },
+    "checks": {
+      "c001": {
+        "test": "Checked degenerate marginals and independent eigenbases. For |Phi+>, both marginals are I_2/2; Hadamard on one side and computational basis on the other are legal spectral bases but produce I_4/4, MID = 2 log 2, and QD = log 2.",
+        "errata": ["e001"]
+      },
+      "c002": {
+        "test": "Reconstructed the proof using one spectral measurement as a candidate for classical correlation and a second application of data processing. The argument does not use nondegeneracy or Schmidt alignment and includes the Bell-state example.",
+        "errata": []
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "Theorem 1 pure-state equality of MID, QD, and entanglement entropy, and Theorem 2 general QD <= MID for local spectral dephasing.",
+      "boundary": "Theorem 2 is proved in full for arbitrary local rank-one projective bases and specialized to eigenbases of the marginals. The universal Theorem 1 is refuted by e001 unless the local bases are Schmidt aligned; that repaired equality remains open. Numerical quantum-walk plots are not theorem claims.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.QWalkMIDQD11.theorem2_quantumDiscord_le_midWith": {
+              "coverage": "full",
+              "note": "Proves QD <= MID for every pair of local rank-one projective bases, using the candidate-measurement bound and data processing."
+            },
+            "QatlibQuantumInformation.Papers.QWalkMIDQD11.theorem2_quantumDiscord_le_spectralMID": {
+              "coverage": "full",
+              "note": "Specializes the general local-basis theorem to eigenbases of the two reduced states, exactly covering Theorem 2."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "The paper proves exact finite-dimensional statements; its quantum-walk and noise plots are numerical, not asymptotic scaling results."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "The quantum-walk unitary describes physical dynamics rather than a circuit construction or compilation theorem."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No algorithmic resource count, sample complexity, or fault-tolerance target appears in the paper."
+    }
+  }
+}

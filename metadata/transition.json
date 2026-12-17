@@ -1,6 +1,6 @@
 {
-  "base_metadata_commit": "6d37186258a9c28bf5d15bdb51d51d901a5e46b9",
-  "candidate_library_commit": "0e7d384ce4dd69f49398f0304339e3e554a75e18",
+  "base_metadata_commit": "eee7fd29572647723fb6f61b79638acfc37861e6",
+  "candidate_library_commit": "f7f877706cc39ea48ec2ffb0fecb350834a3a22c",
   "retained_papers": {
     "AccelMultiEUR20": "25b7f3846f0a2423a4646997ac1c50814bb5d38025159eeb0cd8f0cb8e5dac4b",
     "AllButOneEUR11": "b6f9da3b32eeae8fb54b1d1b44531fcee7bda08f69b2d02980c7d5835aa59e81",
@@ -17,7 +17,6 @@
     "DIIncomp21": "48fb3598fed8fc0668db71e00fc7166eca7333e632821d5c792473d261bd77b1",
     "DesignEUR23": "228d866d0a99b76cdf64469d9b4253e0a00467c110c023b5bfb7cdb976fd212d",
     "DirectTestMUR15": "2da010bf734f571e7beef0c0492b2608175bba8d3f920e32955a06c4510df3de",
-    "DiscordUpper12": "44f1a650011509c42dc3ce30858d5956235ccfd528d3ebce9f8511907cd76a15",
     "DissTimeUR06": "1d59594704b06f578ec396df5f51a0bb71738e40947be19d262d1867e9ed026c",
     "FineGrainEUR12": "a4b7254c484beb5a778ddc602fe06350cf140b2b2d210ba2016feabe0ccc2ae3",
     "FourObsUR25": "cd4747bc98a8b44b9e3b37b0cc7a259d1c8e7c1bc1c483b55cd72d8c2daf7a97",
@@ -76,7 +75,8 @@
     "UnitaryUR18": "d41cc2a399d0d59ddbdd2e76f6d7fa5421bc3faaceb956e0ce085ea83ee1917c",
     "UnivMemEUR13": "95950cdd186b307a7c6857ed58e07473f33aa584b544b077333918d4e94c9f3e",
     "UnsharpJM03": "37cbb213cf9193afa258202ac754ff9726e43518a03536828b3c97b42f47a1a3",
-    "WYDInfoUR09": "0087a9ae34bec8d1db4455d6ca8dfc63a903f2be6aa8d3be2d9b83651ab9eace"
+    "WYDInfoUR09": "0087a9ae34bec8d1db4455d6ca8dfc63a903f2be6aa8d3be2d9b83651ab9eace",
+    "WignerPermSym16": "79fd431adf8320b3620127c519d85b875634d871195ebf0ed17dfbb28f7d3479"
   },
   "transfer_sha256": "d76be28dc2412e878812190506d9f0c701e5800082bee834a100b32e36fc4488"
 }

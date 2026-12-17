@@ -11646,6 +11646,54 @@
     "statement": "theorem qMutualInfo_qcState_eq_povmHolevo : ∀ {dA dB X : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  [inst_4 : Fintype X] [inst_5 : DecidableEq X] (ρ : MState (dA × dB)) (Λ : POVM X dB),\n  qMutualInfo (QatlibQuantumInformation.Papers.DiscordUpper12.qcState ρ Λ) =\n    QatlibQuantumInformation.Papers.DiscordUpper12.povmHolevo ρ Λ",
     "statement_sha256": "5a3f7f07ea0c4490ed035d4495ce5c02e7ecd41402287e91b6806164d96bb805"
   },
+  "QatlibQuantumInformation.Papers.DiscordUpper12.qMutualInfo_qcState_le": {
+    "file": "QatlibQuantumInformation/Papers/DiscordUpper12/QuantumDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.DiscordUpper12.QuantumDiscord",
+    "note": "theorem qMutualInfo_qcState_le : ∀ {dA dB X : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  [inst_4 : Fintype X] [inst_5 : DecidableEq X] (ρ : MState (dA × dB)) (Λ : POVM X dB),\n  qMutualInfo (QatlibQuantumInformation.Papers.DiscordUpper12.qcState ρ Λ) ≤ qMutualInfo ρ",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DiscordUpper12"
+      }
+    ],
+    "statement": "theorem qMutualInfo_qcState_le : ∀ {dA dB X : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  [inst_4 : Fintype X] [inst_5 : DecidableEq X] (ρ : MState (dA × dB)) (Λ : POVM X dB),\n  qMutualInfo (QatlibQuantumInformation.Papers.DiscordUpper12.qcState ρ Λ) ≤ qMutualInfo ρ",
+    "statement_sha256": "de510a2793f7bdad7e928f97eaf90b8b4dc137444190d498093e0ed8b59082bb"
+  },
+  "QatlibQuantumInformation.Papers.DiscordUpper12.qMutualInfo_qcState_le_classicalCorr": {
+    "file": "QatlibQuantumInformation/Papers/DiscordUpper12/QuantumDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.DiscordUpper12.QuantumDiscord",
+    "note": "theorem qMutualInfo_qcState_le_classicalCorr : ∀ {dA dB X : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  [inst_4 : Fintype X] [inst_5 : DecidableEq X] (ρ : MState (dA × dB)) [Nonempty X] (Λ : POVM X dB),\n  qMutualInfo (QatlibQuantumInformation.Papers.DiscordUpper12.qcState ρ Λ) ≤\n    QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorr ρ",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DiscordUpper12"
+      }
+    ],
+    "statement": "theorem qMutualInfo_qcState_le_classicalCorr : ∀ {dA dB X : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  [inst_4 : Fintype X] [inst_5 : DecidableEq X] (ρ : MState (dA × dB)) [Nonempty X] (Λ : POVM X dB),\n  qMutualInfo (QatlibQuantumInformation.Papers.DiscordUpper12.qcState ρ Λ) ≤\n    QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorr ρ",
+    "statement_sha256": "93227f090173736eda04a4c347a7d9238ee9b3622b20ec3bbb4a010f749eb122"
+  },
+  "QatlibQuantumInformation.Papers.DiscordUpper12.qcState_m_apply": {
+    "file": "QatlibQuantumInformation/Papers/DiscordUpper12/QuantumDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.DiscordUpper12.QuantumDiscord",
+    "note": "theorem qcState_m_apply : ∀ {dA dB X : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  [inst_4 : Fintype X] [inst_5 : DecidableEq X] (ρ : MState (dA × dB)) (Λ : POVM X dB) (a₁ a₂ : dA) (x₁ x₂ : X),\n  (QatlibQuantumInformation.Papers.DiscordUpper12.qcState ρ Λ).m (a₁, x₁) (a₂, x₂) =\n    if x₁ = x₂ then QatlibQuantumInformation.Papers.DiscordUpper12.unnormPostMat ρ (Λ.mats x₁) a₁ a₂ else 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DiscordUpper12"
+      }
+    ],
+    "statement": "theorem qcState_m_apply : ∀ {dA dB X : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  [inst_4 : Fintype X] [inst_5 : DecidableEq X] (ρ : MState (dA × dB)) (Λ : POVM X dB) (a₁ a₂ : dA) (x₁ x₂ : X),\n  (QatlibQuantumInformation.Papers.DiscordUpper12.qcState ρ Λ).m (a₁, x₁) (a₂, x₂) =\n    if x₁ = x₂ then QatlibQuantumInformation.Papers.DiscordUpper12.unnormPostMat ρ (Λ.mats x₁) a₁ a₂ else 0",
+    "statement_sha256": "9e59a1352b4528279a004e6e39307c3e99e5eb7e121972aa0a24c27a7605bf5d"
+  },
   "QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord_le_entropy_measured": {
     "file": "QatlibQuantumInformation/Papers/DiscordUpper12/QuantumDiscord.lean",
     "module": "QatlibQuantumInformation.Papers.DiscordUpper12.QuantumDiscord",
@@ -11822,6 +11870,22 @@
     ],
     "statement": "theorem two_qubit_mixed_strict_discord_bound : ∀ (ρ : MState (Fin 2 × Fin 2)),\n  0 < Sᵥₙ ρ →\n    0 < Sᵥₙ ρ.traceLeft →\n      Sᵥₙ ρ.traceRight - Sᵥₙ ρ.traceLeft < Sᵥₙ ρ ∧\n        QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord ρ < Sᵥₙ ρ.traceLeft",
     "statement_sha256": "87925d088ceaa9a741ad7b235a7f2093a0fd7718d0e90c94a5d54beec7a5df58"
+  },
+  "QatlibQuantumInformation.Papers.DiscordUpper12.unnormPostMat_apply": {
+    "file": "QatlibQuantumInformation/Papers/DiscordUpper12/QuantumDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.DiscordUpper12.QuantumDiscord",
+    "note": "theorem unnormPostMat_apply : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  (ρ : MState (dA × dB)) (E : HermitianMat dB ℂ) (a₁ a₂ : dA),\n  QatlibQuantumInformation.Papers.DiscordUpper12.unnormPostMat ρ E a₁ a₂ = ∑ b₁, ∑ b₂, ρ.m (a₁, b₁) (a₂, b₂) * ↑E b₂ b₁",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "DiscordUpper12"
+      }
+    ],
+    "statement": "theorem unnormPostMat_apply : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  (ρ : MState (dA × dB)) (E : HermitianMat dB ℂ) (a₁ a₂ : dA),\n  QatlibQuantumInformation.Papers.DiscordUpper12.unnormPostMat ρ E a₁ a₂ = ∑ b₁, ∑ b₂, ρ.m (a₁, b₁) (a₂, b₂) * ↑E b₂ b₁",
+    "statement_sha256": "ac713c0842638185bf1a7e23501e164a5fe687a88289775e04e1055ce651382e"
   },
   "QatlibQuantumInformation.Papers.DissTimeUR06.abs_corrC_le_one": {
     "file": "QatlibQuantumInformation/Papers/DissTimeUR06/DissipativeTimeEnergyUR.lean",
@@ -30956,6 +31020,85 @@
     "statement": "theorem weighted_sum_eq99_eq101 : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (ρ : MState d) {A B : Matrix d d ℂ},\n  A.conjTranspose = A →\n    B.conjTranspose = B →\n      ∀ {α β : ℝ},\n        0 ≤ α →\n          0 ≤ β →\n            ∀ {ι : Type} [inst_2 : Fintype ι] (D : QatlibQuantumInformation.Papers.QFIVariance22.Deco d ι ρ),\n              √(α * β) *\n                    (2 *\n                      √(QatlibQuantumInformation.Papers.GenMandelTamm96.genVar ρ A *\n                          QatlibQuantumInformation.Papers.GenMandelTamm96.genVar ρ B)) ≤\n                  α * QatlibQuantumInformation.Papers.GenMandelTamm96.genVar ρ A +\n                    β * QatlibQuantumInformation.Papers.GenMandelTamm96.genVar ρ B ∧\n                √(α * β) * QatlibQuantumInformation.Papers.QFIVariance22.rsBound ρ A B ≤\n                    α * QatlibQuantumInformation.Papers.GenMandelTamm96.genVar ρ A +\n                      β * QatlibQuantumInformation.Papers.GenMandelTamm96.genVar ρ B ∧\n                  √(α * β) * ∑ k, D.prob k * QatlibQuantumInformation.Papers.QFIVariance22.rsBound (D.state k) A B ≤\n                    α * QatlibQuantumInformation.Papers.GenMandelTamm96.genVar ρ A +\n                      β * QatlibQuantumInformation.Papers.GenMandelTamm96.genVar ρ B",
     "statement_sha256": "453834d20d57002db24884a067b5390004d0a85665bd3cf794313e4edd11c8e4"
   },
+  "QatlibQuantumInformation.Papers.QWalkMIDQD11.basisEffect_apply": {
+    "file": "QatlibQuantumInformation/Papers/QWalkMIDQD11/MeasurementDisturbance.lean",
+    "module": "QatlibQuantumInformation.Papers.QWalkMIDQD11.MeasurementDisturbance",
+    "note": "Pointwise entries of a rotated rank-one basis projector.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "QWalkMIDQD11"
+      }
+    ],
+    "statement": "theorem basisEffect_apply : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (U : ↥𝐔[d]) (i x y : d),\n  (QatlibQuantumInformation.Papers.QWalkMIDQD11.basisEffect U i) x y =\n    (↑U * Matrix.single i i 1 * (↑U).conjTranspose) x y",
+    "statement_sha256": "fd2ff4bcf04f1a4d290a70785340d01a8b6dc46dfc60788a21ab9b8d39ea4d8f"
+  },
+  "QatlibQuantumInformation.Papers.QWalkMIDQD11.dephaseRightBasis_apply": {
+    "file": "QatlibQuantumInformation/Papers/QWalkMIDQD11/MeasurementDisturbance.lean",
+    "module": "QatlibQuantumInformation.Papers.QWalkMIDQD11.MeasurementDisturbance",
+    "note": "Matrix entries of right-local rank-one basis dephasing.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "QWalkMIDQD11"
+      }
+    ],
+    "statement": "theorem dephaseRightBasis_apply : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  (ρ : MState (dA × dB)) (U : ↥𝐔[dB]) (a₁ a₂ : dA) (b₁ b₂ : dB),\n  (QatlibQuantumInformation.Papers.QWalkMIDQD11.dephaseRightBasis ρ U).m (a₁, b₁) (a₂, b₂) =\n    ∑ x,\n      ↑U b₁ x *\n          QatlibQuantumInformation.Papers.DiscordUpper12.unnormPostMat ρ\n            ((QatlibQuantumInformation.Papers.QWalkMIDQD11.basisPOVM U).mats x) a₁ a₂ *\n        star (↑U b₂ x)",
+    "statement_sha256": "0e166bad282a0d6e6e5c6a157235b0a0ee9c264eff8e22b84e4d1fd87cefec3f"
+  },
+  "QatlibQuantumInformation.Papers.QWalkMIDQD11.erratum_theorem1_misaligned_spectral_bases": {
+    "file": "QatlibQuantumInformation/Papers/QWalkMIDQD11/DegenerateCounterexample.lean",
+    "module": "QatlibQuantumInformation.Papers.QWalkMIDQD11.DegenerateCounterexample",
+    "note": "Counterexample to the unaligned Theorem 1: both marginals are maximally mixed, yet the\nlegal computational/Hadamard spectral-basis choice gives MID different from QD and from the\nentanglement entropy.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "QWalkMIDQD11",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem erratum_theorem1_misaligned_spectral_bases : (MState.pure (Ket.MES (Fin 2))).traceRight = MState.uniform ∧\n  (MState.pure (Ket.MES (Fin 2))).traceLeft = MState.uniform ∧\n    QatlibQuantumInformation.Papers.QWalkMIDQD11.midWith (MState.pure (Ket.MES (Fin 2))) Qubit.H 1 = 2 * Real.log 2 ∧\n      QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord (MState.pure (Ket.MES (Fin 2))) = Real.log 2 ∧\n        QatlibQuantumInformation.Papers.QWalkMIDQD11.midWith (MState.pure (Ket.MES (Fin 2))) Qubit.H 1 ≠\n          QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord (MState.pure (Ket.MES (Fin 2)))",
+    "statement_sha256": "ab2b686162e91371a203e614fa3fc10332d5d2d42b49c925761daa6b07a06119"
+  },
+  "QatlibQuantumInformation.Papers.QWalkMIDQD11.theorem2_quantumDiscord_le_midWith": {
+    "file": "QatlibQuantumInformation/Papers/QWalkMIDQD11/MeasurementDisturbance.lean",
+    "module": "QatlibQuantumInformation.Papers.QWalkMIDQD11.MeasurementDisturbance",
+    "note": "Rao–Srikanth–Chandrashekar–Banerjee, Theorem 2: quantum discord is bounded above by\nmeasurement-induced disturbance.  The proof applies to every pair of local rank-one bases,\nincluding eigenbases of the marginals.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "QWalkMIDQD11"
+      }
+    ],
+    "statement": "theorem theorem2_quantumDiscord_le_midWith : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  [Nonempty dA] [Nonempty dB] (ρ : MState (dA × dB)) (UA : ↥𝐔[dA]) (UB : ↥𝐔[dB]),\n  QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord ρ ≤\n    QatlibQuantumInformation.Papers.QWalkMIDQD11.midWith ρ UA UB",
+    "statement_sha256": "767ab55aec39d7a006dd371e6dbfee3220c1945d60c6225abe1ebf379414a90c"
+  },
+  "QatlibQuantumInformation.Papers.QWalkMIDQD11.theorem2_quantumDiscord_le_spectralMID": {
+    "file": "QatlibQuantumInformation/Papers/QWalkMIDQD11/MeasurementDisturbance.lean",
+    "module": "QatlibQuantumInformation.Papers.QWalkMIDQD11.MeasurementDisturbance",
+    "note": "Theorem 2 specialized to eigenbases of the two reduced states.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "QWalkMIDQD11"
+      }
+    ],
+    "statement": "theorem theorem2_quantumDiscord_le_spectralMID : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  [inst_4 : Nonempty dA] [inst_5 : Nonempty dB] (ρ : MState (dA × dB)),\n  QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord ρ ≤\n    QatlibQuantumInformation.Papers.QWalkMIDQD11.spectralMID ρ",
+    "statement_sha256": "dfc70d2f08854d9d87eaf0ceee955035066310720dcf0a9a83bb03492bd016a0"
+  },
   "QatlibQuantumInformation.Papers.QubitIncompNL25.ChannelClassificationBridge.cp_lea_implies_eb": {
     "file": "QatlibQuantumInformation/Papers/QubitIncompNL25/QubitIncompNonlocality.lean",
     "module": "QatlibQuantumInformation.Papers.QubitIncompNL25.QubitIncompNonlocality",
@@ -42159,8 +42302,8 @@
         "supplemental": "s003"
       }
     ],
-    "statement": "theorem hwDisp_mem_unitaryGroup : ∀ (p n : ℕ) [inst : Fact (Nat.Prime p)],\n  Odd p →\n    ∀ (μ : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n      QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n μ ∈\n        Matrix.unitaryGroup (QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n) ℂ",
-    "statement_sha256": "fa290f622ba013e609ee288196c967fb6bf2a209320b6376b424657dc07e387c"
+    "statement": "theorem hwDisp_mem_unitaryGroup : ∀ (p n : ℕ) [inst : Fact (Nat.Prime p)],\n  Odd p →\n    ∀ (μ : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n      QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n μ ∈\n        𝐔[QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n]",
+    "statement_sha256": "6fde4b111b218c7f44eb302d474ff9b790db21f9477678c468538ac455cd4c21"
   },
   "QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp_mul": {
     "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
@@ -42294,8 +42437,8 @@
         "supplemental": "s003"
       }
     ],
-    "statement": "theorem parityOp_mem_unitaryGroup : ∀ (p n : ℕ) [inst : NeZero p],\n  QatlibQuantumInformation.Papers.WignerPermSym16.parityOp p n ∈\n    Matrix.unitaryGroup (QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n) ℂ",
-    "statement_sha256": "a2545790b79cc08a94ff8e10ec11a4cc4ed2bfceab469176bc2cc1833d8c0f6b"
+    "statement": "theorem parityOp_mem_unitaryGroup : ∀ (p n : ℕ) [inst : NeZero p],\n  QatlibQuantumInformation.Papers.WignerPermSym16.parityOp p n ∈\n    𝐔[QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n]",
+    "statement_sha256": "5f6aabbb22360c04d9557961f6a7f91ea29e6d3af4dc1163a8a8616b68d928b7"
   },
   "QatlibQuantumInformation.Papers.WignerPermSym16.parityOp_mul_self": {
     "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
@@ -42558,8 +42701,8 @@
         "paper_id": "WignerPermSym16"
       }
     ],
-    "statement": "theorem theorem2_odd_prime_power_uniqueness : ∀ {S : Type u_1} [inst : Group S] (p n : ℕ) [inst_1 : Fact (Nat.Prime p)] (hp_odd : Odd p),\n  1 ≤ n →\n    ∀\n      (B :\n        Module.Basis (QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n) ℂ\n          (Matrix (QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n)\n            (QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n) ℂ)),\n      (∀ (ν μ : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n          QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj\n              (QatlibQuantumInformation.Papers.WignerPermSym16.hwDispU p n hp_odd ν) (B μ) =\n            B (μ + ν)) →\n        ∀ (ρS : S →* ↥(Matrix.unitaryGroup (QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n) ℂ)),\n          B 0 ∈ QatlibQuantumInformation.Concepts.OperatorFrame.commutant ρS →\n            Module.finrank ℂ ↥(QatlibQuantumInformation.Concepts.OperatorFrame.commutant ρS) = 2 →\n              ∀ (U : ↥(Matrix.unitaryGroup (QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n) ℂ)),\n                (∀ (μ : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n                    QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj U\n                        (QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n μ) =\n                      QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n (-μ)) →\n                  (∀ (s : S), ∃ φ, QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj (ρS s) ↑U = φ • ↑U) →\n                    ∃ α β,\n                      β ≠ 0 ∧\n                        ∀ (μ : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n                          B μ = α • 1 + β • QatlibQuantumInformation.Papers.WignerPermSym16.phasePointOp p n hp_odd μ",
-    "statement_sha256": "ee4565201cde04f8795a6417e7de6031d379317ee77fe03497359acec1797fe3"
+    "statement": "theorem theorem2_odd_prime_power_uniqueness : ∀ {S : Type u_1} [inst : Group S] (p n : ℕ) [inst_1 : Fact (Nat.Prime p)] (hp_odd : Odd p),\n  1 ≤ n →\n    ∀\n      (B :\n        Module.Basis (QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n) ℂ\n          (Matrix (QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n)\n            (QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n) ℂ)),\n      (∀ (ν μ : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n          QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj\n              (QatlibQuantumInformation.Papers.WignerPermSym16.hwDispU p n hp_odd ν) (B μ) =\n            B (μ + ν)) →\n        ∀ (ρS : S →* ↥𝐔[QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n]),\n          B 0 ∈ QatlibQuantumInformation.Concepts.OperatorFrame.commutant ρS →\n            Module.finrank ℂ ↥(QatlibQuantumInformation.Concepts.OperatorFrame.commutant ρS) = 2 →\n              ∀ (U : ↥𝐔[QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n]),\n                (∀ (μ : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n                    QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj U\n                        (QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n μ) =\n                      QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n (-μ)) →\n                  (∀ (s : S), ∃ φ, QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj (ρS s) ↑U = φ • ↑U) →\n                    ∃ α β,\n                      β ≠ 0 ∧\n                        ∀ (μ : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n                          B μ = α • 1 + β • QatlibQuantumInformation.Papers.WignerPermSym16.phasePointOp p n hp_odd μ",
+    "statement_sha256": "2732b5a7c255a4e92500b52cb94eb7e352572fedec655e0d36422417d780049b"
   },
   "QatlibQuantumInformation.Papers.WignerPermSym16.theorem2_qubit_no_clifford_covariant_basis": {
     "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",
@@ -42832,8 +42975,8 @@
         "paper_id": "WignerPermSym16"
       }
     ],
-    "statement": "theorem unitary_eq_smul_parityOp_of_conj_hwDisp : ∀ (p n : ℕ) [inst : Fact (Nat.Prime p)],\n  Odd p →\n    ∀ (U : ↥(Matrix.unitaryGroup (QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n) ℂ)),\n      (∀ (μ : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n          QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj U\n              (QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n μ) =\n            QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n (-μ)) →\n        ∃ c, c ≠ 0 ∧ ↑U = c • QatlibQuantumInformation.Papers.WignerPermSym16.parityOp p n",
-    "statement_sha256": "036a89eb449cd7c8e289674d0f5b115cc95d103410e0ec7f4d31b622170d88be"
+    "statement": "theorem unitary_eq_smul_parityOp_of_conj_hwDisp : ∀ (p n : ℕ) [inst : Fact (Nat.Prime p)],\n  Odd p →\n    ∀ (U : ↥𝐔[QatlibQuantumInformation.Papers.WignerPermSym16.Reg p n]),\n      (∀ (μ : QatlibQuantumInformation.Papers.WignerPermSym16.PhaseSpace p n),\n          QatlibQuantumInformation.Concepts.OperatorFrame.unitaryConj U\n              (QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n μ) =\n            QatlibQuantumInformation.Papers.WignerPermSym16.hwDisp p n (-μ)) →\n        ∃ c, c ≠ 0 ∧ ↑U = c • QatlibQuantumInformation.Papers.WignerPermSym16.parityOp p n",
+    "statement_sha256": "33044995a819b7d87b706247df07e389a4f3f2daea3caf1b3a7b3f7d9f42df11"
   },
   "QatlibQuantumInformation.Papers.WignerPermSym16.wigner_expansion": {
     "file": "QatlibQuantumInformation/Papers/WignerPermSym16/WoottersPhasePoint.lean",

@@ -27,7 +27,7 @@
         {
           "library": "QatlibQuantumInformation",
           "paper_path": "metadata/papers/WignerPermSym16.json",
-          "lean_commit": "90a1c9773fe4121709aa04ed4b86fd895ce80f12",
+          "lean_commit": "0e7d384ce4dd69f49398f0304339e3e554a75e18",
           "rating_source": "paper_record"
         }
       ]
@@ -59,7 +59,7 @@
         {
           "library": "QatlibQuantumInformation",
           "paper_path": "metadata/papers/DiscordUpper12.json",
-          "lean_commit": "d251925e2751b3cf3c13364e4a72e259a5b7d99f",
+          "lean_commit": "f7f877706cc39ea48ec2ffb0fecb350834a3a22c",
           "rating_source": "paper_record"
         }
       ]
@@ -1160,6 +1160,22 @@
           "library": "QatlibQuantumInformation",
           "paper_path": "metadata/papers/SchrodingerUR30.json",
           "lean_commit": "b6afbe93a0f2bdf5006cfe44e879e0e9e73e6ff5",
+          "rating_source": "paper_record"
+        }
+      ]
+    },
+    {
+      "id": "arxiv:1012.5040",
+      "aliases": [
+        "doi:10.1103/physreva.83.064302"
+      ],
+      "source_version": "1012.5040v3",
+      "source_sha256": "395f0fd97ec388f8dc4ef4f32f86dd2622dd80b53e99e2665350b37871739c38",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/QWalkMIDQD11.json",
+          "lean_commit": "f7f877706cc39ea48ec2ffb0fecb350834a3a22c",
           "rating_source": "paper_record"
         }
       ]

@@ -63,6 +63,26 @@
   ],
   "theorem_bindings": [
     {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.unnormPostMat_apply",
+      "claims": ["c001"],
+      "note": "Entrywise expansion of the unnormalized post-measurement matrix used by the normalized post-state and Holevo identities."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.qcState_m_apply",
+      "claims": ["c001"],
+      "note": "Entrywise block-diagonal form of the classical-quantum post-measurement state."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.qMutualInfo_qcState_le",
+      "claims": ["c001"],
+      "note": "Data processing for mutual information after recording a local POVM outcome."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.qMutualInfo_qcState_le_classicalCorr",
+      "claims": ["c001"],
+      "note": "Every finite local POVM outcome state gives a lower bound on the optimized classical correlation."
+    },
+    {
       "fqn": "QatlibQuantumInformation.Papers.DiscordUpper12.qMutualInfo_qcState_eq_povmHolevo",
       "claims": [
         "c001"
@@ -411,7 +431,7 @@
   },
   "coverage_review": {
     "status": "reviewed",
-    "library_commit": "d251925e2751b3cf3c13364e4a72e259a5b7d99f",
-    "note": "Formalizes Sec. II-III of Xi-Lu-Wang-Li (2012, arXiv:1111.3837v4): Eqs. (1)-(11) including unconditional finite-dimensional Koashi-Winter relation and mixed-state monogamy, Lemma 2 saturation equivalences, unconditional sufficiency for Theorems 1 and 3, Sec. III.B environment-correlation exclusion, explicit 2x4 example Eqs. (22)-(24), unconditional repaired strict two-qubit bounds under mixed marginals, and machine-checked witnesses for confirmed errata e001 (missing 1/p_i after Eq. (2)) and e002 (unguarded mixed two-qubit claim Eq. (25)); the external Zhang-Wu (2011) / HJPW (2004) Araki-Lieb equality structure theorem is factored explicitly via ArakiLiebEqualityStructure."
+    "library_commit": "f7f877706cc39ea48ec2ffb0fecb350834a3a22c",
+    "note": "Reviewed at the QWalkMIDQD11 integration commit. The four general measurement helpers used across papers are now public and bound to c001; their statements and all prior theorem statements are unchanged, so the mathematical coverage and the two confirmed errata are unchanged. Formalizes Sec. II-III of Xi-Lu-Wang-Li (2012, arXiv:1111.3837v4): Eqs. (1)-(11) including unconditional finite-dimensional Koashi-Winter relation and mixed-state monogamy, Lemma 2 saturation equivalences, unconditional sufficiency for Theorems 1 and 3, Sec. III.B environment-correlation exclusion, explicit 2x4 example Eqs. (22)-(24), unconditional repaired strict two-qubit bounds under mixed marginals, and machine-checked witnesses for confirmed errata e001 and e002; the external Araki-Lieb equality structure theorem remains factored via ArakiLiebEqualityStructure."
   }
 }

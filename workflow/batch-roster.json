@@ -1651,6 +1651,29 @@
       "year": "1999",
       "locators": "Annotation Eqs. 1†-6†; §1 Eqs. 4-11; §2 Eqs. 12-16",
       "target": "形式化 Annotation 协方差矩阵规范行列式不等式（Eqs. 1†-6†）与相空间旋转不变性（含 Heisenberg 积非不变见证）；全证 §1 Schrödinger 完整不确定关系（Eqs. 4-11）、饱和态协方差为零推论与正则共轭平移消去协方差；以及 §2 自由粒子最小位置展宽 √(ht/(2πm))（Eqs. 12-15）与相对论洛伦兹收缩公式（Eq. 16）。"
+    },
+    {
+      "field": "D09",
+      "field_ordinal": 8,
+      "batch": 14,
+      "field_name": "量子失谐及超越纠缠的关联",
+      "paper_id": "QWalkMIDQD11",
+      "arxiv_id": "1012.5040",
+      "source_version": "1012.5040v3",
+      "source_url": "https://arxiv.org/pdf/1012.5040v3",
+      "qatlas_id": "qa_01m0qv0psffpdctn9a4r320pjz",
+      "doi": "10.1103/physreva.83.064302",
+      "source_pdf_sha256": "395f0fd97ec388f8dc4ef4f32f86dd2622dd80b53e99e2665350b37871739c38",
+      "title": "Quantumness of noisy quantum walks: a comparison between measurement-induced disturbance and quantum discord",
+      "authors": [
+        "Balaji R. Rao",
+        "R. Srikanth",
+        "C. M. Chandrashekar",
+        "Subhashish Banerjee"
+      ],
+      "year": "2011",
+      "locators": "Sec. III, Eqs. (3.1)–(3.5), Theorems 1–2",
+      "target": "以约化态谱基定义 MID 并与 QD 比较；全证 Theorem 2（任意局部 rank-one 基下 QD ≤ MID，含约化态谱基特例）。Theorem 1 在简并谱下需 Schmidt 对齐：Bell 态两侧取计算基与 Hadamard 基时均为合法谱基，去相干得到 I₄/4，MID = 2 log 2 而 QD 与纠缠熵为 log 2，登记反例 e001。"
     }
   ]
 }
