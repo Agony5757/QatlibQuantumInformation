@@ -128,6 +128,8 @@ public import QatlibQuantumInformation.Papers.PetzRecovery26.VirtualAdjoint.Theo
 public import QatlibQuantumInformation.Papers.PseudoHermUR24.PseudoHermitianUR
 public import QatlibQuantumInformation.Papers.QCAssistUR19.QuantumControlUR
 public import QatlibQuantumInformation.Papers.QFIVariance22.QFIVarianceUR
+public import QatlibQuantumInformation.Papers.QWalkMIDQD11.DegenerateCounterexample
+public import QatlibQuantumInformation.Papers.QWalkMIDQD11.MeasurementDisturbance
 public import QatlibQuantumInformation.Papers.QubitIncompNL25.QubitIncompNonlocality
 public import QatlibQuantumInformation.Papers.RenyiEUR06.RenyiEntropies
 public import QatlibQuantumInformation.Papers.RevMultiUR23.ReverseMultipleUR

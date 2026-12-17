@@ -219,7 +219,7 @@ variable [Fintype dA] [DecidableEq dA]
 variable [Fintype dB] [DecidableEq dB]
 variable [Fintype X] [DecidableEq X]
 
-private lemma unnormPostMat_apply (ρ : MState (dA × dB)) (E : HermitianMat dB ℂ) (a₁ a₂ : dA) :
+lemma unnormPostMat_apply (ρ : MState (dA × dB)) (E : HermitianMat dB ℂ) (a₁ a₂ : dA) :
     unnormPostMat ρ E a₁ a₂ = ∑ b₁ : dB, ∑ b₂ : dB, ρ.m (a₁, b₁) (a₂, b₂) * E.mat b₂ b₁ := by
   simp only [unnormPostMat, Matrix.traceRight, Matrix.of_apply, Matrix.mul_apply,
     Matrix.kroneckerMap_apply, Matrix.one_apply, Fintype.sum_prod_type]
@@ -241,7 +241,7 @@ private lemma unnormPostMat_povm_trace (ρ : MState (dA × dB)) (Λ : POVM X dB)
   rw [unnormPostMat_trace]
   rfl
 
-private lemma qcState_m_apply (ρ : MState (dA × dB)) (Λ : POVM X dB)
+lemma qcState_m_apply (ρ : MState (dA × dB)) (Λ : POVM X dB)
     (a₁ a₂ : dA) (x₁ x₂ : X) :
     (qcState ρ Λ).m (a₁, x₁) (a₂, x₂) =
       if x₁ = x₂ then unnormPostMat ρ (Λ.mats x₁) a₁ a₂ else 0 := by
@@ -623,7 +623,7 @@ theorem qMutualInfo_eq_zero_iff_prod (ρ : MState (dA × dB)) :
     unfold qMutualInfo at h0
     linarith
 
-private lemma qMutualInfo_qcState_le (ρ : MState (dA × dB)) (Λ : POVM X dB) :
+lemma qMutualInfo_qcState_le (ρ : MState (dA × dB)) (Λ : POVM X dB) :
     qMutualInfo (qcState ρ Λ) ≤ qMutualInfo ρ := by
   let Φ : CPTPMap (dA × dB) (dA × X) := (CPTPMap.id (dIn := dA)).prod Λ.measureDiscard
   have hdpi := sandwichedRenyiEntropy_DPI_eq_one ρ (ρ.traceRight ⊗ᴹ ρ.traceLeft) Φ
@@ -678,7 +678,7 @@ private lemma classicalCorr_bddAbove_outer (ρ : MState (dA × dB)) :
   have _ : Nonempty (POVM (Fin n) dB) := povm_nonempty n dB
   exact ciSup_le fun Λ => qMutualInfo_qcState_le ρ Λ
 
-private lemma qMutualInfo_qcState_le_classicalCorr (ρ : MState (dA × dB))
+lemma qMutualInfo_qcState_le_classicalCorr (ρ : MState (dA × dB))
     [Nonempty X] (Λ : POVM X dB) :
     qMutualInfo (qcState ρ Λ) ≤ classicalCorr ρ := by
   let n : ℕ+ := ⟨Fintype.card X, Fintype.card_pos⟩
