@@ -30,30 +30,30 @@ open QatlibQuantumInformation.Papers.DiscordUpper12
 variable {dA dB : Type} [Fintype dA] [DecidableEq dA] [Fintype dB] [DecidableEq dB]
 
 /-- Entrywise formula for a classical mixed state. -/
-theorem ofClassical_m_apply (p : ProbDistribution dA) (i j : dA) :
+private theorem ofClassical_m_apply (p : ProbDistribution dA) (i j : dA) :
     (MState.ofClassical p).m i j = if i = j then (p i : ℂ) else 0 := rfl
 
 /-- Entrywise formula for the maximally mixed state. -/
-theorem uniform_m_apply [Nonempty dA] (i j : dA) :
+private theorem uniform_m_apply [Nonempty dA] (i j : dA) :
     (MState.uniform : MState dA).m i j =
       if i = j then (1 / Fintype.card dA : ℂ) else 0 := by
   rw [MState.uniform, ofClassical_m_apply]
   simp [ProbDistribution.uniform_def]
 
 /-- Entrywise formula for swapping the two tensor factors. -/
-theorem swap_m_apply (ρ : MState (dA × dB)) (b : dB) (a : dA) (d : dB) (c : dA) :
+private theorem swap_m_apply (ρ : MState (dA × dB)) (b : dB) (a : dA) (d : dB) (c : dA) :
     ρ.SWAP.m (b, a) (d, c) = ρ.m (a, b) (c, d) := rfl
 
 /-- Entrywise formula for a product state. -/
-theorem prod_m_apply (ρ : MState dA) (σ : MState dB) (a : dA) (b : dB) (c : dA) (d : dB) :
+private theorem prod_m_apply (ρ : MState dA) (σ : MState dB) (a : dA) (b : dB) (c : dA) (d : dB) :
     (ρ ⊗ᴹ σ).m (a, b) (c, d) = ρ.m a c * σ.m b d := rfl
 
 /-- Entrywise formula for tracing out the right factor. -/
-theorem traceRight_m_apply (ρ : MState (dA × dB)) (a c : dA) :
+private theorem traceRight_m_apply (ρ : MState (dA × dB)) (a c : dA) :
     ρ.traceRight.m a c = ∑ b : dB, ρ.m (a, b) (c, b) := rfl
 
 /-- Entrywise formula for tracing out the left factor. -/
-theorem traceLeft_m_apply (ρ : MState (dA × dB)) (b d : dB) :
+private theorem traceLeft_m_apply (ρ : MState (dA × dB)) (b d : dB) :
     ρ.traceLeft.m b d = ∑ a : dA, ρ.m (a, b) (a, d) := rfl
 
 /-- The classical distribution supported equally on `00` and `11`. -/
@@ -70,19 +70,19 @@ def bellClassical : MState (Fin 2 × Fin 2) :=
   MState.ofClassical bellClassicalDistribution
 
 /-- The Bell state is invariant under swapping its two subsystems. -/
-theorem pure_mes_SWAP (d : Type) [Fintype d] [DecidableEq d] [Nonempty d] :
+private theorem pure_mes_SWAP (d : Type) [Fintype d] [DecidableEq d] [Nonempty d] :
     (MState.pure (Ket.MES d)).SWAP = MState.pure (Ket.MES d) := by
   apply MState.ext_m
   ext ⟨i, j⟩ ⟨k, l⟩
   simp [MState.SWAP, MState.pure_apply, Ket.MES, Ket.apply, Ket.relabel, eq_comm]
 
 /-- Both marginals of the Bell state are maximally mixed. -/
-theorem traceLeft_pure_mes (d : Type) [Fintype d] [DecidableEq d] [Nonempty d] :
+private theorem traceLeft_pure_mes (d : Type) [Fintype d] [DecidableEq d] [Nonempty d] :
     (MState.pure (Ket.MES d)).traceLeft = MState.uniform := by
   rw [← MState.traceRight_SWAP, pure_mes_SWAP, traceRight_pure_MES]
 
 /-- The equal `00`/`11` mixture is swap invariant. -/
-theorem bellClassical_SWAP : bellClassical.SWAP = bellClassical := by
+private theorem bellClassical_SWAP : bellClassical.SWAP = bellClassical := by
   apply MState.ext_m
   ext ⟨a, b⟩ ⟨c, d⟩
   fin_cases a <;> fin_cases b <;> fin_cases c <;> fin_cases d <;>
@@ -91,7 +91,7 @@ theorem bellClassical_SWAP : bellClassical.SWAP = bellClassical := by
 
 /-- Computational-basis dephasing on one side turns the Bell state into the equal classical
 mixture of `00` and `11`. -/
-theorem dephaseRightBasis_mes_computational :
+private theorem dephaseRightBasis_mes_computational :
     dephaseRightBasis (MState.pure (Ket.MES (Fin 2))) 1 = bellClassical := by
   apply MState.ext_m
   ext ⟨a₁, b₁⟩ ⟨a₂, b₂⟩
@@ -105,7 +105,7 @@ theorem dephaseRightBasis_mes_computational :
         Real.mul_self_sqrt (show (0 : ℝ) ≤ 2 by norm_num)]
 
 /-- Hadamard-basis dephasing turns the equal `00`/`11` mixture into the maximally mixed state. -/
-theorem dephaseRightBasis_bellClassical_hadamard :
+private theorem dephaseRightBasis_bellClassical_hadamard :
     dephaseRightBasis bellClassical Qubit.H = MState.uniform := by
   apply MState.ext_m
   ext ⟨a₁, b₁⟩ ⟨a₂, b₂⟩
@@ -123,7 +123,7 @@ theorem dephaseRightBasis_bellClassical_hadamard :
 
 /-- Computational dephasing on one side and Hadamard dephasing on the other sends the Bell
 state to the maximally mixed state. -/
-theorem dephaseBasis_mes_hadamard_computational :
+private theorem dephaseBasis_mes_hadamard_computational :
     dephaseBasis (MState.pure (Ket.MES (Fin 2))) Qubit.H 1 = MState.uniform := by
   unfold dephaseBasis
   rw [dephaseRightBasis_mes_computational, bellClassical_SWAP,
@@ -133,7 +133,7 @@ theorem dephaseBasis_mes_hadamard_computational :
   simp [swap_m_apply, uniform_m_apply, and_comm]
 
 /-- The maximally mixed two-qubit state has zero mutual information. -/
-theorem qMutualInfo_uniform_fin2 : qMutualInfo (MState.uniform : MState (Fin 2 × Fin 2)) = 0 := by
+private theorem qMutualInfo_uniform_fin2 : qMutualInfo (MState.uniform : MState (Fin 2 × Fin 2)) = 0 := by
   apply (qMutualInfo_eq_zero_iff_prod (MState.uniform : MState (Fin 2 × Fin 2))).2.1.mpr
   apply MState.ext_m
   ext ⟨a, b⟩ ⟨c, d⟩
@@ -142,7 +142,7 @@ theorem qMutualInfo_uniform_fin2 : qMutualInfo (MState.uniform : MState (Fin 2 �
       norm_num
 
 /-- The Bell state's mutual information is `2 * log 2` in nats. -/
-theorem qMutualInfo_pure_mes_fin2 :
+private theorem qMutualInfo_pure_mes_fin2 :
     qMutualInfo (MState.pure (Ket.MES (Fin 2))) = 2 * Real.log 2 := by
   unfold qMutualInfo
   rw [Sᵥₙ_of_pure_zero, traceLeft_pure_mes, traceRight_pure_MES]
@@ -150,14 +150,14 @@ theorem qMutualInfo_pure_mes_fin2 :
   ring
 
 /-- The mismatched-basis MID of the Bell state is `2 * log 2`, twice its entanglement entropy. -/
-theorem midWith_mes_hadamard_computational :
+private theorem midWith_mes_hadamard_computational :
     midWith (MState.pure (Ket.MES (Fin 2))) Qubit.H 1 = 2 * Real.log 2 := by
   unfold midWith
   rw [dephaseBasis_mes_hadamard_computational, qMutualInfo_uniform_fin2,
     qMutualInfo_pure_mes_fin2, sub_zero]
 
 /-- The Bell state's quantum discord is `log 2` in nats. -/
-theorem quantumDiscord_mes_fin2 :
+private theorem quantumDiscord_mes_fin2 :
     quantumDiscord (MState.pure (Ket.MES (Fin 2))) = Real.log 2 := by
   rw [(quantumDiscord_pure (Ket.MES (Fin 2))).2.1, traceRight_pure_MES]
   simp [MState.uniform, Sᵥₙ_ofClassical, Hₛ_uniform]

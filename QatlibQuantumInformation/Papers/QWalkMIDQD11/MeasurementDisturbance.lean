@@ -59,10 +59,6 @@ def basisEffect (U : Matrix.unitaryGroup d ℂ) (i : d) : HermitianMat d ℂ :=
     simp [selfAdjoint.mem_iff, Matrix.star_eq_conjTranspose, Matrix.conjTranspose_mul,
       Matrix.mul_assoc]⟩
 
-/-- The underlying ordinary matrix of a rotated rank-one basis projector. -/
-@[simp] theorem basisEffect_mat (U : Matrix.unitaryGroup d ℂ) (i : d) :
-    (basisEffect U i).mat = U.val * Matrix.single i i 1 * U.valᴴ := rfl
-
 /-- Pointwise entries of a rotated rank-one basis projector. -/
 @[simp] theorem basisEffect_apply (U : Matrix.unitaryGroup d ℂ) (i x y : d) :
     (basisEffect U i) x y = (U.val * Matrix.single i i 1 * U.valᴴ : Matrix d d ℂ) x y := rfl
@@ -139,7 +135,7 @@ def spectralMID [Nonempty dA] [Nonempty dB] (ρ : MState (dA × dB)) : ℝ :=
   midWith ρ ρ.traceRight.M.H.eigenvectorUnitary ρ.traceLeft.M.H.eigenvectorUnitary
 
 /-- Mutual information is invariant under conjugation by a product of local unitaries. -/
-theorem qMutualInfo_kronUnitary (ρ : MState (dA × dB))
+private theorem qMutualInfo_kronUnitary (ρ : MState (dA × dB))
     (UA : Matrix.unitaryGroup dA ℂ) (UB : Matrix.unitaryGroup dB ℂ) :
     qMutualInfo (ρ.uConj (kronUnitary UA UB)) = qMutualInfo ρ := by
   have h := quantumDiscord_localUnitary ρ UA UB
@@ -150,7 +146,7 @@ theorem qMutualInfo_kronUnitary (ρ : MState (dA × dB))
 
 /-- A local basis measurement followed by outcome recording gives a lower bound on classical
 correlation after restoring the measured quantum register. -/
-theorem qMutualInfo_dephaseRightBasis_le_classicalCorr [Nonempty dB]
+private theorem qMutualInfo_dephaseRightBasis_le_classicalCorr [Nonempty dB]
     (ρ : MState (dA × dB)) (UB : Matrix.unitaryGroup dB ℂ) :
     qMutualInfo (dephaseRightBasis ρ UB) ≤ classicalCorr ρ := by
   have hI : qMutualInfo (dephaseRightBasis ρ UB) =
@@ -160,7 +156,7 @@ theorem qMutualInfo_dephaseRightBasis_le_classicalCorr [Nonempty dB]
   exact qMutualInfo_qcState_le_classicalCorr ρ (basisPOVM UB)
 
 /-- The second local measurement cannot increase mutual information. -/
-theorem qMutualInfo_dephaseBasis_le_right (ρ : MState (dA × dB))
+private theorem qMutualInfo_dephaseBasis_le_right (ρ : MState (dA × dB))
     (UA : Matrix.unitaryGroup dA ℂ) (UB : Matrix.unitaryGroup dB ℂ) :
     qMutualInfo (dephaseBasis ρ UA UB) ≤ qMutualInfo (dephaseRightBasis ρ UB) := by
   unfold dephaseBasis
@@ -173,7 +169,7 @@ theorem qMutualInfo_dephaseBasis_le_right (ρ : MState (dA × dB))
 
 /-- The mutual information left after arbitrary local rank-one basis measurements is at most
 the optimized classical correlation. -/
-theorem qMutualInfo_dephaseBasis_le_classicalCorr [Nonempty dA] [Nonempty dB]
+private theorem qMutualInfo_dephaseBasis_le_classicalCorr [Nonempty dA] [Nonempty dB]
     (ρ : MState (dA × dB)) (UA : Matrix.unitaryGroup dA ℂ)
     (UB : Matrix.unitaryGroup dB ℂ) :
     qMutualInfo (dephaseBasis ρ UA UB) ≤ classicalCorr ρ :=
