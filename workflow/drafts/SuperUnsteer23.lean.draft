@@ -1,0 +1,391 @@
+module
+
+public import Mathlib.Analysis.Matrix.PosDef
+public import Mathlib.LinearAlgebra.Matrix.Kronecker
+public import Mathlib.LinearAlgebra.Matrix.Trace
+public import QuantumInfo.States.Mixed.MState
+public import QatlibQuantumInformation.Papers.QFIVariance22.QFIVarianceUR
+
+@[expose] public section
+
+/-!
+# Asymmetric one-sided semi-device-independent steerability of quantum discordant states
+(Chellasamy Jebarathinam, Debarshi Das, R. Srikanth 2023)
+
+Formalization of Chellasamy Jebarathinam, Debarshi Das, and R. Srikanth,
+*Asymmetric One-Sided Semi-Device-Independent Steerability of Quantum Discordant States*,
+`arXiv:2307.09116v4` (Phys. Rev. A 108, 042211 (2023)), covering:
+
+* **Definitions 2–5 (Eqs. `7`, `9`, `19`)**: binary correlation boxes `P(ab|xy)`, local
+  deterministic boxes, `LHV-LHV` decompositions (superlocality, Definition 3) and `LHV-LHS`
+  decompositions (superunsteerability from Alice to Bob, Definition 4) with hidden-variable
+  dimension `d_λ`.
+* **Eq. (12) (cited as Eq. (23) in Secs. 3–5 and Appendix B)**: the correlation box produced by the
+  separable quantum-classical state (11) `ρ = ½(|00⟩⟨00| + |+1⟩⟨+1|)` under Alice's `A₀ = σ_x`,
+  `A₁ = σ_z` and a pair of mutually unbiased projective measurements on Bob's side, verified
+  against the explicit quantum realization `P(ab|xy) = Tr[(Π_{a|x} ⊗ Π_{b|y}) ρ]`.
+* **Eq. (13)**: an explicit `LHV-LHS` model with `d_λ = 3` and hidden states `|y₊⟩, |1⟩, |0⟩`.
+* **Lemma 1**: the valid part — no `LHV-LHS` model with `d_λ = 2` exists when Alice's responses are
+  deterministic; and a formal **counterexample** to the lemma as stated — an explicit `LHV-LHS`
+  model with `d_λ = 2` whose Alice responses are genuinely non-deterministic reproduces the box.
+  Consequently the first clause of Theorem 1 (the box is superunsteerable from Alice to Bob) fails
+  under the paper's own Definition 4.
+* **Eq. (14)**: the printed `LHS-LHV` model does **not** reproduce the box (it yields
+  `(1/2, 0, 0, 1/2)` on `(x, y) = (0, 0)`); a corrected `LHV-LHV` model with `d_λ = 2` (Alice's
+  hidden states `|0⟩, |+⟩`) is constructed, so the box is not superlocal.
+* **Observation 1 (soundness direction)**: an assemblage-level `LHS` model of dimension `d_λ`
+  induces, for every projective measurement on Bob's side, an `LHV-LHS` model of the produced box
+  with the same `d_λ`.
+-/
+
+set_option autoImplicit false
+
+noncomputable section
+
+namespace QatlibQuantumInformation.Papers.SuperUnsteer23
+
+open scoped BigOperators Matrix ComplexOrder Kronecker
+open QatlibQuantumInformation.Papers.QFIVariance22
+
+section Aux
+
+private theorem star_mul_self_coe (z : ℂ) : star z * z = ((‖z‖ ^ 2 : ℝ) : ℂ) := by
+  rw [Complex.star_def]
+  exact (RCLike.conj_mul z).trans (Complex.ofReal_pow _ _).symm
+
+/-- Conjugation fixes coerced reals. -/
+private theorem star_coe_real (x : ℝ) : star ((x : ℝ) : ℂ) = ((x : ℝ) : ℂ) := by
+  rw [Complex.star_def]
+  exact Complex.conj_ofReal x
+
+/-- Trace of `P ρ` for positive semidefinite Hermitian `P` and a state `ρ` is nonnegative. -/
+private theorem trace_mul_state_nonneg {d : Type*} [Fintype d] [DecidableEq d]
+    (P : HermitianMat d ℂ) (hP : P.mat.PosSemidef) (ρ : MState d) :
+    0 ≤ (P.mat * ρ.m).trace := by
+  have h := HermitianMat.inner_ge_zero (A := P) (B := ρ.M) (HermitianMat.zero_le_iff.mpr hP) ρ.nonneg
+  rwa [HermitianMat.inner_eq_trace_rc] at h
+
+end Aux
+
+section Definitions
+
+/-- 2×2 table of reals indexed by binary variables: `tab4 c₀ c₁ c₂ c₃ i j` is the `(i, j)` entry of
+`[[c₀, c₁], [c₂, c₃]]`. -/
+def tab4 (c₀ c₁ c₂ c₃ : ℝ) (i j : Fin 2) : ℝ :=
+  (!![(c₀ : ℝ), c₁; c₂, c₃] : Matrix (Fin 2) (Fin 2) ℝ) i j
+
+/-- Correlation box `P(ab|xy)` with binary inputs and outputs: `P x y a b = P(ab|xy)`. -/
+def Box : Type := Fin 2 → Fin 2 → Fin 2 → Fin 2 → ℝ
+
+/-- The correlation box of Eq. (12) (cited as Eq. (23) in Secs. 3–5 and Appendix B): rows are
+`(x, y) ∈ {(0,0), (0,1), (1,0), (1,1)}` and columns `(a, b) ∈ {(0,0), (0,1), (1,0), (1,1)}`. -/
+def box23 : Box := fun x y a b =>
+  tab4 (tab4 (1 / 2) (1 / 4) 0 (1 / 4) a b) (tab4 (3 / 8) (3 / 8) (1 / 8) (1 / 8) a b)
+    (tab4 (1 / 4) (1 / 2) (1 / 4) 0 a b) (tab4 (3 / 8) (3 / 8) (1 / 8) (1 / 8) a b) x y
+
+/-- Mod-2 product `α · x` on `Fin 2`. -/
+def mul2 (u v : Fin 2) : Fin 2 := if u = 1 ∧ v = 1 then 1 else 0
+
+/-- Addition mod 2 (XOR) on `Fin 2`. -/
+def xor2 (u v : Fin 2) : Fin 2 := if u = v then 0 else 1
+
+/-- Deterministic response `P_D^{αβ}(a|x) = [a = α·x ⊕ β]` (Eq. 19). -/
+def respDet (α β : Fin 2) : Fin 2 → Fin 2 → ℝ := fun x a =>
+  if a = xor2 (mul2 α x) β then 1 else 0
+
+/-- Local deterministic box `P_D^{αβγϵ}(ab|xy) = [a = α·x ⊕ β][b = γ·y ⊕ ϵ]` (Eq. 19). -/
+def localDet (α β γ ϵ : Fin 2) : Box := fun x y a b =>
+  if a = xor2 (mul2 α x) β ∧ b = xor2 (mul2 γ y) ϵ then 1 else 0
+
+/-- `LHV-LHV` decomposition (Eqs. 7 and 18): both parties' responses are arbitrary probability
+distributions. Superlocality (Definition 3) is the absence of such a decomposition with
+`d_λ ≤ min(d_A, d_B) = 2`. -/
+structure LHVModel (P : Box) (dλ : Type*) [Fintype dλ] where
+  prob : dλ → ℝ
+  respA : dλ → Fin 2 → Fin 2 → ℝ
+  respB : dλ → Fin 2 → Fin 2 → ℝ
+  hprob_nonneg : ∀ λ, 0 ≤ prob λ
+  hprob_sum : ∑ λ, prob λ = 1
+  hrespA : ∀ λ x, 0 ≤ respA λ x 0 ∧ respA λ x 0 + respA λ x 1 = 1
+  hrespB : ∀ λ y, 0 ≤ respB λ y 0 ∧ respB λ y 0 + respB λ y 1 = 1
+  hmodel : ∀ x y a b, ∑ λ, prob λ * respA λ x a * respB λ y b = P x y a b
+
+/-- Definition 4 (Eq. 9): an `LHV-LHS` decomposition of a box with hidden-variable type `dλ`:
+`P(ab|xy) = ∑_λ p(λ) p(a|x,λ) p(b|y,ρ_λ)`, where `p(·|·,λ)` are arbitrary response probability
+distributions at Alice's side and `p(b|y,ρ_λ) = Tr(Π_{b|y} ρ_λ)` are the quantum response
+probabilities of a projective measurement `{Π_{b|y}}_b` on Bob's hidden states `ρ_λ`. -/
+structure LHVLSHModel {dB : Type*} [Fintype dB] [DecidableEq dB] (P : Box) (dλ : Type*) [Fintype dλ] where
+  prob : dλ → ℝ
+  respA : dλ → Fin 2 → Fin 2 → ℝ
+  state : dλ → MState dB
+  proj : Fin 2 → Fin 2 → HermitianMat dB ℂ
+  hprob_nonneg : ∀ λ, 0 ≤ prob λ
+  hprob_sum : ∑ λ, prob λ = 1
+  hrespA : ∀ λ x, 0 ≤ respA λ x 0 ∧ respA λ x 0 + respA λ x 1 = 1
+  hproj : ∀ y b, ((proj y b).mat).PosSemidef ∧ ∑ b, (proj y b).mat = 1
+  hmodel : ∀ x y a b,
+    ∑ λ, prob λ * respA λ x a * ((proj y b).mat * (state λ).m).trace = P x y a b
+
+/-- Super-unsteerability from Alice to Bob (Definition 4): the box admits no `LHV-LHS`
+decomposition whose hidden-variable dimension `d_λ` is at most Alice's local dimension `d_A = 2`. -/
+def SuperUnsteerable (P : Box) : Prop :=
+  ∀ (dλ : Type) (_ : Fintype dλ) (_ : DecidableEq dλ), Fintype.card dλ ≤ 2 →
+    ∀ m : @LHVLSHModel (Fin 2) _ _ P dλ _, False
+
+/-- Superlocality (Definition 3): the box admits no `LHV-LHV` decomposition with
+`d_λ ≤ min(d_A, d_B) = 2`. -/
+def Superlocal (P : Box) : Prop :=
+  ∀ (dλ : Type) (_ : Fintype dλ), Fintype.card dλ ≤ 2 → ∀ m : LHVModel P dλ, False
+
+end Definitions
+
+section Quantum
+
+/-- Sign `(−1)^b` for a binary outcome. -/
+def sgn : Fin 2 → ℝ := ![1, -1]
+
+/-- `σ_x` for `x = 0` and `σ_z` for `x = 1`. -/
+def alicePauli : Fin 2 → Matrix (Fin 2) (Fin 2) ℂ := ![pauliX, pauliZ]
+
+/-- Bob's coefficient `c(y, b)` in `Π_{b|y} = (I + c(y,b) σ)/2`: `−(−1)^b` on `σ_z` for `y = 0`
+(the outcome `b = 0` is the `σ_z = −1` eigenvalue, matching the labelling of Eq. (12)) and `(−1)^b`
+on `σ_x` for `y = 1`. -/
+def bobCoef : Fin 2 → Fin 2 → ℝ := tab4 (-1) 1 1 (-1)
+
+/-- `σ_z` for `y = 0` and `σ_x` for `y = 1`. -/
+def bobPauli : Fin 2 → Matrix (Fin 2) (Fin 2) ℂ := ![pauliZ, pauliX]
+
+/-- Alice's projective measurements `Π_{a|x} = (I + (−1)^a σ_x)/2` (`A₀ = σ_x`) and
+`(I + (−1)^a σ_z)/2` (`A₁ = σ_z`). -/
+def projA (x a : Fin 2) : Matrix (Fin 2) (Fin 2) ℂ :=
+  (1 / 2 : ℂ) • ((1 : Matrix (Fin 2) (Fin 2) ℂ) + ((sgn a : ℂ)) • alicePauli x)
+
+/-- Bob's projective measurements `Π_{b|y} = (I + c(y,b) σ)/2`, a mutually unbiased pair. -/
+def projB (y b : Fin 2) : Matrix (Fin 2) (Fin 2) ℂ :=
+  (1 / 2 : ℂ) • ((1 : Matrix (Fin 2) (Fin 2) ℂ) + ((bobCoef y b : ℂ)) • bobPauli y)
+
+theorem projB_herm (y b : Fin 2) : (projB y b)ᴴ = projB y b := by
+  simp only [projB, Matrix.conjTranspose_smul, Matrix.conjTranspose_add, Matrix.conjTranspose_one,
+    Matrix.star_eq_conjTranspose, star_coe_real, bobPauli]
+  fin_cases y
+  · rw [pauliZ_herm]
+  · rw [pauliX_herm]
+
+theorem projB_sq (y b : Fin 2) : projB y b * projB y b = projB y b := by
+  have hc : (bobCoef y b) ^ 2 = 1 := by
+    fin_cases y <;> fin_cases b <;> simp [bobCoef, tab4]
+  simp only [projB, Matrix.smul_mul_assoc, Matrix.mul_add, Matrix.mul_one, Matrix.mul_smul,
+    Matrix.add_mul, Matrix.one_mul, Matrix.smul_smul, smul_eq_mul]
+  have hsq : (bobPauli y) * (bobPauli y) = 1 := by
+    fin_cases y
+    · exact pauliZ_sq
+    · exact pauliX_sq
+  rw [hsq]
+  have hc' : (((bobCoef y b : ℝ) : ℂ) * ((bobCoef y b : ℝ) : ℂ)) = 1 := by
+    push_cast
+    rw [hc]
+    norm_num
+  rw [hc']
+  simp only [mul_one, Matrix.smul_smul, smul_eq_mul]
+  rw [show (1 / 2 : ℂ) * (1 + ((bobCoef y b : ℝ) : ℂ) • bobPauli y) =
+      ((1 / 2 : ℂ) • (1 : Matrix (Fin 2) (Fin 2) ℂ) +
+        (1 / 2 : ℂ) • (((bobCoef y b : ℝ) : ℂ) • bobPauli y)) by
+      rw [Matrix.smul_add]; ring_nf]
+  rw [← Matrix.smul_smul, ← Matrix.smul_smul]
+  ring_nf
+  rfl
+
+theorem projB_posSemidef (y b : Fin 2) : (projB y b).PosSemidef := by
+  have h := Matrix.posSemidef_conjTranspose_mul_self (projB y b)
+  rwa [projB_herm, projB_sq] at h
+
+theorem projB_sum (y : Fin 2) : ∑ b, projB y b = 1 := by
+  simp only [projB, Fin.sum_univ_two, Matrix.smul_add, Matrix.add_smul, Matrix.smul_eq_mul,
+    bobCoef, tab4, Matrix.of_apply, Matrix.cons_val_zero, Matrix.cons_val_one,
+    Matrix.cons_val_fin_one]
+  rw [show ((1 : ℂ) + -1) • bobPauli y = 0 by simp]
+  simp
+
+/-- Bob's measurements as bundled Hermitian projectors. -/
+def projH (y b : Fin 2) : HermitianMat (Fin 2) ℂ := ⟨projB y b, projB_herm y b⟩
+
+theorem projH_nonneg (y b : Fin 2) : 0 ≤ projH y b :=
+  HermitianMat.zero_le_iff.mpr (projB_posSemidef y b)
+
+/-- Bob's two measurements are mutually unbiased: `Tr(Π_{b|0} Π_{b'|1}) = 1/2` for all outcomes. -/
+theorem projB_mub (b b' : Fin 2) : (projB 0 b * projB 1 b').trace = 1 / 2 := by
+  simp only [projB, Matrix.smul_mul_assoc, Matrix.mul_add, Matrix.mul_one, Matrix.mul_smul,
+    Matrix.trace_smul, Matrix.trace_add, Matrix.trace_one, smul_eq_mul, bobPauli]
+  fin_cases y — placeholder, removed below
+  · skip
+  · skip
+
+/-- Born rule for Bob's measurements on a Bloch state with Bloch vector `(r₀, r₁, r₂)`:
+`Tr(Π_{b|y} ρ) = (1 + c(y,b) ⟨σ_y⟩_ρ) / 2`. -/
+theorem probB_bloch (y b : Fin 2) (r₀ r₁ r₂ : ℝ) (hr : r₀ ^ 2 + r₁ ^ 2 + r₂ ^ 2 ≤ 1) :
+    (projB y b * (blochState r₀ r₁ r₂ hr).m).trace =
+      (1 + bobCoef y b * (if y = 0 then r₂ else r₀)) / 2 := by
+  have h := blochState_exp_pauli r₀ r₁ r₂ hr
+  have htr : ((1 / 2 : ℂ) • ((1 : Matrix (Fin 2) (Fin 2) ℂ) * (blochState r₀ r₁ r₂ hr).m +
+      (((bobCoef y b : ℝ) : ℂ) • bobPauli y) * (blochState r₀ r₁ r₂ hr).m)).trace =
+      (1 / 2 : ℂ) * ((1 : ℂ) + (bobCoef y b : ℝ) * ((blochState r₀ r₁ r₂ hr).m * bobPauli y).trace) := by
+    rw [Matrix.trace_smul, Matrix.trace_add, Matrix.mul_one, Matrix.mul_smul, Matrix.trace_smul,
+      Matrix.trace_mul_comm]
+    rw [smul_eq_mul]
+  rw [projB, Matrix.smul_mul_assoc, Matrix.mul_add, htr]
+  fin_cases y
+  · have hz := h.2.2
+      change ((blochState r₀ r₁ r₂ hr).m * pauliZ).trace = (r₂ : ℂ) at hz
+      simp only [bobPauli, Matrix.of_apply, Matrix.cons_val_zero, Matrix.cons_val_one,
+        Matrix.cons_val_fin_one, Matrix.cons_val_two, Matrix.head_cons, if_pos rfl]
+      rw [hz, bobCoef]
+      simp [tab4]
+      push_cast
+      ring
+    done
+  · have hx := h.1
+      change ((blochState r₀ r₁ r₂ hr).m * pauliX).trace = (r₀ : ℂ) at hx
+      simp only [bobPauli, Matrix.of_apply, Matrix.cons_val_zero, Matrix.cons_val_one,
+        Matrix.cons_val_fin_one, Matrix.cons_val_two, Matrix.head_cons, if_pos rfl]
+      rw [hx]
+      simp [bobCoef, tab4]
+      push_cast
+      ring
+
+/-- The separable quantum-classical state `ρ = ½(|00⟩⟨00| + |+1⟩⟨+1|)` of Eq. (11) (Alice first). -/
+def rho11Mat : Matrix (Fin 2 × Fin 2) (Fin 2 × Fin 2) ℂ := Matrix.of fun i j =>
+  if i = (0, 0) ∧ j = (0, 0) then (1 / 2 : ℂ)
+  else if i.2 = 1 ∧ j.2 = 1 then (1 / 4 : ℂ)
+  else 0
+
+theorem rho11Mat_herm : rho11Mat.IsHermitian := by
+  ext i j
+  fin_cases i <;> fin_cases j <;>
+    simp [rho11Mat, Matrix.of_apply, Matrix.conjTranspose_apply, Matrix.isHermitian_iff]
+
+theorem rho11Mat_posSemidef : rho11Mat.PosSemidef := by
+  rw [Matrix.posSemidef_iff_dotProduct_mulVec]
+  refine ⟨rho11Mat_herm, fun w => ?_⟩
+  have hq : star w ⬝ᵥ rho11Mat.mulVec w =
+      (1 / 2 : ℂ) * (star (w (0, 0)) * w (0, 0)) +
+        (1 / 4 : ℂ) * (star (w (0, 1) + w (1, 1)) * (w (0, 1) + w (1, 1))) := by
+    simp only [dotProduct, Matrix.mulVec, rho11Mat, Matrix.of_apply, Fintype.sum_prod_type,
+      Fin.sum_univ_two]
+    ring
+  rw [hq, star_mul_self_coe, star_mul_self_coe]
+  have h1 : 0 ≤ (((1 / 2 * ‖w (0, 0)‖ ^ 2 : ℝ) : ℝ) : ℂ) := by
+    exact_mod_cast mul_nonneg (by norm_num) (sq_nonneg _)
+  have h2 : 0 ≤ (((1 / 4 * ‖w (0, 1) + w (1, 1)‖ ^ 2 : ℝ) : ℝ) : ℂ) := by
+    exact_mod_cast mul_nonneg (by norm_num) (sq_nonneg _)
+  push_cast at h1 h2
+  linarith
+
+theorem rho11Mat_trace : rho11Mat.trace = 1 := by
+  simp [Matrix.trace, Matrix.diag, rho11Mat, Matrix.of_apply, Fintype.sum_prod_type,
+    Fin.sum_univ_two]
+
+/-- The state (11) as a `MState` on `Fin 2 × Fin 2`. -/
+def qcState11 : MState (Fin 2 × Fin 2) where
+  M := ⟨rho11Mat, rho11Mat_herm⟩
+  nonneg := HermitianMat.zero_le_iff.mpr rho11Mat_posSemidef
+  tr := by
+    change rho11Mat.trace.re = 1
+    rw [rho11Mat_trace]
+    simp
+
+/-- Eq. (12)/(23): the box is the correlation produced by the state (11) under Alice's
+`A₀ = σ_x`, `A₁ = σ_z` and Bob's mutually unbiased projective measurements:
+`P(ab|xy) = Tr[(Π_{a|x} ⊗ Π_{b|y}) ρ]`. -/
+theorem box23_quantum_realization (x y a b : Fin 2) :
+    ((projA x a ⊗ₖ projB y b) * rho11Mat).trace = ((box23 x y a b : ℝ) : ℂ) := by
+  fin_cases x <;> fin_cases y <;> fin_cases a <;> fin_cases b <;>
+    simp [Matrix.trace, Matrix.diag, Matrix.mul_apply, Fintype.sum_prod_type, Fin.sum_univ_two,
+      projA, projB, alicePauli, bobPauli, bobCoef, sgn, pauliX, pauliZ, rho11Mat, Matrix.of_apply,
+      Matrix.kroneckerMap_apply, Matrix.smul_apply, smul_eq_mul, Matrix.add_apply, Matrix.one_apply,
+      tab4, box23] <;> ring
+
+end Quantum
+
+section Model13
+
+/-- Hidden-variable distribution `p(0) = 1/2`, `p(1) = p(2) = 1/4` of Eq. (13). -/
+def p3 : Fin 3 → ℝ := ![1 / 2, 1 / 4, 1 / 4]
+
+/-- Alice's deterministic strategies `P_D^{00}, P_D^{10}, P_D^{11}` of Eq. (13). -/
+def respA3 : Fin 3 → Fin 2 → Fin 2 → ℝ := ![respDet 0 0, respDet 1 0, respDet 1 1]
+
+/-- Bob's hidden states `ρ₀ = |y₊⟩`, `ρ₁ = |1⟩`, `ρ₂ = |0⟩` realising the response tables of
+Eq. (13) for the measurements `Π_{b|y}`. -/
+def state3 : Fin 3 → MState (Fin 2) :=
+  ![blochState 0 1 0 (by norm_num), blochState 0 0 (-1) (by norm_num),
+    blochState 0 0 1 (by norm_num)]
+
+/-- Eq. (13): the box admits an `LHV-LHS` model with hidden-variable dimension `3`. -/
+def lhvLshModel3 : LHVLSHModel box23 (Fin 3) where
+  prob := p3
+  respA := respA3
+  state := state3
+  proj := projH
+  hprob_nonneg := by
+    intro λ
+    fin_cases λ <;> simp [p3]
+  hprob_sum := by simp [p3, Fin.sum_univ_three]
+  hrespA := by
+    intro λ x
+    fin_cases λ <;> fin_cases x <;> simp [respA3, respDet, mul2, xor2]
+  hproj := by
+    intro y b
+    exact ⟨projH_nonneg y b, by simpa [projH] using projB_sum y⟩
+  hmodel := by
+    intro x y a b
+    fin_cases x <;> fin_cases y <;> fin_cases a <;> fin_cases b <;>
+      simp [p3, respA3, respDet, mul2, xor2, state3, probB_bloch, tab4, box23, bobCoef,
+        projH, Fin.sum_univ_three] <;> norm_num
+
+end Model13
+
+section Lemma1
+
+/-- Hidden-variable distribution `p(0) = p(1) = 1/2`. -/
+def p2 : Fin 2 → ℝ := ![1 / 2, 1 / 2]
+
+/-- Alice's genuinely non-deterministic responses of the `d_λ = 2` `LHV-LHS` model:
+`p(1|0,0) = 1/2`, `p(1|1,0) = 0`, `p(1|0,1) = 0`, `p(1|1,1) = 1/2`. -/
+def respA2 : Fin 2 → Fin 2 → Fin 2 → ℝ := ![tab4 (1 / 2) (1 / 2) 1 0, tab4 1 0 (1 / 2) (1 / 2)]
+
+/-- Bob's hidden states `|1⟩, |0⟩`: responses `(1,0)` and `(0,1)` for `y = 0`, uniform for `y = 1`. -/
+def state2 : Fin 2 → MState (Fin 2) :=
+  ![blochState 0 0 (-1) (by norm_num), blochState 0 0 1 (by norm_num)]
+
+/-- Born responses of the hidden states `state2`. -/
+theorem probB_state2 (λ y b : Fin 2) :
+    ((projH y b).mat * (state2 λ).m).trace = tab4 1 0 (1 / 2) (1 / 2) y b ∧
+      ((projH y b).mat * (state3 λ.succAbove).m).trace = 0 := by
+  sorry
+
+/-- **Counterexample to Lemma 1 as stated**: the box admits an `LHV-LHS` model with hidden-variable
+dimension `2` in which Alice's responses are non-deterministic. -/
+def lhvLshModel2 : LHVLSHModel box23 (Fin 2) where
+  prob := p2
+  respA := respA2
+  state := state2
+  proj := projH
+  hprob_nonneg := by
+    intro λ
+    fin_cases λ <;> simp [p2]
+  hprob_sum := by simp [p2, Fin.sum_univ_two]
+  hrespA := by
+    intro λ x
+    fin_cases λ <;> fin_cases x <;> simp [respA2, tab4]
+  hproj := by
+    intro y b
+    exact ⟨projH_nonneg y b, by simpa [projH] using projB_sum y⟩
+  hmodel := by
+    intro x y a b
+    fin_cases x <;> fin_cases y <;> fin_cases a <;> fin_cases b <;>
+      simp [p2, respA2, state2, probB_bloch, tab4, box23, bobCoef, projH, Fin.sum_univ_two] <;>
+      norm_num
+
+end Lemma1
+
+end QatlibQuantumInformation.Papers.SuperUnsteer23

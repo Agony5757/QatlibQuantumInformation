@@ -1,0 +1,103 @@
+{
+  "batch": 14,
+  "field": "D09",
+  "field_name": "量子失谐及超越纠缠的关联",
+  "ordinal_range": [
+    1,
+    8
+  ],
+  "short_term_plan_issue": 30,
+  "screened_at_main": "aec0691856a1c85237d9ad94b28c4ff4a58f9db7",
+  "entries": [
+    {
+      "field_ordinal": 1,
+      "arxiv_id": "2104.12344",
+      "source_version": "2104.12344v5",
+      "qatlas_id": "qa_01m0qvaw03j73zq387wzn08nph",
+      "title": "Geometric Discord for Multi-qubit Systems",
+      "source_pdf_sha256": "11e7ce37fb92deee349daf90785f88f2a5bbeef5d66e3ce6ce5ebe22d41aad8c",
+      "decision": "admitted",
+      "paper_id": "MultipartiteGD21",
+      "reason": "理论论文（Zhu-Hu-Li-Wang-Fei 2021）：对式 (1) 的 N 量子比特态族定义多体几何失谐（式 3–4），证明 Tr ρ²（式 7）、测量后系综（式 8–11）与关键界 (1/2)Σ c_j²d_j²(e_j²+f_j²) ≤ c² 及其取等条件（式 12–13），由此得 Theorem 1：D_G^(N)(ρ) = (1/2^N)(c₁²+c₂²+c₃²−c²)（式 14, 16, 17），并证明单量子比特相位翻转信道下的动力学（式 18–20）与突变时刻 t₀ = −(τ/2)ln(|c₃|/max{|c₁|,|c₂|})；等值面图形（Fig. 1）与数值曲线（Fig. 2）记为开放项。"
+    },
+    {
+      "field_ordinal": 2,
+      "arxiv_id": "1408.0080",
+      "source_version": "1408.0080v1",
+      "qatlas_id": "qa_01m0qv3hpav4q5k7af1sey39p6",
+      "doi": "10.1103/physrevd.90.025032",
+      "title": "Quantum discord and measurement-induced disturbance in the background of dilaton black holes",
+      "source_pdf_sha256": "6e131a739cc798f4c61599b6bfdc682c303acb725d20dbe8faff0fa13d5cec56",
+      "decision": "screened_out",
+      "reason": "相对论量子信息物理模型数值应用论文（Wang-Jing-Fan，Phys. Rev. D 90, 025032 (2014)）：Dirac 场在 Garfinkle-Horowitz-Strominger dilaton 黑洞背景下的 Bogoliubov 系数、单模近似 reinterpretation 与经典关联/量子失谐/MID 随 dilaton 参数的数值演化（Figs. 1–2），无新原创数学定理或普适界。"
+    },
+    {
+      "field_ordinal": 3,
+      "arxiv_id": "2301.07490",
+      "source_version": "2301.07490v1",
+      "qatlas_id": "qa_01m0qvdsd6wp6bfed3pabya851",
+      "title": "Effects of weak measurements on sudden change of quantum discord",
+      "source_pdf_sha256": "ae597f8c608e1723ffd228231bbb0aef78051d4455b74fe1abafa1f534f19d38",
+      "decision": "screened_out",
+      "reason": "数值动力学研究论文（Bai-Qin-Yan 2023）：对独立去相位环境下两量子比特的弱测量超量子失谐做数值模拟并观察突变行为（Figs. 1–3）；Bell 对角态超量子失谐的闭式（附录式 (1)）引自既有文献 [45]，全文无可证新定理。"
+    },
+    {
+      "field_ordinal": 4,
+      "arxiv_id": "0905.3376",
+      "source_version": "0905.3376v3",
+      "qatlas_id": "qa_01m0qtzrndmzn015ma3cnb54t3",
+      "doi": "10.1103/physreva.80.024103",
+      "title": "Robustness of quantum discord to sudden death",
+      "source_pdf_sha256": "50e3515692dbde52c65655884cba9a983c82031dbfd214508fae7fc470c04f08",
+      "decision": "admitted",
+      "paper_id": "DiscordRobust09",
+      "reason": "Phys. Rev. A 80, 024103 (2009) 理论论文（Werlang-Souza-Fanchini-Villas-Boas）：建立独立环境的 Kraus 演化框架（式 4）与 X 型态 concurrence 解析式，证明 Werner 初态在独立去相位信道下 concurrence 有限时间猝死而量子失谐仅在渐近极限消失（式 1–3 及 dephasing 段），并给出广义振幅阻尼与去极化信道的密度矩阵元闭式演化；数值优化曲线（Figs. 2–4）记为开放项。"
+    },
+    {
+      "field_ordinal": 5,
+      "arxiv_id": "1401.4571",
+      "source_version": "1401.4571v2",
+      "qatlas_id": "qa_01m0qv32y1mpafxw79m2a79xjk",
+      "title": "Quantum discord and one-norm geometric quantum discord for XXX Heisenberg spin chain under noisy channels",
+      "source_pdf_sha256": "3b8a725dc89a7bc328390ff9c9df2d05b60c91460925307af85b834357cad8f1",
+      "decision": "screened_out",
+      "reason": "物理模型数值应用论文（Faizi-Eftekhari 2014）：XXX Heisenberg 自旋链最近邻两比特热态约化密度矩阵的量子失谐、1-范数几何量子失谐与 concurrence 随温度和耦合常数的数值计算与比较（Figs. 1–8），无新原创数学定理。"
+    },
+    {
+      "field_ordinal": 6,
+      "arxiv_id": "2312.13664",
+      "source_version": "2312.13664v2",
+      "qatlas_id": "qa_01m0qvffwwdwjcz47yvh558fxv",
+      "doi": "10.1007/s11128-023-04203-x",
+      "title": "On super quantum discord for high-dimensional bipartite state",
+      "source_pdf_sha256": "7ba1d20dcc631a2460970a0a8df2d194559774ac8c4f91c8a12da1d11648b44c",
+      "decision": "admitted",
+      "paper_id": "SuperDiscord23",
+      "reason": "Quantum Inf. Process. 22, 115 (2023) 理论论文（Zhou-Hu-Jing）：构造高维特殊弱测量族（式 1.1–1.2）并定义超量子失谐（式 1.3–1.6）；对式 (2.1) 的态证明测量后态（式 2.6–2.7）、熵式 (2.8)、θ ≤ c tanh x 与 Theorem 2.1 上界（式 2.10），对式 (2.11) 的态证明三角不等式论证与 Theorem 2.2（式 2.15），以及特例（式 2.16–2.22）、相位阻尼信道下 Theorem 3.1（式 3.4）和 Werner 态差的单调性（式 3.9–3.10）；数值分布图（Figs. 1–4）记为开放项。"
+    },
+    {
+      "field_ordinal": 7,
+      "arxiv_id": "2307.09116",
+      "source_version": "2307.09116v4",
+      "qatlas_id": "qa_01m0qvep08pj9ert5fm3c2f10r",
+      "doi": "10.1103/physreva.108.042211",
+      "title": "Asymmetric One-Sided Semi-Device-Independent Steerability of Quantum Discordant States",
+      "source_pdf_sha256": "3ba22f3c5b869f98c2f9c21bccd2465d1263358690ee91c65303c513521fc149",
+      "decision": "admitted",
+      "paper_id": "SuperUnsteer23",
+      "reason": "Phys. Rev. A 108, 042211 (2023) 理论论文（Jebarathinam-Das-Srikanth）：定义超定域（式 7）与超不可导向（式 9）；对可分量子-经典态 (11) 产生的盒子 (23) 构造 d_λ = 3 的 LHV-LHS 模型（式 13）与 d_λ = 2 的 LHS-LHV 模型（式 14），证明 Lemma 1（盒子 (23) 不存在 d_λ = 2 的 LHV-LHS 分解，附录 B 情形分析）与 Theorem 1（单向超不可导向、非超定域），并给出 Observation 1（单侧半设备无关可导向性的等价刻画）。"
+    },
+    {
+      "field_ordinal": 8,
+      "arxiv_id": "1012.5040",
+      "source_version": "1012.5040v3",
+      "qatlas_id": "qa_01m0qv0psffpdctn9a4r320pjz",
+      "doi": "10.1103/physreva.83.064302",
+      "title": "Quantumness of noisy quantum walks: a comparison between measurement-induced disturbance and quantum discord",
+      "source_pdf_sha256": "395f0fd97ec388f8dc4ef4f32f86dd2622dd80b53e99e2665350b37871739c38",
+      "decision": "admitted",
+      "paper_id": "QWalkMIDQD11",
+      "reason": "Phys. Rev. A 83, 064302 (2011) 理论论文（Rao-Srikanth-Chandrashekar-Banerjee）：以约化态谱分解测量定义测量诱导扰动 MID（式 3.1–3.2）并与量子失谐（式 3.3–3.5）比较，证明 Theorem 1（纯态上 MID = QD = 纠缠熵）与 Theorem 2（QD ≤ MID，谱分解测量是量子失谐优化测量的候选）；离散时间量子行走的数值模拟（Figs. 1–4）记为开放项。"
+    }
+  ]
+}
