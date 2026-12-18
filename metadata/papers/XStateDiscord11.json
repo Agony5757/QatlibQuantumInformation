@@ -1,0 +1,572 @@
+{
+  "id": "XStateDiscord11",
+  "cite_key": "XStateDiscord11",
+  "title": "Quantum discord of two-qubit X-states",
+  "authors": [
+    "Qing Chen",
+    "Chengjie Zhang",
+    "Sixia Yu",
+    "X. X. Yi",
+    "C. H. Oh"
+  ],
+  "year": "2011",
+  "arxiv_id": "1102.0181",
+  "doi": "10.1103/physreva.84.042313",
+  "venue": "Physical Review A 84, 042313 (2011)",
+  "summary": "Formalizes Chen, Zhang, Yu, Yi, and Oh (Phys. Rev. A 84, 042313 (2011), arXiv:1102.0181v2) directly on Qatlib's MState, von Neumann entropy S_vn, and finite-outcome POVM/projective measurement frameworks. Proves the exact real X-state Bloch-Pauli parametrization and positivity criterion (Eq. (4)), general-POVM vs von Neumann discord definitions and inequality (Eqs. (1)-(3)), exact xz-plane projective conditional entropy (Eqs. (5)-(7)), and full reduction of arbitrary finite-outcome POVMs on qubit A to the 1D entropy profile g(n) (Eqs. (8)-(9)). Proves both parts of the Main Theorem for ALL finite-outcome POVMs (not only projective measurements): (i) under (|rho_14| + |rho_23|)^2 <= (rho_11 - rho_22)(rho_44 - rho_33), sigma_z is globally optimal (D~_A = D_A = D_0) via negative semidefiniteness of the corrected Hessian (Eq. (10)); (ii) under |sqrt(rho_11 rho_44) - sqrt(rho_22 rho_33)| <= |rho_14| + |rho_23| with s > 0, sigma_x is globally optimal (D~_A = D_A = D_{pi/2}) via the universal second-derivative factorization g''(n) = (1/(1+xn))(Phi(u(n)) - K_0) >= 0, recovering Luo's Bell-diagonal discord formula as a special case. Formalizes Section III's two-parameter family X_3(m, eps) (Eq. (11)), exact optimality boundaries B_X <= 0 (Eq. (12), automatically holding for eps >= 1/3) and B_Z <= 0 (Eq. (13)), exact angle-dependent projective discord Eq. (14) with D_0 = eps, and a purely conceptual IVT proof that for every m in (0, 1/2) there exists X_m = X_3(m, eps*) strictly inside the white region (B_X > 0 and B_Z > 0) solving Eq. (15) D_{pi/2} = D_0 = eps*. Formalizes Section IV's 3-outcome rank-1 POVM Eq. (16) and proves BOTH strict failure of the Ali-Rau-Alber (ARA) algorithm (D_A < min(D_0, D_{pi/2})) AND strict POVM-vs-von Neumann separation (D~_A < D_A) on (a) X_{1/50} (with eps* in (0.116, 0.117)) and (b) the paper's explicit p. 4 state (x = -0.8812, y = 0.9407, s = u = 0.2898, t = -0.9383) with a certified ARA gap exceeding 0.0029 bits. Confirms one typographical erratum e001 in Sec. II Eq. (10) (p. 3), where W_{ij} / ln 2 is printed instead of (ln 2) * W_{ij} (off by (ln 2)^2 != 1 without affecting negative semidefiniteness or Theorem part (i); repaired separately in s001).",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/1102.0181v2",
+    "version": "v2",
+    "sha256": "f3fd798c365c371961b312c6df7801cda2f5ad0ccd2385a75270366ae3994484"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. I-II, Eqs. (1)-(9), pp. 1-3",
+      "statement": "For any two-qubit real X-state rho with Bloch-Pauli parameters (x, y, t, s, u) (Eq. (4)), positivity holds iff rho_ii >= 0, sum rho_ii = 1, |rho_14|^2 <= rho_11 rho_44, and |rho_23|^2 <= rho_22 rho_33; the general-POVM quantum discord satisfies D~_A(rho) <= D_A(rho) (Eqs. (1)-(3)); xz-plane projective measurements yield conditional entropy (g(cos theta) + g(-cos theta)) / (2 ln 2) (Eqs. (5)-(7)); and every finite-outcome POVM on qubit A has conditional entropy bounded below by sum_k p_k g(n_k) / ln 2 with sum_k p_k = 1 and sum_k p_k n_k = 0 (Eqs. (8)-(9)).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. II, Theorem part (i) & Eq. (10), pp. 2-3",
+      "statement": "Main Theorem part (i): for a two-qubit real X-state with |u| <= |s|, if (|rho_14| + |rho_23|)^2 <= (rho_11 - rho_22)(rho_44 - rho_33), then the Hessian W_{ij} of the reduced conditional entropy function (Eq. (10)) is negative semidefinite, g(n) is concave on [-1, 1], and the optimal measurement achieving both projective and general-POVM quantum discord is sigma_z (D~_A = D_A = D_0).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. II, Theorem part (ii) & Bell-diagonal recovery, pp. 2-3",
+      "statement": "Main Theorem part (ii): for a two-qubit real X-state with |u| <= |s| and s > 0, if |sqrt(rho_11 rho_44) - sqrt(rho_22 rho_33)| <= |rho_14| + |rho_23|, then g''(n) = (1 / (1 + x n)) * (Phi(u(n)) - K_0) >= 0 (with K_0 <= 0 < Phi(u)), g(n) is convex on [-1, 1], and the optimal measurement achieving both projective and general-POVM quantum discord is sigma_x (D~_A = D_A = D_{pi/2}), recovering Luo's Bell-diagonal discord formula as a special case.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Sec. III, Eqs. (11)-(15), Figs. 1-2, pp. 3-4",
+      "statement": "For the two-parameter real X-state family X_3(m, eps) (Eq. (11), 0 <= m <= 1/2, 0 <= eps < 1), Theorem conditions (ii) and (i) reduce respectively to B_X <= 0 (Eq. (12), automatically satisfied for eps >= 1/3) and B_Z <= 0 (Eq. (13)); the projective angle-dependent discord D_theta is given by Eq. (14) with D_0 = eps and D_{pi/2} = h(sqrt(x^2 + eps^2)) + h(x) - h(2 eps - 1) - (1 - eps) h(2m - 1); and for every m in (0, 1/2) there exists a state X_m = X_3(m, eps*) strictly inside the white region (B_X > 0 and B_Z > 0) solving Eq. (15) D_{pi/2} = D_0 = eps*.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Sec. III, Eq. (15), Figs. 3-4, p. 4",
+      "statement": "The Ali-Rau-Alber (ARA) algorithm (taking min(D_0, D_{pi/2})) fails strictly on two-qubit real X-states: specifically, both on the white-region state X_{1/50} solving Eq. (15) (with eps* in (0.116, 0.117)) and on the explicit p. 4 state (x = -0.8812, y = 0.9407, s = u = 0.2898, t = -0.9383), where min(D_0, D_{pi/2}) - D_A > 0.0029 bits.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "Sec. IV, Eq. (16), Fig. 4, pp. 4-5",
+      "statement": "Minimization over general positive operator-valued measures (POVMs) is strictly inequivalent to minimization over von Neumann projective measurements for two-qubit quantum discord: the explicit 3-outcome rank-1 POVM Eq. (16) yields strictly smaller conditional entropy than every projective measurement (D~_A < D_A) on both X_{1/50} and the explicit p. 4 state.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.S\u1d65\u2099_fin2_eq_binEntNat_of_det",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact 2x2 qubit von Neumann entropy formula from determinant det(rho) = (1 - r^2)/4."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.bellDiag_recovery_from_theorem",
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "note": "Exact recovery of Luo's Bell-diagonal quantum discord formula from Theorem parts (i) and (ii)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.binEntH_neg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Even symmetry binEntH (-w) = binEntH w of the binary entropy function."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.continuous_gNat",
+      "claims": [
+        "c001"
+      ],
+      "note": "Continuity of the 1D nat-scale conditional entropy profile gNat on R."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.erratum_eq10_ln2_factor",
+      "claims": [
+        "c002"
+      ],
+      "note": "Confirmed typographical erratum e001 in Sec. II Eq. (10): proves the printed W_{ij} / ln 2 differs from the true (ln 2) * W_{ij} by a factor of (ln 2)^2 != 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.gNat_abs_s",
+      "claims": [
+        "c001"
+      ],
+      "note": "Sign invariance of gNat under s -> |s|."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.gNat_eq_mul_binEntNat",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact factorization gNat(n) = (1 + x n) * binEntNat((1 + sqrt(deltaSq(n)) / (1 + x n)) / 2) for 1 + x n > 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.gNat_eq_zero_of_p_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "Boundary vanishing gNat(n) = 0 whenever 1 + x n = 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.gNat_hasDerivAt_first_and_second",
+      "claims": [
+        "c002",
+        "c003"
+      ],
+      "note": "Exact first and second derivatives g'(n) and g''(n) of the 1D conditional entropy profile on the interior domain."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.gNat_second_eq_phi_sub_K0",
+      "claims": [
+        "c003"
+      ],
+      "note": "Universal second-derivative factorization g''(n) = (1 / (1 + x n)) * (Phi(u(n)) - K_0) driving Theorem part (ii) and Section IV inflection analysis."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.log_one_add_div_one_sub_bounds",
+      "claims": [
+        "c005",
+        "c006"
+      ],
+      "note": "Certified 7th-order artanh rational upper and lower bounds for log((1 + t)/(1 - t)) used in certified numerical separations."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.p4_counterexample_ara_and_povm_separation",
+      "claims": [
+        "c005",
+        "c006"
+      ],
+      "note": "Explicit p. 4 real X-state counterexample (x = -0.8812, y = 0.9407, s = u = 0.2898, t = -0.9383): proves state validity, ARA failure by > 0.0029 bits, and strict POVM separation D~_A < D_A."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.phiFunc_pos",
+      "claims": [
+        "c003"
+      ],
+      "note": "Strict positivity Phi(u) > 0 for all u in (0, 1)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.phiFunc_strictAntiOn",
+      "claims": [
+        "c005",
+        "c006"
+      ],
+      "note": "Strict antitone monotonicity of Phi(u) on (0, 1) enabling inflection-point certification."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.povmDiscordA_bit_le_projDiscordA_bit",
+      "claims": [
+        "c001"
+      ],
+      "note": "Universal inequality D~_A(rho) <= D_A(rho) between general-POVM and projective quantum discord (Eqs. (1)-(3))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.realXState_cond1_iff",
+      "claims": [
+        "c002"
+      ],
+      "note": "Exact algebraic equivalence of Theorem part (i) hypothesis with y^2 + s^2 <= t^2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.realXState_gNat_concave_of_cond1",
+      "claims": [
+        "c002"
+      ],
+      "note": "Global concavity ConcaveOn R [-1, 1] of gNat under Theorem part (i)'s condition."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.realXState_gNat_convex_of_cond2",
+      "claims": [
+        "c003"
+      ],
+      "note": "Global convexity ConvexOn R [-1, 1] of gNat under Theorem part (ii)'s condition."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.realXState_p_and_delta_bounds",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact bounds 0 <= 1 + x n and 0 <= deltaSq(n) <= (1 + x n)^2 for every real X-state and n in [-1, 1]."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.realXState_pauli_traces",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact Bloch-Pauli expectation values (x, y, t, s, u) of real X-states Eq. (4)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.realXState_positivity_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact PSD characterization of real X-state matrices Eq. (4)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.realXState_povm_condEnt_ge",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact reduction of any finite-outcome POVM on qubit A to a convex combination of gNat(n_k) (Eqs. (8)-(9))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.realXState_projDiscordA_eq_inf",
+      "claims": [
+        "c001"
+      ],
+      "note": "Reduction of von Neumann projective discord D_A to 1D infimum over n in [-1, 1] of (gNat(n) + gNat(-n))/2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.realXState_projMeas_xz_exact",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact conditional entropy formula for xz-plane projective measurements parameterized by theta (Eqs. (5)-(7))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.realXState_rank1_xz_povm_term_exact",
+      "claims": [
+        "c001",
+        "c006"
+      ],
+      "note": "Exact per-outcome entropy contribution for rank-1 xz-plane POVM effects."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.realXState_theorem_part1",
+      "claims": [
+        "c002"
+      ],
+      "note": "Main Theorem part (i) for ALL finite-outcome POVMs: D~_A = D_A = D_0 (sigma_z optimal) when (|rho_14| + |rho_23|)^2 <= (rho_11 - rho_22)(rho_44 - rho_33)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.realXState_theorem_part2",
+      "claims": [
+        "c003"
+      ],
+      "note": "Main Theorem part (ii) for ALL finite-outcome POVMs: D~_A = D_A = D_{pi/2} (sigma_x optimal) when |sqrt(rho_11 rho_44) - sqrt(rho_22 rho_33)| <= |rho_14| + |rho_23| with s > 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.realXState_threeOutcomePOVM_exact",
+      "claims": [
+        "c006"
+      ],
+      "note": "Exact conditional entropy achieved by the 3-outcome rank-1 POVM Eq. (16) on any real X-state."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.repair_s001_eq10_hessian",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Corrected Hessian identity (ln 2) * W_{ij} = RHS and negative semidefiniteness, repairing the factor-(ln 2)^2 typo in Sec. II Eq. (10) (e001)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.strict_povm_lt_proj_of_inflection",
+      "claims": [
+        "c005",
+        "c006"
+      ],
+      "note": "General inflection criterion proving BOTH ARA failure D_A < min(D_0, D_{pi/2}) AND strict 3-outcome POVM separation D~_A < D_A whenever Phi(u(0)) < K_0 < Phi(u(1))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.uSq_hasDerivAt",
+      "claims": [
+        "c005",
+        "c006"
+      ],
+      "note": "Exact derivative of u(n)^2 = deltaSq(n) / (1 + x n)^2 proportional to linearL(n)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.universal_N_factorization",
+      "claims": [
+        "c003"
+      ],
+      "note": "Exact algebraic identity expressing the numerator of g''(n) in terms of K_0 and u(n)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.x3State_cond_equiv",
+      "claims": [
+        "c004"
+      ],
+      "note": "Exact equivalence of Theorem conditions (i) and (ii) on X_3(m, eps) with B_Z <= 0 (Eq. (13)) and B_X <= 0 (Eq. (12)), plus eps >= 1/3 -> B_X <= 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.x3State_entropy_and_marginal",
+      "claims": [
+        "c004"
+      ],
+      "note": "Exact joint entropy S_vn(X_3) and marginal entropy S_vn(X_3.traceRight) for X_3(m, eps)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.x3State_eq14_and_boundaries",
+      "claims": [
+        "c004"
+      ],
+      "note": "Exact angle-dependent projective discord Eq. (14) for X_3(m, eps) together with D_0 = eps and closed-form D_{pi/2}."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.x3State_pauli_params",
+      "claims": [
+        "c004"
+      ],
+      "note": "Exact Bloch-Pauli parameters of X_3(m, eps) (Eq. (11))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.x3State_sigmaX_optimal_of_bX_nonpos",
+      "claims": [
+        "c004"
+      ],
+      "note": "Exact optimality of sigma_x (D~_A = D_A = D_{pi/2}) on X_3(m, eps) throughout the region B_X <= 0 (Eq. (12))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.x3State_sigmaZ_optimal_of_bZ_nonpos",
+      "claims": [
+        "c004"
+      ],
+      "note": "Exact optimality of sigma_z (D~_A = D_A = eps) on X_3(m, eps) throughout the region B_Z <= 0 (Eq. (13))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.x3State_xm_exists_in_white_region",
+      "claims": [
+        "c004"
+      ],
+      "note": "Universal IVT proof that for every m in (0, 1/2) there exists eps* strictly in the white region (B_X > 0 and B_Z > 0, 0 < eps* < 1/3) solving Eq. (15) D_{pi/2} = D_0 = eps*."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.xm_1_50_ara_failure_and_povm_separation",
+      "claims": [
+        "c005",
+        "c006"
+      ],
+      "note": "Instantiation of X_m at m = 1/50: proves eps* in (0.116, 0.117) solves Eq. (15) strictly in the white region with BOTH ARA failure D_A < eps* AND strict 3-outcome POVM separation D~_A < D_A."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "Corrected Hessian identity (ln 2) * W_{ij} = (1 / (z^2 - w^2)) * [[-z, w], [w, -z]] <= 0 for the binary-entropy conditional-entropy function in Sec. II Eq. (10), repairing the printed factor-(ln 2)^2 typo W_{ij} / ln 2 (e001).",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c002"
+      ],
+      "classification": "typo",
+      "summary": "In Sec. II, Eq. (10) (p. 3), the paper prints W_{ij} / ln 2 = -1/(...) * [[...]] for the Hessian of the base-2 binary entropy function h(w/z) * z. Since d/dx (x log_2 x) = (ln x + 1) / ln 2, differentiating twice divides by ln 2 rather than multiplying by it, so the true identity is (ln 2) * W_{ij} = RHS (the printed equation is off by a constant factor (ln 2)^2 != 1). Because (ln 2)^2 > 0, the negative semidefiniteness of W_{ij} and Main Theorem part (i) are completely unaffected; the discrepancy is proved in erratum_eq10_ln2_factor and the corrected identity is proved separately in s001.",
+      "source": {
+        "locator": "Sec. II, Eq. (10), p. 3",
+        "evidence_urls": [
+          "https://arxiv.org/abs/1102.0181v2"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Visually verified p. 3 Eq. (10) of arXiv:1102.0181v2 (page-3.png) and formally verified the (ln 2)^2 != 1 factor discrepancy in Lean via erratum_eq10_ln2_factor."
+      },
+      "repair": {
+        "status": "unrepaired"
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.erratum_eq10_ln2_factor",
+          "file": "QatlibQuantumInformation/Papers/XStateDiscord11/RealXStateTheorem.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "A",
+      "target": "Complete formalization of real two-qubit X-state quantum discord (Eqs. (1)-(16)): Bloch-Pauli parametrization and general-POVM reduction (Eqs. (1)-(9)), Main Theorem parts (i) and (ii) for all finite-outcome POVMs with Bell-diagonal recovery (Eq. (10)), two-parameter family X_3(m, eps) optimality boundaries B_X/B_Z and universal white-region existence of X_m (Eqs. (11)-(15)), strict failure of the ARA algorithm on X_{1/50} and the p. 4 state (> 0.0029 bits), and strict 3-outcome POVM vs von Neumann separation D~_A < D_A (Eq. (16)).",
+      "boundary": "All six claims c001-c006 are proved in full directly on Qatlib's MState and von Neumann entropy S_vn, with Main Theorem parts (i)-(ii) proved for ALL finite-outcome POVMs (matching Eqs. (1)-(2) and strengthening projective optimality). Confirmed typographical erratum e001 (Sec. II Eq. (10) prints W_{ij}/ln 2 instead of (ln 2)*W_{ij}, off by (ln 2)^2 > 0) does not affect negative semidefiniteness or Main Theorem part (i); its discrepancy is witnessed separately in erratum_eq10_ln2_factor and its corrected form is proved separately in s001.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.bellDiag_recovery_from_theorem",
+          "coverage": "full",
+          "note": "Exact recovery of Luo's Bell-diagonal quantum discord formula from Theorem parts (i) and (ii)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.gNat_hasDerivAt_first_and_second",
+          "coverage": "full",
+          "note": "Exact first and second derivatives g'(n) and g''(n) of the 1D conditional entropy profile on the interior domain."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.gNat_second_eq_phi_sub_K0",
+          "coverage": "full",
+          "note": "Universal second-derivative factorization g''(n) = (1 / (1 + x n)) * (Phi(u(n)) - K_0) driving Theorem part (ii) and Section IV inflection analysis."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.p4_counterexample_ara_and_povm_separation",
+          "coverage": "full",
+          "note": "Explicit p. 4 real X-state counterexample (x = -0.8812, y = 0.9407, s = u = 0.2898, t = -0.9383): proves state validity, ARA failure by > 0.0029 bits, and strict POVM separation D~_A < D_A."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.phiFunc_pos",
+          "coverage": "full",
+          "note": "Strict positivity Phi(u) > 0 for all u in (0, 1)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.povmDiscordA_bit_le_projDiscordA_bit",
+          "coverage": "full",
+          "note": "Universal inequality D~_A(rho) <= D_A(rho) between general-POVM and projective quantum discord (Eqs. (1)-(3))."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.realXState_cond1_iff",
+          "coverage": "full",
+          "note": "Exact algebraic equivalence of Theorem part (i) hypothesis with y^2 + s^2 <= t^2."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.realXState_gNat_concave_of_cond1",
+          "coverage": "full",
+          "note": "Global concavity ConcaveOn R [-1, 1] of gNat under Theorem part (i)'s condition."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.realXState_gNat_convex_of_cond2",
+          "coverage": "full",
+          "note": "Global convexity ConvexOn R [-1, 1] of gNat under Theorem part (ii)'s condition."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.realXState_p_and_delta_bounds",
+          "coverage": "full",
+          "note": "Exact bounds 0 <= 1 + x n and 0 <= deltaSq(n) <= (1 + x n)^2 for every real X-state and n in [-1, 1]."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.realXState_pauli_traces",
+          "coverage": "full",
+          "note": "Exact Bloch-Pauli expectation values (x, y, t, s, u) of real X-states Eq. (4)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.realXState_positivity_iff",
+          "coverage": "full",
+          "note": "Exact PSD characterization of real X-state matrices Eq. (4)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.realXState_povm_condEnt_ge",
+          "coverage": "full",
+          "note": "Exact reduction of any finite-outcome POVM on qubit A to a convex combination of gNat(n_k) (Eqs. (8)-(9))."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.realXState_projDiscordA_eq_inf",
+          "coverage": "full",
+          "note": "Reduction of von Neumann projective discord D_A to 1D infimum over n in [-1, 1] of (gNat(n) + gNat(-n))/2."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.realXState_projMeas_xz_exact",
+          "coverage": "full",
+          "note": "Exact conditional entropy formula for xz-plane projective measurements parameterized by theta (Eqs. (5)-(7))."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.realXState_rank1_xz_povm_term_exact",
+          "coverage": "full",
+          "note": "Exact per-outcome entropy contribution for rank-1 xz-plane POVM effects."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.realXState_theorem_part1",
+          "coverage": "full",
+          "note": "Main Theorem part (i) for ALL finite-outcome POVMs: D~_A = D_A = D_0 (sigma_z optimal) when (|rho_14| + |rho_23|)^2 <= (rho_11 - rho_22)(rho_44 - rho_33)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.realXState_theorem_part2",
+          "coverage": "full",
+          "note": "Main Theorem part (ii) for ALL finite-outcome POVMs: D~_A = D_A = D_{pi/2} (sigma_x optimal) when |sqrt(rho_11 rho_44) - sqrt(rho_22 rho_33)| <= |rho_14| + |rho_23| with s > 0."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.realXState_threeOutcomePOVM_exact",
+          "coverage": "full",
+          "note": "Exact conditional entropy achieved by the 3-outcome rank-1 POVM Eq. (16) on any real X-state."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.strict_povm_lt_proj_of_inflection",
+          "coverage": "generalization",
+          "note": "General inflection criterion proving BOTH ARA failure D_A < min(D_0, D_{pi/2}) AND strict 3-outcome POVM separation D~_A < D_A whenever Phi(u(0)) < K_0 < Phi(u(1))."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.universal_N_factorization",
+          "coverage": "full",
+          "note": "Exact algebraic identity expressing the numerator of g''(n) in terms of K_0 and u(n)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.x3State_cond_equiv",
+          "coverage": "full",
+          "note": "Exact equivalence of Theorem conditions (i) and (ii) on X_3(m, eps) with B_Z <= 0 (Eq. (13)) and B_X <= 0 (Eq. (12)), plus eps >= 1/3 -> B_X <= 0."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.x3State_entropy_and_marginal",
+          "coverage": "full",
+          "note": "Exact joint entropy S_vn(X_3) and marginal entropy S_vn(X_3.traceRight) for X_3(m, eps)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.x3State_eq14_and_boundaries",
+          "coverage": "full",
+          "note": "Exact angle-dependent projective discord Eq. (14) for X_3(m, eps) together with D_0 = eps and closed-form D_{pi/2}."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.x3State_pauli_params",
+          "coverage": "full",
+          "note": "Exact Bloch-Pauli parameters of X_3(m, eps) (Eq. (11))."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.x3State_sigmaX_optimal_of_bX_nonpos",
+          "coverage": "full",
+          "note": "Exact optimality of sigma_x (D~_A = D_A = D_{pi/2}) on X_3(m, eps) throughout the region B_X <= 0 (Eq. (12))."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.x3State_sigmaZ_optimal_of_bZ_nonpos",
+          "coverage": "full",
+          "note": "Exact optimality of sigma_z (D~_A = D_A = eps) on X_3(m, eps) throughout the region B_Z <= 0 (Eq. (13))."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.x3State_xm_exists_in_white_region",
+          "coverage": "full",
+          "note": "Universal IVT proof that for every m in (0, 1/2) there exists eps* strictly in the white region (B_X > 0 and B_Z > 0, 0 < eps* < 1/3) solving Eq. (15) D_{pi/2} = D_0 = eps*."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.XStateDiscord11.xm_1_50_ara_failure_and_povm_separation",
+          "coverage": "full",
+          "note": "Instantiation of X_m at m = 1/50: proves eps* in (0.116, 0.117) solves Eq. (15) strictly in the white region with BOTH ARA failure D_A < eps* AND strict 3-outcome POVM separation D~_A < D_A."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper analyzes finite-dimensional two-qubit X-state quantum discord rather than asymptotic scaling or large-n limits."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper does not study quantum circuit synthesis, compilation, or gate constructions."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "No gate, sample, query, or fault-tolerance resource complexity bound is stated."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "3fb2bd62571a4ac59a2ad86de661e5bba4defa51"
+  }
+}

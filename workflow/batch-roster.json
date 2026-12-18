@@ -1835,6 +1835,30 @@
       "year": "2020",
       "locators": "Sec. 1-4 & Appendices A-B, Eqs. (1)-(61), (A.1)-(A.32), (B.1)-(B.4), Lemma 1",
       "target": "在 Qatlib 真实 MState、DiscordUpper12.D_bit、Matrix.PartialTranspose、PPTMatrix.OperatorCones.IsSeparable 与 Matrix.traceNorm 上形式化广义 n 比特 GHZ-Werner 态 1:(n-1) 划分精确一般 POVM 量子失谐 Eq. (35)（c001，A）、热力学极限 Lemma 1 Eq. (41)-(42)（c002，B）、Appendix A 严格凸性（c003，A）、偏转置本征值/完全可分充要条件/迹范数与对数负性 Eqs. (43)-(58)（c004，B）、大 n 非均匀增长与饱和极限 Eqs. (59)-(61)（c005，A）及 Appendix B 严格凹性与全局非凹尖锐性（c006，A）；独立证实两条勘误 e001（Sec. 4 Eq. (48) 特征方程错将非对角块与角对角元配对，另证修复版 s001）与 e002（Sec. 3 Eq. (42) 缺 0<p<1 限制且在 p=0 处恒有导数为 0）。"
+    },
+    {
+      "field": "D09",
+      "field_ordinal": 23,
+      "batch": 16,
+      "field_name": "量子失谐及超越纠缠的关联",
+      "paper_id": "XStateDiscord11",
+      "arxiv_id": "1102.0181",
+      "source_version": "1102.0181v2",
+      "source_url": "https://arxiv.org/pdf/1102.0181v2",
+      "qatlas_id": "qa_01m0qv0tj006nqhcptt39n59y6",
+      "doi": "10.1103/physreva.84.042313",
+      "source_pdf_sha256": "f3fd798c365c371961b312c6df7801cda2f5ad0ccd2385a75270366ae3994484",
+      "title": "Quantum discord of two-qubit X-states",
+      "authors": [
+        "Qing Chen",
+        "Chengjie Zhang",
+        "Sixia Yu",
+        "X. X. Yi",
+        "C. H. Oh"
+      ],
+      "year": "2011",
+      "locators": "Sec. I-IV, Theorem, Eqs. (1)-(16), Figs. 1-4",
+      "target": "在 Qatlib 真实 MState 与 S_vn 上完整形式化实两比特 X 态量子失谐全篇（6 条 Claim 全评 A）：Bloch-Pauli 参数化与一般有限结果 POVM 一维约化 Eqs. (1)-(9)（c001）、主定理第一部分对全体 POVM 的 sigma_z 最优性与 Hessian Eq. (10)（c002；同时证实勘误 e001：p. 3 Eq. (10) 误印 W_{ij}/ln 2 而非 (ln 2)*W_{ij}，差 (ln 2)^2 因子不影响半负定与主定理，另证修复版 s001）、主定理第二部分借助普适二阶导因式分解对全体 POVM 的 sigma_x 最优性与 Bell 对角态恢复（c003）、两参数族 X_3(m, eps) 边界 B_X/B_Z、角度公式 Eq. (14) 与对任意 m in (0, 1/2) 的纯 IVT 白区解 X_m 存在性 Eq. (15)（c004）、ARA 算法在 X_{1/50} 与 p. 4 显式态（认证间隙 > 0.0029 bit）上的严格失效（c005）以及 3 结果 POVM Eq. (16) 在两例上严格优于全体投影测量的分离定理 D~_A < D_A（c006）。"
     }
   ]
 }

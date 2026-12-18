@@ -1829,5 +1829,27 @@
     "theorems": 58,
     "title": "Permutation Symmetry Determines the Discrete Wigner Function",
     "year": "2016"
+  },
+  "XStateDiscord11": {
+    "arxiv_id": "1102.0181",
+    "authors": [
+      "Qing Chen",
+      "Chengjie Zhang",
+      "Sixia Yu",
+      "X. X. Yi",
+      "C. H. Oh"
+    ],
+    "cited_by": [],
+    "claims": 6,
+    "doi": "10.1103/physreva.84.042313",
+    "file": "metadata/papers/XStateDiscord11.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.XStateDiscord11.CounterexamplesAndPOVM",
+      "QatlibQuantumInformation.Papers.XStateDiscord11.RealXStateTheorem"
+    ],
+    "supplemental_results": 1,
+    "theorems": 40,
+    "title": "Quantum discord of two-qubit X-states",
+    "year": "2011"
   }
 }
