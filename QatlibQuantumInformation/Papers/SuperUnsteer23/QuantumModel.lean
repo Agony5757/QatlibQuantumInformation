@@ -190,6 +190,13 @@ def lhvLshModel3 : @LHVLSHModel (Fin 2) _ _ box23 (Fin 3) _ where
       simp [p3, respA3, respDet, mul2, xor2, state3, probB_bloch, tab4, box23,
         bobCoef, projH, Fin.sum_univ_three] <;> norm_num
 
+/-- The dimension-three model reproduces every entry of box (23). -/
+theorem lhvLshModel3_reproduces (x y a b : Fin 2) :
+    ∑ ell, lhvLshModel3.prob ell * lhvLshModel3.respA ell x a *
+      ((lhvLshModel3.proj y b).mat * (lhvLshModel3.state ell).m).trace =
+        box23 x y a b :=
+  lhvLshModel3.hmodel x y a b
+
 end
 
 end QatlibQuantumInformation.Papers.SuperUnsteer23
