@@ -187,3 +187,5 @@ public import QatlibQuantumInformation.Papers.VirtChannel26.FullCPTP.UnitarySect
 public import QatlibQuantumInformation.Papers.WYDInfoUR09.WYDUncertainty
 public import QatlibQuantumInformation.Papers.WignerPermSym16.OrbitCommutant
 public import QatlibQuantumInformation.Papers.WignerPermSym16.WoottersPhasePoint
+public import QatlibQuantumInformation.Papers.XStateDiscord11.CounterexamplesAndPOVM
+public import QatlibQuantumInformation.Papers.XStateDiscord11.RealXStateTheorem
