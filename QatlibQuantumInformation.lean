@@ -124,6 +124,8 @@ public import QatlibQuantumInformation.Papers.NWernerQD22.WernerDiscord
 public import QatlibQuantumInformation.Papers.NetIncompat25.NetworkIncompatibility
 public import QatlibQuantumInformation.Papers.NonMarkQD10.NonMarkovianDynamics
 public import QatlibQuantumInformation.Papers.NonMarkQD10.SymmetricXStateDiscord
+public import QatlibQuantumInformation.Papers.NonXStateQD20.ExactNonXDiscord
+public import QatlibQuantumInformation.Papers.NonXStateQD20.PhaseDampingDynamics
 public import QatlibQuantumInformation.Papers.NonclassUR22.NonclassUR
 public import QatlibQuantumInformation.Papers.NumPhaseSpin23.NumPhaseSpinUncertainty
 public import QatlibQuantumInformation.Papers.NumRadiusUR16.NumericalRadiusUR
