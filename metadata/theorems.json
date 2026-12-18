@@ -23744,6 +23744,54 @@
     "statement": "theorem unitary_sum_norm_sq : ∀ {α : Type u_1} [inst : Fintype α] [inst_1 : DecidableEq α] (U : ↥𝐔[α]) (v : α → ℂ),\n  ∑ x, ‖(↑U).mulVec v x‖ ^ 2 = ∑ x, ‖v x‖ ^ 2",
     "statement_sha256": "af28f323ad21cb0da118c8d229305225b06d3b99410872a4f8c9e73d9d435882"
   },
+  "QatlibQuantumInformation.Papers.MultiGD21.AdaptiveProjectiveMeas.unit": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Unit-norm condition on every adaptive Bloch vector.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem unit : ∀ {k : ℕ} (self : QatlibQuantumInformation.Papers.MultiGD21.AdaptiveProjectiveMeas k) (i : Fin k)\n  (hist : Fin ↑i → Fin 2), ∑ j, self.bloch i hist j ^ 2 = 1",
+    "statement_sha256": "dd957aeed9d5c8bf946b6c93761b2382be23df20e3227a842a5d949f0406dc0e"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.branchCoeff_sq_sum_le_one": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Key norm-contraction lemma: for every adaptive strategy `M` on `k ≥ 1` qubits and every\nbranch `s`, `∑_{j : Fin 3} (branchCoeff M s j)² ≤ 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem branchCoeff_sq_sum_le_one : ∀ (k : ℕ),\n  1 ≤ k →\n    ∀ (M : QatlibQuantumInformation.Papers.MultiGD21.AdaptiveProjectiveMeas k) (s : Fin k → Fin 2),\n      ∑ j, QatlibQuantumInformation.Papers.MultiGD21.branchCoeff M s j ^ 2 ≤ 1",
+    "statement_sha256": "924d4c227f6d90670e188807df442913d0e9f899341b191ece122709cbd93cb2"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.branch_weighted_sum_le_max_sq": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Key upper bound generalizing Eq. (13) to arbitrary `k ≥ 1` (i.e. `N = k + 1 ≥ 2`):\n`2⁻ᵏ ∑_s ∑_j c_j² w(s, j)² ≤ max{|c₁|, |c₂|, |c₃|}²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem branch_weighted_sum_le_max_sq : ∀ {k : ℕ},\n  1 ≤ k →\n    ∀ (M : QatlibQuantumInformation.Papers.MultiGD21.AdaptiveProjectiveMeas k) (c : Fin 3 → ℝ),\n      (2 ^ k)⁻¹ * ∑ s, ∑ j, c j ^ 2 * QatlibQuantumInformation.Papers.MultiGD21.branchCoeff M s j ^ 2 ≤\n        max |c 0| (max |c 1| |c 2|) ^ 2",
+    "statement_sha256": "35f71e00d320cee0c3119d8ba8864aafcc71acc3831e926130e299aba85e4f28"
+  },
   "QatlibQuantumInformation.Papers.MultiGD21.displayedEvolvedDiscord_of_third_dominant": {
     "file": "QatlibQuantumInformation/Papers/MultiGD21/SuddenChangeBoundary.lean",
     "module": "QatlibQuantumInformation.Papers.MultiGD21.SuddenChangeBoundary",
@@ -23759,6 +23807,82 @@
     ],
     "statement": "theorem displayedEvolvedDiscord_of_third_dominant : ∀ (N : ℕ) (c₁ c₂ c₃ γ : ℝ),\n  max (max ((γ * c₁) ^ 2) ((γ * c₂) ^ 2)) (c₃ ^ 2) = c₃ ^ 2 →\n    QatlibQuantumInformation.Papers.MultiGD21.displayedEvolvedDiscord N c₁ c₂ c₃ γ = γ ^ 2 * (c₁ ^ 2 + c₂ ^ 2) / 2 ^ N",
     "statement_sha256": "6f45170996912cc66756a2464ac01650e7e30f357c3bd369f6892d55aaf2da38"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.dynamics_sudden_change_kink": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Continuity and strict slope discontinuity (sudden change) at `t₀*`: the left and right\nbranch formulas agree at `t₀*`, while the right-branch slope is strictly more negative than the\nleft-branch slope by `-τ c₃² / 2^N < 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "MultiGD21",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem dynamics_sudden_change_kink : ∀ (k : ℕ) {τ c₁ c₂ c₃ : ℝ},\n  0 < τ →\n    0 < |c₃| →\n      |c₃| < max |c₁| |c₂| →\n        have t₀ := QatlibQuantumInformation.Papers.MultiGD21.repairedSuddenChangeTime τ c₁ c₂ c₃;\n        (Real.exp (-(τ * t₀)) * min (c₁ ^ 2) (c₂ ^ 2) + c₃ ^ 2) / 2 ^ (k + 1) =\n            Real.exp (-(τ * t₀)) * (c₁ ^ 2 + c₂ ^ 2) / 2 ^ (k + 1) ∧\n          -(τ * Real.exp (-(τ * t₀)) * (c₁ ^ 2 + c₂ ^ 2)) / 2 ^ (k + 1) -\n                -(τ * Real.exp (-(τ * t₀)) * min (c₁ ^ 2) (c₂ ^ 2)) / 2 ^ (k + 1) =\n              -(τ * c₃ ^ 2) / 2 ^ (k + 1) ∧\n            -(τ * c₃ ^ 2) / 2 ^ (k + 1) < 0",
+    "statement_sha256": "2af2c86d8a7daf44d1635ccf1270f0595bbbac39ba05b2f6b3cb829011fefdb8"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.dynamics_sudden_change_piecewise": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Regime 2 (`0 < |c₃| < max{|c₁|, |c₂|}`): exact two-branch dynamics before and after the\nrepaired positive switching time `t₀* = (2 / τ) ln(max{|c₁|, |c₂|} / |c₃|)`, identical across\nall `N = k + 1 ≥ 2`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "MultiGD21",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem dynamics_sudden_change_piecewise : ∀ (k : ℕ),\n  1 ≤ k →\n    ∀ {τ c₁ c₂ c₃ : ℝ},\n      0 < τ →\n        0 < |c₃| →\n          |c₃| < max |c₁| |c₂| →\n            have t₀ := QatlibQuantumInformation.Papers.MultiGD21.repairedSuddenChangeTime τ c₁ c₂ c₃;\n            (∀ (t : ℝ),\n                0 ≤ t →\n                  t ≤ t₀ →\n                    QatlibQuantumInformation.Papers.MultiGD21.multipartiteGeometricDiscord k\n                        (QatlibQuantumInformation.Papers.MultiGD21.phaseFlipChannel (k + 1)\n                          (QatlibQuantumInformation.Papers.MultiGD21.printedPhaseParameter τ t)\n                          (QatlibQuantumInformation.Papers.MultiGD21.pauliCorrOp (k + 1) ![c₁, c₂, c₃])) =\n                      (Real.exp (-(τ * t)) * min (c₁ ^ 2) (c₂ ^ 2) + c₃ ^ 2) / 2 ^ (k + 1)) ∧\n              ∀ (t : ℝ),\n                t₀ ≤ t →\n                  QatlibQuantumInformation.Papers.MultiGD21.multipartiteGeometricDiscord k\n                      (QatlibQuantumInformation.Papers.MultiGD21.phaseFlipChannel (k + 1)\n                        (QatlibQuantumInformation.Papers.MultiGD21.printedPhaseParameter τ t)\n                        (QatlibQuantumInformation.Papers.MultiGD21.pauliCorrOp (k + 1) ![c₁, c₂, c₃])) =\n                    Real.exp (-(τ * t)) * (c₁ ^ 2 + c₂ ^ 2) / 2 ^ (k + 1)",
+    "statement_sha256": "44534d43d052672465bd13452209145c1b72353ed7178522b5c9dc30b758bab8"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.dynamics_third_dominant": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Regime 1 (`|c₃| ≥ max{|c₁|, |c₂|}`): for every `t ≥ 0` and `τ > 0`, the evolved geometric\ndiscord equals `exp(-τ t) (c₁² + c₂²) / 2^N` and is monotonically nonincreasing in `t`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem dynamics_third_dominant : ∀ (k : ℕ),\n  1 ≤ k →\n    ∀ {τ c₁ c₂ c₃ : ℝ},\n      0 < τ →\n        max |c₁| |c₂| ≤ |c₃| →\n          (∀ (t : ℝ),\n              0 ≤ t →\n                QatlibQuantumInformation.Papers.MultiGD21.multipartiteGeometricDiscord k\n                    (QatlibQuantumInformation.Papers.MultiGD21.phaseFlipChannel (k + 1)\n                      (QatlibQuantumInformation.Papers.MultiGD21.printedPhaseParameter τ t)\n                      (QatlibQuantumInformation.Papers.MultiGD21.pauliCorrOp (k + 1) ![c₁, c₂, c₃])) =\n                  Real.exp (-(τ * t)) * (c₁ ^ 2 + c₂ ^ 2) / 2 ^ (k + 1)) ∧\n            AntitoneOn\n              (fun t =>\n                QatlibQuantumInformation.Papers.MultiGD21.displayedEvolvedDiscord (k + 1) c₁ c₂ c₃\n                  (QatlibQuantumInformation.Papers.MultiGD21.printedPhaseParameter τ t))\n              (Set.Ici 0)",
+    "statement_sha256": "2b4ca09f2da0000ce76a7de54bbe97b0e89555bd1a8c960bc9f33b93baaf2f6d"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.erratum_printedSuddenChangeTime_fig2_witness": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Explicit Fig. 2(a1)/(b) witness (`c₁ = 4/5, c₂ = 2/5, c₃ = 1/2`, `τ = 1`) for erratum `e002`:\nthe printed formula gives `-2 ln(8/5) < 0`, whereas the repaired switching time is `+2 ln(8/5) > 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "MultiGD21",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem erratum_printedSuddenChangeTime_fig2_witness : QatlibQuantumInformation.Papers.MultiGD21.printedSuddenChangeTime 1 (4 / 5) (2 / 5) (1 / 2) < 0 ∧\n  0 < QatlibQuantumInformation.Papers.MultiGD21.repairedSuddenChangeTime 1 (4 / 5) (2 / 5) (1 / 2)",
+    "statement_sha256": "f60ab8a682720217dc2b75b1927c0fb1631e31e4d9dd97b75c217215737137da"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.erratum_printedSuddenChangeTime_neg": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Confirmed erratum `e002`: on pp. 7–8, the printed formula\n`t₀ = -(2 / τ) ln(max{|c₁|, |c₂|} / |c₃|)` is strictly negative whenever `τ > 0` and\n`0 < |c₃| < max{|c₁|, |c₂|}`, in particular on the paper's Fig. 2(a1)/(b) benchmark\n`c₁ = 4/5, c₂ = 2/5, c₃ = 1/2`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "MultiGD21",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem erratum_printedSuddenChangeTime_neg : ∀ {τ c₁ c₂ c₃ : ℝ},\n  0 < τ →\n    0 < |c₃| → |c₃| < max |c₁| |c₂| → QatlibQuantumInformation.Papers.MultiGD21.printedSuddenChangeTime τ c₁ c₂ c₃ < 0",
+    "statement_sha256": "36527cf1c6a0480c5d582b3053f4c166696f5bedf0d24b4ce1814b94282550f1"
   },
   "QatlibQuantumInformation.Papers.MultiGD21.erratum_sudden_change_equality_formula": {
     "file": "QatlibQuantumInformation/Papers/MultiGD21/SuddenChangeBoundary.lean",
@@ -23790,6 +23914,470 @@
     "statement": "theorem erratum_sudden_change_equality_time : ∀ (τ : ℝ), QatlibQuantumInformation.Papers.MultiGD21.suddenChangeTime τ 1 0 1 = 0",
     "statement_sha256": "621ce363440beed30bf40e10594360cb0b6da14f5b269f7360032d5d3609cfbd"
   },
+  "QatlibQuantumInformation.Papers.MultiGD21.extProjBranch_pauliCorrOp": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Exact post-measurement branch operator on `pauliCorrOp (k + 1) c` (generalizing Eqs. (8)–(9)\nand the `N = 3, 4` ensembles to arbitrary `k + 1` qubits).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem extProjBranch_pauliCorrOp : ∀ {k : ℕ} (M : QatlibQuantumInformation.Papers.MultiGD21.AdaptiveProjectiveMeas k) (c : Fin 3 → ℝ) (s : Fin k → Fin 2),\n  QatlibQuantumInformation.Papers.MultiGD21.extProjBranch M s *\n        QatlibQuantumInformation.Papers.MultiGD21.pauliCorrOp (k + 1) c *\n      QatlibQuantumInformation.Papers.MultiGD21.extProjBranch M s =\n    QatlibQuantumInformation.Papers.MultiGD21.tensorLast (QatlibQuantumInformation.Papers.MultiGD21.projBranch M s)\n      ((↑(2 ^ (k + 1)))⁻¹ •\n        (QatlibQuantumInformation.Papers.MultiGD21.pauli 0 +\n          ∑ j,\n            ↑(c j * QatlibQuantumInformation.Papers.MultiGD21.branchCoeff M s j) •\n              QatlibQuantumInformation.Papers.MultiGD21.pauli j.succ))",
+    "statement_sha256": "caa43144545b373c1bc3f56055f74d5956b472f2eeb5a8fdd0abdf34df2e7f02"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.geometricDiscord_four_qubit": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Explicit `N = 4` four-qubit case (Eq. (16)).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem geometricDiscord_four_qubit : ∀ (c₁ c₂ c₃ : ℝ),\n  QatlibQuantumInformation.Papers.MultiGD21.multipartiteGeometricDiscord 3\n      (QatlibQuantumInformation.Papers.MultiGD21.pauliCorrOp 4 ![c₁, c₂, c₃]) =\n    (c₁ ^ 2 + c₂ ^ 2 + c₃ ^ 2 - max |c₁| (max |c₂| |c₃|) ^ 2) / 16",
+    "statement_sha256": "a364fd33a321b5f542e9d6dafff9000d3da40505960fc7be69f9d5a1490811c9"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.geometricDiscord_phaseFlip": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Exact evolved multipartite geometric discord under single-qubit phase-flip noise for all\n`N = k + 1 ≥ 2` and `γ² ≤ 1` (generalizing Eqs. (18), (19), (20)).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem geometricDiscord_phaseFlip : ∀ (k : ℕ),\n  1 ≤ k →\n    ∀ {γ : ℝ},\n      γ ^ 2 ≤ 1 →\n        ∀ (c₁ c₂ c₃ : ℝ),\n          QatlibQuantumInformation.Papers.MultiGD21.multipartiteGeometricDiscord k\n              (QatlibQuantumInformation.Papers.MultiGD21.phaseFlipChannel (k + 1) γ\n                (QatlibQuantumInformation.Papers.MultiGD21.pauliCorrOp (k + 1) ![c₁, c₂, c₃])) =\n            QatlibQuantumInformation.Papers.MultiGD21.displayedEvolvedDiscord (k + 1) c₁ c₂ c₃ γ",
+    "statement_sha256": "52ae3dfea0708822eaa586791b53b8be7ed6bb6b20ccce75ab881939a860c85f"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.geometricDiscord_phaseFlip_eq18_eq19_eq20": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Explicit evolved geometric discord formulas for `N = 2` (Eq. (18)), `N = 3` (Eq. (19)),\nand `N = 4` (Eq. (20)).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem geometricDiscord_phaseFlip_eq18_eq19_eq20 : ∀ {γ : ℝ},\n  γ ^ 2 ≤ 1 →\n    ∀ (c₁ c₂ c₃ : ℝ),\n      QatlibQuantumInformation.Papers.MultiGD21.multipartiteGeometricDiscord 1\n            (QatlibQuantumInformation.Papers.MultiGD21.phaseFlipChannel 2 γ\n              (QatlibQuantumInformation.Papers.MultiGD21.pauliCorrOp 2 ![c₁, c₂, c₃])) =\n          (γ ^ 2 * (c₁ ^ 2 + c₂ ^ 2) + c₃ ^ 2 - max (max ((γ * c₁) ^ 2) ((γ * c₂) ^ 2)) (c₃ ^ 2)) / 4 ∧\n        QatlibQuantumInformation.Papers.MultiGD21.multipartiteGeometricDiscord 2\n              (QatlibQuantumInformation.Papers.MultiGD21.phaseFlipChannel 3 γ\n                (QatlibQuantumInformation.Papers.MultiGD21.pauliCorrOp 3 ![c₁, c₂, c₃])) =\n            (γ ^ 2 * (c₁ ^ 2 + c₂ ^ 2) + c₃ ^ 2 - max (max ((γ * c₁) ^ 2) ((γ * c₂) ^ 2)) (c₃ ^ 2)) / 8 ∧\n          QatlibQuantumInformation.Papers.MultiGD21.multipartiteGeometricDiscord 3\n              (QatlibQuantumInformation.Papers.MultiGD21.phaseFlipChannel 4 γ\n                (QatlibQuantumInformation.Papers.MultiGD21.pauliCorrOp 4 ![c₁, c₂, c₃])) =\n            (γ ^ 2 * (c₁ ^ 2 + c₂ ^ 2) + c₃ ^ 2 - max (max ((γ * c₁) ^ 2) ((γ * c₂) ^ 2)) (c₃ ^ 2)) / 16",
+    "statement_sha256": "fdfe9953fd747b1ab7ff61bfad5741db80d09689a746d7650332a28c92a2cb4a"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.geometricDiscord_three_qubit": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Explicit `N = 3` three-qubit case (Eq. (14)).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem geometricDiscord_three_qubit : ∀ (c₁ c₂ c₃ : ℝ),\n  QatlibQuantumInformation.Papers.MultiGD21.multipartiteGeometricDiscord 2\n      (QatlibQuantumInformation.Papers.MultiGD21.pauliCorrOp 3 ![c₁, c₂, c₃]) =\n    (c₁ ^ 2 + c₂ ^ 2 + c₃ ^ 2 - max |c₁| (max |c₂| |c₃|) ^ 2) / 8",
+    "statement_sha256": "e48d1fa38ece09a8f310ea2a6d632db38f3c3be4634ad74bdd2c757d4cc0e6e8"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.geometricDiscord_two_qubit": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Explicit `N = 2` Bell-diagonal case (Eq. (5)).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem geometricDiscord_two_qubit : ∀ (c₁ c₂ c₃ : ℝ),\n  QatlibQuantumInformation.Papers.MultiGD21.multipartiteGeometricDiscord 1\n      (QatlibQuantumInformation.Papers.MultiGD21.pauliCorrOp 2 ![c₁, c₂, c₃]) =\n    (c₁ ^ 2 + c₂ ^ 2 + c₃ ^ 2 - max |c₁| (max |c₂| |c₃|) ^ 2) / 4",
+    "statement_sha256": "caa9243a84e5a5f55299562f0d76e569bcb2e63aaaefee956f9dca18f3c8704a"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.hsNormSq_axisMeas": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Exact Hilbert–Schmidt distance achieved by `axisMeas k j₀` for `k ≥ 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem hsNormSq_axisMeas : ∀ (k : ℕ),\n  1 ≤ k →\n    ∀ (j₀ : Fin 3) (c : Fin 3 → ℝ),\n      QatlibQuantumInformation.Papers.MultiGD21.hsNormSq\n          (QatlibQuantumInformation.Papers.MultiGD21.pauliCorrOp (k + 1) c -\n            QatlibQuantumInformation.Papers.MultiGD21.postMeasState\n              (QatlibQuantumInformation.Papers.MultiGD21.axisMeas k j₀)\n              (QatlibQuantumInformation.Papers.MultiGD21.pauliCorrOp (k + 1) c)) =\n        (c 0 ^ 2 + c 1 ^ 2 + c 2 ^ 2 - c j₀ ^ 2) / 2 ^ (k + 1)",
+    "statement_sha256": "f3e12ef94a22f2a5199c7cc47fed72bf30f994353e0ce7adf21fb1eac08a8cd0"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.hsNormSq_eq_sum_norm_sq": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Squared Hilbert–Schmidt norm equals the sum of squared entry moduli, hence is nonnegative.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem hsNormSq_eq_sum_norm_sq : ∀ {α : Type} [inst : Fintype α] [inst_1 : DecidableEq α] (A : Matrix α α ℂ),\n  QatlibQuantumInformation.Papers.MultiGD21.hsNormSq A = ∑ i, ∑ j, ‖A j i‖ ^ 2",
+    "statement_sha256": "473491f8afbdfba2e3212646bae6d7f219208c95ec6ff775f5c36090fe002775"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.hsNormSq_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Squared Hilbert–Schmidt norm is nonnegative.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem hsNormSq_nonneg : ∀ {α : Type} [inst : Fintype α] [inst_1 : DecidableEq α] (A : Matrix α α ℂ),\n  0 ≤ QatlibQuantumInformation.Papers.MultiGD21.hsNormSq A",
+    "statement_sha256": "443cc153e16ef3ec11e860a118bcd4f47fb2083f96e0cab92a4d73c2a6ba3b94"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.hsNormSq_pauliCorrOp_postMeasState": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Exact Hilbert–Schmidt squared distance `‖ρ - Φ_M(ρ)‖₂²` for any adaptive strategy `M`\non `k + 1` qubits (generalizing the display below Eq. (11) and p. 6 to arbitrary `N = k + 1`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem hsNormSq_pauliCorrOp_postMeasState : ∀ {k : ℕ} (M : QatlibQuantumInformation.Papers.MultiGD21.AdaptiveProjectiveMeas k) (c : Fin 3 → ℝ),\n  QatlibQuantumInformation.Papers.MultiGD21.hsNormSq\n      (QatlibQuantumInformation.Papers.MultiGD21.pauliCorrOp (k + 1) c -\n        QatlibQuantumInformation.Papers.MultiGD21.postMeasState M\n          (QatlibQuantumInformation.Papers.MultiGD21.pauliCorrOp (k + 1) c)) =\n    (c 0 ^ 2 + c 1 ^ 2 + c 2 ^ 2 -\n        (2 ^ k)⁻¹ * ∑ s, ∑ j, c j ^ 2 * QatlibQuantumInformation.Papers.MultiGD21.branchCoeff M s j ^ 2) /\n      2 ^ (k + 1)",
+    "statement_sha256": "0f27f8bb8f2a1d75303834d4a62631469146c1cd95884e8e62b96334c5ceef9f"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.hsNormSq_pythagoras_zeroDiscord": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Pythagorean theorem for Hilbert–Schmidt distance to any zero-discord state aligned with `M`:\n`‖ρ - χ‖₂² = ‖ρ - Φ_M(ρ)‖₂² + ‖Φ_M(ρ) - χ‖₂² ≥ ‖ρ - Φ_M(ρ)‖₂²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem hsNormSq_pythagoras_zeroDiscord : ∀ {k : ℕ} (M : QatlibQuantumInformation.Papers.MultiGD21.AdaptiveProjectiveMeas k)\n  {ρ χ : Matrix (Fin (k + 1) → Fin 2) (Fin (k + 1) → Fin 2) ℂ},\n  ρ.conjTranspose = ρ →\n    QatlibQuantumInformation.Papers.MultiGD21.IsZeroDiscordFor M χ →\n      QatlibQuantumInformation.Papers.MultiGD21.hsNormSq (ρ - χ) =\n        QatlibQuantumInformation.Papers.MultiGD21.hsNormSq\n            (ρ - QatlibQuantumInformation.Papers.MultiGD21.postMeasState M ρ) +\n          QatlibQuantumInformation.Papers.MultiGD21.hsNormSq\n            (QatlibQuantumInformation.Papers.MultiGD21.postMeasState M ρ - χ)",
+    "statement_sha256": "b631f6b79e6b395fc425f8ae8499212832b0581b246a32d89808d7d3cb49faec"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.hsNormSq_sub_hermitian": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "For Hermitian matrices, `‖A - B‖₂² = Re Tr(A² - 2 A B + B²)` (Eq. (4)).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem hsNormSq_sub_hermitian : ∀ {α : Type} [inst : Fintype α] [inst_1 : DecidableEq α] {A B : Matrix α α ℂ},\n  A.conjTranspose = A →\n    B.conjTranspose = B →\n      QatlibQuantumInformation.Papers.MultiGD21.hsNormSq (A - B) =\n        ((A * A).trace - 2 * (A * B).trace + (B * B).trace).re",
+    "statement_sha256": "eadf2ed7fd88288021397e6153141baec3b728a4116a495e5aa3dc88738088ac"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.kronN_conjTranspose": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Conjugate transpose of an `N`-qubit product matrix acts factorwise.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem kronN_conjTranspose : ∀ (N : ℕ) (A : Fin N → Matrix (Fin 2) (Fin 2) ℂ),\n  (QatlibQuantumInformation.Papers.MultiGD21.kronN N A).conjTranspose =\n    QatlibQuantumInformation.Papers.MultiGD21.kronN N fun k => (A k).conjTranspose",
+    "statement_sha256": "306637da698eb39f526677e39afda3a60e1aef3f31580ee38a13e78afb5aa67f"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.kronN_mul": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Multiplication of `N`-qubit product matrices acts factorwise.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem kronN_mul : ∀ (N : ℕ) (A B : Fin N → Matrix (Fin 2) (Fin 2) ℂ),\n  QatlibQuantumInformation.Papers.MultiGD21.kronN N A * QatlibQuantumInformation.Papers.MultiGD21.kronN N B =\n    QatlibQuantumInformation.Papers.MultiGD21.kronN N fun k => A k * B k",
+    "statement_sha256": "72066f2db5eaa3162c1f5d2ad52dba0e0815df4a72f11be0e0c006d53cc50440"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.kronN_pauli_zero": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "The `N`-qubit identity matrix is `kronN N (fun _ => pauli 0)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem kronN_pauli_zero : ∀ (N : ℕ),\n  (QatlibQuantumInformation.Papers.MultiGD21.kronN N fun x => QatlibQuantumInformation.Papers.MultiGD21.pauli 0) = 1",
+    "statement_sha256": "4aaefc19912d0196425738857a35679b23586e487b4a0038f7db9fdea347cfa3"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.kronN_trace": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Trace of an `N`-qubit product matrix equals the product of local traces.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem kronN_trace : ∀ (N : ℕ) (A : Fin N → Matrix (Fin 2) (Fin 2) ℂ),\n  (QatlibQuantumInformation.Papers.MultiGD21.kronN N A).trace = ∏ k, (A k).trace",
+    "statement_sha256": "b9ba530d67024a0ce79bc81145980068acc57b2d16f90aa4dada2e6dcd6603aa"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.pauliCorrOp_conjTranspose": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Every Pauli-correlation operator in Eq. (1) is Hermitian.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem pauliCorrOp_conjTranspose : ∀ (N : ℕ) (c : Fin 3 → ℝ),\n  (QatlibQuantumInformation.Papers.MultiGD21.pauliCorrOp N c).conjTranspose =\n    QatlibQuantumInformation.Papers.MultiGD21.pauliCorrOp N c",
+    "statement_sha256": "32cd883f0f2921c4b6c48ea21cfd0c4f735b98c0feeaff5e0a69aadefb2900a2"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.pauliCorrOp_sq_trace": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Purity of the `N`-qubit Pauli-correlation state (Eq. (7) for `N = 3`, and general `N ≥ 1`):\n`Tr(ρ²) = 2⁻ᴺ (1 + c₁² + c₂² + c₃²)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem pauliCorrOp_sq_trace : ∀ (N : ℕ),\n  1 ≤ N →\n    ∀ (c : Fin 3 → ℝ),\n      (QatlibQuantumInformation.Papers.MultiGD21.pauliCorrOp N c *\n            QatlibQuantumInformation.Papers.MultiGD21.pauliCorrOp N c).trace =\n        ↑((1 + c 0 ^ 2 + c 1 ^ 2 + c 2 ^ 2) / 2 ^ N)",
+    "statement_sha256": "71b3fcae5940f83640ae65e2070404d7fe2ecb24883e47fb03255f69addcdf6a"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.pauliCorrOp_trace": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Every Pauli-correlation operator in Eq. (1) has unit trace for `N ≥ 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem pauliCorrOp_trace : ∀ (N : ℕ), 1 ≤ N → ∀ (c : Fin 3 → ℝ), (QatlibQuantumInformation.Papers.MultiGD21.pauliCorrOp N c).trace = 1",
+    "statement_sha256": "7a88f323c379fc7b589d2a6fd60cc06c7b91a2d5ad0e9b002e353fadb2816015"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.pauliTensor_conjTranspose": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Every `N`-qubit Pauli tensor is Hermitian.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem pauliTensor_conjTranspose : ∀ (N : ℕ) (a : Fin N → Fin 4),\n  (QatlibQuantumInformation.Papers.MultiGD21.pauliTensor N a).conjTranspose =\n    QatlibQuantumInformation.Papers.MultiGD21.pauliTensor N a",
+    "statement_sha256": "80d1de3540c83b4e7e69d1329fd59e598c623461faf85445760961e00dcba224"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.pauliTensor_mul_trace": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Orthogonality of `N`-qubit Pauli strings: `Tr(P_a P_b) = 2^N δ_{ab}`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem pauliTensor_mul_trace : ∀ (N : ℕ) (a b : Fin N → Fin 4),\n  (QatlibQuantumInformation.Papers.MultiGD21.pauliTensor N a *\n        QatlibQuantumInformation.Papers.MultiGD21.pauliTensor N b).trace =\n    if a = b then 2 ^ N else 0",
+    "statement_sha256": "947b88e9cb52e1fa96aad8453f0cc2c154436cdc6daff4776bd469095ffe8f8c"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.pauliTensor_trace": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Trace of an `N`-qubit Pauli string: `2^N` for `I^{⊗N}`, and `0` otherwise.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem pauliTensor_trace : ∀ (N : ℕ) (a : Fin N → Fin 4),\n  (QatlibQuantumInformation.Papers.MultiGD21.pauliTensor N a).trace = if a = 0 then 2 ^ N else 0",
+    "statement_sha256": "37e6e6e4c5ef8d580a81702dec512c665af143a05d8f6a960a4dbfd2bf372beb"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.pauli_conjTranspose": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Every Pauli matrix is Hermitian.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem pauli_conjTranspose : ∀ (a : Fin 4),\n  (QatlibQuantumInformation.Papers.MultiGD21.pauli a).conjTranspose = QatlibQuantumInformation.Papers.MultiGD21.pauli a",
+    "statement_sha256": "41d17d6dd20d7809ca61ebc543cff199824cc69c68d7a2dcc28cdc5080b179c1"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.pauli_mul_trace": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Hilbert–Schmidt orthogonality of single-qubit Pauli matrices: `Tr(σ_a σ_b) = 2 δ_{ab}`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem pauli_mul_trace : ∀ (a b : Fin 4),\n  (QatlibQuantumInformation.Papers.MultiGD21.pauli a * QatlibQuantumInformation.Papers.MultiGD21.pauli b).trace =\n    if a = b then 2 else 0",
+    "statement_sha256": "7b124e1f405028101eae35274d5443711dd3a44d7bd5126647afebf1139ed1f2"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.pauli_trace": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Trace of single-qubit Pauli matrices: `Tr(I) = 2` and `Tr(σ_j) = 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem pauli_trace : ∀ (a : Fin 4), (QatlibQuantumInformation.Papers.MultiGD21.pauli a).trace = if a = 0 then 2 else 0",
+    "statement_sha256": "c3cd000955457b499efb7593d38ec3afb585a05d5206063f6bf95b7849c38a98"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.phaseFlipChannel_kraus_complete": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "`N`-qubit phase-flip Kraus completeness `Γ₀† Γ₀ + Γ₁† Γ₁ = I` for `N ≥ 1` and `γ² ≤ 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem phaseFlipChannel_kraus_complete : ∀ (N : ℕ),\n  1 ≤ N →\n    ∀ {γ : ℝ},\n      γ ^ 2 ≤ 1 →\n        (QatlibQuantumInformation.Papers.MultiGD21.firstQubitOp N\n                  (QatlibQuantumInformation.Papers.MultiGD21.phaseFlipK0 γ)).conjTranspose *\n              QatlibQuantumInformation.Papers.MultiGD21.firstQubitOp N\n                (QatlibQuantumInformation.Papers.MultiGD21.phaseFlipK0 γ) +\n            (QatlibQuantumInformation.Papers.MultiGD21.firstQubitOp N\n                  (QatlibQuantumInformation.Papers.MultiGD21.phaseFlipK1 γ)).conjTranspose *\n              QatlibQuantumInformation.Papers.MultiGD21.firstQubitOp N\n                (QatlibQuantumInformation.Papers.MultiGD21.phaseFlipK1 γ) =\n          1",
+    "statement_sha256": "90f1e948ac0082c9bf71d21cfbba0db3fb3cedaed234a8a05c3ba72a46528fdb"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.phaseFlipChannel_pauliCorrOp": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Exact action of the single-qubit phase-flip channel on any `N`-qubit Pauli-correlation state\n(`N ≥ 1`, `γ² ≤ 1`): `(c₁, c₂, c₃) ↦ (γ c₁, γ c₂, c₃)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem phaseFlipChannel_pauliCorrOp : ∀ (N : ℕ),\n  1 ≤ N →\n    ∀ {γ : ℝ},\n      γ ^ 2 ≤ 1 →\n        ∀ (c₁ c₂ c₃ : ℝ),\n          QatlibQuantumInformation.Papers.MultiGD21.phaseFlipChannel N γ\n              (QatlibQuantumInformation.Papers.MultiGD21.pauliCorrOp N ![c₁, c₂, c₃]) =\n            QatlibQuantumInformation.Papers.MultiGD21.pauliCorrOp N ![γ * c₁, γ * c₂, c₃]",
+    "statement_sha256": "bd28a2bc344ab4f78741766429ddefe96cbcb423b0caa029f6a3f75e429306c2"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.phaseFlip_single_kraus_complete": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Single-qubit phase-flip Kraus completeness `K₀† K₀ + K₁† K₁ = I` for `|γ| ≤ 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem phaseFlip_single_kraus_complete : ∀ {γ : ℝ},\n  γ ^ 2 ≤ 1 →\n    (QatlibQuantumInformation.Papers.MultiGD21.phaseFlipK0 γ).conjTranspose *\n          QatlibQuantumInformation.Papers.MultiGD21.phaseFlipK0 γ +\n        (QatlibQuantumInformation.Papers.MultiGD21.phaseFlipK1 γ).conjTranspose *\n          QatlibQuantumInformation.Papers.MultiGD21.phaseFlipK1 γ =\n      1",
+    "statement_sha256": "dd95adc2b56e668efa94fb8d679cef35b28c934a2436e2df4237acf0f05d1b32"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.phaseFlip_single_pauli": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Single-qubit phase-flip action on the four Pauli matrices:\n`I ↦ I`, `σ₁ ↦ γ σ₁`, `σ₂ ↦ γ σ₂`, `σ₃ ↦ σ₃`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem phaseFlip_single_pauli : ∀ {γ : ℝ},\n  γ ^ 2 ≤ 1 →\n    ∀ (a : Fin 4),\n      QatlibQuantumInformation.Papers.MultiGD21.phaseFlipK0 γ * QatlibQuantumInformation.Papers.MultiGD21.pauli a *\n            (QatlibQuantumInformation.Papers.MultiGD21.phaseFlipK0 γ).conjTranspose +\n          QatlibQuantumInformation.Papers.MultiGD21.phaseFlipK1 γ * QatlibQuantumInformation.Papers.MultiGD21.pauli a *\n            (QatlibQuantumInformation.Papers.MultiGD21.phaseFlipK1 γ).conjTranspose =\n        (if a = 1 ∨ a = 2 then ↑γ else 1) • QatlibQuantumInformation.Papers.MultiGD21.pauli a",
+    "statement_sha256": "9dc2e6941976429739ca4ad1a5fd4e1580af18ec3288c9c36533f28134b75428"
+  },
   "QatlibQuantumInformation.Papers.MultiGD21.phaseParameter_sq_at_suddenChangeTime": {
     "file": "QatlibQuantumInformation/Papers/MultiGD21/SuddenChangeBoundary.lean",
     "module": "QatlibQuantumInformation.Papers.MultiGD21.SuddenChangeBoundary",
@@ -23805,6 +24393,261 @@
     "statement": "theorem phaseParameter_sq_at_suddenChangeTime : ∀ {τ c₁ c₂ c₃ : ℝ},\n  0 < τ →\n    0 < |c₃| →\n      |c₃| < max |c₁| |c₂| →\n        QatlibQuantumInformation.Papers.MultiGD21.phaseParameter τ\n              (QatlibQuantumInformation.Papers.MultiGD21.suddenChangeTime τ c₁ c₂ c₃) ^\n            2 =\n          |c₃| / max |c₁| |c₂|",
     "statement_sha256": "90b693a97825b7fb13ba2952486db84fdc1afeadb5d47d19a451c57ae44ef521"
   },
+  "QatlibQuantumInformation.Papers.MultiGD21.postMeasState_isZeroDiscordFor": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "`postMeasState M (pauliCorrOp (k + 1) c)` belongs to `Ω_{k+1}` (`IsZeroDiscordFor M`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem postMeasState_isZeroDiscordFor : ∀ {k : ℕ} (M : QatlibQuantumInformation.Papers.MultiGD21.AdaptiveProjectiveMeas k) (c : Fin 3 → ℝ),\n  QatlibQuantumInformation.Papers.MultiGD21.IsZeroDiscordFor M\n    (QatlibQuantumInformation.Papers.MultiGD21.postMeasState M\n      (QatlibQuantumInformation.Papers.MultiGD21.pauliCorrOp (k + 1) c))",
+    "statement_sha256": "e2f9c4637b91663d07695b420af41423a452a0dffa422e86ca2a97081a79441d"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.postMeasState_sq_trace": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Exact trace of `(postMeasState M (pauliCorrOp (k + 1) c))²` (Eq. (11) and general `N`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem postMeasState_sq_trace : ∀ {k : ℕ} (M : QatlibQuantumInformation.Papers.MultiGD21.AdaptiveProjectiveMeas k) (c : Fin 3 → ℝ),\n  (QatlibQuantumInformation.Papers.MultiGD21.postMeasState M\n          (QatlibQuantumInformation.Papers.MultiGD21.pauliCorrOp (k + 1) c) *\n        QatlibQuantumInformation.Papers.MultiGD21.postMeasState M\n          (QatlibQuantumInformation.Papers.MultiGD21.pauliCorrOp (k + 1) c)).trace =\n    ↑((1 + (2 ^ k)⁻¹ * ∑ s, ∑ j, c j ^ 2 * QatlibQuantumInformation.Papers.MultiGD21.branchCoeff M s j ^ 2) /\n        2 ^ (k + 1))",
+    "statement_sha256": "b467bad2814ccc87ca99b4e8ca1a75c3461200e414b13f522121132d76e9fa24"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.printedPhaseParameter_at_repairedTime": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "At the repaired positive switching time `t₀* = (2 / τ) ln(max{|c₁|, |c₂|} / |c₃|)`,\nthe source's phase parameter `γ(t) = exp(-τ t / 2)` equals `|c₃| / max{|c₁|, |c₂|}`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "MultiGD21",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem printedPhaseParameter_at_repairedTime : ∀ {τ c₁ c₂ c₃ : ℝ},\n  0 < τ →\n    0 < |c₃| →\n      |c₃| < max |c₁| |c₂| →\n        0 < QatlibQuantumInformation.Papers.MultiGD21.repairedSuddenChangeTime τ c₁ c₂ c₃ ∧\n          QatlibQuantumInformation.Papers.MultiGD21.printedPhaseParameter τ\n              (QatlibQuantumInformation.Papers.MultiGD21.repairedSuddenChangeTime τ c₁ c₂ c₃) =\n            |c₃| / max |c₁| |c₂|",
+    "statement_sha256": "aa38a0d62998d8e1b569bcffef25dea65fff8cc65bfc0e07b0e9d615c98eeab9"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.projBloch_conjTranspose": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Every Bloch projector is Hermitian.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem projBloch_conjTranspose : ∀ (u : Fin 3 → ℝ) (b : Fin 2),\n  (QatlibQuantumInformation.Papers.MultiGD21.projBloch u b).conjTranspose =\n    QatlibQuantumInformation.Papers.MultiGD21.projBloch u b",
+    "statement_sha256": "f4fac9606f3ad2ac2471760c1e88cf6071a2624cf7b2c51ac265928853155c17"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.projBloch_mul": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Orthogonality and idempotence of unit-Bloch projectors: `Π_b Π_{b'} = δ_{b,b'} Π_b`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem projBloch_mul : ∀ {u : Fin 3 → ℝ},\n  ∑ j, u j ^ 2 = 1 →\n    ∀ (b₁ b₂ : Fin 2),\n      QatlibQuantumInformation.Papers.MultiGD21.projBloch u b₁ *\n          QatlibQuantumInformation.Papers.MultiGD21.projBloch u b₂ =\n        if b₁ = b₂ then QatlibQuantumInformation.Papers.MultiGD21.projBloch u b₁ else 0",
+    "statement_sha256": "97f925b474f3b3d943620b63d97705804dc5a76d9c90b42b90167d97888b28a5"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.projBloch_mul_pauli_mul": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Sandwiching a Pauli matrix `σ_{j+1}` by a unit-Bloch projector `Π_b` yields\n`(-1)^b u_j Π_b`. This is the single-qubit engine behind Eqs. (8)–(9) and general `N`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem projBloch_mul_pauli_mul : ∀ {u : Fin 3 → ℝ},\n  ∑ j, u j ^ 2 = 1 →\n    ∀ (b : Fin 2) (j : Fin 3),\n      QatlibQuantumInformation.Papers.MultiGD21.projBloch u b * QatlibQuantumInformation.Papers.MultiGD21.pauli j.succ *\n          QatlibQuantumInformation.Papers.MultiGD21.projBloch u b =\n        ↑((if b = 0 then 1 else -1) * u j) • QatlibQuantumInformation.Papers.MultiGD21.projBloch u b",
+    "statement_sha256": "a45a3e298e881e69015f98c00adad9fd3b3ad221dbb9f7ebc7ed2812cf3664d5"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.projBloch_sum_eq_one": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Completeness of a single-qubit Bloch projective measurement: `Π₀ + Π₁ = I`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem projBloch_sum_eq_one : ∀ (u : Fin 3 → ℝ),\n  QatlibQuantumInformation.Papers.MultiGD21.projBloch u 0 + QatlibQuantumInformation.Papers.MultiGD21.projBloch u 1 = 1",
+    "statement_sha256": "10a3603e8d70fbd8f3fc2429d6ce6a374c77db6a6ec9b9515d40144e3b9c36ce"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.projBloch_trace": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Every Bloch projector has unit trace.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem projBloch_trace : ∀ (u : Fin 3 → ℝ) (b : Fin 2), (QatlibQuantumInformation.Papers.MultiGD21.projBloch u b).trace = 1",
+    "statement_sha256": "24de1c376d1b1aa541ffdf53cf775ff0327d095a461b772257c139de7ffe11db"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.projBranch_conjTranspose": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Branch projectors of an adaptive sequential measurement are Hermitian.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem projBranch_conjTranspose : ∀ {k : ℕ} (M : QatlibQuantumInformation.Papers.MultiGD21.AdaptiveProjectiveMeas k) (s : Fin k → Fin 2),\n  (QatlibQuantumInformation.Papers.MultiGD21.projBranch M s).conjTranspose =\n    QatlibQuantumInformation.Papers.MultiGD21.projBranch M s",
+    "statement_sha256": "947abb97459c48946d48edf9253ee8727c00c7556275708d5c8be9098a096609"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.projBranch_mul": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Branch projectors of an adaptive sequential measurement are pairwise orthogonal and\nidempotent: `Π(s) Π(s') = δ_{s,s'} Π(s)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem projBranch_mul : ∀ {k : ℕ} (M : QatlibQuantumInformation.Papers.MultiGD21.AdaptiveProjectiveMeas k) (s s' : Fin k → Fin 2),\n  QatlibQuantumInformation.Papers.MultiGD21.projBranch M s * QatlibQuantumInformation.Papers.MultiGD21.projBranch M s' =\n    if s = s' then QatlibQuantumInformation.Papers.MultiGD21.projBranch M s else 0",
+    "statement_sha256": "1ecdaa58dde35eab093288e7adb9d3f81a7832e937f86ac7c6d9f36e4810a8f4"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.projBranch_sum_eq_one": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Completeness of adaptive sequential projective measurements: `∑_s Π(s) = I`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem projBranch_sum_eq_one : ∀ (k : ℕ) (M : QatlibQuantumInformation.Papers.MultiGD21.AdaptiveProjectiveMeas k),\n  ∑ s, QatlibQuantumInformation.Papers.MultiGD21.projBranch M s = 1",
+    "statement_sha256": "7415c3d6a61c14469856089235607aab9d3f75fd08c03d4a074c7bbd9b0e575b"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.projBranch_trace": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Every adaptive branch projector has unit trace.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem projBranch_trace : ∀ {k : ℕ} (M : QatlibQuantumInformation.Papers.MultiGD21.AdaptiveProjectiveMeas k) (s : Fin k → Fin 2),\n  (QatlibQuantumInformation.Papers.MultiGD21.projBranch M s).trace = 1",
+    "statement_sha256": "d0e22b00ab3aaee8ac9d5b55fcd4574f33b2f68b556d90e5d65c9c4dcacd9e25"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.su2Bloch_unit": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "The Bloch vector of any normalized SU(2) tuple lies on the unit sphere (p. 4).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem su2Bloch_unit : ∀ {t y₁ y₂ y₃ : ℝ},\n  t ^ 2 + y₁ ^ 2 + y₂ ^ 2 + y₃ ^ 2 = 1 → ∑ j, QatlibQuantumInformation.Papers.MultiGD21.su2Bloch t y₁ y₂ y₃ j ^ 2 = 1",
+    "statement_sha256": "6b340f4ac5710f6bfd08e2baabbc72471e84d3709fe256cfd23e8d01e54ba33a"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.su2Unitary_conj_compProj": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Conjugating computational projectors `|b⟩⟨b|` by `su2Unitary t y₁ y₂ y₃` reproduces\n`projBloch (su2Bloch t y₁ y₂ y₃) b`, verifying Eqs. (8)–(9)'s Bloch formulas.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem su2Unitary_conj_compProj : ∀ {t y₁ y₂ y₃ : ℝ},\n  t ^ 2 + y₁ ^ 2 + y₂ ^ 2 + y₃ ^ 2 = 1 →\n    ∀ (b : Fin 2),\n      QatlibQuantumInformation.Papers.MultiGD21.su2Unitary t y₁ y₂ y₃ *\n            QatlibQuantumInformation.Papers.MultiGD21.compProj b *\n          (QatlibQuantumInformation.Papers.MultiGD21.su2Unitary t y₁ y₂ y₃).conjTranspose =\n        QatlibQuantumInformation.Papers.MultiGD21.projBloch\n          (QatlibQuantumInformation.Papers.MultiGD21.su2Bloch t y₁ y₂ y₃) b",
+    "statement_sha256": "3704bccf197d617c91790e82abb0a4668b6d077037d264ad35816261c740a6e3"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.su2Unitary_unitary": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "`V = t I + i y⃗ · σ⃗` is unitary whenever `t² + y₁² + y₂² + y₃² = 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem su2Unitary_unitary : ∀ {t y₁ y₂ y₃ : ℝ},\n  t ^ 2 + y₁ ^ 2 + y₂ ^ 2 + y₃ ^ 2 = 1 →\n    QatlibQuantumInformation.Papers.MultiGD21.su2Unitary t y₁ y₂ y₃ *\n          (QatlibQuantumInformation.Papers.MultiGD21.su2Unitary t y₁ y₂ y₃).conjTranspose =\n        1 ∧\n      (QatlibQuantumInformation.Papers.MultiGD21.su2Unitary t y₁ y₂ y₃).conjTranspose *\n          QatlibQuantumInformation.Papers.MultiGD21.su2Unitary t y₁ y₂ y₃ =\n        1",
+    "statement_sha256": "16f8c45f2526534b0b4f374f81d07ef02b7b1d3276e80ae0c1fb28f9c2b823d1"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.su2_axis_witnesses": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Axis-aligned SU(2) witnesses from p. 4 achieve the three standard coordinate axes.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem su2_axis_witnesses : (QatlibQuantumInformation.Papers.MultiGD21.su2Bloch (√2)⁻¹ 0 (-(√2)⁻¹) 0 = fun j => if j = 0 then 1 else 0) ∧\n  (QatlibQuantumInformation.Papers.MultiGD21.su2Bloch (√2)⁻¹ (√2)⁻¹ 0 0 = fun j => if j = 1 then 1 else 0) ∧\n    QatlibQuantumInformation.Papers.MultiGD21.su2Bloch 1 0 0 0 = fun j => if j = 2 then 1 else 0",
+    "statement_sha256": "fc044a7a26fb4fd7c9cc09a3979f259aebfbd1d053a053c9ff7fd6a025b9e725"
+  },
   "QatlibQuantumInformation.Papers.MultiGD21.suddenChangeTime_pos_of_strict": {
     "file": "QatlibQuantumInformation/Papers/MultiGD21/SuddenChangeBoundary.lean",
     "module": "QatlibQuantumInformation.Papers.MultiGD21.SuddenChangeBoundary",
@@ -23819,6 +24662,86 @@
     ],
     "statement": "theorem suddenChangeTime_pos_of_strict : ∀ {τ c₁ c₂ c₃ : ℝ},\n  0 < τ → 0 < |c₃| → |c₃| < max |c₁| |c₂| → 0 < QatlibQuantumInformation.Papers.MultiGD21.suddenChangeTime τ c₁ c₂ c₃",
     "statement_sha256": "3f13aafc71441b20f993f9d7b4dac44108d3738a4883cdfc0ec7058da4921915"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.tensorLast_conjTranspose": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Conjugate transpose of `tensorLast` acts factorwise.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem tensorLast_conjTranspose : ∀ {k : ℕ} (A : Matrix (Fin k → Fin 2) (Fin k → Fin 2) ℂ) (B : Matrix (Fin 2) (Fin 2) ℂ),\n  (QatlibQuantumInformation.Papers.MultiGD21.tensorLast A B).conjTranspose =\n    QatlibQuantumInformation.Papers.MultiGD21.tensorLast A.conjTranspose B.conjTranspose",
+    "statement_sha256": "a4714db9b34e78780ec6eb7a8bb5e25016b23d7d518bf67791657b90887e82fb"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.tensorLast_kronN": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "`tensorLast` agrees with `kronN (k + 1)` on factorized operators.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem tensorLast_kronN : ∀ {k : ℕ} (A : Fin k → Matrix (Fin 2) (Fin 2) ℂ) (B : Matrix (Fin 2) (Fin 2) ℂ),\n  QatlibQuantumInformation.Papers.MultiGD21.tensorLast (QatlibQuantumInformation.Papers.MultiGD21.kronN k A) B =\n    QatlibQuantumInformation.Papers.MultiGD21.kronN (k + 1) (Fin.snoc A B)",
+    "statement_sha256": "cdafc480dc6aafb34801e83b5cac2aa50c08dee519c4c63b4c85bb4d68a948d4"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.tensorLast_mul": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Multiplication of `tensorLast` operators acts factorwise.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem tensorLast_mul : ∀ {k : ℕ} (A₁ A₂ : Matrix (Fin k → Fin 2) (Fin k → Fin 2) ℂ) (B₁ B₂ : Matrix (Fin 2) (Fin 2) ℂ),\n  QatlibQuantumInformation.Papers.MultiGD21.tensorLast A₁ B₁ *\n      QatlibQuantumInformation.Papers.MultiGD21.tensorLast A₂ B₂ =\n    QatlibQuantumInformation.Papers.MultiGD21.tensorLast (A₁ * A₂) (B₁ * B₂)",
+    "statement_sha256": "0ccfbab12c4b9f311d5c3f0c281fdd58a245e74faa3ede39c480753bee5bce4d"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.tensorLast_trace": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Trace of `tensorLast` equals the product of traces.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem tensorLast_trace : ∀ {k : ℕ} (A : Matrix (Fin k → Fin 2) (Fin k → Fin 2) ℂ) (B : Matrix (Fin 2) (Fin 2) ℂ),\n  (QatlibQuantumInformation.Papers.MultiGD21.tensorLast A B).trace = A.trace * B.trace",
+    "statement_sha256": "5d1e5f96a1a492ee6b225081c8a7545e9a3dbe1d5430d439d9b7f9cd2e90a400"
+  },
+  "QatlibQuantumInformation.Papers.MultiGD21.theorem1_multipartiteGeometricDiscord": {
+    "file": "QatlibQuantumInformation/Papers/MultiGD21/MultipartiteGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
+    "note": "Theorem 1 of Zhu–Hu–Li–Wang–Fei (Eq. (17)): for every `N = k + 1 ≥ 2`, the multipartite\ngeometric discord of the Pauli-correlation state `ρ = 2⁻ᴺ (I + ∑ c_j σ_j^{⊗N})` equals\n`2⁻ᴺ (c₁² + c₂² + c₃² - max{|c₁|, |c₂|, |c₃|}²)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "MultiGD21"
+      }
+    ],
+    "statement": "theorem theorem1_multipartiteGeometricDiscord : ∀ (k : ℕ),\n  1 ≤ k →\n    ∀ (c : Fin 3 → ℝ),\n      QatlibQuantumInformation.Papers.MultiGD21.multipartiteGeometricDiscord k\n          (QatlibQuantumInformation.Papers.MultiGD21.pauliCorrOp (k + 1) c) =\n        (c 0 ^ 2 + c 1 ^ 2 + c 2 ^ 2 - max |c 0| (max |c 1| |c 2|) ^ 2) / 2 ^ (k + 1)",
+    "statement_sha256": "1c120ec0b022034dd921d9c88a754401801cc1b8f506379cdea8bbb450a5dd35"
   },
   "QatlibQuantumInformation.Papers.MultiMeasEUR15.Sᵥₙ_of_diagonal_M": {
     "file": "QatlibQuantumInformation/Papers/MultiMeasEUR15/MultipleMeasurementEUR.lean",

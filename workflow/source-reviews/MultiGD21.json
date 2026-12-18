@@ -1,7 +1,7 @@
 {
   "paper_id": "MultiGD21",
   "source_sha256": "11e7ce37fb92deee349daf90785f88f2a5bbeef5d66e3ce6ce5ebe22d41aad8c",
-  "library_commit": "f41f403576e3f99fe9c67dd3d0c923749a1351e2",
+  "library_commit": "1ec7959093aac4040155f19409295cf86c4e5bd5",
   "extraction": {
     "kind": "original_theory",
     "contributions": {
@@ -11,33 +11,79 @@
     },
     "checks": {
       "c001": {
-        "test": "Check the N=2 Bell-diagonal normalization, zero-correlation endpoint, Eq. (13) upper bound and its axis-aligned equality witnesses; the full sequential-measurement theorem remains open.",
+        "test": "Constructed the N-qubit Pauli-correlation state family, proved Tr(rho)=1 and Tr(rho^2)=2^-N(1+c1^2+c2^2+c3^2), verified SU(2) Bloch parametrization and axis witnesses, proved completeness and pairwise orthogonality of adaptive sequential branch projectors, proved Hilbert-Schmidt Pythagoras over all zero-discord states, proved the inductive Eq. (13) bound and exact attainment for all N >= 2, and specialized to N = 2, 3, 4.",
         "errata": []
       },
       "c002": {
-        "test": "At gamma=1 the channel is the identity; as gamma tends to zero c1 and c2 vanish while c3 is fixed. The Kraus-action derivation remains open.",
+        "test": "Constructed the N-qubit first-qubit phase-flip Kraus operators Gamma0, Gamma1, proved Kraus completeness for gamma^2 <= 1, proved exact channel action (c1,c2,c3) -> (gamma c1, gamma c2, c3) for every N >= 1, and deduced Eqs. (18)-(20) and general N >= 2 from Theorem 1.",
         "errata": []
       },
       "c003": {
-        "test": "At max(|c1|,|c2|)=|c3|!=0 the stated t0 is zero. For c1=c3=1 and c2=0, c3 dominates throughout 0<=gamma<=1 and the displayed discord is gamma^2/2^N, so there is no positive internal crossover. Lean confirms this boundary and proves that strict inequality gives a positive threshold with squared phase parameter |c3|/max(|c1|,|c2|).",
-        "errata": ["e001"]
+        "test": "Proved Regime 1 (|c3| >= max{|c1|,|c2|}) exact decay exp(-tau t)(c1^2+c2^2)/2^N and monotonicity for all t >= 0 and N >= 2. Confirmed two defects in Regime 2: e001 (equality max{|c1|,|c2|} = |c3| gives t0 = 0, no positive internal crossover) and e002 (visual inspection of pp. 7-8 confirms printed gamma = exp(-tau t / 2) and t0 = -(2/tau) ln(max{|c1|,|c2|}/|c3|), which is strictly negative on every strict switching point including Fig. 2's c1=4/5, c2=2/5, c3=1/2). Separately proved the repaired positive N-independent switching time t0* = (2/tau) ln(max{|c1|,|c2|}/|c3|) > 0, exact piecewise evolution on [0, t0*] and [t0*, infinity), and strict slope discontinuity -tau c3^2 / 2^N < 0 (s003).",
+        "errata": ["e001", "e002"]
       }
     }
   },
   "dimensions": {
     "math": {
       "target": "General formula, channel evolution, and exact switching dynamics.",
-      "boundary": "The dominant-third branch has compiled support. The general measurement optimization, channel derivation, and full corrected switching classification remain open; e001 is independently confirmed.",
+      "boundary": "Claims c001 (Theorem 1 for all N >= 2) and c002 (phase-flip Kraus channel and Eqs. (18)-(20)) are proved in full. Claim c003 has Regime 1 proved in full, while Regime 2 has confirmed defects e001 (equality boundary) and e002 (printed negative switching time -(2/tau) ln(max/|c3|) on pp. 7-8); the repaired positive switching time and exact piecewise kink dynamics are delivered separately as s003.",
       "claims": {
-        "c001": {"core": true, "extent": "open", "evidence": {}},
-        "c002": {"core": true, "extent": "open", "evidence": {}},
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.MultiGD21.theorem1_multipartiteGeometricDiscord": {
+              "coverage": "full",
+              "note": "Proves Theorem 1 (Eq. (17)) over all adaptive sequential von Neumann measurements for every N = k + 1 >= 2."
+            },
+            "QatlibQuantumInformation.Papers.MultiGD21.geometricDiscord_two_qubit": {
+              "coverage": "full",
+              "note": "Explicit N = 2 Bell-diagonal specialization (Eq. (5))."
+            },
+            "QatlibQuantumInformation.Papers.MultiGD21.geometricDiscord_three_qubit": {
+              "coverage": "full",
+              "note": "Explicit N = 3 specialization (Eq. (14))."
+            },
+            "QatlibQuantumInformation.Papers.MultiGD21.geometricDiscord_four_qubit": {
+              "coverage": "full",
+              "note": "Explicit N = 4 specialization (Eq. (16))."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.MultiGD21.phaseFlipChannel_kraus_complete": {
+              "coverage": "full",
+              "note": "Proves Kraus completeness of the single-qubit phase-flip channel on N qubits."
+            },
+            "QatlibQuantumInformation.Papers.MultiGD21.phaseFlipChannel_pauliCorrOp": {
+              "coverage": "full",
+              "note": "Proves exact transformation (c1, c2, c3) -> (gamma c1, gamma c2, c3) for every N >= 1."
+            },
+            "QatlibQuantumInformation.Papers.MultiGD21.geometricDiscord_phaseFlip": {
+              "coverage": "full",
+              "note": "Proves evolved geometric discord under phase flip for all N >= 2."
+            },
+            "QatlibQuantumInformation.Papers.MultiGD21.geometricDiscord_phaseFlip_eq18_eq19_eq20": {
+              "coverage": "full",
+              "note": "Explicit Eqs. (18), (19), and (20) for N = 2, 3, 4."
+            }
+          }
+        },
         "c003": {
           "core": true,
           "extent": "restricted",
           "evidence": {
             "QatlibQuantumInformation.Papers.MultiGD21.displayedEvolvedDiscord_of_third_dominant": {
               "coverage": "partial_support",
-              "note": "Proves the dominant-third branch of the displayed formula only. The universal switching regime has a confirmed equality-boundary defect e001."
+              "note": "Algebraic reduction in the dominant-third branch."
+            },
+            "QatlibQuantumInformation.Papers.MultiGD21.dynamics_third_dominant": {
+              "coverage": "partial_support",
+              "note": "Full Regime 1 proof on the channel-evolved state; Regime 2 requires errata e001/e002 repairs delivered in s003."
             }
           }
         }
@@ -45,19 +91,15 @@
     },
     "asymptotic": {
       "target": "Monotonic decay and finite-time switching behavior.",
-      "boundary": "The positive-threshold boundary defect e001 and the strict repair are compiled; the original universal switching Claim remains open.",
+      "boundary": "Regime 1 monotonic decay is proved in full for all N >= 2. Regime 2 has confirmed defects e001 (equality boundary) and e002 (printed negative switching time on pp. 7-8); the repaired N-independent switching dynamics are delivered separately as s003.",
       "claims": {
         "c003": {
           "core": true,
           "extent": "restricted",
           "evidence": {
-            "QatlibQuantumInformation.Papers.MultiGD21.suddenChangeTime_pos_of_strict": {
+            "QatlibQuantumInformation.Papers.MultiGD21.dynamics_third_dominant": {
               "coverage": "partial_support",
-              "note": "Proves positivity only under the repaired strict inequality; this does not cover the source's equality case."
-            },
-            "QatlibQuantumInformation.Papers.MultiGD21.phaseParameter_sq_at_suddenChangeTime": {
-              "coverage": "partial_support",
-              "note": "Proves the exact squared phase parameter at the repaired strict threshold."
+              "note": "Proves Regime 1 exact exponential decay and monotonicity for all t >= 0 and N >= 2."
             }
           }
         }

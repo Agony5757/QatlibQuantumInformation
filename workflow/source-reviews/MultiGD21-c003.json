@@ -1,0 +1,39 @@
+{
+  "paper_id": "MultiGD21",
+  "source_sha256": "11e7ce37fb92deee349daf90785f88f2a5bbeef5d66e3ce6ce5ebe22d41aad8c",
+  "library_commit": "1ec7959093aac4040155f19409295cf86c4e5bd5",
+  "scope": "c003",
+  "paper_rank": "C",
+  "claims": {
+    "c001": {
+      "rank": "A",
+      "aspects": {
+        "math": "A"
+      },
+      "errata": []
+    },
+    "c002": {
+      "rank": "A",
+      "aspects": {
+        "math": "A"
+      },
+      "errata": []
+    },
+    "c003": {
+      "rank": "C",
+      "aspects": {
+        "math": "C",
+        "asymptotic": "C"
+      },
+      "errata": [
+        "e001",
+        "e002"
+      ]
+    }
+  },
+  "open_claims": [],
+  "verified_scope": [
+    "c003"
+  ],
+  "passed": true
+}

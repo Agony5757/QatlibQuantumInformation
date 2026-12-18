@@ -1205,7 +1205,7 @@
         {
           "library": "QatlibQuantumInformation",
           "paper_path": "metadata/papers/MultiGD21.json",
-          "lean_commit": "f41f403576e3f99fe9c67dd3d0c923749a1351e2",
+          "lean_commit": "1ec7959093aac4040155f19409295cf86c4e5bd5",
           "rating_source": "paper_record"
         }
       ]

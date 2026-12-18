@@ -879,10 +879,11 @@
     "claims": 3,
     "file": "metadata/papers/MultiGD21.json",
     "modules": [
+      "QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord",
       "QatlibQuantumInformation.Papers.MultiGD21.SuddenChangeBoundary"
     ],
-    "supplemental_results": 2,
-    "theorems": 5,
+    "supplemental_results": 3,
+    "theorems": 63,
     "title": "Geometric Discord for Multi-qubit Systems",
     "year": "2021"
   },

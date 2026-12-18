@@ -1720,7 +1720,7 @@
       ],
       "year": "2021",
       "locators": "Sec. II, Eqs. (1), (3)–(17), Theorem 1; Sec. III, Eqs. (18)–(20) and sudden-change discussion, pp. 2–8",
-      "target": "核对 N 量子比特 Pauli 关联态族的几何失谐通式、顺序条件 von Neumann 测量优化、单比特相位翻转信道演化与突变时刻。独立交付边界勘误 e001：max(|c1|,|c2|)=|c3| 时 t0=0，且 c1=c3=1、c2=0 在 0≤γ≤1 内无正内部切换；证明严格不等号下 t0>0 与 γ(t0)²=|c3|/max(|c1|,|c2|)。通式、Kraus 推导与完整修正分类保持开放。"
+      "target": "c001 评 A（一般 N >= 2 的自适应顺序局部 von Neumann 测量下 Theorem 1 及 N=2,3,4 特例、SU(2) 参数化与 Hilbert-Schmidt 勾股定理全证）；c002 评 A（单比特相位翻转 Kraus 完备性、精确信道作用及 Eqs. (18)-(20) 全证）；c003 评 C（证明 Regime 1 单调衰减；确认 e001 等号边界 t0=0 缺陷与 e002 原文 pp.7-8 印制 t0=-(2/tau)ln(max/|c3|)<0 符号与比值双重错误；独立交付修复正突变时间 t0*=(2/tau)ln(max/|c3|) 与全 N 统一分段公式及斜率跃变 s003）。"
     },
     {
       "field": "D09",
