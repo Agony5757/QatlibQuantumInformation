@@ -1813,6 +1813,28 @@
       "year": "2010",
       "locators": "Sec. II.A Eqs. (1)-(8), Sec. III Eqs. (12)-(13), Figs. 2-3",
       "target": "在 Qatlib 真实 MState、DiscordUpper12.quantumDiscord/D_bit 与 DiscordRobust09.indepChannel/gadPhiState 上形式化对称 X 态 Eq. (2) 的约化态相等、投影测量族 Eq. (5) 与 Eq. (7)-(8) 精确条件熵、普适上界 D_bit <= min(D_1, D_2)、阻尼 Jaynes-Cummings 非马尔可夫振幅李雅普诺夫界与精确离散零点 t_n、独立振幅阻尼 Kraus 演化与 concurrence/EoF Eq. (13)、alpha^2 >= 1/2 无 ESD 定理、所有 t != t_n（含 ESD 暗区间内部）的量子失谐免疫性及共热库对称三态子空间零纠缠正失谐基准；独立反例证实两条勘误 e001（Eq. (6) 在 (26/30,1/30,2/30,5/30,1/30) 上失效，另证 s001 Bell 对角子类 a=d 精确成立）与 e002（p. 4 误将 ESD 阈值印为 alpha^2 > 1/2，另证 s002 0 < alpha^2 < 1/2 完整 ESD 暗区间与复苏定理）。"
+    },
+    {
+      "field": "D09",
+      "field_ordinal": 24,
+      "batch": 16,
+      "field_name": "量子失谐及超越纠缠的关联",
+      "paper_id": "NWernerQD22",
+      "arxiv_id": "2210.00096",
+      "source_version": "2210.00096v1",
+      "source_url": "https://arxiv.org/pdf/2210.00096v1",
+      "qatlas_id": "qa_01m0qvdda7a4s9g3hejcwgbbwq",
+      "doi": "10.1007/s10773-020-04663-2",
+      "source_pdf_sha256": "b358a8a76a2706c4f8c812703c13a9989a57480fe7daee3cde0921ebfdc0398c",
+      "title": "Quantum Discord and Logarithmic Negativity in the Generalized n-qubit Werner State",
+      "authors": [
+        "M. S. Ramkarthik",
+        "Devvrat Tiwari",
+        "Pranay Barkataki"
+      ],
+      "year": "2020",
+      "locators": "Sec. 1-4 & Appendices A-B, Eqs. (1)-(61), (A.1)-(A.32), (B.1)-(B.4), Lemma 1",
+      "target": "在 Qatlib 真实 MState、DiscordUpper12.D_bit、Matrix.PartialTranspose、PPTMatrix.OperatorCones.IsSeparable 与 Matrix.traceNorm 上形式化广义 n 比特 GHZ-Werner 态 1:(n-1) 划分精确一般 POVM 量子失谐 Eq. (35)（c001，A）、热力学极限 Lemma 1 Eq. (41)-(42)（c002，B）、Appendix A 严格凸性（c003，A）、偏转置本征值/完全可分充要条件/迹范数与对数负性 Eqs. (43)-(58)（c004，B）、大 n 非均匀增长与饱和极限 Eqs. (59)-(61)（c005，A）及 Appendix B 严格凹性与全局非凹尖锐性（c006，A）；独立证实两条勘误 e001（Sec. 4 Eq. (48) 特征方程错将非对角块与角对角元配对，另证修复版 s001）与 e002（Sec. 3 Eq. (42) 缺 0<p<1 限制且在 p=0 处恒有导数为 0）。"
     }
   ]
 }

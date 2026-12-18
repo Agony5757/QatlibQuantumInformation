@@ -1,0 +1,252 @@
+{
+  "paper_id": "NWernerQD22",
+  "source_sha256": "b358a8a76a2706c4f8c812703c13a9989a57480fe7daee3cde0921ebfdc0398c",
+  "library_commit": "0dddcf151d423538d44e0d244744bb13e846bde0",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "Generalized n-qubit GHZ-Werner state Eq. (6) reduced state, joint entropy, measurement-independent projective conditional entropy, and exact quantum discord Eq. (35)": [
+        "c001"
+      ],
+      "Thermodynamic limit Lemma 1 (Eqs. (36)-(42)): linear saturation lim_{n->infty} D_n(p) = p and slope limit Eq. (42)": [
+        "c002"
+      ],
+      "Appendix A exact derivatives Eqs. (A.16)-(A.32) and convexity of quantum discord D_n(p)": [
+        "c003"
+      ],
+      "Section 4 partial transpose Eqs. (43)-(58), characteristic equation Eq. (48), eigenvalues Eqs. (49)-(51), separability threshold Eqs. (52)-(53), trace norm Eq. (57), and logarithmic negativity Eq. (58)": [
+        "c004"
+      ],
+      "Section 4 non-uniform growth in n, thermodynamic saturation lim_{n->infty} N_L = log_2(1+p) (Eq. (59)), derivative Eq. (60), and slope limit Eq. (61)": [
+        "c005"
+      ],
+      "Appendix B exact second derivative Eqs. (B.1)-(B.4) and strict concavity of logarithmic negativity on the entangled regime": [
+        "c006"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "Constructed nWernerState directly on Qatlib's MState (Fin (2^(n-1)) x Fin 2), verified exact block matrix Eqs. (10)-(12), reduced state rho_B = I_2/2 and S_bit(B) = 1 (Eqs. (7)-(9)), exact joint entropy S(A, B) (Eqs. (13)-(18)), measurement-independence for all projective measurements Eq. (5) (Eqs. (19)-(34)), exact general-POVM quantum discord D_bit = Eq. (35) via 1D concavity of negMulLog (strengthening projective optimization to all finite-outcome POVMs), algebraic equivalence with Eq. (A.16), and recovery of the two-qubit Werner state at n = 2. No source defect found.",
+        "errata": []
+      },
+      "c002": {
+        "test": "Proved Lemma 1 Eq. (41) lim_{n->infty} D_n(p) = p for all p in [0, 1] and Eq. (42) lim_{n->infty} (dD_n/dp)(p) = 1 for all p in (0, 1) directly from the exact first derivative Eq. (A.18). Visually checked p. 8 Eq. (42) and confirmed boundary defect e002: Eq. (42) omits the restriction 0 < p < 1 and silently interchanges limit and derivative, failing at p = 0 where (dD_n/dp)(0) = 0 identically for all n >= 2 (proved in nWernerDiscordDeriv_at_zero).",
+        "errata": [
+          "e002"
+        ]
+      },
+      "c003": {
+        "test": "Visually verified Appendix A pp. 14-18 (confirming Eq. (A.19) is printed correctly in the PDF, with only pdftotext wrapping '- 2'). Proved exact first derivative Eq. (A.18), exact second derivative Eq. (A.32) > 0 on (0, 1), StrictConvexOn R [0, 1], and chord upper bound D_n(p) <= p. No source defect found.",
+        "errata": []
+      },
+      "c004": {
+        "test": "Diagonalized Qatlib's Matrix.PartialTranspose (nWernerState n p).m via two-point Hadamard conjugation, proving exact eigenvalues Eqs. (49)-(51), exact PPT threshold AND full separability equivalence IsSeparable rho.m <-> p <= 1/(1+2^(n-1)) via an explicit 7-term PSD tensor-product decomposition (Eqs. (52)-(53)), exact trace norm Eq. (57), logarithmic negativity Eq. (58), and ||rho^{T_B}||_1 = 1 + 2 * negativity rho. Visually verified p. 9 Eq. (48) and confirmed erratum e001: Eq. (48) mis-pairs the off-diagonal block entries with corner diagonals c_{11}, c_{NN} instead of c_{N/2,N/2}, c_{N/2+1,N/2+1}, so for all n >= 2 and 0 < p <= 1 all real roots of Eq. (48) are >= 0 and miss lambda'_1 (proved in erratum_eq48_refuted); repaired factorized characteristic polynomial proved separately in s001.",
+        "errata": [
+          "e001"
+        ]
+      },
+      "c005": {
+        "test": "Proved exact non-uniform threshold shift 1/(1+2^(k-1)) - 1/(1+2^k), monotonicity of logarithmic negativity in n, thermodynamic saturation lim_{n->infty} N_L = log_2(1+p) for all p in [0, 1] (Eq. (59)), exact derivative Eq. (60), and slope limit lim_{n->infty} dN_L/dp = 1/(ln 2 * (1+p)) for all p in (0, 1) (Eq. (61)). No source defect found.",
+        "errata": []
+      },
+      "c006": {
+        "test": "Visually verified Appendix B p. 18 (confirming the paper explicitly restricts concavity to 1/(1+2^(n-1)) < p < 1). Proved exact second derivative Eqs. (B.3)-(B.4) < 0 on (1/(1+2^(n-1)), 1), StrictConcaveOn R [1/(1+2^(n-1)), 1], and sharpness refutation of global concavity on [0, 1]. No source defect found.",
+        "errata": []
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "Exact general-POVM quantum discord Eq. (35) and Appendix A strict convexity (Eqs. (A.16)-(A.32)) of the generalized n-qubit GHZ-Werner state under the 1:(n-1) bipartite split; thermodynamic limit Lemma 1 (Eqs. (41)-(42)); partial transpose diagonalization, full separability threshold, trace norm, logarithmic negativity, saturation limits (Eqs. (43)-(61)), and Appendix B strict concavity (Eqs. (B.1)-(B.4)).",
+      "boundary": "Claims c001, c003, c005, and c006 are proved in full (with c001 strengthened from projective measurements Eq. (5) to all finite-outcome POVMs on DiscordUpper12.D_bit, c003 strengthened to StrictConvexOn [0, 1], and c006 augmented with sharpness refutation of global concavity on [0, 1]). Claim c004 is rated substantial because confirmed erratum e001 refutes the printed intermediate characteristic equation Eq. (48) on p. 9 (repaired separately in s001), while every downstream result of Eqs. (43)-(47) and (49)-(58) is proved in full (and strengthened to full separability IsSeparable rho.m <-> p <= 1/(1+2^(n-1))). Claim c002 is rated substantial because confirmed boundary defect e002 shows Eq. (42) omits 0 < p < 1 and fails at p = 0 where (dD_n/dp)(0) = 0 for all n >= 2, while Eq. (41) holds on all of [0, 1] and Eq. (42) holds on all of (0, 1).",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.NWernerQD22.nWernerState_m_eq_block": {
+              "coverage": "full",
+              "note": "Exact block matrix representation of the generalized n-qubit GHZ-Werner state Eq. (6) (Eqs. (10)-(12))."
+            },
+            "QatlibQuantumInformation.Papers.NWernerQD22.nWernerState_traceLeft": {
+              "coverage": "full",
+              "note": "Exact reduced state rho_B = I_2/2 and marginal entropy S_bit(B) = 1 (Eqs. (7)-(9))."
+            },
+            "QatlibQuantumInformation.Papers.NWernerQD22.nWernerState_joint_entropy": {
+              "coverage": "full",
+              "note": "Exact joint von Neumann entropy S(A, B) in bits (Eqs. (13)-(18))."
+            },
+            "QatlibQuantumInformation.Papers.NWernerQD22.nWernerState_projMeas_exact": {
+              "coverage": "full",
+              "note": "Exact measurement-independence of conditional entropy over all projective measurements Eq. (5) (Eqs. (19)-(34))."
+            },
+            "QatlibQuantumInformation.Papers.NWernerQD22.nWernerState_postState_entropy_ge": {
+              "coverage": "generalization",
+              "note": "General-POVM post-measurement entropy lower bound via 1D concavity of negMulLog for arbitrary local PSD effects."
+            },
+            "QatlibQuantumInformation.Papers.NWernerQD22.nWernerState_quantumDiscord_exact": {
+              "coverage": "generalization",
+              "note": "Exact general-POVM quantum discord D_bit(nWernerState) = nWernerDiscordFormula n p (Eq. (35)), strengthening projective optimization to all finite-outcome POVMs."
+            },
+            "QatlibQuantumInformation.Papers.NWernerQD22.nWernerDiscordFormula_eq_A16": {
+              "coverage": "full",
+              "note": "Exact algebraic equivalence between closed-form discord Eq. (35) and Appendix A Eq. (A.16)."
+            },
+            "QatlibQuantumInformation.Papers.NWernerQD22.nWernerDiscordFormula_zero_one": {
+              "coverage": "full",
+              "note": "Exact endpoint values D_n(0) = 0 and D_n(1) = 1 for all n >= 2."
+            },
+            "QatlibQuantumInformation.Papers.NWernerQD22.nWernerDiscord_twoQubit": {
+              "coverage": "full",
+              "note": "Exact recovery of the standard two-qubit Werner state quantum discord at n = 2."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.NWernerQD22.tendsto_nWernerDiscord_atTop": {
+              "coverage": "full",
+              "note": "Exact thermodynamic limit Lemma 1 (Eq. (41)): lim_{n->infty} D_n(p) = p for all p in [0, 1]."
+            },
+            "QatlibQuantumInformation.Papers.NWernerQD22.tendsto_nWernerDiscordDeriv_atTop": {
+              "coverage": "restricted",
+              "note": "Exact slope limit lim_{n->infty} (dD_n/dp)(p) = 1 for all p in (0, 1) (Eq. (42) on the open interior; boundary p = 0 fails per e002)."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.NWernerQD22.nWernerDiscordFormula_eq_A16": {
+              "coverage": "full",
+              "note": "Exact algebraic equivalence between closed-form discord Eq. (35) and Appendix A Eq. (A.16)."
+            },
+            "QatlibQuantumInformation.Papers.NWernerQD22.nWernerDiscordA16_hasDerivAt": {
+              "coverage": "full",
+              "note": "Exact first derivative Eq. (A.18) on (0, 1) for all n >= 2."
+            },
+            "QatlibQuantumInformation.Papers.NWernerQD22.nWernerDiscord_hasDerivAt_second": {
+              "coverage": "full",
+              "note": "Exact second derivative Eq. (A.32) and strict positivity d^2 D_n/dp^2 > 0 on (0, 1) for all n >= 2."
+            },
+            "QatlibQuantumInformation.Papers.NWernerQD22.nWernerDiscord_strictConvexOn": {
+              "coverage": "generalization",
+              "note": "Strict convexity StrictConvexOn R [0, 1] and chord bound D_n(p) <= p for all n >= 2."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.NWernerQD22.nWerner_pt_uConj_hadamard": {
+              "coverage": "full",
+              "note": "Exact Hadamard diagonalization of PartialTranspose (nWernerState n p).m yielding eigenvalues Eqs. (49)-(51) (intermediate Eq. (48) refuted in e001 and repaired in s001)."
+            },
+            "QatlibQuantumInformation.Papers.NWernerQD22.nWerner_pt_neg_eig_iff": {
+              "coverage": "full",
+              "note": "Exact negativity threshold lambda'_1 < 0 <-> 1/(1 + 2^(n-1)) < p (Eqs. (52)-(53))."
+            },
+            "QatlibQuantumInformation.Papers.NWernerQD22.nWerner_pt_posSemidef_iff": {
+              "coverage": "full",
+              "note": "Exact PPT threshold PosSemidef (PartialTranspose rho.m) <-> p <= 1/(1 + 2^(n-1))."
+            },
+            "QatlibQuantumInformation.Papers.NWernerQD22.nWerner_separable_iff": {
+              "coverage": "generalization",
+              "note": "Full separability equivalence IsSeparable rho.m <-> p <= 1/(1 + 2^(n-1)) via Peres PPT necessity and explicit 7-term PSD tensor-product decomposition."
+            },
+            "QatlibQuantumInformation.Papers.NWernerQD22.nWerner_traceNorm_and_logNegativity": {
+              "coverage": "full",
+              "note": "Exact partial-transpose trace norm Eq. (57), logarithmic negativity Eq. (58), and ||rho^{T_B}||_1 = 1 + 2 * negativity rho."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.NWernerQD22.nWerner_logNegativity_mono_n": {
+              "coverage": "full",
+              "note": "Non-uniform separability threshold shift 1/(1+2^(k-1)) - 1/(1+2^k) and monotonicity of N_L(rho) in n."
+            },
+            "QatlibQuantumInformation.Papers.NWernerQD22.tendsto_nWernerLogNeg_atTop": {
+              "coverage": "full",
+              "note": "Exact thermodynamic saturation limit lim_{n->infty} N_L(rho) = log_2(1 + p) for all p in [0, 1] (Eq. (59))."
+            },
+            "QatlibQuantumInformation.Papers.NWernerQD22.nWernerLogNeg_deriv_and_limit": {
+              "coverage": "full",
+              "note": "Exact first derivative dN_L/dp (Eq. (60)) on (1/(1+2^(n-1)), 1)."
+            },
+            "QatlibQuantumInformation.Papers.NWernerQD22.tendsto_nWernerLogNegDeriv_atTop": {
+              "coverage": "full",
+              "note": "Exact thermodynamic slope limit lim_{n->infty} (dN_L/dp)(p) = 1 / (ln 2 * (1 + p)) for all p in (0, 1) (Eq. (61))."
+            }
+          }
+        },
+        "c006": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.NWernerQD22.nWernerLogNeg_hasDerivAt_second": {
+              "coverage": "full",
+              "note": "Exact second derivative d^2 N_L/dp^2 < 0 (Eqs. (B.3)-(B.4)) on (1/(1+2^(n-1)), 1)."
+            },
+            "QatlibQuantumInformation.Papers.NWernerQD22.nWernerLogNeg_strictConcaveOn": {
+              "coverage": "generalization",
+              "note": "Strict concavity StrictConcaveOn R [1/(1+2^(n-1)), 1] plus sharpness refutation of global concavity on [0, 1]."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Large-n (thermodynamic limit n -> infty) saturation of quantum discord lim_{n->infty} D_n(p) = p and slope lim_{n->infty} dD_n/dp = 1 (Lemma 1, Eqs. (41)-(42)), non-uniform threshold shift and monotonic growth of logarithmic negativity N_L(rho) in n, and thermodynamic saturation lim_{n->infty} N_L(rho) = log_2(1 + p) with limiting slope 1/(ln 2 * (1 + p)) (Eqs. (59)-(61)).",
+      "boundary": "Claim c005 (logarithmic negativity non-uniform growth, lim_{n->infty} N_L = log_2(1 + p) on [0, 1], and slope limit 1/(ln 2 * (1 + p)) on (0, 1)) is proved in full. Claim c002 is rated substantial: Lemma 1 Eq. (41) lim_{n->infty} D_n(p) = p is proved for all p in [0, 1] and Eq. (42) lim_{n->infty} (dD_n/dp)(p) = 1 is proved for all p in (0, 1), while confirmed boundary defect e002 proves Eq. (42) fails at p = 0 where (dD_n/dp)(0) = 0 identically for all n >= 2.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.NWernerQD22.tendsto_nWernerDiscord_atTop": {
+              "coverage": "full",
+              "note": "Exact thermodynamic limit Lemma 1 (Eq. (41)): lim_{n->infty} D_n(p) = p for all p in [0, 1]."
+            },
+            "QatlibQuantumInformation.Papers.NWernerQD22.tendsto_nWernerDiscordDeriv_atTop": {
+              "coverage": "restricted",
+              "note": "Exact slope limit lim_{n->infty} (dD_n/dp)(p) = 1 for all p in (0, 1) (Eq. (42) on the open interior; boundary p = 0 fails per e002)."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.NWernerQD22.nWerner_logNegativity_mono_n": {
+              "coverage": "full",
+              "note": "Non-uniform separability threshold shift 1/(1+2^(k-1)) - 1/(1+2^k) and monotonicity of N_L(rho) in n."
+            },
+            "QatlibQuantumInformation.Papers.NWernerQD22.tendsto_nWernerLogNeg_atTop": {
+              "coverage": "full",
+              "note": "Exact thermodynamic saturation limit lim_{n->infty} N_L(rho) = log_2(1 + p) for all p in [0, 1] (Eq. (59))."
+            },
+            "QatlibQuantumInformation.Papers.NWernerQD22.tendsto_nWernerLogNegDeriv_atTop": {
+              "coverage": "full",
+              "note": "Exact thermodynamic slope limit lim_{n->infty} (dN_L/dp)(p) = 1 / (ln 2 * (1 + p)) for all p in (0, 1) (Eq. (61))."
+            }
+          }
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The paper analyzes quantum discord and logarithmic negativity of generalized n-qubit Werner states rather than quantum circuit synthesis or compilation.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "No gate, sample, query, or fault-tolerance resource complexity bound is stated.",
+      "claims": {}
+    }
+  }
+}

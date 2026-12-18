@@ -27922,6 +27922,647 @@
     "statement": "theorem unnormBranchOp_posSemidef : ∀ (N m : ℕ) (hm : m < N) (ρ : MState (Fin N → Fin 2))\n  (M : QatlibQuantumInformation.Papers.MultiGD21.AdaptiveProjectiveMeas m) (s : Fin m → Fin 2),\n  (QatlibQuantumInformation.Papers.MultiQubitQD21.unnormBranchOp N m hm ρ M s).PosSemidef",
     "statement_sha256": "da4668824177e04d17761d1c0b89f955b187ed91f436b1ff8ffed85571f5bd60"
   },
+  "QatlibQuantumInformation.Papers.NWernerQD22.aZero_ne_aOne": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/WernerDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.WernerDiscord",
+    "note": "theorem aZero_ne_aOne : ∀ {n : ℕ},\n  2 ≤ n → QatlibQuantumInformation.Papers.NWernerQD22.aZero n ≠ QatlibQuantumInformation.Papers.NWernerQD22.aOne n",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem aZero_ne_aOne : ∀ {n : ℕ},\n  2 ≤ n → QatlibQuantumInformation.Papers.NWernerQD22.aZero n ≠ QatlibQuantumInformation.Papers.NWernerQD22.aOne n",
+    "statement_sha256": "e86688459413b73685bcb75947881e44e5954e1cd3fe657f30b87da7bd5f74be"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.erratum_eq48_refuted": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/LogNegativity.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.LogNegativity",
+    "note": "**Confirmed Erratum `e001` (Sec. 4, Eq. (48), p. 9)**:\nFor EVERY `n ≥ 2` and `0 < p ≤ 1`:\n1. The true negative eigenvalue `λ'₁ = (1 - p)/2^n - p/2` (Eq. (49)) is NOT a root of Eq. (48);\n2. Every real root `r` of Eq. (48) satisfies `0 ≤ r` (so Eq. (48) has NO negative root for any\n   `p ∈ [0, 1]`, contradicting the derivation of Eqs. (49)–(53) from Eq. (48));\n3. Eq. (48) does not equal the true characteristic polynomial `(PartialTranspose ρ.m).charpoly`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem erratum_eq48_refuted : ∀ (n : ℕ) (hn : 2 ≤ n) (p : ℝ) (hp0 : 0 < p) (hp1 : p ≤ 1),\n  have lam1 := (1 - p) / 2 ^ n - p / 2;\n  Polynomial.eval lam1 (QatlibQuantumInformation.Papers.NWernerQD22.paperEq48Poly n p) ≠ 0 ∧\n    (∀ (r : ℝ), Polynomial.eval r (QatlibQuantumInformation.Papers.NWernerQD22.paperEq48Poly n p) = 0 → 0 ≤ r) ∧\n      Polynomial.map (algebraMap ℝ ℂ) (QatlibQuantumInformation.Papers.NWernerQD22.paperEq48Poly n p) ≠\n        (Qatlib.Concepts.FiniteLocc.LOCCProgram.PartialTranspose\n            (QatlibQuantumInformation.Papers.NWernerQD22.nWernerState n hn p ⋯ hp1).m).charpoly",
+    "statement_sha256": "5598f6a6e2c2b4aab014c19396a3dd36ef0a39d8f003d5adcf8a553587df6a54"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.hadamard2_conj_sym2": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/WernerDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.WernerDiscord",
+    "note": "theorem hadamard2_conj_sym2 : ∀ (a b : ℂ),\n  ↑QatlibQuantumInformation.Papers.NWernerQD22.hadamard2 * !![a, b; b, a] *\n      (↑QatlibQuantumInformation.Papers.NWernerQD22.hadamard2).conjTranspose =\n    Matrix.diagonal ![a + b, a - b]",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c004"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem hadamard2_conj_sym2 : ∀ (a b : ℂ),\n  ↑QatlibQuantumInformation.Papers.NWernerQD22.hadamard2 * !![a, b; b, a] *\n      (↑QatlibQuantumInformation.Papers.NWernerQD22.hadamard2).conjTranspose =\n    Matrix.diagonal ![a + b, a - b]",
+    "statement_sha256": "3c942d9ec2d1084a0df060fabee862d3be0cd7fd8487966a19e6dad09b4f1432"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.nWernerDiscordA16_hasDerivAt": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/WernerDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.WernerDiscord",
+    "note": "First-order derivative of `nWernerDiscordA16 n` on `(-1 / (2^n - 1), 1)` (Eqs. (A.17)–(A.18)).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem nWernerDiscordA16_hasDerivAt : ∀ (n : ℕ),\n  2 ≤ n →\n    ∀ (p : ℝ),\n      0 < 1 + (2 ^ n - 1) * p →\n        p < 1 →\n          HasDerivAt (QatlibQuantumInformation.Papers.NWernerQD22.nWernerDiscordA16 n)\n            (QatlibQuantumInformation.Papers.NWernerQD22.nWernerDiscordDeriv n p) p",
+    "statement_sha256": "0a80f2b5a895cf507ed3aefef4b3fbb56c8f842d0af509a597ce7320b28a8c6b"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.nWernerDiscordDeriv_at_zero": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/WernerDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.WernerDiscord",
+    "note": "At `p = 0`, the derivative of `D_n` vanishes for every `n ≥ 2` (`(∂D_n/∂p)(0) = 0`).\nHence Eq. (42) (`lim_{n → ∞} ∂D_n/∂p = 1`) fails at `p = 0` and requires `p ∈ (0, 1)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem nWernerDiscordDeriv_at_zero : ∀ (n : ℕ),\n  2 ≤ n →\n    HasDerivAt (QatlibQuantumInformation.Papers.NWernerQD22.nWernerDiscordA16 n) 0 0 ∧\n      QatlibQuantumInformation.Papers.NWernerQD22.nWernerDiscordDeriv n 0 = 0",
+    "statement_sha256": "c9b9932ee1f75e36b00207828ac8b32d4e08ad0c12d2502fee13ca7587a0ff72"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.nWernerDiscordFormula_eq_A16": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/WernerDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.WernerDiscord",
+    "note": "Exact equivalence between Eq. (35) and Appendix A Eq. (A.16) for all `n ≥ 2` and `p ∈ [0, 1]`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c003"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem nWernerDiscordFormula_eq_A16 : ∀ (n : ℕ),\n  2 ≤ n →\n    ∀ (p : ℝ),\n      0 ≤ p →\n        p ≤ 1 →\n          QatlibQuantumInformation.Papers.NWernerQD22.nWernerDiscordFormula n p =\n            QatlibQuantumInformation.Papers.NWernerQD22.nWernerDiscordA16 n p",
+    "statement_sha256": "652e654961e8e4886dbf1c39a29e5de6a61ad66e0f8bb5595d80bec13a57d315"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.nWernerDiscordFormula_zero_one": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/WernerDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.WernerDiscord",
+    "note": "Endpoint values `D_n(0) = 0` and `D_n(1) = 1` for every `n ≥ 2`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem nWernerDiscordFormula_zero_one : ∀ (n : ℕ),\n  2 ≤ n →\n    QatlibQuantumInformation.Papers.NWernerQD22.nWernerDiscordFormula n 0 = 0 ∧\n      QatlibQuantumInformation.Papers.NWernerQD22.nWernerDiscordFormula n 1 = 1",
+    "statement_sha256": "f3add171f944617c02e8c47e7a117a92f4d9b626d330be3f077b695aa851c230"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.nWernerDiscord_hasDerivAt_second": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/WernerDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.WernerDiscord",
+    "note": "**Appendix A (Eqs. (A.19)–(A.32))**: exact second derivative identity\n`∂²D_n(p)/∂p² = 2^(n-1) / (ln 2 · (1 - p)(1 + (2^n - 1)p)(1 + (2^(n-1) - 1)p)) > 0`\nfor all `n ≥ 2` and `p ∈ (0, 1)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem nWernerDiscord_hasDerivAt_second : ∀ (n : ℕ),\n  2 ≤ n →\n    ∀ (p : ℝ),\n      0 < p →\n        p < 1 →\n          HasDerivAt (QatlibQuantumInformation.Papers.NWernerQD22.nWernerDiscordDeriv n)\n              (QatlibQuantumInformation.Papers.NWernerQD22.nWernerDiscordSecondDeriv n p) p ∧\n            0 < QatlibQuantumInformation.Papers.NWernerQD22.nWernerDiscordSecondDeriv n p",
+    "statement_sha256": "0c0f368be0ddb3709865bec0965e89fbeeb1227089da4f97e2139f6bfee790cb"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.nWernerDiscord_strictConvexOn": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/WernerDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.WernerDiscord",
+    "note": "**Appendix A Main Theorem**: the quantum discord `p ↦ D_n(p)` is strictly convex (hence convex)\non `[0, 1]` for every `n ≥ 2`, and lies strictly below the unit-slope saturation chord `p` on\n`(0, 1)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem nWernerDiscord_strictConvexOn : ∀ (n : ℕ),\n  2 ≤ n →\n    StrictConvexOn ℝ (Set.Icc 0 1) (QatlibQuantumInformation.Papers.NWernerQD22.nWernerDiscordA16 n) ∧\n      ConvexOn ℝ (Set.Icc 0 1) (QatlibQuantumInformation.Papers.NWernerQD22.nWernerDiscordA16 n) ∧\n        (∀ p ∈ Set.Icc 0 1, QatlibQuantumInformation.Papers.NWernerQD22.nWernerDiscordFormula n p ≤ p) ∧\n          ∀ p ∈ Set.Ioo 0 1, QatlibQuantumInformation.Papers.NWernerQD22.nWernerDiscordFormula n p < p",
+    "statement_sha256": "87aacdd404190d96e189d860a85bb5a1ec568725909c9f86477b9235d3627525"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.nWernerDiscord_twoQubit": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/WernerDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.WernerDiscord",
+    "note": "Self-consistency check for `n = 2` (Sec. 2, p. 7): recovers the two-qubit Werner state\nquantum discord `((1 - p) log₂(1 - p) + (1 + 3p) log₂(1 + 3p) - 2(1 + p) log₂(1 + p)) / 4`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem nWernerDiscord_twoQubit : ∀ (p : ℝ) (hp0 : 0 ≤ p) (hp1 : p ≤ 1),\n  QatlibQuantumInformation.Papers.DiscordUpper12.D_bit\n      (QatlibQuantumInformation.Papers.NWernerQD22.nWernerState 2 ⋯ p hp0 hp1) =\n    ((1 - p) * Real.log (1 - p) + (1 + 3 * p) * Real.log (1 + 3 * p) - 2 * (1 + p) * Real.log (1 + p)) /\n      (4 * Real.log 2)",
+    "statement_sha256": "032a2dbe9685e4ae60d848a7efc1c063f02bc43780d6149879a2e509d04a34f0"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.nWernerLogNeg_deriv_and_limit": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/LogNegativity.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.LogNegativity",
+    "note": "First derivative Eq. (60) and thermodynamic slope limit Eq. (61):\non `(1/(1+2^(n-1)), ∞)`, `HasDerivAt (nWernerLogNegBranch n) (nWernerLogNegDeriv n p) p`,\nand for every `p ≥ 0`, `lim_{n → ∞} nWernerLogNegDeriv n p = 1 / (ln 2 * (1 + p))`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem nWernerLogNeg_deriv_and_limit : ∀ (n : ℕ) (p : ℝ),\n  1 / (1 + 2 ^ (n - 1)) < p →\n    HasDerivAt (QatlibQuantumInformation.Papers.NWernerQD22.nWernerLogNegBranch n)\n      (QatlibQuantumInformation.Papers.NWernerQD22.nWernerLogNegDeriv n p) p",
+    "statement_sha256": "e7c4b9b5b7d7362365d3647bc58dad178eea8cbd19eedb8dda305843a2f8f797"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.nWernerLogNeg_hasDerivAt_second": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/LogNegativity.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.LogNegativity",
+    "note": "**Appendix B (Eqs. (B.3)–(B.4))**: exact second derivative\n`∂²N_L / ∂p² = -(1 / (ln 2 · (p + (2^(n-1)-1)/(2^(n-1)+1))²)) < 0` on `(1/(1+2^(n-1)), 1]`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem nWernerLogNeg_hasDerivAt_second : ∀ (n : ℕ) (p : ℝ),\n  1 / (1 + 2 ^ (n - 1)) < p →\n    HasDerivAt (QatlibQuantumInformation.Papers.NWernerQD22.nWernerLogNegDeriv n)\n        (QatlibQuantumInformation.Papers.NWernerQD22.nWernerLogNegSecondDeriv n p) p ∧\n      QatlibQuantumInformation.Papers.NWernerQD22.nWernerLogNegSecondDeriv n p < 0",
+    "statement_sha256": "db3e3bcc021965285dacaf1542233b1381c2d91688e4f274358cb48e46dd714c"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.nWernerLogNeg_strictConcaveOn": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/LogNegativity.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.LogNegativity",
+    "note": "**Appendix B Main Theorem**: `N_L(n, p)` is strictly concave (hence concave) on the entangled\ninterval `[1 / (1 + 2^(n-1)), 1]`, and is NOT concave on the full interval `[0, 1]` due to the\nkink at the entanglement threshold `p₀ = 1 / (1 + 2^(n-1))`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem nWernerLogNeg_strictConcaveOn : ∀ (n : ℕ),\n  2 ≤ n →\n    have p0 := 1 / (1 + 2 ^ (n - 1));\n    StrictConcaveOn ℝ (Set.Icc p0 1) (QatlibQuantumInformation.Papers.NWernerQD22.nWernerLogNegFormula n) ∧\n      ConcaveOn ℝ (Set.Icc p0 1) (QatlibQuantumInformation.Papers.NWernerQD22.nWernerLogNegFormula n) ∧\n        ¬ConcaveOn ℝ (Set.Icc 0 1) (QatlibQuantumInformation.Papers.NWernerQD22.nWernerLogNegFormula n)",
+    "statement_sha256": "7318cae18c5d1c86d81a7c44c920b5812cbff9c3e3e8713eed1eb1d0cf66482f"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.nWernerState_joint_entropy": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/WernerDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.WernerDiscord",
+    "note": "Exact joint von Neumann entropy `S(A, B)` of `ρ_{W_AB}` in nats and bits (Eqs. (13)–(18)).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem nWernerState_joint_entropy : ∀ (n : ℕ) (hn : 2 ≤ n) (p : ℝ) (hp0 : 0 ≤ p) (hp1 : p ≤ 1),\n  have ρ := QatlibQuantumInformation.Papers.NWernerQD22.nWernerState n hn p hp0 hp1;\n  Sᵥₙ ρ = QatlibQuantumInformation.Papers.NWernerQD22.nWernerJointEntropyNat n p ∧\n    QatlibQuantumInformation.Papers.DiscordUpper12.S_bit ρ =\n      QatlibQuantumInformation.Papers.NWernerQD22.nWernerJointEntropyNat n p / Real.log 2",
+    "statement_sha256": "4a6a2a3c521e6d39331ed4166033d0fd5c9f7c5ec4ee7eb2aaeb7de04df0393f"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.nWernerState_m_eq_block": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/WernerDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.WernerDiscord",
+    "note": "Exact matrix representation of `ρ_{W_AB}` as a `2 × 2` corner block plus uniform diagonal\n`((1 - p) / 2^n)` (Eqs. (10)–(12)).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem nWernerState_m_eq_block : ∀ (n : ℕ) (hn : 2 ≤ n) (p : ℝ) (hp0 : 0 ≤ p) (hp1 : p ≤ 1),\n  (QatlibQuantumInformation.Papers.NWernerQD22.nWernerState n hn p hp0 hp1).m =\n    QatlibQuantumInformation.Papers.NWernerQD22.twoPointBlockMat\n      (QatlibQuantumInformation.Papers.NWernerQD22.aZero n, 0) (QatlibQuantumInformation.Papers.NWernerQD22.aOne n, 1)\n      ↑((1 - p) / 2 ^ n) !![↑((1 - p) / 2 ^ n + p / 2), ↑(p / 2); ↑(p / 2), ↑((1 - p) / 2 ^ n + p / 2)]",
+    "statement_sha256": "a55ef2447c22cbd2cd1087136456c2f3e4f96f5175b4542c7eeae405d2eec482"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.nWernerState_postState_entropy_ge": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/WernerDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.WernerDiscord",
+    "note": "Exact post-measurement entropy lower bound for ANY outcome of ANY finite-outcome POVM `Λ` on\nqubit `B`: `Sᵥₙ(ρ_{A|x}) ≥ nWernerCondEntropyNat n p` whenever `p_x > 0`, with equality whenever\n`Λ.mats x` has rank `1` (in particular for every projective measurement Eq. (5)).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem nWernerState_postState_entropy_ge : ∀ {X : Type} [inst : Fintype X] [DecidableEq X] (n : ℕ) (hn : 2 ≤ n) (p : ℝ) (hp0 : 0 ≤ p) (hp1 : p ≤ 1)\n  (Λ : POVM X (Fin 2)) (x : X),\n  ↑((QatlibQuantumInformation.Papers.DiscordUpper12.povmOutcomeProb\n            (QatlibQuantumInformation.Papers.NWernerQD22.nWernerState n hn p hp0 hp1) Λ)\n          x) ≠\n      0 →\n    QatlibQuantumInformation.Papers.NWernerQD22.nWernerCondEntropyNat n p ≤\n      Sᵥₙ\n        (QatlibQuantumInformation.Papers.DiscordUpper12.postState\n          (QatlibQuantumInformation.Papers.NWernerQD22.nWernerState n hn p hp0 hp1) Λ x)",
+    "statement_sha256": "8061afea61e5298488565cf689e50f8d3b08a3a45e089fe36dbed7b1849dec76"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.nWernerState_povmOutcomeProb": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/WernerDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.WernerDiscord",
+    "note": "Outcome probability `p_x = Tr(E_x) / 2` for any POVM `Λ` measured on qubit `B` of\n`ρ_{W_AB}` (generalizing Eqs. (20)–(21)).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem nWernerState_povmOutcomeProb : ∀ {X : Type} [inst : Fintype X] [DecidableEq X] (n : ℕ) (hn : 2 ≤ n) (p : ℝ) (hp0 : 0 ≤ p) (hp1 : p ≤ 1)\n  (Λ : POVM X (Fin 2)) (x : X),\n  ↑((QatlibQuantumInformation.Papers.DiscordUpper12.povmOutcomeProb\n          (QatlibQuantumInformation.Papers.NWernerQD22.nWernerState n hn p hp0 hp1) Λ)\n        x) =\n    (Λ.mats x).trace / 2",
+    "statement_sha256": "bce53db24ce508731daf693146c610b7e9809fdc0ce9047630e9a90dcff46b96"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.nWernerState_projMeas_exact": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/WernerDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.WernerDiscord",
+    "note": "Measurement independence of projective conditional entropy (Eqs. (19)–(34)):\nfor EVERY `(θ, φ)` and both outcomes `k ∈ {0, 1}`, `p_k = 1 / 2` and\n`Sᵥₙ(ρ_{A|Π_k(θ, φ)}) = nWernerCondEntropyNat n p`, independent of `θ` and `φ`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem nWernerState_projMeas_exact : ∀ (n : ℕ) (hn : 2 ≤ n) (p : ℝ) (hp0 : 0 ≤ p) (hp1 : p ≤ 1) (θ φ : ℝ),\n  have ρ := QatlibQuantumInformation.Papers.NWernerQD22.nWernerState n hn p hp0 hp1;\n  have Λ := QatlibQuantumInformation.Papers.NWernerQD22.projMeasPOVM θ φ;\n  (∀ (k : Fin 2), ↑((QatlibQuantumInformation.Papers.DiscordUpper12.povmOutcomeProb ρ Λ) k) = 1 / 2) ∧\n    (∀ (k : Fin 2),\n        Sᵥₙ (QatlibQuantumInformation.Papers.DiscordUpper12.postState ρ Λ k) =\n          QatlibQuantumInformation.Papers.NWernerQD22.nWernerCondEntropyNat n p) ∧\n      ∑ k,\n          ↑((QatlibQuantumInformation.Papers.DiscordUpper12.povmOutcomeProb ρ Λ) k) *\n            Sᵥₙ (QatlibQuantumInformation.Papers.DiscordUpper12.postState ρ Λ k) =\n        QatlibQuantumInformation.Papers.NWernerQD22.nWernerCondEntropyNat n p",
+    "statement_sha256": "ca8f57a2aa0a40ac53250b143c7f4ad6eb5d96a4f3db3bc7511f492b6a9f3207"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.nWernerState_quantumDiscord_exact": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/WernerDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.WernerDiscord",
+    "note": "Main Theorem of Section 2 (Eq. (35)): the exact general-POVM quantum discord `D_bit` of the\ngeneralized `n`-qubit Werner state `ρ_{W_AB}` equals `nWernerDiscordFormula n p`, achieved by\nevery single-qubit projective measurement `{Π₁(θ, φ), Π₂(θ, φ)}`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem nWernerState_quantumDiscord_exact : ∀ (n : ℕ) (hn : 2 ≤ n) (p : ℝ) (hp0 : 0 ≤ p) (hp1 : p ≤ 1),\n  have ρ := QatlibQuantumInformation.Papers.NWernerQD22.nWernerState n hn p hp0 hp1;\n  QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorr ρ =\n      Sᵥₙ ρ.traceRight - QatlibQuantumInformation.Papers.NWernerQD22.nWernerCondEntropyNat n p ∧\n    QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord ρ =\n        Real.log 2 - QatlibQuantumInformation.Papers.NWernerQD22.nWernerJointEntropyNat n p +\n          QatlibQuantumInformation.Papers.NWernerQD22.nWernerCondEntropyNat n p ∧\n      QatlibQuantumInformation.Papers.DiscordUpper12.D_bit ρ =\n        QatlibQuantumInformation.Papers.NWernerQD22.nWernerDiscordFormula n p",
+    "statement_sha256": "0d66357f9e3af8d4b2c5dd2c7413f2a1ae677928f89cd52737a0ed475a48fa98"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.nWernerState_traceLeft": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/WernerDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.WernerDiscord",
+    "note": "Reduced density matrix `ρ_B = I₂ / 2` (Eqs. (7)–(8)) and single-qubit entropy `S_bit(B) = 1`\n(Eq. (9)).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem nWernerState_traceLeft : ∀ (n : ℕ) (hn : 2 ≤ n) (p : ℝ) (hp0 : 0 ≤ p) (hp1 : p ≤ 1),\n  have ρ := QatlibQuantumInformation.Papers.NWernerQD22.nWernerState n hn p hp0 hp1;\n  ρ.traceLeft = MState.uniform ∧\n    Sᵥₙ ρ.traceLeft = Real.log 2 ∧ QatlibQuantumInformation.Papers.DiscordUpper12.S_bit ρ.traceLeft = 1",
+    "statement_sha256": "0ecb07104f153504aad08e0d9890682897c3dc61e52c8908eeb1cee6f71f773d"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.nWernerState_unnormPostMat": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/WernerDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.WernerDiscord",
+    "note": "For any Hermitian effect `E` on qubit `B`, `Tr_B((I_A ⊗ E) ρ_{W_AB})` is the exact two-point\nblock matrix `p/2 · Eᵀ` on `{aZero, aOne}` plus `((1 - p) / 2^n) Tr(E)` on the diagonal.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem nWernerState_unnormPostMat : ∀ (n : ℕ) (hn : 2 ≤ n) (p : ℝ) (hp0 : 0 ≤ p) (hp1 : p ≤ 1) (E : HermitianMat (Fin 2) ℂ),\n  have ρ := QatlibQuantumInformation.Papers.NWernerQD22.nWernerState n hn p hp0 hp1;\n  have t := (↑E).trace;\n  QatlibQuantumInformation.Papers.DiscordUpper12.unnormPostMat ρ E =\n    QatlibQuantumInformation.Papers.NWernerQD22.twoPointBlockMat (QatlibQuantumInformation.Papers.NWernerQD22.aZero n)\n      (QatlibQuantumInformation.Papers.NWernerQD22.aOne n) (↑((1 - p) / 2 ^ n) * t)\n      ![![↑(p / 2) * ↑E 0 0 + ↑((1 - p) / 2 ^ n) * t, ↑(p / 2) * ↑E 1 0],\n        ![↑(p / 2) * ↑E 0 1, ↑(p / 2) * ↑E 1 1 + ↑((1 - p) / 2 ^ n) * t]]",
+    "statement_sha256": "7bd3ad6ef11a94709ff4fcdc8144aa6381bab041d504f81ae28971e3f6ad2650"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.nWerner_logNegativity_mono_n": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/LogNegativity.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.LogNegativity",
+    "note": "Non-uniform threshold shift (p. 11) and monotonicity of `N_L(n, p)` with respect to `n`:\nfor every `k ≥ 2`, the entanglement onset threshold shifts by\n`1/(1 + 2^(k-1)) - 1/(1 + 2^k) = 2^(k-1) / ((1 + 2^(k-1)) (1 + 2^k)) > 0`,\nand `N_L(n, p) ≤ N_L(n + 1, p)` for all `p ∈ [0, 1]` (strictly increasing whenever\n`p > 1/(1 + 2^n)` and `p < 1`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem nWerner_logNegativity_mono_n : ∀ (n : ℕ),\n  2 ≤ n →\n    1 / (1 + 2 ^ (n - 1)) - 1 / (1 + 2 ^ n) = 2 ^ (n - 1) / ((1 + 2 ^ (n - 1)) * (1 + 2 ^ n)) ∧\n      (∀ p ∈ Set.Icc 0 1,\n          QatlibQuantumInformation.Papers.NWernerQD22.nWernerLogNegFormula n p ≤\n            QatlibQuantumInformation.Papers.NWernerQD22.nWernerLogNegFormula (n + 1) p) ∧\n        ∀ p ∈ Set.Ioo (1 / (1 + 2 ^ n)) 1,\n          QatlibQuantumInformation.Papers.NWernerQD22.nWernerLogNegFormula n p <\n            QatlibQuantumInformation.Papers.NWernerQD22.nWernerLogNegFormula (n + 1) p",
+    "statement_sha256": "957189432cc8e632fe41c60f12c4bb2245e594181f6c62a599ba7dd5d7d6ee4c"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.nWerner_pt_neg_eig_iff": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/LogNegativity.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.LogNegativity",
+    "note": "Exact negativity criterion Eq. (52)–(53):\n`(1 - p) / 2^n - p / 2 < 0 ↔ 1 / (1 + 2^(n-1)) < p`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem nWerner_pt_neg_eig_iff : ∀ (n : ℕ), 2 ≤ n → ∀ (p : ℝ), (1 - p) / 2 ^ n - p / 2 < 0 ↔ 1 / (1 + 2 ^ (n - 1)) < p",
+    "statement_sha256": "2d17fe87dc3d36254eee6d452843cf1a0923233c3b296f2002369ca12f013134"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.nWerner_pt_posSemidef_iff": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/LogNegativity.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.LogNegativity",
+    "note": "PPT characterization of the `n`-qubit Werner state (Eqs. (52)–(53)):\n`PartialTranspose ρ.m` is positive semidefinite iff `p ≤ 1 / (1 + 2^(n-1))`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem nWerner_pt_posSemidef_iff : ∀ (n : ℕ) (hn : 2 ≤ n) (p : ℝ) (hp0 : 0 ≤ p) (hp1 : p ≤ 1),\n  (Qatlib.Concepts.FiniteLocc.LOCCProgram.PartialTranspose\n        (QatlibQuantumInformation.Papers.NWernerQD22.nWernerState n hn p hp0 hp1).m).PosSemidef ↔\n    p ≤ 1 / (1 + 2 ^ (n - 1))",
+    "statement_sha256": "8b8deadde56be8b905126268cd4bbe696193d4128c92551e9e49b3257b673b25"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.nWerner_pt_uConj_hadamard": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/LogNegativity.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.LogNegativity",
+    "note": "The partial transpose `ρ_{W_AB}^{Γ_B}` is unitarily diagonalized by `nWernerPTUnitary n hn`\nwith exact eigenvalues `nWernerPTEig n p` (Eqs. (43)–(47), (49)–(51)).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem nWerner_pt_uConj_hadamard : ∀ (n : ℕ) (hn : 2 ≤ n) (p : ℝ) (hp0 : 0 ≤ p) (hp1 : p ≤ 1),\n  ↑(QatlibQuantumInformation.Papers.NWernerQD22.nWernerPTUnitary n hn) *\n        Qatlib.Concepts.FiniteLocc.LOCCProgram.PartialTranspose\n          (QatlibQuantumInformation.Papers.NWernerQD22.nWernerState n hn p hp0 hp1).m *\n      (↑(QatlibQuantumInformation.Papers.NWernerQD22.nWernerPTUnitary n hn)).conjTranspose =\n    Matrix.diagonal fun x => ↑(QatlibQuantumInformation.Papers.NWernerQD22.nWernerPTEig n p x)",
+    "statement_sha256": "1ccbd575c45490e0cdc782d33f6b868a7eef53881b0be9ba700b82e1fa01811d"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.nWerner_separable_iff": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/LogNegativity.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.LogNegativity",
+    "note": "**Full separability equivalence across the `1 : (n - 1)` bipartition (strengthening Eqs. (52)–(53))**:\n`nWernerState n hn p hp0 hp1` is separable (`Qatlib.Foundations.PPTMatrix.OperatorCones.IsSeparable`)\nif and only if `p ≤ 1 / (1 + 2^(n - 1))`.\n- Necessity (`⇒`): Peres PPT criterion (`IsSeparable X → (PartialTranspose X).PosSemidef`).\n- Sufficiency (`⇐`): explicit 7-term PSD tensor-product decomposition.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem nWerner_separable_iff : ∀ (n : ℕ) (hn : 2 ≤ n) (p : ℝ) (hp0 : 0 ≤ p) (hp1 : p ≤ 1),\n  Qatlib.Foundations.PPTMatrix.OperatorCones.IsSeparable\n      (QatlibQuantumInformation.Papers.NWernerQD22.nWernerState n hn p hp0 hp1).m ↔\n    p ≤ 1 / (1 + 2 ^ (n - 1))",
+    "statement_sha256": "c043373c6c04acc01cb8458dcd2b85a6051e697769390e582b904f37dfea193f"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.nWerner_traceNorm_and_logNegativity": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/LogNegativity.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.LogNegativity",
+    "note": "**Exact trace norm Eq. (57) and logarithmic negativity Eq. (58)** of the generalized `n`-qubit\nWerner state, together with the identity `‖ρ^{Γ_B}‖₁ = 1 + 2 · negativity(ρ)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem nWerner_traceNorm_and_logNegativity : ∀ (n : ℕ) (hn : 2 ≤ n) (p : ℝ) (hp0 : 0 ≤ p) (hp1 : p ≤ 1),\n  have ρ := QatlibQuantumInformation.Papers.NWernerQD22.nWernerState n hn p hp0 hp1;\n  ((Qatlib.Concepts.FiniteLocc.LOCCProgram.PartialTranspose ρ.m).traceNorm =\n      if p ≤ 1 / (1 + 2 ^ (n - 1)) then 1 else ((2 ^ (n - 1) + 1) * p + (2 ^ (n - 1) - 1)) / 2 ^ (n - 1)) ∧\n    QatlibQuantumInformation.Papers.NWernerQD22.logNegativity ρ =\n        QatlibQuantumInformation.Papers.NWernerQD22.nWernerLogNegFormula n p ∧\n      (Qatlib.Concepts.FiniteLocc.LOCCProgram.PartialTranspose ρ.m).traceNorm =\n        1 + 2 * Qatlib.Concepts.Entanglement.Separability.negativity ρ.m ⋯",
+    "statement_sha256": "b469df9e08e2809df9350a57dda637acc3d4785db091449525da2380248c6cbd"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.repair_s001_true_charpoly": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/LogNegativity.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.LogNegativity",
+    "note": "**Independent Repair `s001` (corrected characteristic polynomial for Sec. 4 Eq. (48))**:\nThe true factorized characteristic polynomial of `ρ_{W_AB}^{Γ_B}` pairs the off-diagonal block\nentries `±p/2` with `c_{N/2, N/2} = c_{N/2+1, N/2+1} = (1 - p)/2^n` (NOT `c₁₁, c_{NN}`),\nyielding `(X - c₁₁)² (X - c₂₂)^(2^n - 4) (X² - 2 c₂₂ X + c₂₂² - (p/2)²)` whose roots are\nprecisely Eqs. (49)–(51).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "NWernerQD22",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem repair_s001_true_charpoly : ∀ (n : ℕ) (hn : 2 ≤ n) (p : ℝ) (hp0 : 0 ≤ p) (hp1 : p ≤ 1),\n  have c11 := ↑((1 - p) / 2 ^ n + p / 2);\n  have c22 := ↑((1 - p) / 2 ^ n);\n  have lam1 := ↑((1 - p) / 2 ^ n - p / 2);\n  (Qatlib.Concepts.FiniteLocc.LOCCProgram.PartialTranspose\n          (QatlibQuantumInformation.Papers.NWernerQD22.nWernerState n hn p hp0 hp1).m).charpoly =\n      (Polynomial.X - Polynomial.C c11) ^ 2 * (Polynomial.X - Polynomial.C c22) ^ (2 ^ n - 4) *\n        (Polynomial.X ^ 2 - Polynomial.C (2 * c22) * Polynomial.X + Polynomial.C (c22 ^ 2 - ↑(p / 2) ^ 2)) ∧\n    (Qatlib.Concepts.FiniteLocc.LOCCProgram.PartialTranspose\n          (QatlibQuantumInformation.Papers.NWernerQD22.nWernerState n hn p hp0 hp1).m).charpoly =\n      (Polynomial.X - Polynomial.C lam1) * (Polynomial.X - Polynomial.C c11) ^ 3 *\n        (Polynomial.X - Polynomial.C c22) ^ (2 ^ n - 4)",
+    "statement_sha256": "37ec8fc5d90b61a3c7a4320dcb876b1064edda4498300c0777128a0d79d665c2"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.tendsto_nWernerDiscordDeriv_atTop": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/WernerDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.WernerDiscord",
+    "note": "**Slope saturation Eq. (42) on `(0, 1)`**: for every interior mixing probability `p ∈ (0, 1)`,\n`lim_{n → ∞} (∂D_n/∂p)(p) = 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem tendsto_nWernerDiscordDeriv_atTop : ∀ (p : ℝ),\n  0 < p →\n    p < 1 →\n      Filter.Tendsto (fun n => QatlibQuantumInformation.Papers.NWernerQD22.nWernerDiscordDeriv n p) Filter.atTop\n        (nhds 1)",
+    "statement_sha256": "24e2c2dde39e7e7686876922be3c2323006303f1500d185944d99e574b3fbd22"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.tendsto_nWernerDiscord_atTop": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/WernerDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.WernerDiscord",
+    "note": "**Lemma 1 (Eq. (41), Section 3)**: in the thermodynamic limit `n → ∞`, the quantum discord of\nthe generalized `n`-qubit Werner state converges to the straight line with unit slope `p` for\nevery mixing probability `p ∈ [0, 1]`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem tendsto_nWernerDiscord_atTop : ∀ (p : ℝ),\n  0 ≤ p →\n    p ≤ 1 →\n      Filter.Tendsto (fun n => QatlibQuantumInformation.Papers.NWernerQD22.nWernerDiscordFormula n p) Filter.atTop\n        (nhds p)",
+    "statement_sha256": "ef92e4ed27786772d13404e674db99e5eea9518b167619ddf677c48322670ee8"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.tendsto_nWernerLogNegDeriv_atTop": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/LogNegativity.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.LogNegativity",
+    "note": "**Thermodynamic limit of `∂N_L/∂p` (Eq. (61), Sec. 4)**:\nfor every `p ≥ 0`, `lim_{n → ∞} (∂N_L / ∂p)(p) = 1 / (ln 2 · (1 + p))`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem tendsto_nWernerLogNegDeriv_atTop : ∀ (p : ℝ),\n  0 ≤ p →\n    Filter.Tendsto (fun n => QatlibQuantumInformation.Papers.NWernerQD22.nWernerLogNegDeriv n p) Filter.atTop\n      (nhds (1 / (Real.log 2 * (1 + p))))",
+    "statement_sha256": "675162bc53cebfe259ca24f2b023f179e8e276c33639e1e3b5302c669be2eef0"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.tendsto_nWernerLogNeg_atTop": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/LogNegativity.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.LogNegativity",
+    "note": "**Thermodynamic limit of logarithmic negativity (Eq. (59), Sec. 4)**:\nfor every `p ∈ [0, 1]`, `lim_{n → ∞} N_L(n, p) = log₂(1 + p)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem tendsto_nWernerLogNeg_atTop : ∀ (p : ℝ),\n  0 ≤ p →\n    Filter.Tendsto (fun n => QatlibQuantumInformation.Papers.NWernerQD22.nWernerLogNegFormula n p) Filter.atTop\n      (nhds (Real.logb 2 (1 + p)))",
+    "statement_sha256": "bc7207c41bb1cf1560fcb1511f68ef8f6ea35808ca0146549ed4d6e5eb5fa495"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.twoPointUnitaryMat_conjTranspose": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/WernerDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.WernerDiscord",
+    "note": "theorem twoPointUnitaryMat_conjTranspose : ∀ {ι : Type u_1} [inst : DecidableEq ι] {x₀ x₁ : ι},\n  x₀ ≠ x₁ →\n    ∀ (V : Matrix (Fin 2) (Fin 2) ℂ),\n      (QatlibQuantumInformation.Papers.NWernerQD22.twoPointUnitaryMat x₀ x₁ V).conjTranspose =\n        QatlibQuantumInformation.Papers.NWernerQD22.twoPointUnitaryMat x₀ x₁ V.conjTranspose",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem twoPointUnitaryMat_conjTranspose : ∀ {ι : Type u_1} [inst : DecidableEq ι] {x₀ x₁ : ι},\n  x₀ ≠ x₁ →\n    ∀ (V : Matrix (Fin 2) (Fin 2) ℂ),\n      (QatlibQuantumInformation.Papers.NWernerQD22.twoPointUnitaryMat x₀ x₁ V).conjTranspose =\n        QatlibQuantumInformation.Papers.NWernerQD22.twoPointUnitaryMat x₀ x₁ V.conjTranspose",
+    "statement_sha256": "87427699c2b6d6d9192c05dd9d31df5abe518c04a812e814b96bacc8575961c9"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.twoPointUnitaryMat_mul": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/WernerDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.WernerDiscord",
+    "note": "theorem twoPointUnitaryMat_mul : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] {x₀ x₁ : ι},\n  x₀ ≠ x₁ →\n    ∀ (V W : Matrix (Fin 2) (Fin 2) ℂ),\n      QatlibQuantumInformation.Papers.NWernerQD22.twoPointUnitaryMat x₀ x₁ V *\n          QatlibQuantumInformation.Papers.NWernerQD22.twoPointUnitaryMat x₀ x₁ W =\n        QatlibQuantumInformation.Papers.NWernerQD22.twoPointUnitaryMat x₀ x₁ (V * W)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem twoPointUnitaryMat_mul : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] {x₀ x₁ : ι},\n  x₀ ≠ x₁ →\n    ∀ (V W : Matrix (Fin 2) (Fin 2) ℂ),\n      QatlibQuantumInformation.Papers.NWernerQD22.twoPointUnitaryMat x₀ x₁ V *\n          QatlibQuantumInformation.Papers.NWernerQD22.twoPointUnitaryMat x₀ x₁ W =\n        QatlibQuantumInformation.Papers.NWernerQD22.twoPointUnitaryMat x₀ x₁ (V * W)",
+    "statement_sha256": "bd8cc97137a920e2836e81a105208a449916c7d2b577c8802c04d9e17d7374a6"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.twoPointUnitaryMat_one": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/WernerDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.WernerDiscord",
+    "note": "theorem twoPointUnitaryMat_one : ∀ {ι : Type u_1} [inst : DecidableEq ι] {x₀ x₁ : ι},\n  x₀ ≠ x₁ → QatlibQuantumInformation.Papers.NWernerQD22.twoPointUnitaryMat x₀ x₁ 1 = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem twoPointUnitaryMat_one : ∀ {ι : Type u_1} [inst : DecidableEq ι] {x₀ x₁ : ι},\n  x₀ ≠ x₁ → QatlibQuantumInformation.Papers.NWernerQD22.twoPointUnitaryMat x₀ x₁ 1 = 1",
+    "statement_sha256": "3a94227f21bb9381b9b8ed7e62bcd3edf759a9308546ece0d610c0915698b96d"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.twoPointUnitary_conj_block": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/WernerDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.WernerDiscord",
+    "note": "theorem twoPointUnitary_conj_block : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] {x₀ x₁ : ι} (hne : x₀ ≠ x₁) (V : ↥𝐔[Fin 2]) (c : ℂ)\n  (B : Matrix (Fin 2) (Fin 2) ℂ),\n  ↑(QatlibQuantumInformation.Papers.NWernerQD22.twoPointUnitary x₀ x₁ hne V) *\n        QatlibQuantumInformation.Papers.NWernerQD22.twoPointBlockMat x₀ x₁ c B *\n      (↑(QatlibQuantumInformation.Papers.NWernerQD22.twoPointUnitary x₀ x₁ hne V)).conjTranspose =\n    QatlibQuantumInformation.Papers.NWernerQD22.twoPointBlockMat x₀ x₁ c (↑V * B * (↑V).conjTranspose)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem twoPointUnitary_conj_block : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] {x₀ x₁ : ι} (hne : x₀ ≠ x₁) (V : ↥𝐔[Fin 2]) (c : ℂ)\n  (B : Matrix (Fin 2) (Fin 2) ℂ),\n  ↑(QatlibQuantumInformation.Papers.NWernerQD22.twoPointUnitary x₀ x₁ hne V) *\n        QatlibQuantumInformation.Papers.NWernerQD22.twoPointBlockMat x₀ x₁ c B *\n      (↑(QatlibQuantumInformation.Papers.NWernerQD22.twoPointUnitary x₀ x₁ hne V)).conjTranspose =\n    QatlibQuantumInformation.Papers.NWernerQD22.twoPointBlockMat x₀ x₁ c (↑V * B * (↑V).conjTranspose)",
+    "statement_sha256": "c4806aecf57f67b18b00e10b35bedae3e7ab5f385a0c6abd980cf48fc5c02464"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.two_le_two_pow_pred": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/WernerDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.WernerDiscord",
+    "note": "theorem two_le_two_pow_pred : ∀ {n : ℕ}, 2 ≤ n → 2 ≤ 2 ^ (n - 1)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem two_le_two_pow_pred : ∀ {n : ℕ}, 2 ≤ n → 2 ≤ 2 ^ (n - 1)",
+    "statement_sha256": "2ac8aa98d2788d83a0a9e5e88bf178dba123737d7d5b1776115117e1de83a014"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.two_pow_pred_mul_two": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/WernerDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.WernerDiscord",
+    "note": "theorem two_pow_pred_mul_two : ∀ {n : ℕ}, 2 ≤ n → 2 ^ (n - 1) * 2 = 2 ^ n",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem two_pow_pred_mul_two : ∀ {n : ℕ}, 2 ≤ n → 2 ^ (n - 1) * 2 = 2 ^ n",
+    "statement_sha256": "7092dd524af2db99316a75df96ed667a4a21af7a26efaf6220f7d3526f0bf2ce"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.two_pow_pred_mul_two_real": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/WernerDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.WernerDiscord",
+    "note": "theorem two_pow_pred_mul_two_real : ∀ {n : ℕ}, 2 ≤ n → 2 ^ (n - 1) * 2 = 2 ^ n",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem two_pow_pred_mul_two_real : ∀ {n : ℕ}, 2 ≤ n → 2 ^ (n - 1) * 2 = 2 ^ n",
+    "statement_sha256": "6b798008e8075ea78b19c4cf8f239d1fd6ab3f15285bfa2650fc113f08f656aa"
+  },
+  "QatlibQuantumInformation.Papers.NWernerQD22.uniform_m_apply": {
+    "file": "QatlibQuantumInformation/Papers/NWernerQD22/WernerDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NWernerQD22.WernerDiscord",
+    "note": "theorem uniform_m_apply : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] [inst_2 : Nonempty ι] (i j : ι),\n  MState.uniform.m i j = if i = j then ↑(↑(Fintype.card ι))⁻¹ else 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NWernerQD22"
+      }
+    ],
+    "statement": "theorem uniform_m_apply : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] [inst_2 : Nonempty ι] (i j : ι),\n  MState.uniform.m i j = if i = j then ↑(↑(Fintype.card ι))⁻¹ else 0",
+    "statement_sha256": "60522b2c19f173c7d9f03d0efee0682ceabbae0648795ce1a3f754c431b5c128"
+  },
   "QatlibQuantumInformation.Papers.NetIncompat25.JointMeasurabilityWitness.post_nonneg": {
     "file": "QatlibQuantumInformation/Papers/NetIncompat25/NetworkIncompatibility.lean",
     "module": "QatlibQuantumInformation.Papers.NetIncompat25.NetworkIncompatibility",

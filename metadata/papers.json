@@ -948,6 +948,26 @@
     "title": "Quantum Discord for Multi-qubit Systems",
     "year": "2021"
   },
+  "NWernerQD22": {
+    "arxiv_id": "2210.00096",
+    "authors": [
+      "M. S. Ramkarthik",
+      "Devvrat Tiwari",
+      "Pranay Barkataki"
+    ],
+    "cited_by": [],
+    "claims": 6,
+    "doi": "10.1007/s10773-020-04663-2",
+    "file": "metadata/papers/NWernerQD22.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.NWernerQD22.LogNegativity",
+      "QatlibQuantumInformation.Papers.NWernerQD22.WernerDiscord"
+    ],
+    "supplemental_results": 1,
+    "theorems": 40,
+    "title": "Quantum Discord and Logarithmic Negativity in the Generalized n-qubit Werner State",
+    "year": "2020"
+  },
   "NetIncompat25": {
     "arxiv_id": "2508.10670",
     "authors": [

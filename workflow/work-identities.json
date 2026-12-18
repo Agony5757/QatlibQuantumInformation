@@ -1287,6 +1287,22 @@
           "rating_source": "paper_record"
         }
       ]
+    },
+    {
+      "id": "arxiv:2210.00096",
+      "aliases": [
+        "doi:10.1007/s10773-020-04663-2"
+      ],
+      "source_version": "2210.00096v1",
+      "source_sha256": "b358a8a76a2706c4f8c812703c13a9989a57480fe7daee3cde0921ebfdc0398c",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/NWernerQD22.json",
+          "lean_commit": "0dddcf151d423538d44e0d244744bb13e846bde0",
+          "rating_source": "paper_record"
+        }
+      ]
     }
   ]
 }
