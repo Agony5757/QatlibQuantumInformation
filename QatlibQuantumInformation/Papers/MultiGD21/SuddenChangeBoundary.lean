@@ -18,7 +18,7 @@ correlation remains dominant for every `0 ≤ γ ≤ 1`. A strict inequality giv
 positive internal threshold, whose squared phase parameter is exactly `|c₃| / m`.
 -/
 
-namespace QatlibQuantumInformation.Papers.MultipartiteGD21
+namespace QatlibQuantumInformation.Papers.MultiGD21
 
 noncomputable section
 
@@ -94,4 +94,4 @@ theorem phaseParameter_sq_at_suddenChangeTime {τ c₁ c₂ c₃ : ℝ}
 
 end
 
-end QatlibQuantumInformation.Papers.MultipartiteGD21
+end QatlibQuantumInformation.Papers.MultiGD21
