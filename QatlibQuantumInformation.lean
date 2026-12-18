@@ -111,6 +111,7 @@ public import QatlibQuantumInformation.Papers.MaligrandaUR25.MaligrandaUR
 public import QatlibQuantumInformation.Papers.MargSurgJM20.MarginalSurgeryJM
 public import QatlibQuantumInformation.Papers.MetricSkewUR23.MetricSkewUR
 public import QatlibQuantumInformation.Papers.MetricUR13.MetricUncertaintyLocking
+public import QatlibQuantumInformation.Papers.MultiGD21.MultipartiteGeometricDiscord
 public import QatlibQuantumInformation.Papers.MultiGD21.SuddenChangeBoundary
 public import QatlibQuantumInformation.Papers.MultiMeasEUR15.MultipleMeasurementEUR
 public import QatlibQuantumInformation.Papers.MultiQMAEUR23.MultipartiteQMAEUR
