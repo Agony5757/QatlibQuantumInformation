@@ -1255,6 +1255,22 @@
           "rating_source": "paper_record"
         }
       ]
+    },
+    {
+      "id": "arxiv:1505.05741",
+      "aliases": [
+        "doi:10.1209/0295-5075/112/10002"
+      ],
+      "source_version": "1505.05741v2",
+      "source_sha256": "0ed4953c0c15009b93526ef6863283624e082180eb0086731b17cae9f074a751",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/TeleportQD15.json",
+          "lean_commit": "9c237b1cf26014c32355c3bcb3a24d0b915d82d0",
+          "rating_source": "paper_record"
+        }
+      ]
     }
   ]
 }

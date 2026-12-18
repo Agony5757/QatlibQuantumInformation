@@ -1,6 +1,6 @@
 {
-  "base_metadata_commit": "e78ef10ec662085472620229068336936e7b5900",
-  "candidate_library_commit": "50b1302905eb5fc118d7e377fc316e8b0e133e40",
+  "base_metadata_commit": "d30b39f41b832c508cc7734fa4da0e44b4934e46",
+  "candidate_library_commit": "9c237b1cf26014c32355c3bcb3a24d0b915d82d0",
   "retained_papers": {
     "AccelMultiEUR20": "25b7f3846f0a2423a4646997ac1c50814bb5d38025159eeb0cd8f0cb8e5dac4b",
     "AllButOneEUR11": "b6f9da3b32eeae8fb54b1d1b44531fcee7bda08f69b2d02980c7d5835aa59e81",
@@ -43,6 +43,7 @@
     "MultiGD21": "1b0bd2d7268fbe0a10db9342974d1583d2cb23ccded0834b58cdaf222e0fdaf3",
     "MultiMeasEUR15": "1f1369671ace5cea417087de0f83adc06c4483d4ce688996e77a559f04479caa",
     "MultiQMAEUR23": "b31a98ac4a75cee821849eb0e6ecc9dbc61a528a2e857599dea02397a56baf12",
+    "MultiQubitQD21": "6ec160e04214be3fef399cd5e1993cc7dd7625ca38549452bc7411193a4334a6",
     "NetIncompat25": "a40c82cb1ec368098721c9cdcc30b36b0581b2ca904e513bde39276479fb6963",
     "NonclassUR22": "7a440e638f0e40f5f793164464ada9197a460ebafc4904900f7752efaa4980cb",
     "NumPhaseSpin23": "eff2717c079a3f818796c7a122776c00dffbbbe91bc612bffe6c7bec4410b388",

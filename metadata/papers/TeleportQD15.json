@@ -1,0 +1,641 @@
+{
+  "id": "TeleportQD15",
+  "cite_key": "TeleportQD15",
+  "title": "The relation between the quantum discord and quantum teleportation: the physical interpretation of the transition point between different quantum discord decay regimes",
+  "authors": [
+    "Katarzyna Roszak",
+    "Łukasz Cywiński"
+  ],
+  "year": "2015",
+  "arxiv_id": "1505.05741",
+  "doi": "10.1209/0295-5075/112/10002",
+  "venue": "Europhysics Letters 112, 10002 (2015)",
+  "summary": "Formalizes Roszak and Cywinski (2015) directly on Qatlib's MState, DiscordUpper12.quantumDiscord, DiscordRobust09.bellDiagState, and an authentic three-qubit |Phi+>-protocol quantum teleportation channel. Proves the paper's core sigma_Psi = 0 teleportation correspondence (c002: Eqs. (8)-(10), Haar-average fidelity and separability threshold 2/3, extremal worst-case/best-case fidelities switching between poles and equator precisely across Delta = sigma_Phi, and zero-discord line sigma_Phi = 0) in full, along with Eq. (5) mutual information, Eq. (7) transition plane, Eq. (11) for a = x, z, infinite-temperature GAD Kraus evolution, pure-GAD classical persistence, transition time t_c = Gamma/(2 gamma^2), F_min^2(t_c), and threshold Gamma/gamma < sqrt(2 ln 3). Confirms four mathematical errata by formal counterexample and delivers all four repaired theorems separately in s001-s004: e001 (Eq. (6) omits a factor of 2 in 1 +- 2*chi, giving (3/4)log_2(3) - 1 != 1 on |Phi+>), e002 (Eq. (11) a = y has the wrong correlation sign, giving fidelity 1/2 - sigma_Phi and zero overlap with |Phi+>), e003 (for sigma_Psi != 0, worst-case fidelity switches at Delta = sigma_Phi - |sigma_Psi| rather than Eq. (7), refuted on (7/20, 3/20, 1/4, 1/10) even over all Bob unitaries; best-case fidelity F_max^2 satisfies the correspondence in s003), and e004 (Sec. IV p. 4 prints Delta_c = (1/2)exp(-Gamma/gamma) and ln instead of log_2 for the derivative jump).",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/1505.05741v2",
+    "version": "v2",
+    "sha256": "0ed4953c0c15009b93526ef6863283624e082180eb0086731b17cae9f074a751"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. II, Eqs. (1)-(7), p. 2",
+      "statement": "For any two-qubit Bell-diagonal state Eq. (4) with real parameters rho_Phi, rho_Psi, sigma_Phi, sigma_Psi (2(rho_Phi + rho_Psi) = 1, Delta = rho_Phi - rho_Psi), the mutual information is given in bits by Eq. (5), the classical correlations by Eq. (6) with chi = max{|Delta|, |sigma_Psi| + |sigma_Phi|}, the quantum discord by D = I - C (Eq. (3)), and the indifferentiability transition plane between quantum (|Delta| > |sigma_Psi| + |sigma_Phi|) and classical (|Delta| < |sigma_Psi| + |sigma_Phi|) decoherence regimes by Eq. (7); for sigma_Psi = 0, the zero-discord line is the |sigma_Phi| = 0 axis.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. III, Eqs. (8)-(10), Fig. 1, p. 3",
+      "statement": "Under standard |Phi+>-protocol teleportation using a Bell-diagonal resource Eq. (4) with sigma_Psi = 0 (and Delta, sigma_Phi >= 0 in the |Phi+>-decoherence sector), the output state is Eq. (8), the fidelity is F^2 = 2 rho_Phi - 4(Delta - sigma_Phi)|alpha|^2(1 - |alpha|^2) (Eq. (9)), the Bloch-sphere average fidelity is F_av^2 = 2 rho_Phi - (2/3)(Delta - sigma_Phi) (Eq. (10)) exceeding 2/3 iff entangled (rho_Phi + sigma_Phi > 1/2), and the extremal fidelities F_min^2 = 1/2 + min(Delta, sigma_Phi) and F_max^2 = 1/2 + max(Delta, sigma_Phi) swap between poles (|0>, |1>) and equator precisely across the discord transition plane Delta = sigma_Phi (where F^2 = 1/2 + Delta = F_av^2 is state-independent and > 2/3 iff Delta > 1/6, while sigma_Phi = 0 gives F_min^2 = 1/2).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. III, Eq. (11), p. 3 right col",
+      "statement": "For sigma_Psi = 0, the closest classical states to rho_AB are given in the classical regime by Eq. (11) for a = x, y, allowing teleportation of |a>, |a_bar> with fidelity 1/2 + sigma_Phi, and in the quantum regime by Eq. (11) with a = z and sigma_Phi replaced by Delta, allowing teleportation of |0>, |1> with fidelity 1/2 + Delta.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Sec. III, p. 4 left col below Fig. 1",
+      "statement": "Generalizing teleportation to any Bell-diagonal state Eq. (4) (allowing sigma_Psi != 0) preserves the exact correspondence between the discord transition plane Eq. (7) (|Delta| = |sigma_Psi| + |sigma_Phi|) and the worst-case-scenario teleportation switch between poles and equator of the Bloch sphere.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Sec. IV, p. 4",
+      "statement": "Starting from |Phi+>, infinite-temperature generalized amplitude damping (Gamma = Gamma_A + Gamma_B) yields Delta(t) = (1/2)e^{-Gamma t}, sigma_Phi(t) = (1/2)e^{-Gamma t/2}, sigma_Psi = 0 (remaining in the classical regime for all t > 0); adding low-frequency Gaussian pure dephasing sigma_Phi(t) -> sigma_Phi(t) exp(-(gamma t)^2) produces a finite-time classical-to-quantum transition at t_c = Gamma/(2 gamma^2) with F_min^2(t_c) = (1/2)[1 + exp(-(1/2)(Gamma/gamma)^2)] (> 2/3 iff Gamma/gamma < sqrt(2 ln 3)) and first-derivative discontinuity modulus (1/2) Gamma Delta_c ln((1 + 2 Delta_c)/(1 - 2 Delta_c)) with Delta_c = (1/2) exp(-Gamma/gamma).",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.asymIndepChannel_kraus_complete",
+      "claims": [
+        "c005"
+      ],
+      "note": "Kraus completeness of independent two-qubit channel with distinct rates."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.asymIndepChannel_kronecker",
+      "claims": [
+        "c005"
+      ],
+      "note": "Tensor factorization of independent two-qubit Kraus channels."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.bellDiagEq4_classicalCorr_bits",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Repaired Eq. (6) classical correlations in bits using 2*chi directly on DiscordUpper12.classicalCorr."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.bellDiagEq4_m",
+      "claims": [
+        "c001"
+      ],
+      "note": "Verifies bellDiagEq4 matches the Bell-diagonal density matrix Eq. (4) entrywise."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.bellDiagEq4_mutualInfo_bits",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact mutual information Eq. (5) in bits on Qatlib's qMutualInfo."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.bellDiagEq4_quantumDiscord_bits",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Exact quantum discord Eq. (3) in bits directly on DiscordUpper12.quantumDiscord using repaired Eq. (6)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.bellDiagEq4_sigmaPsiZero_discord_eq_zero_iff",
+      "claims": [
+        "c001",
+        "c002"
+      ],
+      "note": "Proves zero-discord line for sigma_Psi = 0 is precisely the |sigma_Phi| = 0 axis (p. 3 right col bottom)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.bellDiagEq4_transition_plane",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact classical/quantum decoherence regime split across Eq. (7) |Delta| = |sigma_Psi| + |sigma_Phi|."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.blochKet_coords",
+      "claims": [
+        "c002"
+      ],
+      "note": "Bloch coordinates (sin theta cos phi, sin theta sin phi, cos theta) of |psi(theta, phi)>."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.blochKet_normSq",
+      "claims": [
+        "c002"
+      ],
+      "note": "Normalization of spherical-coordinate qubit ket |psi(theta, phi)>."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.bloch_norm_sq",
+      "claims": [
+        "c002"
+      ],
+      "note": "Unit Bloch-sphere normalization x^2 + y^2 + z^2 = 1 for pure qubit states."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.classicalCorr_bits_identity",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact conversion between binary entropy and (1/2)[(1+c) log_2(1+c) + (1-c) log_2(1-c)]."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.classicalStateX_and_Z_properties",
+      "claims": [
+        "c003"
+      ],
+      "note": "Proves zero discord and exact teleportation fidelities 1/2 + sigma_Phi (rho_x on |+->) and 1/2 + Delta (rho_z on |0>,|1>) for Eq. (11) a = x, z."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.erratum_eq11_rho_y_wrong_correlation",
+      "claims": [
+        "c003"
+      ],
+      "note": "Confirmed counterexample e002 showing Eq. (11)'s rho_y teleports |+-i> with fidelity 1/2 - sigma_Phi (< 1/2 + sigma_Phi for sigma_Phi > 0; 0 at sigma_Phi = 1/2) and is orthogonal to |Phi+>."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.erratum_eq6_missing_factor_two",
+      "claims": [
+        "c001"
+      ],
+      "note": "Confirmed counterexample e001 refuting Eq. (6)'s printed chi without the factor of 2 on |Phi+>."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.erratum_general_bellDiag_worstCase_mismatch",
+      "claims": [
+        "c004"
+      ],
+      "note": "Confirmed counterexample e003 on valid entangled state (7/20, 3/20, 1/4, 1/10): |Delta| < |sigma_Psi| + |sigma_Phi| yet equator |+-i> is strictly harder (13/20 < 7/10) than poles, even over all Bob U in U(2)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.erratum_sec4_delta_c_and_log_base",
+      "claims": [
+        "c005"
+      ],
+      "note": "Confirmed erratum e004 refuting p. 4's printed Delta_c = (1/2) exp(-Gamma/gamma) and printed ln jump formula vs bit-valued log_2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.gadGaussI_differentiableAt_tc",
+      "claims": [
+        "c005"
+      ],
+      "note": "Two-sided differentiability of mutual information I(t) at t_c."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.gadGauss_discord_deriv_discontinuity_repaired",
+      "claims": [],
+      "supplemental": "s004",
+      "note": "Repaired Sec. IV first-derivative discontinuity of D(t) at t_c: |D'_+(t_c) - D'_-(t_c)| = (1/2) Gamma Delta_c log_2((1 + 2 Delta_c)/(1 - 2 Delta_c)) with Delta_c = (1/2) exp(-(1/2)(Gamma/gamma)^2)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.gadGauss_entropies_eq_qatlib",
+      "claims": [
+        "c005"
+      ],
+      "note": "Agrees closed-form gadGaussI/C/D with Qatlib qMutualInfo/classicalCorr/quantumDiscord in bits."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.gadGauss_fidelity_at_tc_and_threshold",
+      "claims": [
+        "c005"
+      ],
+      "note": "Exact state-independent fidelity F_min^2(t_c) = (1/2)[1 + exp(-(1/2)(Gamma/gamma)^2)] and entanglement-enhanced threshold F_min^2(t_c) > 2/3 iff Gamma/gamma < sqrt(2 ln 3)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.gadGauss_transition_regimes",
+      "claims": [
+        "c005"
+      ],
+      "note": "Exact finite-time classical-to-quantum transition at t_c = Gamma / (2 gamma^2) with exact Delta(t_c) = sigma_Phi(t_c) = (1/2) exp(-(1/2)(Gamma/gamma)^2)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.gadGauss_valid_params",
+      "claims": [
+        "c005"
+      ],
+      "note": "Positivity and trace-one validity of the GAD + Gaussian pure dephasing Bell-diagonal state for all Gamma, t >= 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.gad_infTemp_bellPhiPlus_evolution",
+      "claims": [
+        "c005"
+      ],
+      "note": "Exact evolution of |Phi+> under independent infinite-temperature GAD (q = 1/2, rates Gamma_A, Gamma_B, Gamma = Gamma_A + Gamma_B) giving Delta(t) = (1/2)e^{-Gamma t}, sigma_Phi(t) = (1/2)e^{-Gamma t/2}, sigma_Psi = 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.pauliCorr_max_eq_two_chi",
+      "claims": [
+        "c001"
+      ],
+      "note": "Proves max(|c_1|, |c_2|, |c_3|) = 2 max(|Delta|, |sigma_Psi| + |sigma_Phi|), explaining the factor of 2 in repaired Eq. (6)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.printedClassicalStateY_eq11_matrix",
+      "claims": [
+        "c003"
+      ],
+      "note": "Verifies printedClassicalStateY matches literal Eq. (11) for a = y (correlated y-basis state)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.pure_gad_stays_classical",
+      "claims": [
+        "c005"
+      ],
+      "note": "Pure infinite-temperature GAD (gamma = 0) stays strictly in the classical decoherence regime Delta(t) < sigma_Phi(t) for all t > 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.repairedClassicalStateY_properties",
+      "claims": [],
+      "supplemental": "s002",
+      "note": "Repaired anti-correlated y-basis closest classical state: zero discord, exact teleportation fidelity 1/2 + sigma_Phi on |+-i>, and overlap 1/2 with |Phi+>."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.repaired_general_bellDiag_bestCase_transition",
+      "claims": [],
+      "supplemental": "s003",
+      "note": "Repaired general Bell-diagonal correspondence: in the |Phi+>-dominant sector, best-case fidelity F_max^2 switches between poles and equator precisely across Eq. (7)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.teleportChannel_bellDiagEq4",
+      "claims": [
+        "c004"
+      ],
+      "note": "Exact 2x2 teleported output state for arbitrary Bell-diagonal Eq. (4) with general sigma_Psi."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.teleportChannel_bellDiagEq4_eq8",
+      "claims": [
+        "c002"
+      ],
+      "note": "Exact teleported output state Eq. (8) for sigma_Psi = 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.teleportChannel_trace",
+      "claims": [
+        "c002"
+      ],
+      "note": "Trace preservation of the authentic three-qubit |Phi+>-protocol teleportation channel."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity_bellDiagEq4_avg_eq10",
+      "claims": [
+        "c002"
+      ],
+      "note": "Exact Haar/Bloch-sphere average fidelity Eq. (10) F_av^2 = 2 rho_Phi - (2/3)(Delta - sigma_Phi) and separability threshold 2/3."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity_bellDiagEq4_bloch",
+      "claims": [
+        "c002",
+        "c004"
+      ],
+      "note": "Exact Bloch-sphere fidelity F^2(x,y,z) = 1/2 + (sigma_Phi + sigma_Psi)x^2 + (sigma_Phi - sigma_Psi)y^2 + Delta z^2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity_bellDiagEq4_eq9",
+      "claims": [
+        "c002"
+      ],
+      "note": "Exact teleportation fidelity Eq. (9) for sigma_Psi = 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity_bellDiagEq4_pauliAxes",
+      "claims": [
+        "c002",
+        "c004"
+      ],
+      "note": "Exact teleportation fidelities on all six Pauli eigenstates {|0>, |1>, |+>, |->, |+i>, |-i>}."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity_general_extrema",
+      "claims": [
+        "c004"
+      ],
+      "note": "Exact general Bloch-sphere bounds 1/2 + min(Delta, sigma_Phi - |sigma_Psi|) <= F^2 <= 1/2 + max(Delta, sigma_Phi + |sigma_Psi|)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity_sigmaPsiZero_extrema",
+      "claims": [
+        "c002"
+      ],
+      "note": "Exact worst-case 1/2 + min(Delta, sigma_Phi) and best-case 1/2 + max(Delta, sigma_Phi) bounds, state-independence at Delta = sigma_Phi, > 2/3 iff Delta > 1/6, and F_min^2 = 1/2 on sigma_Phi = 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity_sigmaPsiZero_regime_correspondence",
+      "claims": [
+        "c002"
+      ],
+      "note": "Exact pole/equator switch of worst-case and best-case fidelity across Delta = sigma_Phi for sigma_Psi = 0, Delta, sigma_Phi >= 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.xLog2_eq_mul_bitLog2",
+      "claims": [
+        "c001"
+      ],
+      "note": "Relates xLog2 x to x * log_2 x."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.xLog2_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Evaluation 1 log_2 1 = 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.xLog2_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "Base-2 x log_2 x convention 0 log_2 0 = 0."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "Repaired Eq. (6) classical correlations and Eq. (3) quantum discord in bits for arbitrary Bell-diagonal states Eq. (4) using 2*chi = max(|c_1|, |c_2|, |c_3|) = 2 max(|Delta|, |sigma_Psi| + |sigma_Phi|) directly on DiscordUpper12.classicalCorr and quantumDiscord.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "s002",
+      "statement": "Repaired closest y-basis classical state rho_y^corr = (1/4)(I tensor I - 2 sigma_Phi (sigma_y tensor sigma_y)) with anti-correlated weights (1/4 + sigma_Phi/2) on |+i,-i>, |-i,+i>, zero quantum discord, exact teleportation fidelity 1/2 + sigma_Phi on |+-i>, and overlap 1/2 with |Phi+>.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "s003",
+      "statement": "Repaired general Bell-diagonal teleportation correspondence: in the |Phi+>-dominant sector (Delta >= 0, sigma_Phi >= 0), the best-case-scenario fidelity F_max^2 = 1/2 + max(Delta, sigma_Phi + |sigma_Psi|) switches between poles and equator precisely across Eq. (7) |Delta| = |sigma_Psi| + |sigma_Phi|, whereas worst-case fidelity F_min^2 switches across Delta = sigma_Phi - |sigma_Psi|.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "s004",
+      "statement": "Exact two-sided differentiability of I(t) and exact left/right derivatives of C(t) and D(t) at t_c = Gamma/(2 gamma^2) under GAD + Gaussian pure dephasing, yielding the repaired discontinuity modulus |D'_+(t_c) - D'_-(t_c)| = (1/2) Gamma Delta_c log_2((1 + 2 Delta_c)/(1 - 2 Delta_c)) = (1/(2 ln 2)) Gamma Delta_c ln((1 + 2 Delta_c)/(1 - 2 Delta_c)) with Delta_c = (1/2) exp(-(1/2)(Gamma/gamma)^2).",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c001"
+      ],
+      "classification": "counterexample",
+      "summary": "Eq. (6) prints C(rho_AB) = (1/2)[(1 + chi) log_2(1 + chi) + (1 - chi) log_2(1 - chi)] with chi = max{|Delta|, |sigma_Psi| + |sigma_Phi|}, omitting the factor of 2 multiplying chi (since max(|c_1|, |c_2|, |c_3|) = 2*chi). On |Phi+> (chi = 1/2), true C(|Phi+>) = 1 bit, whereas printed Eq. (6) gives (3/4) log_2(3) - 1 < 1/5 != 1. Eq. (7)'s transition plane is unaffected because the factor of 2 cancels.",
+      "source": {
+        "locator": "Sec. II, Eq. (6), p. 2 right col",
+        "evidence_urls": [
+          "https://arxiv.org/abs/1505.05741v2"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Visual inspection of Eq. (6) on p. 2 of arXiv:1505.05741v2 confirms the missing factor of 2 on chi. Lean proves erratum_eq6_missing_factor_two on bellPhiPlusState showing classicalCorr |Phi+> / log 2 = 1 while printedEq6ClassicalCorr (1/2) = (3/4) bitLog2 3 - 1 < 1/5 != 1. Repaired Eq. (6) is proved separately in s001."
+      },
+      "repair": {
+        "status": "unrepaired"
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.erratum_eq6_missing_factor_two",
+          "file": "QatlibQuantumInformation/Papers/TeleportQD15/BellDiagonalTeleportation.lean"
+        }
+      ]
+    },
+    {
+      "id": "e002",
+      "claims": [
+        "c003"
+      ],
+      "classification": "counterexample",
+      "summary": "Eq. (11) states the same correlated form (1/4 + sigma_Phi/2)(|aa><aa| + |a_bar a_bar><a_bar a_bar|) + (1/4 - sigma_Phi/2)(|a a_bar><a a_bar| + |a_bar a><a_bar a|) for both a = x and a = y. Because |Phi+> = (|+i,-i> + |-i,+i>)/sqrt(2) is anti-correlated in the sigma_y eigenbasis (Tr(rho_AB (sigma_y tensor sigma_y)) = -2 sigma_Phi), Eq. (11)'s rho_y has the wrong correlation sign, teleports |+-i> with fidelity 1/2 - sigma_Phi (< 1/2 + sigma_Phi for all sigma_Phi > 0; 0 instead of 1 at sigma_Phi = 1/2), and is orthogonal to |Phi+> (Tr(|Phi+><Phi+| rho_y) = 0).",
+      "source": {
+        "locator": "Sec. III, Eq. (11) and following paragraph ('where a = x, y'), p. 3 right col",
+        "evidence_urls": [
+          "https://arxiv.org/abs/1505.05741v2"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Visual inspection of Eq. (11) on p. 3 of arXiv:1505.05741v2 confirms the correlated form for both a = x, y. Lean proves printedClassicalStateY_eq11_matrix (verifying literal Eq. (11) for a = y) and erratum_eq11_rho_y_wrong_correlation (fidelity 1/2 - sigma_Phi on |+-i> and zero overlap with |Phi+>). Repaired anti-correlated rho_y^corr is proved separately in s002."
+      },
+      "repair": {
+        "status": "unrepaired"
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.printedClassicalStateY_eq11_matrix",
+          "file": "QatlibQuantumInformation/Papers/TeleportQD15/BellDiagonalTeleportation.lean"
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.erratum_eq11_rho_y_wrong_correlation",
+          "file": "QatlibQuantumInformation/Papers/TeleportQD15/BellDiagonalTeleportation.lean"
+        }
+      ]
+    },
+    {
+      "id": "e003",
+      "claims": [
+        "c004"
+      ],
+      "classification": "counterexample",
+      "summary": "For a general Bell-diagonal state Eq. (4) with sigma_Psi != 0, F^2(x,y,z) = 1/2 + (sigma_Phi + sigma_Psi)x^2 + (sigma_Phi - sigma_Psi)y^2 + Delta z^2, so the worst-case fidelity F_min^2 = 1/2 + min(Delta, sigma_Phi - |sigma_Psi|) switches between poles and equator at Delta = sigma_Phi - |sigma_Psi|, NOT at Eq. (7)'s discord transition plane |Delta| = |sigma_Psi| + |sigma_Phi|. On the valid entangled state (rho_Phi, rho_Psi, sigma_Phi, sigma_Psi) = (7/20, 3/20, 1/4, 1/10) (dominant |Phi+> eigenvalue 3/5 > 1/2, F_av^2 = 11/15 > 2/3), |Delta| = 1/5 < 7/20 = |sigma_Psi| + |sigma_Phi| (strictly in Eq. (7)'s classical regime), yet equator states |+-i> are strictly harder to teleport (13/20 < 7/10) than poles |0>, |1>, and no Bob local unitary U in U(2) can lift F^2(|+i>) above 13/20.",
+      "source": {
+        "locator": "Sec. III, paragraph below Fig. 1 ('It is straightforward to generalize... worst-case-scenario teleportation...'), p. 4 left col",
+        "evidence_urls": [
+          "https://arxiv.org/abs/1505.05741v2"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Visual inspection of p. 4 left col of arXiv:1505.05741v2 confirms the general Bell-diagonal worst-case claim. Lean proves erratum_general_bellDiag_worstCase_mismatch on (7/20, 3/20, 1/4, 1/10) including the universal bound <= 13/20 over all Bob unitaries U in U(2). The repaired best-case correspondence F_max^2 across Eq. (7) is proved separately in s003."
+      },
+      "repair": {
+        "status": "unrepaired"
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.erratum_general_bellDiag_worstCase_mismatch",
+          "file": "QatlibQuantumInformation/Papers/TeleportQD15/BellDiagonalTeleportation.lean"
+        }
+      ]
+    },
+    {
+      "id": "e004",
+      "claims": [
+        "c005"
+      ],
+      "classification": "counterexample",
+      "summary": "P. 4 right col prints the first-derivative discontinuity modulus of D(t) at t_c = Gamma/(2 gamma^2) as (1/2) Gamma Delta_c ln((1 + 2 Delta_c)/(1 - 2 Delta_c)) where Delta_c = (1/2) exp(-Gamma/gamma). This contains two distinct errors: (1) true Delta_c = Delta(t_c) = (1/2) exp(-(1/2)(Gamma/gamma)^2) (missing both the factor 1/2 and the square, contradicting their own F_min^2(t_c) one sentence earlier, disagreeing whenever Gamma != 2 gamma); (2) since Eqs. (1), (5), (6) define D(t) in bits (log_2), the jump has log_2 (factor 1 / ln 2 > 1), so the printed ln expression strictly underestimates the true jump for every Gamma, gamma > 0.",
+      "source": {
+        "locator": "Sec. IV, p. 4 right col middle ('The modulus of the discontinuity of the derivative of D(t) at t = t_c is given by 1/2 Gamma Delta_c ln((1+2 Delta_c)/(1-2 Delta_c)), where Delta_c = 1/2 exp(-Gamma/gamma)')",
+        "evidence_urls": [
+          "https://arxiv.org/abs/1505.05741v2"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Visual inspection of p. 4 right col of arXiv:1505.05741v2 confirms both printed errors. Lean proves erratum_sec4_delta_c_and_log_base refuting Delta_c for all Gamma != 2 gamma, refuting ln vs bit-valued log_2 for all Gamma, gamma > 0, and certifying strict underestimation at Gamma = gamma = 1. Exact left/right derivatives and repaired jump modulus are proved separately in s004."
+      },
+      "repair": {
+        "status": "unrepaired"
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.erratum_sec4_delta_c_and_log_base",
+          "file": "QatlibQuantumInformation/Papers/TeleportQD15/DephasingTransitionDynamics.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Bell-diagonal mutual information, classical correlations, and quantum discord transition plane (Eqs. (1)-(7)); quantum teleportation output state, fidelity, Haar average, extremal pole/equator transition, and closest classical states (Eqs. (8)-(11)); general sigma_Psi != 0 teleportation generalization; and infinite-temperature GAD + Gaussian pure dephasing transition realization (Sec. IV).",
+      "boundary": "Claim c002 (Sec. III Eqs. (8)-(10) and the sigma_Psi = 0 worst-case/best-case teleportation transition across Delta = sigma_Phi) is proved in full directly from the three-qubit |Phi+>-protocol channel. Claims c001, c003, c004, and c005 have four confirmed counterexample errata: e001 (Eq. (6) omits a factor of 2 on chi, failing on |Phi+>), e002 (Eq. (11) for a = y uses the wrong sign of sigma_y tensor sigma_y, yielding fidelity 1/2 - sigma_Phi and zero overlap with |Phi+>), e003 (for sigma_Psi != 0, worst-case fidelity switches at Delta = sigma_Phi - |sigma_Psi| rather than Eq. (7), refuted on (7/20, 3/20, 1/4, 1/10) over all Bob unitaries U in U(2)), and e004 (Sec. IV p. 4 prints Delta_c = (1/2) exp(-Gamma/gamma) and ln instead of log_2 in the derivative-jump modulus). All true parts of c001, c003, c004, and c005 are proved, and all four repaired theorems are delivered separately in s001-s004.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.bellDiagEq4_mutualInfo_bits",
+          "coverage": "full",
+          "note": "Exact mutual information Eq. (5) in bits directly on Qatlib's qMutualInfo."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.bellDiagEq4_sigmaPsiZero_discord_eq_zero_iff",
+          "coverage": "full",
+          "note": "Exact zero-discord characterization D = 0 iff sigma_Phi = 0 for sigma_Psi = 0 Bell-diagonal states."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.bellDiagEq4_transition_plane",
+          "coverage": "full",
+          "note": "Exact classical/quantum decoherence transition plane Eq. (7) |Delta| = |sigma_Psi| + |sigma_Phi|."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.classicalStateX_and_Z_properties",
+          "coverage": "partial_support",
+          "note": "Proves Eq. (11) for a = x (rho_x, fidelity 1/2 + sigma_Phi on |+->) and a = z (rho_z, fidelity 1/2 + Delta on |0>, |1>); a = y has confirmed erratum e002 and is repaired in s002."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.gadGaussI_differentiableAt_tc",
+          "coverage": "partial_support",
+          "note": "Establishes two-sided differentiability of I(t) at t_c; the printed derivative discontinuity formula at t_c has confirmed erratum e004 and is repaired in s004."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.gadGauss_fidelity_at_tc_and_threshold",
+          "coverage": "full",
+          "note": "Exact F_min^2(t_c) = (1/2)[1 + exp(-(1/2)(Gamma/gamma)^2)] and threshold F_min^2(t_c) > 2/3 iff Gamma/gamma < sqrt(2 ln 3)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.gadGauss_transition_regimes",
+          "coverage": "full",
+          "note": "Exact finite-time classical-to-quantum transition at t_c = Gamma / (2 gamma^2) with Delta(t_c) = sigma_Phi(t_c) = (1/2) exp(-(1/2)(Gamma/gamma)^2)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.gad_infTemp_bellPhiPlus_evolution",
+          "coverage": "full",
+          "note": "Exact infinite-temperature GAD Kraus evolution (q = 1/2, distinct rates Gamma_A, Gamma_B) producing Delta(t) = (1/2)e^{-Gamma t}, sigma_Phi(t) = (1/2)e^{-Gamma t/2}, sigma_Psi = 0."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.pauliCorr_max_eq_two_chi",
+          "coverage": "partial_support",
+          "note": "Proves max(|c_1|, |c_2|, |c_3|) = 2 max(|Delta|, |sigma_Psi| + |sigma_Phi|), showing why Eq. (6) requires 2*chi (erratum e001, repaired in s001)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.pure_gad_stays_classical",
+          "coverage": "full",
+          "note": "Pure GAD (gamma = 0) stays strictly in the classical decoherence regime Delta(t) < sigma_Phi(t) for all t > 0."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.teleportChannel_bellDiagEq4",
+          "coverage": "partial_support",
+          "note": "Derives the exact teleported output state for arbitrary Bell-diagonal states Eq. (4) with sigma_Psi != 0; the claimed worst-case transition plane fails (erratum e003, repaired for best-case in s003)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.teleportChannel_bellDiagEq4_eq8",
+          "coverage": "full",
+          "note": "Exact teleported output state Eq. (8) from the authentic three-qubit |Phi+>-protocol channel."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity_bellDiagEq4_avg_eq10",
+          "coverage": "full",
+          "note": "Exact Bloch-sphere Haar-average fidelity Eq. (10) F_av^2 = 2 rho_Phi - (2/3)(Delta - sigma_Phi) and separability threshold 2/3."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity_bellDiagEq4_bloch",
+          "coverage": "partial_support",
+          "note": "Derives the exact general Bloch-sphere fidelity F^2(x,y,z) = 1/2 + (sigma_Phi + sigma_Psi)x^2 + (sigma_Phi - sigma_Psi)y^2 + Delta z^2."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity_bellDiagEq4_eq9",
+          "coverage": "full",
+          "note": "Exact teleportation fidelity Eq. (9) F^2 = 2 rho_Phi - 4(Delta - sigma_Phi)|alpha|^2(1 - |alpha|^2)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity_general_extrema",
+          "coverage": "partial_support",
+          "note": "Derives exact general worst-case 1/2 + min(Delta, sigma_Phi - |sigma_Psi|) and best-case 1/2 + max(Delta, sigma_Phi + |sigma_Psi|) bounds showing worst-case switches at Delta = sigma_Phi - |sigma_Psi| rather than Eq. (7)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity_sigmaPsiZero_extrema",
+          "coverage": "full",
+          "note": "Exact extremal bounds 1/2 + min(Delta, sigma_Phi) <= F^2 <= 1/2 + max(Delta, sigma_Phi), state-independence at Delta = sigma_Phi, > 2/3 iff Delta > 1/6, and F_min^2 = 1/2 on sigma_Phi = 0."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity_sigmaPsiZero_regime_correspondence",
+          "coverage": "full",
+          "note": "Exact pole/equator worst-case and best-case switch across Delta = sigma_Phi for sigma_Psi = 0, Delta, sigma_Phi >= 0."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "Dynamical decoherence-regime persistence under pure GAD, finite-time classical-to-quantum transition at t_c = Gamma / (2 gamma^2) under GAD + Gaussian pure dephasing, entanglement-enhanced crossover threshold Gamma / gamma < sqrt(2 ln 3), and first-derivative discontinuity of D(t) at t_c.",
+      "boundary": "Pure GAD classical-regime persistence for all t > 0, exact crossover time t_c = Gamma / (2 gamma^2), exact transition fidelity F_min^2(t_c) = (1/2)[1 + exp(-(1/2)(Gamma/gamma)^2)], threshold Gamma / gamma < sqrt(2 ln 3), and smoothness of I(t) at t_c are proved in full. The printed first-derivative jump formula at t_c has confirmed erratum e004 (wrong exponent in Delta_c and ln instead of log_2); the exact repaired left/right derivatives and jump modulus are proved separately in s004.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.gadGaussI_differentiableAt_tc",
+          "coverage": "partial_support",
+          "note": "Smoothness of I(t) at t_c; the printed derivative-discontinuity formula at t_c has confirmed erratum e004 and is repaired in s004."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.gadGauss_fidelity_at_tc_and_threshold",
+          "coverage": "full",
+          "note": "Proves the exact entanglement-enhanced crossover threshold Gamma / gamma < sqrt(2 ln 3)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.gadGauss_transition_regimes",
+          "coverage": "full",
+          "note": "Proves the exact classical-to-quantum dynamical crossover at t_c = Gamma / (2 gamma^2)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.TeleportQD15.pure_gad_stays_classical",
+          "coverage": "full",
+          "note": "Proves pure infinite-temperature GAD remains in the classical decoherence regime for all t > 0."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper analyzes Bell-diagonal quantum discord, quantum teleportation fidelity, and open-system decoherence rather than circuit synthesis or compilation."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "No gate, sample, query, or fault-tolerance resource bound is stated."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "9c237b1cf26014c32355c3bcb3a24d0b915d82d0"
+  }
+}

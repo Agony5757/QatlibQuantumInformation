@@ -42860,6 +42860,676 @@
     "statement": "theorem unitary_mulVec_norm_sq : ∀ (U : ↥𝐔[Fin 2]) (w : Fin 2 → ℂ), ∑ i, ‖(↑U).mulVec w i‖ ^ 2 = ∑ j, ‖w j‖ ^ 2",
     "statement_sha256": "5b641e0db2308e452288379adece5b60617adc17f8f5e46fc40a83c6a67c126c"
   },
+  "QatlibQuantumInformation.Papers.TeleportQD15.asymIndepChannel_kraus_complete": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/DephasingTransitionDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.DephasingTransitionDynamics",
+    "note": "Kraus completeness of `asymIndepChannel` from single-qubit Kraus completeness.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "TeleportQD15"
+      }
+    ],
+    "statement": "theorem asymIndepChannel_kraus_complete : ∀ {ι : Type} [inst : Fintype ι] (K_A K_B : ι → Matrix (Fin 2) (Fin 2) ℂ),\n  ∑ μ, (K_A μ).conjTranspose * K_A μ = 1 →\n    ∑ ν, (K_B ν).conjTranspose * K_B ν = 1 →\n      ∑ μ,\n          ∑ ν,\n            (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (K_A μ) (K_B ν)).conjTranspose *\n              Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (K_A μ) (K_B ν) =\n        1",
+    "statement_sha256": "b264d9d31aacccae1331b7cedbc865e53b906ff49d6edef879b9a95b0d8654f4"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.asymIndepChannel_kronecker": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/DephasingTransitionDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.DephasingTransitionDynamics",
+    "note": "Factorization of an independent two-qubit Kraus channel on tensor products:\n`(E_A ⊗ E_B)(M ⊗ N) = E_A(M) ⊗ E_B(N)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "TeleportQD15"
+      }
+    ],
+    "statement": "theorem asymIndepChannel_kronecker : ∀ {ι : Type} [inst : Fintype ι] (K_A K_B : ι → Matrix (Fin 2) (Fin 2) ℂ) (M N : Matrix (Fin 2) (Fin 2) ℂ),\n  QatlibQuantumInformation.Papers.TeleportQD15.asymIndepChannel K_A K_B\n      (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) M N) =\n    Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (QatlibQuantumInformation.Papers.TeleportQD15.singleQubitChannel K_A M)\n      (QatlibQuantumInformation.Papers.TeleportQD15.singleQubitChannel K_B N)",
+    "statement_sha256": "1ba531777a3336334b3a390b39516c07548efab49fbc0fa8e896ada7410dea6b"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.bellDiagEq4_classicalCorr_bits": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/BellDiagonalTeleportation.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.BellDiagonalTeleportation",
+    "note": "**Repaired Eq. (6)**: Exact classical correlations (in bits) of any Bell-diagonal state Eq. (4)\nusing `2 χ = 2 max(|Δ|, |σ_Ψ| + |σ_Φ|)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "TeleportQD15",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem bellDiagEq4_classicalCorr_bits : ∀ (ρ_Φ ρ_Ψ σ_Φ σ_Ψ : ℝ) (htr : 2 * (ρ_Φ + ρ_Ψ) = 1) (hΦp : 0 ≤ ρ_Φ + σ_Φ) (hΦm : 0 ≤ ρ_Φ - σ_Φ) (hΨp : 0 ≤ ρ_Ψ + σ_Ψ)\n  (hΨm : 0 ≤ ρ_Ψ - σ_Ψ),\n  have χ := max |ρ_Φ - ρ_Ψ| (|σ_Ψ| + |σ_Φ|);\n  QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorr\n        (QatlibQuantumInformation.Papers.TeleportQD15.bellDiagEq4 ρ_Φ ρ_Ψ σ_Φ σ_Ψ htr hΦp hΦm hΨp hΨm) /\n      Real.log 2 =\n    1 / 2 *\n      (QatlibQuantumInformation.Papers.TeleportQD15.xLog2 (1 + 2 * χ) +\n        QatlibQuantumInformation.Papers.TeleportQD15.xLog2 (1 - 2 * χ))",
+    "statement_sha256": "bc3f9941fba8d8a24a7dc901ec2010250374e2d99f086fa236c81b52e93c5efe"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.bellDiagEq4_m": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/BellDiagonalTeleportation.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.BellDiagonalTeleportation",
+    "note": "Matrix form of `bellDiagEq4`, matching Eq. (4) entrywise.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TeleportQD15"
+      }
+    ],
+    "statement": "theorem bellDiagEq4_m : ∀ (ρ_Φ ρ_Ψ σ_Φ σ_Ψ : ℝ) (htr : 2 * (ρ_Φ + ρ_Ψ) = 1) (hΦp : 0 ≤ ρ_Φ + σ_Φ) (hΦm : 0 ≤ ρ_Φ - σ_Φ) (hΨp : 0 ≤ ρ_Ψ + σ_Ψ)\n  (hΨm : 0 ≤ ρ_Ψ - σ_Ψ),\n  (QatlibQuantumInformation.Papers.TeleportQD15.bellDiagEq4 ρ_Φ ρ_Ψ σ_Φ σ_Ψ htr hΦp hΦm hΨp hΨm).m =\n    QatlibQuantumInformation.Papers.DiscordRobust09.xStateMat ρ_Φ ρ_Ψ ρ_Ψ ρ_Φ σ_Φ σ_Ψ",
+    "statement_sha256": "ee3a64cc683dc474ce90a163e73d5b46ab0ec44a3489a8f82a03fbc57a21d42f"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.bellDiagEq4_mutualInfo_bits": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/BellDiagonalTeleportation.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.BellDiagonalTeleportation",
+    "note": "**Eq. (5)**: Exact mutual information (in bits) of any Bell-diagonal state Eq. (4).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TeleportQD15"
+      }
+    ],
+    "statement": "theorem bellDiagEq4_mutualInfo_bits : ∀ (ρ_Φ ρ_Ψ σ_Φ σ_Ψ : ℝ) (htr : 2 * (ρ_Φ + ρ_Ψ) = 1) (hΦp : 0 ≤ ρ_Φ + σ_Φ) (hΦm : 0 ≤ ρ_Φ - σ_Φ) (hΨp : 0 ≤ ρ_Ψ + σ_Ψ)\n  (hΨm : 0 ≤ ρ_Ψ - σ_Ψ),\n  qMutualInfo (QatlibQuantumInformation.Papers.TeleportQD15.bellDiagEq4 ρ_Φ ρ_Ψ σ_Φ σ_Ψ htr hΦp hΦm hΨp hΨm) /\n      Real.log 2 =\n    2 + QatlibQuantumInformation.Papers.TeleportQD15.xLog2 (ρ_Φ + σ_Φ) +\n          QatlibQuantumInformation.Papers.TeleportQD15.xLog2 (ρ_Φ - σ_Φ) +\n        QatlibQuantumInformation.Papers.TeleportQD15.xLog2 (ρ_Ψ + σ_Ψ) +\n      QatlibQuantumInformation.Papers.TeleportQD15.xLog2 (ρ_Ψ - σ_Ψ)",
+    "statement_sha256": "e0ac1e3bafdab25cb02cf81bae14dc5db0efcc7839db9f416435c08eb2a9f64c"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.bellDiagEq4_quantumDiscord_bits": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/BellDiagonalTeleportation.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.BellDiagonalTeleportation",
+    "note": "**Eq. (3)**: Exact quantum discord (in bits) `D = I - C` for any Bell-diagonal state Eq. (4).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "TeleportQD15",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem bellDiagEq4_quantumDiscord_bits : ∀ (ρ_Φ ρ_Ψ σ_Φ σ_Ψ : ℝ) (htr : 2 * (ρ_Φ + ρ_Ψ) = 1) (hΦp : 0 ≤ ρ_Φ + σ_Φ) (hΦm : 0 ≤ ρ_Φ - σ_Φ) (hΨp : 0 ≤ ρ_Ψ + σ_Ψ)\n  (hΨm : 0 ≤ ρ_Ψ - σ_Ψ),\n  have χ := max |ρ_Φ - ρ_Ψ| (|σ_Ψ| + |σ_Φ|);\n  QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord\n        (QatlibQuantumInformation.Papers.TeleportQD15.bellDiagEq4 ρ_Φ ρ_Ψ σ_Φ σ_Ψ htr hΦp hΦm hΨp hΨm) /\n      Real.log 2 =\n    2 + QatlibQuantumInformation.Papers.TeleportQD15.xLog2 (ρ_Φ + σ_Φ) +\n            QatlibQuantumInformation.Papers.TeleportQD15.xLog2 (ρ_Φ - σ_Φ) +\n          QatlibQuantumInformation.Papers.TeleportQD15.xLog2 (ρ_Ψ + σ_Ψ) +\n        QatlibQuantumInformation.Papers.TeleportQD15.xLog2 (ρ_Ψ - σ_Ψ) -\n      1 / 2 *\n        (QatlibQuantumInformation.Papers.TeleportQD15.xLog2 (1 + 2 * χ) +\n          QatlibQuantumInformation.Papers.TeleportQD15.xLog2 (1 - 2 * χ))",
+    "statement_sha256": "b678c25f35ebf4134d38923fdc56b9293534455c7af18444a78911365042acaa"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.bellDiagEq4_sigmaPsiZero_discord_eq_zero_iff": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/BellDiagonalTeleportation.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.BellDiagonalTeleportation",
+    "note": "**Zero-discord line for `σ_Ψ = 0` (p. 3 right col bottom)**:\nFor any valid Bell-diagonal state Eq. (4) with `σ_Ψ = 0`, quantum discord vanishes if and only\nif `σ_Φ = 0` (the `|σ_Φ| = 0` axis in Fig. 1).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c002"
+        ],
+        "paper_id": "TeleportQD15"
+      }
+    ],
+    "statement": "theorem bellDiagEq4_sigmaPsiZero_discord_eq_zero_iff : ∀ (ρ_Φ ρ_Ψ σ_Φ : ℝ) (htr : 2 * (ρ_Φ + ρ_Ψ) = 1) (hΦp : 0 ≤ ρ_Φ + σ_Φ) (hΦm : 0 ≤ ρ_Φ - σ_Φ) (hΨ : 0 ≤ ρ_Ψ),\n  QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord\n        (QatlibQuantumInformation.Papers.TeleportQD15.bellDiagEq4 ρ_Φ ρ_Ψ σ_Φ 0 htr hΦp hΦm ⋯ ⋯) =\n      0 ↔\n    σ_Φ = 0",
+    "statement_sha256": "da85e293a64f6be5cdcc70bdeb03e874c2958d70edbc0d1d49cc71d372630515"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.bellDiagEq4_transition_plane": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/BellDiagonalTeleportation.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.BellDiagonalTeleportation",
+    "note": "**Eq. (7)**: Exact regime split of `χ = max(|Δ|, |σ_Ψ| + |σ_Φ|)` across the\nindifferentiability transition plane `|Δ| = |σ_Ψ| + |σ_Φ|`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TeleportQD15"
+      }
+    ],
+    "statement": "theorem bellDiagEq4_transition_plane : ∀ (Δ σ_Φ σ_Ψ : ℝ),\n  (|Δ| ≥ |σ_Ψ| + |σ_Φ| → max |Δ| (|σ_Ψ| + |σ_Φ|) = |Δ|) ∧\n    (|Δ| ≤ |σ_Ψ| + |σ_Φ| → max |Δ| (|σ_Ψ| + |σ_Φ|) = |σ_Ψ| + |σ_Φ|)",
+    "statement_sha256": "fb4cf32a7f1e2f1aa0eb0c90310cff75ece11b981f26fb90e7d9c340ceb895fd"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.blochKet_coords": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/BellDiagonalTeleportation.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.BellDiagonalTeleportation",
+    "note": "theorem blochKet_coords : ∀ (θ φ : ℝ),\n  QatlibQuantumInformation.Papers.TeleportQD15.blochX (QatlibQuantumInformation.Papers.TeleportQD15.blochKetAlpha θ)\n        (QatlibQuantumInformation.Papers.TeleportQD15.blochKetBeta θ φ) =\n      Real.sin θ * Real.cos φ ∧\n    QatlibQuantumInformation.Papers.TeleportQD15.blochY (QatlibQuantumInformation.Papers.TeleportQD15.blochKetAlpha θ)\n          (QatlibQuantumInformation.Papers.TeleportQD15.blochKetBeta θ φ) =\n        Real.sin θ * Real.sin φ ∧\n      QatlibQuantumInformation.Papers.TeleportQD15.blochZ (QatlibQuantumInformation.Papers.TeleportQD15.blochKetAlpha θ)\n          (QatlibQuantumInformation.Papers.TeleportQD15.blochKetBeta θ φ) =\n        Real.cos θ",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TeleportQD15"
+      }
+    ],
+    "statement": "theorem blochKet_coords : ∀ (θ φ : ℝ),\n  QatlibQuantumInformation.Papers.TeleportQD15.blochX (QatlibQuantumInformation.Papers.TeleportQD15.blochKetAlpha θ)\n        (QatlibQuantumInformation.Papers.TeleportQD15.blochKetBeta θ φ) =\n      Real.sin θ * Real.cos φ ∧\n    QatlibQuantumInformation.Papers.TeleportQD15.blochY (QatlibQuantumInformation.Papers.TeleportQD15.blochKetAlpha θ)\n          (QatlibQuantumInformation.Papers.TeleportQD15.blochKetBeta θ φ) =\n        Real.sin θ * Real.sin φ ∧\n      QatlibQuantumInformation.Papers.TeleportQD15.blochZ (QatlibQuantumInformation.Papers.TeleportQD15.blochKetAlpha θ)\n          (QatlibQuantumInformation.Papers.TeleportQD15.blochKetBeta θ φ) =\n        Real.cos θ",
+    "statement_sha256": "9f56f0df7a73781acfd109877441b8332eee404cf95a81e756f6edd53ceb6de5"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.blochKet_normSq": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/BellDiagonalTeleportation.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.BellDiagonalTeleportation",
+    "note": "theorem blochKet_normSq : ∀ (θ φ : ℝ),\n  Complex.normSq (QatlibQuantumInformation.Papers.TeleportQD15.blochKetAlpha θ) +\n      Complex.normSq (QatlibQuantumInformation.Papers.TeleportQD15.blochKetBeta θ φ) =\n    1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TeleportQD15"
+      }
+    ],
+    "statement": "theorem blochKet_normSq : ∀ (θ φ : ℝ),\n  Complex.normSq (QatlibQuantumInformation.Papers.TeleportQD15.blochKetAlpha θ) +\n      Complex.normSq (QatlibQuantumInformation.Papers.TeleportQD15.blochKetBeta θ φ) =\n    1",
+    "statement_sha256": "8661ff78b3b8671be5b3a7898dac50f4e4bd87225a210525b878c3ff9958ee01"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.bloch_norm_sq": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/BellDiagonalTeleportation.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.BellDiagonalTeleportation",
+    "note": "Unit Bloch-sphere normalization `x² + y² + z² = 1` for `‖α‖² + ‖β‖² = 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TeleportQD15"
+      }
+    ],
+    "statement": "theorem bloch_norm_sq : ∀ {α β : ℂ},\n  Complex.normSq α + Complex.normSq β = 1 →\n    QatlibQuantumInformation.Papers.TeleportQD15.blochX α β ^ 2 +\n          QatlibQuantumInformation.Papers.TeleportQD15.blochY α β ^ 2 +\n        QatlibQuantumInformation.Papers.TeleportQD15.blochZ α β ^ 2 =\n      1",
+    "statement_sha256": "8c12b275d7013c3ff84e55a27063f8cc949de5f88519ee4012bb6b032fc32174"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.classicalCorr_bits_identity": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/BellDiagonalTeleportation.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.BellDiagonalTeleportation",
+    "note": "Auxiliary identity converting `1 - h₂((1 + c)/2) / ln 2` to\n`(1/2)[(1 + c) log₂(1 + c) + (1 - c) log₂(1 - c)]` for `c ∈ [0, 1]`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TeleportQD15"
+      }
+    ],
+    "statement": "theorem classicalCorr_bits_identity : ∀ {c : ℝ},\n  0 ≤ c →\n    c ≤ 1 →\n      (Real.log 2 - QatlibQuantumInformation.Papers.DiscordRobust09.binEntNat ((1 + c) / 2)) / Real.log 2 =\n        1 / 2 *\n          (QatlibQuantumInformation.Papers.TeleportQD15.xLog2 (1 + c) +\n            QatlibQuantumInformation.Papers.TeleportQD15.xLog2 (1 - c))",
+    "statement_sha256": "02c2de7bc0abc4ff0fb438ea86099dd98d9dc66f5af52a96000f2419f19e9862"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.classicalStateX_and_Z_properties": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/BellDiagonalTeleportation.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.BellDiagonalTeleportation",
+    "note": "**Eq. (11) (`a = x` and `a = z`)**: Both `ρ_x` and `ρ_z` are zero-discord classical states\nachieving teleportation fidelities `1/2 + σ_Φ` on `|±⟩` and `1/2 + Δ` on `|0⟩, |1⟩`,\nrespectively.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "TeleportQD15"
+      }
+    ],
+    "statement": "theorem classicalStateX_and_Z_properties : ∀ {σ_Φ Δ : ℝ} (hσ : |σ_Φ| ≤ 1 / 2) (hΔ : |Δ| ≤ 1 / 2),\n  QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord\n        (QatlibQuantumInformation.Papers.TeleportQD15.classicalStateX σ_Φ hσ) =\n      0 ∧\n    QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity\n          (QatlibQuantumInformation.Papers.TeleportQD15.classicalStateX σ_Φ hσ).m\n          QatlibQuantumInformation.Papers.TeleportQD15.ketPlusA QatlibQuantumInformation.Papers.TeleportQD15.ketPlusB =\n        1 / 2 + σ_Φ ∧\n      QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity\n            (QatlibQuantumInformation.Papers.TeleportQD15.classicalStateX σ_Φ hσ).m\n            QatlibQuantumInformation.Papers.TeleportQD15.ketMinusA\n            QatlibQuantumInformation.Papers.TeleportQD15.ketMinusB =\n          1 / 2 + σ_Φ ∧\n        QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord\n              (QatlibQuantumInformation.Papers.TeleportQD15.classicalStateZ Δ hΔ) =\n            0 ∧\n          QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity\n                (QatlibQuantumInformation.Papers.TeleportQD15.classicalStateZ Δ hΔ).m\n                QatlibQuantumInformation.Papers.TeleportQD15.ket0A QatlibQuantumInformation.Papers.TeleportQD15.ket0B =\n              1 / 2 + Δ ∧\n            QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity\n                (QatlibQuantumInformation.Papers.TeleportQD15.classicalStateZ Δ hΔ).m\n                QatlibQuantumInformation.Papers.TeleportQD15.ket1A QatlibQuantumInformation.Papers.TeleportQD15.ket1B =\n              1 / 2 + Δ",
+    "statement_sha256": "9af19402dc1108ffd065794b6c83ca9a3eaa68ccf2b47bc91cccaccbe6248652"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.erratum_eq11_rho_y_wrong_correlation": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/BellDiagonalTeleportation.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.BellDiagonalTeleportation",
+    "note": "**Confirmed Erratum `e002` (Sec. III, Eq. (11) for `a = y`, p. 3 right col)**:\nBecause `|Φ⁺⟩ = (|+i,-i⟩ + |-i,+i⟩)/√2` is anti-correlated in the `σ_y` basis\n(`Tr(ρ_AB (σ_y ⊗ σ_y)) = -2 σ_Φ`), Eq. (11)'s correlated state `ρ_y = printedClassicalStateY σ_Φ`\nteleports `|+i⟩, |-i⟩` with fidelity `1/2 - σ_Φ` (strictly `< 1/2 + σ_Φ` whenever `σ_Φ > 0`,\nand `0` instead of `1` at `σ_Φ = 1/2`), and has zero Hilbert-Schmidt overlap with `|Φ⁺⟩`\n(`Tr(|Φ⁺⟩⟨Φ⁺| ρ_y) = 0`, hence orthogonal to `|Φ⁺⟩` and not a closest classical state).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "TeleportQD15"
+      }
+    ],
+    "statement": "theorem erratum_eq11_rho_y_wrong_correlation : ∀ {σ_Φ : ℝ} (hσ : |σ_Φ| ≤ 1 / 2),\n  QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity\n        (QatlibQuantumInformation.Papers.TeleportQD15.printedClassicalStateY σ_Φ hσ).m\n        QatlibQuantumInformation.Papers.TeleportQD15.ketPlusIA QatlibQuantumInformation.Papers.TeleportQD15.ketPlusIB =\n      1 / 2 - σ_Φ ∧\n    QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity\n          (QatlibQuantumInformation.Papers.TeleportQD15.printedClassicalStateY σ_Φ hσ).m\n          QatlibQuantumInformation.Papers.TeleportQD15.ketMinusIA\n          QatlibQuantumInformation.Papers.TeleportQD15.ketMinusIB =\n        1 / 2 - σ_Φ ∧\n      (0 < σ_Φ →\n          QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity\n              (QatlibQuantumInformation.Papers.TeleportQD15.printedClassicalStateY σ_Φ hσ).m\n              QatlibQuantumInformation.Papers.TeleportQD15.ketPlusIA\n              QatlibQuantumInformation.Papers.TeleportQD15.ketPlusIB <\n            1 / 2 + σ_Φ) ∧\n        (QatlibQuantumInformation.Papers.TeleportQD15.bellPhiPlusState.m *\n              (QatlibQuantumInformation.Papers.TeleportQD15.printedClassicalStateY (1 / 2)\n                  QatlibQuantumInformation.Papers.TeleportQD15.erratum_eq11_rho_y_wrong_correlation._proof_1).m).trace =\n          0",
+    "statement_sha256": "f9e634dfb58b89709edd304159407b4bac3e41703485cf16fb88f84768fa1714"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.erratum_eq6_missing_factor_two": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/BellDiagonalTeleportation.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.BellDiagonalTeleportation",
+    "note": "**Confirmed Erratum `e001` (Sec. II, Eq. (6), p. 2)**:\nThe printed Eq. (6) omits the factor of `2` in `1 ± 2χ`. On the Bell state `|Φ⁺⟩`\n(`ρ_Φ = σ_Φ = 1/2, ρ_Ψ = σ_Ψ = 0`, so `χ = 1/2`), the true classical correlation is `1` bit,\nwhereas printed Eq. (6) evaluates to `(3/4) log₂ 3 - 1 < 1/5 ≠ 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TeleportQD15"
+      }
+    ],
+    "statement": "theorem erratum_eq6_missing_factor_two : QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorr\n        QatlibQuantumInformation.Papers.TeleportQD15.bellPhiPlusState /\n      Real.log 2 =\n    1 ∧\n  QatlibQuantumInformation.Papers.TeleportQD15.printedEq6ClassicalCorr (max |1 / 2 - 0| (|0| + |1 / 2|)) =\n      3 / 4 * QatlibQuantumInformation.Papers.TeleportQD15.bitLog2 3 - 1 ∧\n    QatlibQuantumInformation.Papers.TeleportQD15.printedEq6ClassicalCorr (max |1 / 2 - 0| (|0| + |1 / 2|)) < 1 / 5 ∧\n      QatlibQuantumInformation.Papers.TeleportQD15.printedEq6ClassicalCorr (max |1 / 2 - 0| (|0| + |1 / 2|)) ≠\n        QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorr\n            QatlibQuantumInformation.Papers.TeleportQD15.bellPhiPlusState /\n          Real.log 2",
+    "statement_sha256": "e3a008d65791b3af5be14d1947498adc6c1bc640d236e8cf857af87f38160d34"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.erratum_general_bellDiag_worstCase_mismatch": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/BellDiagonalTeleportation.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.BellDiagonalTeleportation",
+    "note": "**Confirmed Erratum `e003` (Sec. III, p. 4 left col below Fig. 1)**:\nThe paper claims that for *any* Bell-diagonal state Eq. (4), the discord transition plane\nEq. (7) (`|Δ| = |σ_Ψ| + |σ_Φ|`) coincides with the worst-case-scenario teleportation switch\nbetween poles and equator. This is FALSE whenever `σ_Ψ ≠ 0`, because `F_min²` switches at\n`Δ = σ_Φ - |σ_Ψ|`, not `|Δ| = |σ_Ψ| + |σ_Φ|`.\n\nExplicit counterexample: `ρ_Φ = 7/20, ρ_Ψ = 3/20, σ_Φ = 1/4, σ_Ψ = 1/10`:\n1. Valid, strictly entangled Bell-diagonal state with uniquely dominant `|Φ⁺⟩` eigenvalue `3/5 > 1/2`\n   and average fidelity `F_av² = 11/15 > 2/3`;\n2. Strictly in Eq. (7)'s classical decoherence regime: `|Δ| = 1/5 < 7/20 = |σ_Ψ| + |σ_Φ|`;\n3. Yet equator states `|±i⟩` are strictly harder to teleport (`13/20`) than poles `|0⟩, |1⟩`\n   (`7/10`), and in fact **no** Bob post-rotation `U ∈ U(2)` can lift `F²(|+i⟩)` above `13/20`!",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "TeleportQD15"
+      }
+    ],
+    "statement": "theorem erratum_general_bellDiag_worstCase_mismatch : have Δ := 7 / 20 - 3 / 20;\nhave σ_Φ := 1 / 4;\nhave σ_Ψ := 1 / 10;\n(7 / 20 + 1 / 4 = 3 / 5 ∧ 2 * (7 / 20) - 2 / 3 * (Δ - σ_Φ) = 11 / 15) ∧\n  |Δ| < |σ_Ψ| + |σ_Φ| ∧\n    QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity\n          QatlibQuantumInformation.Papers.TeleportQD15.counterexampleGeneralState.m\n          QatlibQuantumInformation.Papers.TeleportQD15.ketPlusIA\n          QatlibQuantumInformation.Papers.TeleportQD15.ketPlusIB =\n        13 / 20 ∧\n      QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity\n            QatlibQuantumInformation.Papers.TeleportQD15.counterexampleGeneralState.m\n            QatlibQuantumInformation.Papers.TeleportQD15.ket0A QatlibQuantumInformation.Papers.TeleportQD15.ket0B =\n          7 / 10 ∧\n        QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity\n              QatlibQuantumInformation.Papers.TeleportQD15.counterexampleGeneralState.m\n              QatlibQuantumInformation.Papers.TeleportQD15.ketPlusIA\n              QatlibQuantumInformation.Papers.TeleportQD15.ketPlusIB <\n            QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity\n              QatlibQuantumInformation.Papers.TeleportQD15.counterexampleGeneralState.m\n              QatlibQuantumInformation.Papers.TeleportQD15.ket0A QatlibQuantumInformation.Papers.TeleportQD15.ket0B ∧\n          ∀ (U : ↥𝐔[Fin 2]),\n            (∑ i,\n                  ∑ j,\n                    star\n                          (QatlibQuantumInformation.Papers.TeleportQD15.qubitKet\n                            QatlibQuantumInformation.Papers.TeleportQD15.ketPlusIA\n                            QatlibQuantumInformation.Papers.TeleportQD15.ketPlusIB i) *\n                        (↑U *\n                              QatlibQuantumInformation.Papers.TeleportQD15.teleportChannel\n                                QatlibQuantumInformation.Papers.TeleportQD15.counterexampleGeneralState.m\n                                (QatlibQuantumInformation.Papers.TeleportQD15.qubitProj\n                                  QatlibQuantumInformation.Papers.TeleportQD15.ketPlusIA\n                                  QatlibQuantumInformation.Papers.TeleportQD15.ketPlusIB) *\n                            (↑U).conjTranspose)\n                          i j *\n                      QatlibQuantumInformation.Papers.TeleportQD15.qubitKet\n                        QatlibQuantumInformation.Papers.TeleportQD15.ketPlusIA\n                        QatlibQuantumInformation.Papers.TeleportQD15.ketPlusIB j).re ≤\n              13 / 20",
+    "statement_sha256": "ae1bf970359a0e8da7e62b402d51b7c1646137feb9f524172ad4abac2dc09e99"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.erratum_sec4_delta_c_and_log_base": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/DephasingTransitionDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.DephasingTransitionDynamics",
+    "note": "**Confirmed Erratum `e004` (Sec. IV, p. 4 right col middle)**:\nThe printed first-derivative discontinuity formula contains two distinct errors:\n1. `Δ_c` is printed as `(1/2) exp(-Γ/γ)` instead of `(1/2) exp(-(1/2)(Γ/γ)²)`, disagreeing\n   for every `Γ, γ > 0` with `Γ ≠ 2 γ` (e.g., at `Γ = γ = 1`, `printedDeltaC 1 1 < Δ_c`);\n2. Even with corrected `Δ_c`, the printed `ln` formula omits `1 / ln 2` (inconsistent with\n   the paper's bit-valued Eqs. (1), (5), (6)), strictly underestimating the true discontinuity\n   for **every** `Γ > 0, γ > 0`;\n3. Combined at `Γ = γ = 1`, the printed formula strictly underestimates the true jump.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "TeleportQD15"
+      }
+    ],
+    "statement": "theorem erratum_sec4_delta_c_and_log_base : (∀ (Γ γ : ℝ),\n    0 < Γ →\n      0 < γ →\n        Γ ≠ 2 * γ →\n          QatlibQuantumInformation.Papers.TeleportQD15.printedDeltaC Γ γ ≠\n            QatlibQuantumInformation.Papers.TeleportQD15.gadDelta Γ (Γ / (2 * γ ^ 2))) ∧\n  (∀ (Γ γ : ℝ),\n      0 < Γ →\n        0 < γ →\n          have Δ_c := 1 / 2 * Real.exp (-(1 / 2) * (Γ / γ) ^ 2);\n          QatlibQuantumInformation.Papers.TeleportQD15.printedDerivJump Γ Δ_c <\n            1 / 2 * Γ * Δ_c * QatlibQuantumInformation.Papers.TeleportQD15.bitLog2 ((1 + 2 * Δ_c) / (1 - 2 * Δ_c))) ∧\n    QatlibQuantumInformation.Papers.TeleportQD15.printedDerivJump 1\n        (QatlibQuantumInformation.Papers.TeleportQD15.printedDeltaC 1 1) <\n      1 / 2 * 1 * (1 / 2 * Real.exp (-(1 / 2) * (1 / 1) ^ 2)) *\n        QatlibQuantumInformation.Papers.TeleportQD15.bitLog2\n          ((1 + 2 * (1 / 2 * Real.exp (-(1 / 2) * (1 / 1) ^ 2))) /\n            (1 - 2 * (1 / 2 * Real.exp (-(1 / 2) * (1 / 1) ^ 2))))",
+    "statement_sha256": "d5c055ca0d635d9c2628b57f78ff838d3d426df88ce02d6777ee8f0c0c1e6797"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.gadGaussI_differentiableAt_tc": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/DephasingTransitionDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.DephasingTransitionDynamics",
+    "note": "`gadGaussI` is two-sided differentiable at `t_c = Γ / (2 γ²)` (all four eigenvalues are\nstrictly positive at `t_c > 0`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "TeleportQD15"
+      }
+    ],
+    "statement": "theorem gadGaussI_differentiableAt_tc : ∀ {Γ γ : ℝ},\n  0 < Γ → 0 < γ → DifferentiableAt ℝ (QatlibQuantumInformation.Papers.TeleportQD15.gadGaussI Γ γ) (Γ / (2 * γ ^ 2))",
+    "statement_sha256": "088884592c5641f10c0864cff3a0d36dadb9778414da2000f98545589b5c57e7"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.gadGauss_discord_deriv_discontinuity_repaired": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/DephasingTransitionDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.DephasingTransitionDynamics",
+    "note": "**Repaired First-Derivative Discontinuity of `D(t)` at `t_c = Γ / (2 γ²)` (`s004`)**:\nFor every `Γ > 0, γ > 0`, letting `t_c = Γ / (2 γ²)` and `Δ_c = (1/2) exp(-(1/2)(Γ/γ)²)`:\n- `gadGaussD Γ γ` has exact left derivative `dL` on `Set.Icc 0 t_c` and exact right derivative\n  `dR` on `Set.Ici t_c` at `t_c`;\n- Their discontinuity modulus equals\n  `|dR - dL| = (1/2) * Γ * Δ_c * bitLog2 ((1 + 2 * Δ_c) / (1 - 2 * Δ_c))`\n  `= (1 / (2 * Real.log 2)) * Γ * Δ_c * Real.log ((1 + 2 * Δ_c) / (1 - 2 * Δ_c))`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "TeleportQD15",
+        "supplemental": "s004"
+      }
+    ],
+    "statement": "theorem gadGauss_discord_deriv_discontinuity_repaired : ∀ {Γ γ : ℝ},\n  0 < Γ →\n    0 < γ →\n      have t_c := Γ / (2 * γ ^ 2);\n      have Δ_c := 1 / 2 * Real.exp (-(1 / 2) * (Γ / γ) ^ 2);\n      have dI := deriv (QatlibQuantumInformation.Papers.TeleportQD15.gadGaussI Γ γ) t_c;\n      have dL :=\n        dI + 3 / 2 * Γ * Δ_c * QatlibQuantumInformation.Papers.TeleportQD15.bitLog2 ((1 + 2 * Δ_c) / (1 - 2 * Δ_c));\n      have dR := dI + Γ * Δ_c * QatlibQuantumInformation.Papers.TeleportQD15.bitLog2 ((1 + 2 * Δ_c) / (1 - 2 * Δ_c));\n      HasDerivWithinAt (QatlibQuantumInformation.Papers.TeleportQD15.gadGaussD Γ γ) dL (Set.Icc 0 t_c) t_c ∧\n        HasDerivWithinAt (QatlibQuantumInformation.Papers.TeleportQD15.gadGaussD Γ γ) dR (Set.Ici t_c) t_c ∧\n          |dR - dL| =\n              1 / 2 * Γ * Δ_c * QatlibQuantumInformation.Papers.TeleportQD15.bitLog2 ((1 + 2 * Δ_c) / (1 - 2 * Δ_c)) ∧\n            |dR - dL| = 1 / (2 * Real.log 2) * Γ * Δ_c * Real.log ((1 + 2 * Δ_c) / (1 - 2 * Δ_c))",
+    "statement_sha256": "6631b3f7e1dfb9a0035f1f11b5090a5d7c0efbe931e160c42536b4815d269d11"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.gadGauss_entropies_eq_qatlib": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/DephasingTransitionDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.DephasingTransitionDynamics",
+    "note": "Agreement of `gadGaussI`, `gadGaussC`, `gadGaussD` with Qatlib's `qMutualInfo`,\n`classicalCorr`, `quantumDiscord` (in bits) for all `Γ ≥ 0, t ≥ 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "TeleportQD15"
+      }
+    ],
+    "statement": "theorem gadGauss_entropies_eq_qatlib : ∀ {Γ γ t : ℝ} (hΓ : 0 ≤ Γ) (ht : 0 ≤ t),\n  qMutualInfo (QatlibQuantumInformation.Papers.TeleportQD15.gadGaussState Γ γ t hΓ ht) / Real.log 2 =\n      QatlibQuantumInformation.Papers.TeleportQD15.gadGaussI Γ γ t ∧\n    QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorr\n            (QatlibQuantumInformation.Papers.TeleportQD15.gadGaussState Γ γ t hΓ ht) /\n          Real.log 2 =\n        QatlibQuantumInformation.Papers.TeleportQD15.gadGaussC Γ γ t ∧\n      QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord\n            (QatlibQuantumInformation.Papers.TeleportQD15.gadGaussState Γ γ t hΓ ht) /\n          Real.log 2 =\n        QatlibQuantumInformation.Papers.TeleportQD15.gadGaussD Γ γ t",
+    "statement_sha256": "81bdf0deb8e106a3cab8f7f15fd474ee82a051b8c96325b30b20e813560ebb15"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.gadGauss_fidelity_at_tc_and_threshold": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/DephasingTransitionDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.DephasingTransitionDynamics",
+    "note": "**Sec. IV Fidelity at Transition and Entanglement-Enhanced Threshold (p. 4 right col)**:\nAt `t_c = Γ / (2 γ²)`, the teleportation fidelity is state-independent and equals\n`F_min²(t_c) = (1/2)[1 + exp(-(1/2)(Γ/γ)²)]`, which exceeds the classical limit `2/3`\nif and only if `Γ / γ < √(2 ln 3)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "TeleportQD15"
+      }
+    ],
+    "statement": "theorem gadGauss_fidelity_at_tc_and_threshold : ∀ {Γ γ : ℝ} (hΓ : 0 < Γ) (hγ : 0 < γ),\n  let t_c := Γ / (2 * γ ^ 2);\n  have ρ_tc := QatlibQuantumInformation.Papers.TeleportQD15.gadGaussState Γ γ t_c ⋯ ⋯;\n  (∀ (α β : ℂ),\n      Complex.normSq α + Complex.normSq β = 1 →\n        QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity ρ_tc.m α β =\n          1 / 2 * (1 + Real.exp (-(1 / 2) * (Γ / γ) ^ 2))) ∧\n    (1 / 2 * (1 + Real.exp (-(1 / 2) * (Γ / γ) ^ 2)) > 2 / 3 ↔ Γ / γ < √(2 * Real.log 3))",
+    "statement_sha256": "f0598ef27e2c84098eaa8748a76d07e39574b21fa733035c97a6021f28d3adc3"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.gadGauss_transition_regimes": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/DephasingTransitionDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.DephasingTransitionDynamics",
+    "note": "**Sec. IV Transition Time `t_c = Γ / (2 γ²)` (p. 4 right col)**:\nFor `Γ > 0, γ > 0`, setting `t_c = Γ / (2 γ²) > 0`:\n- `0 < t < t_c`: classical decoherence regime `Δ(t) < σ_Φ(t)` (poles hardest to teleport);\n- `t = t_c`: exact transition `Δ(t_c) = σ_Φ(t_c) = (1/2) exp(-(1/2)(Γ/γ)²)`;\n- `t > t_c`: quantum decoherence regime `σ_Φ(t) < Δ(t)` (equator hardest to teleport).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "TeleportQD15"
+      }
+    ],
+    "statement": "theorem gadGauss_transition_regimes : ∀ {Γ γ : ℝ},\n  0 < Γ →\n    0 < γ →\n      have t_c := Γ / (2 * γ ^ 2);\n      0 < t_c ∧\n        (∀ (t : ℝ),\n            0 < t →\n              t < t_c →\n                QatlibQuantumInformation.Papers.TeleportQD15.gadDelta Γ t <\n                  QatlibQuantumInformation.Papers.TeleportQD15.gadGaussSigma Γ γ t) ∧\n          (QatlibQuantumInformation.Papers.TeleportQD15.gadDelta Γ t_c = 1 / 2 * Real.exp (-(1 / 2) * (Γ / γ) ^ 2) ∧\n              QatlibQuantumInformation.Papers.TeleportQD15.gadGaussSigma Γ γ t_c =\n                1 / 2 * Real.exp (-(1 / 2) * (Γ / γ) ^ 2)) ∧\n            ∀ (t : ℝ),\n              t_c < t →\n                QatlibQuantumInformation.Papers.TeleportQD15.gadGaussSigma Γ γ t <\n                  QatlibQuantumInformation.Papers.TeleportQD15.gadDelta Γ t",
+    "statement_sha256": "83822a85e46833d61ffa77af9b4528c03dcad521006fb0736134b66bfef13e1b"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.gadGauss_valid_params": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/DephasingTransitionDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.DephasingTransitionDynamics",
+    "note": "Validity of the evolved Bell-diagonal state `(ρ_Φ(t), ρ_Ψ(t), σ_Φ(t), 0)` for all\n`Γ ≥ 0, γ ≥ 0, t ≥ 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "TeleportQD15"
+      }
+    ],
+    "statement": "theorem gadGauss_valid_params : ∀ {Γ γ t : ℝ},\n  0 ≤ Γ →\n    0 ≤ t →\n      2 *\n            (QatlibQuantumInformation.Papers.TeleportQD15.gadRhoPhi Γ t +\n              QatlibQuantumInformation.Papers.TeleportQD15.gadRhoPsi Γ t) =\n          1 ∧\n        0 ≤\n            QatlibQuantumInformation.Papers.TeleportQD15.gadRhoPhi Γ t +\n              QatlibQuantumInformation.Papers.TeleportQD15.gadGaussSigma Γ γ t ∧\n          0 ≤\n              QatlibQuantumInformation.Papers.TeleportQD15.gadRhoPhi Γ t -\n                QatlibQuantumInformation.Papers.TeleportQD15.gadGaussSigma Γ γ t ∧\n            0 ≤ QatlibQuantumInformation.Papers.TeleportQD15.gadRhoPsi Γ t",
+    "statement_sha256": "3439978857cb4e177c5100f7dad4f3a159a6ad6aa703d06749a53ce7d74f9398"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.gad_infTemp_bellPhiPlus_evolution": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/DephasingTransitionDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.DephasingTransitionDynamics",
+    "note": "**Sec. IV Infinite-temperature GAD evolution of `|Φ⁺⟩`**:\nApplying `DiscordRobust09.gadK (1/2)` independently to qubits `A` and `B` with damping\nprobabilities `p_A = 1 - e^{-Γ_A t}` and `p_B = 1 - e^{-Γ_B t}` (`Γ = Γ_A + Γ_B`) maps\n`|Φ⁺⟩⟨Φ⁺|` to the exact Bell-diagonal state Eq. (4) with\n`Δ(t) = (1/2) e^{-Γ t}`, `σ_Φ(t) = (1/2) e^{-Γ t / 2}`, `σ_Ψ(t) = 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "TeleportQD15"
+      }
+    ],
+    "statement": "theorem gad_infTemp_bellPhiPlus_evolution : ∀ {Γ_A Γ_B t : ℝ},\n  0 ≤ Γ_A →\n    0 ≤ Γ_B →\n      0 ≤ t →\n        have p_A := 1 - Real.exp (-Γ_A * t);\n        have p_B := 1 - Real.exp (-Γ_B * t);\n        have Γ := Γ_A + Γ_B;\n        QatlibQuantumInformation.Papers.TeleportQD15.asymIndepChannel\n            (QatlibQuantumInformation.Papers.DiscordRobust09.gadK (1 / 2) p_A)\n            (QatlibQuantumInformation.Papers.DiscordRobust09.gadK (1 / 2) p_B)\n            QatlibQuantumInformation.Papers.TeleportQD15.bellPhiPlusState.m =\n          QatlibQuantumInformation.Papers.DiscordRobust09.xStateMat ((1 + Real.exp (-Γ * t)) / 4)\n            ((1 - Real.exp (-Γ * t)) / 4) ((1 - Real.exp (-Γ * t)) / 4) ((1 + Real.exp (-Γ * t)) / 4)\n            (1 / 2 * Real.exp (-Γ * t / 2)) 0",
+    "statement_sha256": "3afc12d973e15eb76f9771eefb95861e53bda30c977d7eaf89b7dfcadb3a87ed"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.pauliCorr_max_eq_two_chi": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/BellDiagonalTeleportation.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.BellDiagonalTeleportation",
+    "note": "Key identity connecting Luo's Pauli correlation maximum `max(|c₁|, |c₂|, |c₃|)` to\nRoszak–Cywiński's parameter `χ = max(|Δ|, |σ_Ψ| + |σ_Φ|)`:\n`max(|2(σ_Φ + σ_Ψ)|, |2(σ_Ψ - σ_Φ)|, |2 Δ|) = 2 max(|Δ|, |σ_Ψ| + |σ_Φ|)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TeleportQD15"
+      }
+    ],
+    "statement": "theorem pauliCorr_max_eq_two_chi : ∀ (Δ σ_Φ σ_Ψ : ℝ), max |2 * (σ_Φ + σ_Ψ)| (max |2 * (σ_Ψ - σ_Φ)| |2 * Δ|) = 2 * max |Δ| (|σ_Ψ| + |σ_Φ|)",
+    "statement_sha256": "00f375a1d9f7ca07640387f2ef5589cef0eece9ca46887526b84c5ea335d9c8d"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.printedClassicalStateY_eq11_matrix": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/BellDiagonalTeleportation.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.BellDiagonalTeleportation",
+    "note": "Matrix verification that `printedClassicalStateY` is literally Eq. (11) for `a = y`\n(`|y⟩ = |+i⟩`, `|ȳ⟩ = |-i⟩`), whereas `repairedClassicalStateY` swaps the correlated and\nanti-correlated weights.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "TeleportQD15"
+      }
+    ],
+    "statement": "theorem printedClassicalStateY_eq11_matrix : ∀ (σ_Φ : ℝ) (hσ : |σ_Φ| ≤ 1 / 2),\n  (QatlibQuantumInformation.Papers.TeleportQD15.printedClassicalStateY σ_Φ hσ).m =\n    ↑(1 / 4 + σ_Φ / 2) •\n        (Matrix.kroneckerMap (fun x1 x2 => x1 * x2)\n            (QatlibQuantumInformation.Papers.TeleportQD15.qubitProj\n              QatlibQuantumInformation.Papers.TeleportQD15.ketPlusIA\n              QatlibQuantumInformation.Papers.TeleportQD15.ketPlusIB)\n            (QatlibQuantumInformation.Papers.TeleportQD15.qubitProj\n              QatlibQuantumInformation.Papers.TeleportQD15.ketPlusIA\n              QatlibQuantumInformation.Papers.TeleportQD15.ketPlusIB) +\n          Matrix.kroneckerMap (fun x1 x2 => x1 * x2)\n            (QatlibQuantumInformation.Papers.TeleportQD15.qubitProj\n              QatlibQuantumInformation.Papers.TeleportQD15.ketMinusIA\n              QatlibQuantumInformation.Papers.TeleportQD15.ketMinusIB)\n            (QatlibQuantumInformation.Papers.TeleportQD15.qubitProj\n              QatlibQuantumInformation.Papers.TeleportQD15.ketMinusIA\n              QatlibQuantumInformation.Papers.TeleportQD15.ketMinusIB)) +\n      ↑(1 / 4 - σ_Φ / 2) •\n        (Matrix.kroneckerMap (fun x1 x2 => x1 * x2)\n            (QatlibQuantumInformation.Papers.TeleportQD15.qubitProj\n              QatlibQuantumInformation.Papers.TeleportQD15.ketPlusIA\n              QatlibQuantumInformation.Papers.TeleportQD15.ketPlusIB)\n            (QatlibQuantumInformation.Papers.TeleportQD15.qubitProj\n              QatlibQuantumInformation.Papers.TeleportQD15.ketMinusIA\n              QatlibQuantumInformation.Papers.TeleportQD15.ketMinusIB) +\n          Matrix.kroneckerMap (fun x1 x2 => x1 * x2)\n            (QatlibQuantumInformation.Papers.TeleportQD15.qubitProj\n              QatlibQuantumInformation.Papers.TeleportQD15.ketMinusIA\n              QatlibQuantumInformation.Papers.TeleportQD15.ketMinusIB)\n            (QatlibQuantumInformation.Papers.TeleportQD15.qubitProj\n              QatlibQuantumInformation.Papers.TeleportQD15.ketPlusIA\n              QatlibQuantumInformation.Papers.TeleportQD15.ketPlusIB))",
+    "statement_sha256": "a4b98e01edccafa299de68dd532449c6cbda6d46f50d7a1e6c513c3e5e8f100e"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.pure_gad_stays_classical": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/DephasingTransitionDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.DephasingTransitionDynamics",
+    "note": "**Pure GAD stays in the classical regime (p. 4 bottom-left)**:\nWhen `γ = 0` and `Γ > 0`, `Δ(t) < σ_Φ(t)` for every `t > 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "TeleportQD15"
+      }
+    ],
+    "statement": "theorem pure_gad_stays_classical : ∀ {Γ t : ℝ},\n  0 < Γ →\n    0 < t →\n      QatlibQuantumInformation.Papers.TeleportQD15.gadDelta Γ t <\n        QatlibQuantumInformation.Papers.TeleportQD15.gadGaussSigma Γ 0 t",
+    "statement_sha256": "c9b0b5a650e95161b24a4c6a476dace07111428eb3b7869c8ee8533c89c9fcb9"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.repairedClassicalStateY_properties": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/BellDiagonalTeleportation.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.BellDiagonalTeleportation",
+    "note": "**Repaired Eq. (11) for `a = y` (`s002`)**:\nThe anti-correlated `y`-basis state `repairedClassicalStateY σ_Φ` has zero discord, matches\nthe anti-correlated Pauli-`y` decomposition, teleports `|+i⟩, |-i⟩` with exact fidelity\n`1/2 + σ_Φ`, and shares the exact overlap `1/2` with `|Φ⁺⟩` as `ρ_x(1/2)` and `ρ_z(1/2)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "TeleportQD15",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem repairedClassicalStateY_properties : ∀ {σ_Φ : ℝ} (hσ : |σ_Φ| ≤ 1 / 2),\n  (QatlibQuantumInformation.Papers.TeleportQD15.repairedClassicalStateY σ_Φ hσ).m =\n      ↑(1 / 4 + σ_Φ / 2) •\n          (Matrix.kroneckerMap (fun x1 x2 => x1 * x2)\n              (QatlibQuantumInformation.Papers.TeleportQD15.qubitProj\n                QatlibQuantumInformation.Papers.TeleportQD15.ketPlusIA\n                QatlibQuantumInformation.Papers.TeleportQD15.ketPlusIB)\n              (QatlibQuantumInformation.Papers.TeleportQD15.qubitProj\n                QatlibQuantumInformation.Papers.TeleportQD15.ketMinusIA\n                QatlibQuantumInformation.Papers.TeleportQD15.ketMinusIB) +\n            Matrix.kroneckerMap (fun x1 x2 => x1 * x2)\n              (QatlibQuantumInformation.Papers.TeleportQD15.qubitProj\n                QatlibQuantumInformation.Papers.TeleportQD15.ketMinusIA\n                QatlibQuantumInformation.Papers.TeleportQD15.ketMinusIB)\n              (QatlibQuantumInformation.Papers.TeleportQD15.qubitProj\n                QatlibQuantumInformation.Papers.TeleportQD15.ketPlusIA\n                QatlibQuantumInformation.Papers.TeleportQD15.ketPlusIB)) +\n        ↑(1 / 4 - σ_Φ / 2) •\n          (Matrix.kroneckerMap (fun x1 x2 => x1 * x2)\n              (QatlibQuantumInformation.Papers.TeleportQD15.qubitProj\n                QatlibQuantumInformation.Papers.TeleportQD15.ketPlusIA\n                QatlibQuantumInformation.Papers.TeleportQD15.ketPlusIB)\n              (QatlibQuantumInformation.Papers.TeleportQD15.qubitProj\n                QatlibQuantumInformation.Papers.TeleportQD15.ketPlusIA\n                QatlibQuantumInformation.Papers.TeleportQD15.ketPlusIB) +\n            Matrix.kroneckerMap (fun x1 x2 => x1 * x2)\n              (QatlibQuantumInformation.Papers.TeleportQD15.qubitProj\n                QatlibQuantumInformation.Papers.TeleportQD15.ketMinusIA\n                QatlibQuantumInformation.Papers.TeleportQD15.ketMinusIB)\n              (QatlibQuantumInformation.Papers.TeleportQD15.qubitProj\n                QatlibQuantumInformation.Papers.TeleportQD15.ketMinusIA\n                QatlibQuantumInformation.Papers.TeleportQD15.ketMinusIB)) ∧\n    QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord\n          (QatlibQuantumInformation.Papers.TeleportQD15.repairedClassicalStateY σ_Φ hσ) =\n        0 ∧\n      QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity\n            (QatlibQuantumInformation.Papers.TeleportQD15.repairedClassicalStateY σ_Φ hσ).m\n            QatlibQuantumInformation.Papers.TeleportQD15.ketPlusIA\n            QatlibQuantumInformation.Papers.TeleportQD15.ketPlusIB =\n          1 / 2 + σ_Φ ∧\n        QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity\n              (QatlibQuantumInformation.Papers.TeleportQD15.repairedClassicalStateY σ_Φ hσ).m\n              QatlibQuantumInformation.Papers.TeleportQD15.ketMinusIA\n              QatlibQuantumInformation.Papers.TeleportQD15.ketMinusIB =\n            1 / 2 + σ_Φ ∧\n          (QatlibQuantumInformation.Papers.TeleportQD15.bellPhiPlusState.m *\n                (QatlibQuantumInformation.Papers.TeleportQD15.repairedClassicalStateY (1 / 2)\n                    QatlibQuantumInformation.Papers.TeleportQD15.erratum_eq11_rho_y_wrong_correlation._proof_1).m).trace =\n            1 / 2",
+    "statement_sha256": "69547097748171ca4dd981094483741dd25c4a783704d7972ff800beafb2f10c"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.repaired_general_bellDiag_bestCase_transition": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/BellDiagonalTeleportation.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.BellDiagonalTeleportation",
+    "note": "**Repaired General Bell-Diagonal Correspondence (`s003`)**:\nFor *any* Bell-diagonal state Eq. (4) in the `|Φ⁺⟩`-dominant sector (`Δ ≥ 0`, `σ_Φ ≥ 0`),\nthe **best-case-scenario** teleportation fidelity `F_max² = 1/2 + max(Δ, σ_Φ + |σ_Ψ|)`\nswitches between poles (`|0⟩, |1⟩`) and the optimal equatorial axis (`|±⟩` if `σ_Ψ ≥ 0`,\n`|±i⟩` if `σ_Ψ ≤ 0`) precisely across Eq. (7)'s discord transition plane `|Δ| = |σ_Ψ| + |σ_Φ|`.\nBy contrast, the worst-case fidelity `F_min²` switches across `Δ = σ_Φ - |σ_Ψ|`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "TeleportQD15",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem repaired_general_bellDiag_bestCase_transition : ∀ (ρ_Φ ρ_Ψ σ_Φ σ_Ψ : ℝ),\n  2 * (ρ_Φ + ρ_Ψ) = 1 →\n    0 ≤ ρ_Φ - ρ_Ψ →\n      0 ≤ σ_Φ →\n        (|ρ_Φ - ρ_Ψ| < |σ_Ψ| + |σ_Φ| →\n            1 / 2 + max (ρ_Φ - ρ_Ψ) (σ_Φ + |σ_Ψ|) = 1 / 2 + σ_Φ + |σ_Ψ| ∧\n              QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity\n                  (QatlibQuantumInformation.Papers.DiscordRobust09.xStateMat ρ_Φ ρ_Ψ ρ_Ψ ρ_Φ σ_Φ σ_Ψ)\n                  QatlibQuantumInformation.Papers.TeleportQD15.ket0A\n                  QatlibQuantumInformation.Papers.TeleportQD15.ket0B <\n                max\n                  (QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity\n                    (QatlibQuantumInformation.Papers.DiscordRobust09.xStateMat ρ_Φ ρ_Ψ ρ_Ψ ρ_Φ σ_Φ σ_Ψ)\n                    QatlibQuantumInformation.Papers.TeleportQD15.ketPlusA\n                    QatlibQuantumInformation.Papers.TeleportQD15.ketPlusB)\n                  (QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity\n                    (QatlibQuantumInformation.Papers.DiscordRobust09.xStateMat ρ_Φ ρ_Ψ ρ_Ψ ρ_Φ σ_Φ σ_Ψ)\n                    QatlibQuantumInformation.Papers.TeleportQD15.ketPlusIA\n                    QatlibQuantumInformation.Papers.TeleportQD15.ketPlusIB)) ∧\n          (|σ_Ψ| + |σ_Φ| < |ρ_Φ - ρ_Ψ| →\n            1 / 2 + max (ρ_Φ - ρ_Ψ) (σ_Φ + |σ_Ψ|) = 1 / 2 + (ρ_Φ - ρ_Ψ) ∧\n              max\n                  (QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity\n                    (QatlibQuantumInformation.Papers.DiscordRobust09.xStateMat ρ_Φ ρ_Ψ ρ_Ψ ρ_Φ σ_Φ σ_Ψ)\n                    QatlibQuantumInformation.Papers.TeleportQD15.ketPlusA\n                    QatlibQuantumInformation.Papers.TeleportQD15.ketPlusB)\n                  (QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity\n                    (QatlibQuantumInformation.Papers.DiscordRobust09.xStateMat ρ_Φ ρ_Ψ ρ_Ψ ρ_Φ σ_Φ σ_Ψ)\n                    QatlibQuantumInformation.Papers.TeleportQD15.ketPlusIA\n                    QatlibQuantumInformation.Papers.TeleportQD15.ketPlusIB) <\n                QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity\n                  (QatlibQuantumInformation.Papers.DiscordRobust09.xStateMat ρ_Φ ρ_Ψ ρ_Ψ ρ_Φ σ_Φ σ_Ψ)\n                  QatlibQuantumInformation.Papers.TeleportQD15.ket0A QatlibQuantumInformation.Papers.TeleportQD15.ket0B)",
+    "statement_sha256": "2bdc9f250db9dbb9985ccf68f9012b9854a27975b1e9ae328a530011d36c140a"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.teleportChannel_bellDiagEq4": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/BellDiagonalTeleportation.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.BellDiagonalTeleportation",
+    "note": "**Generalization of Eq. (8)** to arbitrary Bell-diagonal states Eq. (4) (with arbitrary `σ_Ψ`):\nexact `2 × 2` output matrix `ρ_t` for any pure input `|ψ⟩ = α|0⟩ + β|1⟩`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "TeleportQD15"
+      }
+    ],
+    "statement": "theorem teleportChannel_bellDiagEq4 : ∀ (ρ_Φ ρ_Ψ σ_Φ σ_Ψ : ℝ) (α β : ℂ),\n  QatlibQuantumInformation.Papers.TeleportQD15.teleportChannel\n      (QatlibQuantumInformation.Papers.DiscordRobust09.xStateMat ρ_Φ ρ_Ψ ρ_Ψ ρ_Φ σ_Φ σ_Ψ)\n      (QatlibQuantumInformation.Papers.TeleportQD15.qubitProj α β) =\n    ![![2 * ↑ρ_Φ * (α * star α) + 2 * ↑ρ_Ψ * (β * star β), 2 * ↑σ_Φ * (α * star β) + 2 * ↑σ_Ψ * (star α * β)],\n      ![2 * ↑σ_Φ * (star α * β) + 2 * ↑σ_Ψ * (α * star β), 2 * ↑ρ_Ψ * (α * star α) + 2 * ↑ρ_Φ * (β * star β)]]",
+    "statement_sha256": "0c9c757181ad068fc90582897ac9fd6b832e161bc269a2c37bf044deecc00adf"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.teleportChannel_bellDiagEq4_eq8": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/BellDiagonalTeleportation.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.BellDiagonalTeleportation",
+    "note": "**Eq. (8)**: Exact teleported output state `ρ_t` when `σ_Ψ = 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TeleportQD15"
+      }
+    ],
+    "statement": "theorem teleportChannel_bellDiagEq4_eq8 : ∀ (ρ_Φ ρ_Ψ σ_Φ : ℝ) (α β : ℂ),\n  QatlibQuantumInformation.Papers.TeleportQD15.teleportChannel\n      (QatlibQuantumInformation.Papers.DiscordRobust09.xStateMat ρ_Φ ρ_Ψ ρ_Ψ ρ_Φ σ_Φ 0)\n      (QatlibQuantumInformation.Papers.TeleportQD15.qubitProj α β) =\n    ![![2 * ↑ρ_Φ * (α * star α) + 2 * ↑ρ_Ψ * (β * star β), 2 * ↑σ_Φ * (α * star β)],\n      ![2 * ↑σ_Φ * (star α * β), 2 * ↑ρ_Ψ * (α * star α) + 2 * ↑ρ_Φ * (β * star β)]]",
+    "statement_sha256": "365ce08711f07ddb906b4b0e4b7a6a88e5adac6a3747a6fd26a6c131f599d3d2"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.teleportChannel_trace": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/BellDiagonalTeleportation.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.BellDiagonalTeleportation",
+    "note": "Trace preservation of the standard `|Φ⁺⟩` teleportation channel:\n`Tr(T_{ρ_AB}(ρ_in)) = Tr(ρ_AB) · Tr(ρ_in)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TeleportQD15"
+      }
+    ],
+    "statement": "theorem teleportChannel_trace : ∀ (ρ_AB : Matrix (Fin 2 × Fin 2) (Fin 2 × Fin 2) ℂ) (ρ_in : Matrix (Fin 2) (Fin 2) ℂ),\n  (QatlibQuantumInformation.Papers.TeleportQD15.teleportChannel ρ_AB ρ_in).trace = ρ_AB.trace * ρ_in.trace",
+    "statement_sha256": "0e4a9f8211009527479337a01839f02c0e6ab6c80498b91cba30781986720511"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity_bellDiagEq4_avg_eq10": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/BellDiagonalTeleportation.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.BellDiagonalTeleportation",
+    "note": "**Eq. (10)**: Exact Haar / Bloch-sphere average teleportation fidelity\n`(1 / (4π)) ∫₀^π ∫₀^{2π} F²(θ, φ) sin θ dφ dθ = 2 ρ_Φ - (2/3)(Δ - σ_Φ) = 1/2 + (1/3)Δ + (2/3)σ_Φ`\n(holds for arbitrary `σ_Ψ` as the `σ_Ψ(x² - y²)` term integrates to zero), together with\nthe exact classical threshold `F_av² > 2/3 ↔ Δ + 2 σ_Φ > 1/2 ↔ ρ_Φ + σ_Φ > 1/2`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TeleportQD15"
+      }
+    ],
+    "statement": "theorem teleportFidelity_bellDiagEq4_avg_eq10 : ∀ (ρ_Φ ρ_Ψ σ_Φ σ_Ψ : ℝ),\n  2 * (ρ_Φ + ρ_Ψ) = 1 →\n    1 / (4 * Real.pi) *\n          ∫ (θ : ℝ) in 0..Real.pi,\n            (∫ (φ : ℝ) in 0..2 * Real.pi,\n                QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity\n                  (QatlibQuantumInformation.Papers.DiscordRobust09.xStateMat ρ_Φ ρ_Ψ ρ_Ψ ρ_Φ σ_Φ σ_Ψ)\n                  (QatlibQuantumInformation.Papers.TeleportQD15.blochKetAlpha θ)\n                  (QatlibQuantumInformation.Papers.TeleportQD15.blochKetBeta θ φ)) *\n              Real.sin θ =\n        2 * ρ_Φ - 2 / 3 * (ρ_Φ - ρ_Ψ - σ_Φ) ∧\n      (2 * ρ_Φ - 2 / 3 * (ρ_Φ - ρ_Ψ - σ_Φ) > 2 / 3 ↔ ρ_Φ - ρ_Ψ + 2 * σ_Φ > 1 / 2) ∧\n        (2 * ρ_Φ - 2 / 3 * (ρ_Φ - ρ_Ψ - σ_Φ) > 2 / 3 ↔ ρ_Φ + σ_Φ > 1 / 2)",
+    "statement_sha256": "dd4de27a14713a6ccef5ab42898b167c57b790f0f9d4bf96c7edcf0359e6cc7e"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity_bellDiagEq4_bloch": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/BellDiagonalTeleportation.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.BellDiagonalTeleportation",
+    "note": "**General Bloch-sphere teleportation fidelity** for any Bell-diagonal state Eq. (4)\n(with `2(ρ_Φ + ρ_Ψ) = 1` and `Δ = ρ_Φ - ρ_Ψ`):\n`F²(x, y, z) = 1/2 + (σ_Φ + σ_Ψ) x² + (σ_Φ - σ_Ψ) y² + Δ z²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002",
+          "c004"
+        ],
+        "paper_id": "TeleportQD15"
+      }
+    ],
+    "statement": "theorem teleportFidelity_bellDiagEq4_bloch : ∀ (ρ_Φ ρ_Ψ σ_Φ σ_Ψ : ℝ),\n  2 * (ρ_Φ + ρ_Ψ) = 1 →\n    ∀ {α β : ℂ},\n      Complex.normSq α + Complex.normSq β = 1 →\n        QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity\n            (QatlibQuantumInformation.Papers.DiscordRobust09.xStateMat ρ_Φ ρ_Ψ ρ_Ψ ρ_Φ σ_Φ σ_Ψ) α β =\n          1 / 2 + (σ_Φ + σ_Ψ) * QatlibQuantumInformation.Papers.TeleportQD15.blochX α β ^ 2 +\n              (σ_Φ - σ_Ψ) * QatlibQuantumInformation.Papers.TeleportQD15.blochY α β ^ 2 +\n            (ρ_Φ - ρ_Ψ) * QatlibQuantumInformation.Papers.TeleportQD15.blochZ α β ^ 2",
+    "statement_sha256": "415aea917f20c81067da9f2703aeddd201befa850b8e3ca9752ebcfc61483b61"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity_bellDiagEq4_eq9": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/BellDiagonalTeleportation.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.BellDiagonalTeleportation",
+    "note": "**Eq. (9)**: Exact teleportation fidelity for `σ_Ψ = 0`:\n`F²(|ψ⟩) = 2 ρ_Φ - 4 (Δ - σ_Φ) |α|² (1 - |α|²)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TeleportQD15"
+      }
+    ],
+    "statement": "theorem teleportFidelity_bellDiagEq4_eq9 : ∀ (ρ_Φ ρ_Ψ σ_Φ : ℝ),\n  2 * (ρ_Φ + ρ_Ψ) = 1 →\n    ∀ {α β : ℂ},\n      Complex.normSq α + Complex.normSq β = 1 →\n        QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity\n            (QatlibQuantumInformation.Papers.DiscordRobust09.xStateMat ρ_Φ ρ_Ψ ρ_Ψ ρ_Φ σ_Φ 0) α β =\n          2 * ρ_Φ - 4 * (ρ_Φ - ρ_Ψ - σ_Φ) * Complex.normSq α * (1 - Complex.normSq α)",
+    "statement_sha256": "201cc91e3f099ed78ac2b8bd065ee35d37bc4bb2f1ef0079618b3301ada67e73"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity_bellDiagEq4_pauliAxes": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/BellDiagonalTeleportation.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.BellDiagonalTeleportation",
+    "note": "Exact teleportation fidelities on all six Pauli eigenstates for an arbitrary Bell-diagonal\nstate Eq. (4).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002",
+          "c004"
+        ],
+        "paper_id": "TeleportQD15"
+      }
+    ],
+    "statement": "theorem teleportFidelity_bellDiagEq4_pauliAxes : ∀ (ρ_Φ ρ_Ψ σ_Φ σ_Ψ : ℝ),\n  2 * (ρ_Φ + ρ_Ψ) = 1 →\n    QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity\n          (QatlibQuantumInformation.Papers.DiscordRobust09.xStateMat ρ_Φ ρ_Ψ ρ_Ψ ρ_Φ σ_Φ σ_Ψ)\n          QatlibQuantumInformation.Papers.TeleportQD15.ket0A QatlibQuantumInformation.Papers.TeleportQD15.ket0B =\n        1 / 2 + (ρ_Φ - ρ_Ψ) ∧\n      QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity\n            (QatlibQuantumInformation.Papers.DiscordRobust09.xStateMat ρ_Φ ρ_Ψ ρ_Ψ ρ_Φ σ_Φ σ_Ψ)\n            QatlibQuantumInformation.Papers.TeleportQD15.ket1A QatlibQuantumInformation.Papers.TeleportQD15.ket1B =\n          1 / 2 + (ρ_Φ - ρ_Ψ) ∧\n        QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity\n              (QatlibQuantumInformation.Papers.DiscordRobust09.xStateMat ρ_Φ ρ_Ψ ρ_Ψ ρ_Φ σ_Φ σ_Ψ)\n              QatlibQuantumInformation.Papers.TeleportQD15.ketPlusA\n              QatlibQuantumInformation.Papers.TeleportQD15.ketPlusB =\n            1 / 2 + σ_Φ + σ_Ψ ∧\n          QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity\n                (QatlibQuantumInformation.Papers.DiscordRobust09.xStateMat ρ_Φ ρ_Ψ ρ_Ψ ρ_Φ σ_Φ σ_Ψ)\n                QatlibQuantumInformation.Papers.TeleportQD15.ketMinusA\n                QatlibQuantumInformation.Papers.TeleportQD15.ketMinusB =\n              1 / 2 + σ_Φ + σ_Ψ ∧\n            QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity\n                  (QatlibQuantumInformation.Papers.DiscordRobust09.xStateMat ρ_Φ ρ_Ψ ρ_Ψ ρ_Φ σ_Φ σ_Ψ)\n                  QatlibQuantumInformation.Papers.TeleportQD15.ketPlusIA\n                  QatlibQuantumInformation.Papers.TeleportQD15.ketPlusIB =\n                1 / 2 + σ_Φ - σ_Ψ ∧\n              QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity\n                  (QatlibQuantumInformation.Papers.DiscordRobust09.xStateMat ρ_Φ ρ_Ψ ρ_Ψ ρ_Φ σ_Φ σ_Ψ)\n                  QatlibQuantumInformation.Papers.TeleportQD15.ketMinusIA\n                  QatlibQuantumInformation.Papers.TeleportQD15.ketMinusIB =\n                1 / 2 + σ_Φ - σ_Ψ",
+    "statement_sha256": "cdca077a8b24dfd070b08b9eec93eb20262e3ac7df09eb5389e4ad5e9e09d4cf"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity_general_extrema": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/BellDiagonalTeleportation.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.BellDiagonalTeleportation",
+    "note": "Exact Bloch-sphere worst-case and best-case bounds for ANY Bell-diagonal state Eq. (4):\n`1/2 + min(Δ, σ_Φ - |σ_Ψ|) ≤ F²(|ψ⟩) ≤ 1/2 + max(Δ, σ_Φ + |σ_Ψ|)`.\nBoth bounds are attained on the Pauli eigenstates `{|0⟩, |1⟩, |±⟩, |±i⟩}`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "TeleportQD15"
+      }
+    ],
+    "statement": "theorem teleportFidelity_general_extrema : ∀ (ρ_Φ ρ_Ψ σ_Φ σ_Ψ : ℝ),\n  2 * (ρ_Φ + ρ_Ψ) = 1 →\n    ∀ (α β : ℂ),\n      Complex.normSq α + Complex.normSq β = 1 →\n        1 / 2 + min (ρ_Φ - ρ_Ψ) (σ_Φ - |σ_Ψ|) ≤\n            QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity\n              (QatlibQuantumInformation.Papers.DiscordRobust09.xStateMat ρ_Φ ρ_Ψ ρ_Ψ ρ_Φ σ_Φ σ_Ψ) α β ∧\n          QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity\n              (QatlibQuantumInformation.Papers.DiscordRobust09.xStateMat ρ_Φ ρ_Ψ ρ_Ψ ρ_Φ σ_Φ σ_Ψ) α β ≤\n            1 / 2 + max (ρ_Φ - ρ_Ψ) (σ_Φ + |σ_Ψ|)",
+    "statement_sha256": "9da29beda15d27ebf7165ca2e3535442ca0d4b00f1e4b3c236f60ddd797e481f"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity_sigmaPsiZero_extrema": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/BellDiagonalTeleportation.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.BellDiagonalTeleportation",
+    "note": "**Sec. III Extremal Fidelities for `σ_Ψ = 0` (p. 3)**:\nFor any `σ_Ψ = 0` Bell-diagonal state Eq. (4):\n- Every pure qubit state satisfies `1/2 + min(Δ, σ_Φ) ≤ F²(|ψ⟩) ≤ 1/2 + max(Δ, σ_Φ)`;\n- Poles `|0⟩, |1⟩` attain `1/2 + Δ` and equator states attain `1/2 + σ_Φ`;\n- At `Δ = σ_Φ`, `F²(|ψ⟩) = 1/2 + Δ` is state-independent and exceeds `2/3` iff `Δ > 1/6`;\n- On the zero-discord line `σ_Φ = 0` (with `Δ ≥ 0`), `F_min² = 1/2`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TeleportQD15"
+      }
+    ],
+    "statement": "theorem teleportFidelity_sigmaPsiZero_extrema : ∀ (ρ_Φ ρ_Ψ σ_Φ : ℝ),\n  2 * (ρ_Φ + ρ_Ψ) = 1 →\n    (∀ (α β : ℂ),\n        Complex.normSq α + Complex.normSq β = 1 →\n          1 / 2 + min (ρ_Φ - ρ_Ψ) σ_Φ ≤\n              QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity\n                (QatlibQuantumInformation.Papers.DiscordRobust09.xStateMat ρ_Φ ρ_Ψ ρ_Ψ ρ_Φ σ_Φ 0) α β ∧\n            QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity\n                (QatlibQuantumInformation.Papers.DiscordRobust09.xStateMat ρ_Φ ρ_Ψ ρ_Ψ ρ_Φ σ_Φ 0) α β ≤\n              1 / 2 + max (ρ_Φ - ρ_Ψ) σ_Φ) ∧\n      (ρ_Φ - ρ_Ψ = σ_Φ →\n          (∀ (α β : ℂ),\n              Complex.normSq α + Complex.normSq β = 1 →\n                QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity\n                    (QatlibQuantumInformation.Papers.DiscordRobust09.xStateMat ρ_Φ ρ_Ψ ρ_Ψ ρ_Φ σ_Φ 0) α β =\n                  1 / 2 + (ρ_Φ - ρ_Ψ)) ∧\n            (1 / 2 + (ρ_Φ - ρ_Ψ) > 2 / 3 ↔ ρ_Φ - ρ_Ψ > 1 / 6)) ∧\n        (0 ≤ ρ_Φ - ρ_Ψ → σ_Φ = 0 → 1 / 2 + min (ρ_Φ - ρ_Ψ) σ_Φ = 1 / 2)",
+    "statement_sha256": "b12aff5cca5b892de46531a9e2c7224f3bd80dcff673852c05eb4a6440318f7d"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity_sigmaPsiZero_regime_correspondence": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/BellDiagonalTeleportation.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.BellDiagonalTeleportation",
+    "note": "**Sec. III Exact Regime Correspondence for `σ_Ψ = 0`, `Δ, σ_Φ ≥ 0`**:\nIn the `|Φ⁺⟩`-decoherence sector (`σ_Ψ = 0`, `Δ ≥ 0`, `σ_Φ ≥ 0`):\n- Classical regime (`|Δ| < |σ_Φ|`): poles `|0⟩, |1⟩` are strictly hardest (`1/2 + Δ`) and\n  equator states `|±⟩, |±i⟩` are strictly easiest (`1/2 + σ_Φ`);\n- Quantum regime (`|Δ| > |σ_Φ|`): equator states are strictly hardest (`1/2 + σ_Φ`) and\n  poles are strictly easiest (`1/2 + Δ`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TeleportQD15"
+      }
+    ],
+    "statement": "theorem teleportFidelity_sigmaPsiZero_regime_correspondence : ∀ (ρ_Φ ρ_Ψ σ_Φ : ℝ),\n  2 * (ρ_Φ + ρ_Ψ) = 1 →\n    0 ≤ ρ_Φ - ρ_Ψ →\n      0 ≤ σ_Φ →\n        (|ρ_Φ - ρ_Ψ| < |σ_Φ| →\n            QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity\n                  (QatlibQuantumInformation.Papers.DiscordRobust09.xStateMat ρ_Φ ρ_Ψ ρ_Ψ ρ_Φ σ_Φ 0)\n                  QatlibQuantumInformation.Papers.TeleportQD15.ket0A\n                  QatlibQuantumInformation.Papers.TeleportQD15.ket0B <\n                QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity\n                  (QatlibQuantumInformation.Papers.DiscordRobust09.xStateMat ρ_Φ ρ_Ψ ρ_Ψ ρ_Φ σ_Φ 0)\n                  QatlibQuantumInformation.Papers.TeleportQD15.ketPlusA\n                  QatlibQuantumInformation.Papers.TeleportQD15.ketPlusB ∧\n              1 / 2 + min (ρ_Φ - ρ_Ψ) σ_Φ = 1 / 2 + (ρ_Φ - ρ_Ψ)) ∧\n          (|σ_Φ| < |ρ_Φ - ρ_Ψ| →\n            QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity\n                  (QatlibQuantumInformation.Papers.DiscordRobust09.xStateMat ρ_Φ ρ_Ψ ρ_Ψ ρ_Φ σ_Φ 0)\n                  QatlibQuantumInformation.Papers.TeleportQD15.ketPlusA\n                  QatlibQuantumInformation.Papers.TeleportQD15.ketPlusB <\n                QatlibQuantumInformation.Papers.TeleportQD15.teleportFidelity\n                  (QatlibQuantumInformation.Papers.DiscordRobust09.xStateMat ρ_Φ ρ_Ψ ρ_Ψ ρ_Φ σ_Φ 0)\n                  QatlibQuantumInformation.Papers.TeleportQD15.ket0A\n                  QatlibQuantumInformation.Papers.TeleportQD15.ket0B ∧\n              1 / 2 + min (ρ_Φ - ρ_Ψ) σ_Φ = 1 / 2 + σ_Φ)",
+    "statement_sha256": "007d1037b3b176a25003701599b51ad600067b57e4bcd02012b29165431737d7"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.xLog2_eq_mul_bitLog2": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/BellDiagonalTeleportation.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.BellDiagonalTeleportation",
+    "note": "theorem xLog2_eq_mul_bitLog2 : ∀ (x : ℝ),\n  QatlibQuantumInformation.Papers.TeleportQD15.xLog2 x = x * QatlibQuantumInformation.Papers.TeleportQD15.bitLog2 x",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TeleportQD15"
+      }
+    ],
+    "statement": "theorem xLog2_eq_mul_bitLog2 : ∀ (x : ℝ),\n  QatlibQuantumInformation.Papers.TeleportQD15.xLog2 x = x * QatlibQuantumInformation.Papers.TeleportQD15.bitLog2 x",
+    "statement_sha256": "528f0c0b118190d8826796a81ac712cc7a80264a45aff7b13eea8b570894487a"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.xLog2_one": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/BellDiagonalTeleportation.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.BellDiagonalTeleportation",
+    "note": "theorem xLog2_one : QatlibQuantumInformation.Papers.TeleportQD15.xLog2 1 = 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TeleportQD15"
+      }
+    ],
+    "statement": "theorem xLog2_one : QatlibQuantumInformation.Papers.TeleportQD15.xLog2 1 = 0",
+    "statement_sha256": "a7388ebb281c125590bbc57f5e55b652bece5cf53deda851263c4383fb2f9ab4"
+  },
+  "QatlibQuantumInformation.Papers.TeleportQD15.xLog2_zero": {
+    "file": "QatlibQuantumInformation/Papers/TeleportQD15/BellDiagonalTeleportation.lean",
+    "module": "QatlibQuantumInformation.Papers.TeleportQD15.BellDiagonalTeleportation",
+    "note": "theorem xLog2_zero : QatlibQuantumInformation.Papers.TeleportQD15.xLog2 0 = 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TeleportQD15"
+      }
+    ],
+    "statement": "theorem xLog2_zero : QatlibQuantumInformation.Papers.TeleportQD15.xLog2 0 = 0",
+    "statement_sha256": "c0b49de0edcf5e4f09a04d2297d2ac6f0c798578e2b7873c0a891996cc5f1ec1"
+  },
   "QatlibQuantumInformation.Papers.ThermoFlowUR24.appendixB_sum_variance_bounds": {
     "file": "QatlibQuantumInformation/Papers/ThermoFlowUR24/EnergyFlowUR.lean",
     "module": "QatlibQuantumInformation.Papers.ThermoFlowUR24.EnergyFlowUR",

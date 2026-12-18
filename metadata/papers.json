@@ -1497,6 +1497,25 @@
     "title": "Asymmetric One-Sided Semi-Device-Independent Steerability of Quantum Discordant States",
     "year": "2023"
   },
+  "TeleportQD15": {
+    "arxiv_id": "1505.05741",
+    "authors": [
+      "Katarzyna Roszak",
+      "Łukasz Cywiński"
+    ],
+    "cited_by": [],
+    "claims": 5,
+    "doi": "10.1209/0295-5075/112/10002",
+    "file": "metadata/papers/TeleportQD15.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.TeleportQD15.BellDiagonalTeleportation",
+      "QatlibQuantumInformation.Papers.TeleportQD15.DephasingTransitionDynamics"
+    ],
+    "supplemental_results": 4,
+    "theorems": 42,
+    "title": "The relation between the quantum discord and quantum teleportation: the physical interpretation of the transition point between different quantum discord decay regimes",
+    "year": "2015"
+  },
   "ThermoFlowUR24": {
     "arxiv_id": "2406.11974",
     "authors": [
