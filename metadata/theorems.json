@@ -29748,6 +29748,781 @@
     "statement": "theorem symXState_quantumDiscord_le_min_D1_D2 : ∀ (a b d w z : ℝ) (ha : 0 ≤ a) (hb : 0 ≤ b) (hd : 0 ≤ d) (htr : a + 2 * b + d = 1) (hw : w ^ 2 ≤ a * d)\n  (hz : z ^ 2 ≤ b * b),\n  QatlibQuantumInformation.Papers.DiscordUpper12.D_bit\n      (QatlibQuantumInformation.Papers.NonMarkQD10.symXState a b d w z ha hb hd htr hw hz) ≤\n    min (QatlibQuantumInformation.Papers.NonMarkQD10.paperD1 a b d w z ha hb hd htr hw hz)\n      (QatlibQuantumInformation.Papers.NonMarkQD10.paperD2 a b d w z ha hb hd htr hw hz)",
     "statement_sha256": "5424b7258dd463cc3d68259f093c001a16e78cf72c14b91fdee1990f4e0cc19c"
   },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.HEps0_sqrt_strictMono_and_convex": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/ExactNonXDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.ExactNonXDiscord",
+    "note": "Core analytical lemma (underlying Lemma 2.2, Theorem 2.1, and Theorem 2.4):\n`t ↦ H_{ε=0}(√t)` is continuous, strictly increasing, and convex on `[0, 1]`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002",
+          "c003",
+          "c005",
+          "c007"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem HEps0_sqrt_strictMono_and_convex : StrictMonoOn (fun t => QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 √t) (Set.Icc 0 1) ∧\n  ConvexOn ℝ (Set.Icc 0 1) fun t => QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 √t",
+    "statement_sha256": "fb796d084f0d73d08373ea94125d8216a3b06b12e0e8c7e19f4c9fa7df81c044"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.HEps_abs": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/ExactNonXDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.ExactNonXDiscord",
+    "note": "theorem HEps_abs : ∀ (ε x : ℝ),\n  QatlibQuantumInformation.Papers.NonXStateQD20.HEps ε |x| = QatlibQuantumInformation.Papers.NonXStateQD20.HEps ε x",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem HEps_abs : ∀ (ε x : ℝ),\n  QatlibQuantumInformation.Papers.NonXStateQD20.HEps ε |x| = QatlibQuantumInformation.Papers.NonXStateQD20.HEps ε x",
+    "statement_sha256": "25f65e1c89e4bba2ae836476f712d349059ab1672268b036c0cbe34fbda15cff"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.HEps_eq_logb": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/ExactNonXDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.ExactNonXDiscord",
+    "note": "theorem HEps_eq_logb : ∀ (ε x : ℝ),\n  QatlibQuantumInformation.Papers.NonXStateQD20.HEps ε x =\n    1 / 2 * (1 + ε + x) * Real.logb 2 (1 + ε + x) + 1 / 2 * (1 + ε - x) * Real.logb 2 (1 + ε - x)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem HEps_eq_logb : ∀ (ε x : ℝ),\n  QatlibQuantumInformation.Papers.NonXStateQD20.HEps ε x =\n    1 / 2 * (1 + ε + x) * Real.logb 2 (1 + ε + x) + 1 / 2 * (1 + ε - x) * Real.logb 2 (1 + ε - x)",
+    "statement_sha256": "752fa8c75a5080dd00dd708515abc58a70b15e339d8740931cdf752f39496cf0"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.HEps_neg": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/ExactNonXDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.ExactNonXDiscord",
+    "note": "theorem HEps_neg : ∀ (ε x : ℝ),\n  QatlibQuantumInformation.Papers.NonXStateQD20.HEps ε (-x) = QatlibQuantumInformation.Papers.NonXStateQD20.HEps ε x",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem HEps_neg : ∀ (ε x : ℝ),\n  QatlibQuantumInformation.Papers.NonXStateQD20.HEps ε (-x) = QatlibQuantumInformation.Papers.NonXStateQD20.HEps ε x",
+    "statement_sha256": "b97f8f456fe25ad42429e15fc1c2267335f7cd165328abc35dbb5d47f328b6b5"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.HEps_symm_sum": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/ExactNonXDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.ExactNonXDiscord",
+    "note": "theorem HEps_symm_sum : ∀ (u c : ℝ),\n  QatlibQuantumInformation.Papers.NonXStateQD20.HEps u c + QatlibQuantumInformation.Papers.NonXStateQD20.HEps (-u) c =\n    QatlibQuantumInformation.Papers.NonXStateQD20.HEps c u + QatlibQuantumInformation.Papers.NonXStateQD20.HEps (-c) u",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002",
+          "c005"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem HEps_symm_sum : ∀ (u c : ℝ),\n  QatlibQuantumInformation.Papers.NonXStateQD20.HEps u c + QatlibQuantumInformation.Papers.NonXStateQD20.HEps (-u) c =\n    QatlibQuantumInformation.Papers.NonXStateQD20.HEps c u + QatlibQuantumInformation.Papers.NonXStateQD20.HEps (-c) u",
+    "statement_sha256": "c56d3bd50d18de5a3104592494a1e662e38870b237f64078dbc09aa442dab37a"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.HEps_zero_one": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/ExactNonXDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.ExactNonXDiscord",
+    "note": "theorem HEps_zero_one : QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 1 = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem HEps_zero_one : QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 1 = 1",
+    "statement_sha256": "3e575b40a64546c0fa31317e27b2ae5bff3f7dca4e1ea369210ea1bdbe27092b"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.HEps_zero_zero": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/ExactNonXDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.ExactNonXDiscord",
+    "note": "theorem HEps_zero_zero : QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 0 = 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem HEps_zero_zero : QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 0 = 0",
+    "statement_sha256": "e62f8f76faed45670cc5d9bf2599fb11d05c5b8425df21ac740334b5a7a481d5"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.Sᵥₙ_fin2x2_eq_of_charpoly": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/ExactNonXDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.ExactNonXDiscord",
+    "note": "Universal spectrum and von Neumann entropy lemma from a factored `4×4` characteristic\npolynomial on `Fin 2 × Fin 2`:\nif `ρ.m.charpoly = ∏_{k=1}^4 (X - C λ_k)`, then every `λ_k ≥ 0` and\n`Sᵥₙ ρ = ∑_{k=1}^4 negMulLog λ_k`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002",
+          "c003",
+          "c005",
+          "c007"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem Sᵥₙ_fin2x2_eq_of_charpoly : ∀ (ρ : MState (Fin 2 × Fin 2)) (l₁ l₂ l₃ l₄ : ℝ),\n  ρ.m.charpoly =\n      (Polynomial.X - Polynomial.C ↑l₁) * (Polynomial.X - Polynomial.C ↑l₂) * (Polynomial.X - Polynomial.C ↑l₃) *\n        (Polynomial.X - Polynomial.C ↑l₄) →\n    0 ≤ l₁ ∧ 0 ≤ l₂ ∧ 0 ≤ l₃ ∧ 0 ≤ l₄ ∧ Sᵥₙ ρ = l₁.negMulLog + l₂.negMulLog + l₃.negMulLog + l₄.negMulLog",
+    "statement_sha256": "230273125ead841bfa8c46b7d2de5464c44fbd5537e1e3c7390fa982acdcb429"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.binEntNat_div_log2_eq_one_sub_HEps": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/ExactNonXDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.ExactNonXDiscord",
+    "note": "Helper: `binEntNat((1 + x)/2) / ln 2 = 1 - HEps 0 x` for `x ∈ [-1, 1]`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem binEntNat_div_log2_eq_one_sub_HEps : ∀ (x : ℝ),\n  -1 ≤ x →\n    x ≤ 1 →\n      QatlibQuantumInformation.Papers.DiscordRobust09.binEntNat ((1 + x) / 2) / Real.log 2 =\n        1 - QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 x",
+    "statement_sha256": "0f02a496f7d1b8916e2f66dac211119724e1c5a3acae76b73432d850d958c3dc"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.blochProjPOVM_mats_one": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/ExactNonXDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.ExactNonXDiscord",
+    "note": "theorem blochProjPOVM_mats_one : ∀ (z : Fin 3 → ℝ) (hz : QatlibQuantumInformation.Papers.NonXStateQD20.vecNormSq z = 1),\n  ↑((QatlibQuantumInformation.Papers.NonXStateQD20.blochProjPOVM z hz).mats 1) =\n    ↑1 • QatlibQuantumInformation.Papers.NonXStateQD20.blochQubitMat fun i => -z i",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem blochProjPOVM_mats_one : ∀ (z : Fin 3 → ℝ) (hz : QatlibQuantumInformation.Papers.NonXStateQD20.vecNormSq z = 1),\n  ↑((QatlibQuantumInformation.Papers.NonXStateQD20.blochProjPOVM z hz).mats 1) =\n    ↑1 • QatlibQuantumInformation.Papers.NonXStateQD20.blochQubitMat fun i => -z i",
+    "statement_sha256": "7f6e8a66b74a61615edda6c4a8defea0c54a1f7e579890539155fc8049ec3b41"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.blochProjPOVM_mats_zero": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/ExactNonXDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.ExactNonXDiscord",
+    "note": "theorem blochProjPOVM_mats_zero : ∀ (z : Fin 3 → ℝ) (hz : QatlibQuantumInformation.Papers.NonXStateQD20.vecNormSq z = 1),\n  ↑((QatlibQuantumInformation.Papers.NonXStateQD20.blochProjPOVM z hz).mats 0) =\n    ↑1 • QatlibQuantumInformation.Papers.NonXStateQD20.blochQubitMat z",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem blochProjPOVM_mats_zero : ∀ (z : Fin 3 → ℝ) (hz : QatlibQuantumInformation.Papers.NonXStateQD20.vecNormSq z = 1),\n  ↑((QatlibQuantumInformation.Papers.NonXStateQD20.blochProjPOVM z hz).mats 0) =\n    ↑1 • QatlibQuantumInformation.Papers.NonXStateQD20.blochQubitMat z",
+    "statement_sha256": "ab60ac25e1baf0f860af98dafa442be3a5e163a7539d6af80033d2525f6adb6a"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.blochQubitMat_det": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/ExactNonXDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.ExactNonXDiscord",
+    "note": "theorem blochQubitMat_det : ∀ (v : Fin 3 → ℝ),\n  (QatlibQuantumInformation.Papers.NonXStateQD20.blochQubitMat v).det.re =\n    (1 - QatlibQuantumInformation.Papers.NonXStateQD20.vecNormSq v) / 4",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem blochQubitMat_det : ∀ (v : Fin 3 → ℝ),\n  (QatlibQuantumInformation.Papers.NonXStateQD20.blochQubitMat v).det.re =\n    (1 - QatlibQuantumInformation.Papers.NonXStateQD20.vecNormSq v) / 4",
+    "statement_sha256": "1316dffd2967ae53e938ef0caca95f1c0904a9ac7dd9e9695a89e63e38b17d47"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.blochQubit_S_bit": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/ExactNonXDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.ExactNonXDiscord",
+    "note": "theorem blochQubit_S_bit : ∀ (σ : MState (Fin 2)) (v : Fin 3 → ℝ),\n  σ.m = QatlibQuantumInformation.Papers.NonXStateQD20.blochQubitMat v →\n    QatlibQuantumInformation.Papers.NonXStateQD20.vecNormSq v ≤ 1 →\n      QatlibQuantumInformation.Papers.DiscordUpper12.S_bit σ =\n        1 -\n          QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 (QatlibQuantumInformation.Papers.NonXStateQD20.vecNorm v)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem blochQubit_S_bit : ∀ (σ : MState (Fin 2)) (v : Fin 3 → ℝ),\n  σ.m = QatlibQuantumInformation.Papers.NonXStateQD20.blochQubitMat v →\n    QatlibQuantumInformation.Papers.NonXStateQD20.vecNormSq v ≤ 1 →\n      QatlibQuantumInformation.Papers.DiscordUpper12.S_bit σ =\n        1 -\n          QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 (QatlibQuantumInformation.Papers.NonXStateQD20.vecNorm v)",
+    "statement_sha256": "cf7c2d9fe5e2e8dcc27ae5dbd11f3fbef7e3eb0eb6fd9f7ee8297a6b642b00f3"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.charpoly_fin4_expand": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/ExactNonXDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.ExactNonXDiscord",
+    "note": "Reindexed `4×4` determinant expansion for `charpoly` on `Fin 4`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002",
+          "c003",
+          "c005",
+          "c007"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem charpoly_fin4_expand : ∀ (A : Matrix (Fin 4) (Fin 4) ℂ),\n  A.charpoly =\n    (Polynomial.X - Polynomial.C (A 0 0)) *\n            ((Polynomial.X - Polynomial.C (A 1 1)) *\n                  ((Polynomial.X - Polynomial.C (A 2 2)) * (Polynomial.X - Polynomial.C (A 3 3)) -\n                    -Polynomial.C (A 2 3) * -Polynomial.C (A 3 2)) -\n                -Polynomial.C (A 1 2) *\n                  (-Polynomial.C (A 2 1) * (Polynomial.X - Polynomial.C (A 3 3)) -\n                    -Polynomial.C (A 2 3) * -Polynomial.C (A 3 1)) +\n              -Polynomial.C (A 1 3) *\n                (-Polynomial.C (A 2 1) * -Polynomial.C (A 3 2) -\n                  (Polynomial.X - Polynomial.C (A 2 2)) * -Polynomial.C (A 3 1))) -\n          -Polynomial.C (A 0 1) *\n            (-Polynomial.C (A 1 0) *\n                  ((Polynomial.X - Polynomial.C (A 2 2)) * (Polynomial.X - Polynomial.C (A 3 3)) -\n                    -Polynomial.C (A 2 3) * -Polynomial.C (A 3 2)) -\n                -Polynomial.C (A 1 2) *\n                  (-Polynomial.C (A 2 0) * (Polynomial.X - Polynomial.C (A 3 3)) -\n                    -Polynomial.C (A 2 3) * -Polynomial.C (A 3 0)) +\n              -Polynomial.C (A 1 3) *\n                (-Polynomial.C (A 2 0) * -Polynomial.C (A 3 2) -\n                  (Polynomial.X - Polynomial.C (A 2 2)) * -Polynomial.C (A 3 0))) +\n        -Polynomial.C (A 0 2) *\n          (-Polynomial.C (A 1 0) *\n                (-Polynomial.C (A 2 1) * (Polynomial.X - Polynomial.C (A 3 3)) -\n                  -Polynomial.C (A 2 3) * -Polynomial.C (A 3 1)) -\n              (Polynomial.X - Polynomial.C (A 1 1)) *\n                (-Polynomial.C (A 2 0) * (Polynomial.X - Polynomial.C (A 3 3)) -\n                  -Polynomial.C (A 2 3) * -Polynomial.C (A 3 0)) +\n            -Polynomial.C (A 1 3) *\n              (-Polynomial.C (A 2 0) * -Polynomial.C (A 3 1) - -Polynomial.C (A 2 1) * -Polynomial.C (A 3 0))) -\n      -Polynomial.C (A 0 3) *\n        (-Polynomial.C (A 1 0) *\n              (-Polynomial.C (A 2 1) * -Polynomial.C (A 3 2) -\n                (Polynomial.X - Polynomial.C (A 2 2)) * -Polynomial.C (A 3 1)) -\n            (Polynomial.X - Polynomial.C (A 1 1)) *\n              (-Polynomial.C (A 2 0) * -Polynomial.C (A 3 2) -\n                (Polynomial.X - Polynomial.C (A 2 2)) * -Polynomial.C (A 3 0)) +\n          -Polynomial.C (A 1 2) *\n            (-Polynomial.C (A 2 0) * -Polynomial.C (A 3 1) - -Polynomial.C (A 2 1) * -Polynomial.C (A 3 0)))",
+    "statement_sha256": "53464fdb4feb6365f2ec6b8ff2f11ca10659deffc9cb2fea482d338e728bc762"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.classicalCorr_ge_povmHolevo": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/ExactNonXDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.ExactNonXDiscord",
+    "note": "theorem classicalCorr_ge_povmHolevo : ∀ {dA dB X : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  [inst_4 : Fintype X] [DecidableEq X] [Nonempty X] (ρ : MState (dA × dB)) (Λ : POVM X dB),\n  QatlibQuantumInformation.Papers.DiscordUpper12.povmHolevo ρ Λ ≤\n    QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorr ρ",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem classicalCorr_ge_povmHolevo : ∀ {dA dB X : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  [inst_4 : Fintype X] [DecidableEq X] [Nonempty X] (ρ : MState (dA × dB)) (Λ : POVM X dB),\n  QatlibQuantumInformation.Papers.DiscordUpper12.povmHolevo ρ Λ ≤\n    QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorr ρ",
+    "statement_sha256": "0e1390415214f8263578756625db072ae87649ed65b9a210985c3ab643997a0e"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.classicalCorr_le_of_forall_povmHolevo_le": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/ExactNonXDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.ExactNonXDiscord",
+    "note": "theorem classicalCorr_le_of_forall_povmHolevo_le : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  [Nonempty dB] (ρ : MState (dA × dB)) {c : ℝ},\n  (∀ (n : ℕ+) (Λ : POVM (Fin ↑n) dB), QatlibQuantumInformation.Papers.DiscordUpper12.povmHolevo ρ Λ ≤ c) →\n    QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorr ρ ≤ c",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem classicalCorr_le_of_forall_povmHolevo_le : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  [Nonempty dB] (ρ : MState (dA × dB)) {c : ℝ},\n  (∀ (n : ℕ+) (Λ : POVM (Fin ↑n) dB), QatlibQuantumInformation.Papers.DiscordUpper12.povmHolevo ρ Λ ≤ c) →\n    QatlibQuantumInformation.Papers.DiscordUpper12.classicalCorr ρ ≤ c",
+    "statement_sha256": "715312a4d2e77ebfcd942c48ee37a097eb1601e446549ecaa7ab461acadf8aa6"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.eq222_exact_discord": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/ExactNonXDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.ExactNonXDiscord",
+    "note": "**Eq. (2.22) (p. 6)**: For `r = 0` and `c₁ = c₂ = c₃ = c`, the exact **general-POVM**\n(and projective) quantum discord is:\n`D_bit ρ = (1/2) H_{-c}(√(4 c² + |s|²)) - (1/2) H_{-c}(|s|)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem eq222_exact_discord : ∀ (s : Fin 3 → ℝ) (c : ℝ) (hpsd : (QatlibQuantumInformation.Papers.NonXStateQD20.nonXMat 0 s fun x => c).PosSemidef),\n  have ρ := QatlibQuantumInformation.Papers.NonXStateQD20.nonXState 0 s (fun x => c) hpsd;\n  QatlibQuantumInformation.Papers.DiscordUpper12.D_bit ρ =\n    1 / 2 *\n        QatlibQuantumInformation.Papers.NonXStateQD20.HEps (-c)\n          √(4 * c ^ 2 + QatlibQuantumInformation.Papers.NonXStateQD20.vecNormSq s) -\n      1 / 2 *\n        QatlibQuantumInformation.Papers.NonXStateQD20.HEps (-c)\n          (QatlibQuantumInformation.Papers.NonXStateQD20.vecNorm s)",
+    "statement_sha256": "649b39efa94488806425235c46f252ec0bb7670a75a3241fa45ad705374562ad"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.erratum_eq212_sup_typo": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/ExactNonXDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.ExactNonXDiscord",
+    "note": "**Confirmed typographical erratum `e005` (Sec. 2, Eq. (2.12), p. 4)**:\nEq. (2.12) writes `C(ρ) = S(ρ^a) - sup {∑ p_k S(ρ_k)}` instead of `S(ρ^a) - inf {∑ p_k S(ρ_k)}`.\nOn the maximally correlated classical state `r = s = 0, c = (0, 0, 1)` (`ρ = (|00⟩⟨00| + |11⟩⟨11|)/2`),\nthe `z`-basis measurement has `∑ p_k S(ρ_k) = 0` (`inf = 0`, giving true `C(ρ) = 1`), while the\n`x`-basis measurement has `∑ p_k S(ρ_k) = 1` (`sup = 1`, giving `S(ρ^a) - sup = 0 ≠ 1`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem erratum_eq212_sup_typo : have r := 0;\nhave s := 0;\nhave c := ![0, 0, 1];\n∃ (hpsd : (QatlibQuantumInformation.Papers.NonXStateQD20.nonXMat r s c).PosSemidef),\n  have ρ := QatlibQuantumInformation.Papers.NonXStateQD20.nonXState r s c hpsd;\n  let ez := ![0, 0, 1];\n  let ex := ![1, 0, 0];\n  (∑ k,\n          ↑((QatlibQuantumInformation.Papers.DiscordUpper12.povmOutcomeProb ρ\n                  (QatlibQuantumInformation.Papers.NonXStateQD20.blochProjPOVM ez\n                    QatlibQuantumInformation.Papers.NonXStateQD20.erratum_eq212_sup_typo._proof_1))\n                k) *\n            Sᵥₙ\n              (QatlibQuantumInformation.Papers.DiscordUpper12.postState ρ\n                (QatlibQuantumInformation.Papers.NonXStateQD20.blochProjPOVM ez\n                  QatlibQuantumInformation.Papers.NonXStateQD20.erratum_eq212_sup_typo._proof_1)\n                k)) /\n        Real.log 2 =\n      0 ∧\n    (∑ k,\n            ↑((QatlibQuantumInformation.Papers.DiscordUpper12.povmOutcomeProb ρ\n                    (QatlibQuantumInformation.Papers.NonXStateQD20.blochProjPOVM ex\n                      QatlibQuantumInformation.Papers.NonXStateQD20.erratum_eq212_sup_typo._proof_2))\n                  k) *\n              Sᵥₙ\n                (QatlibQuantumInformation.Papers.DiscordUpper12.postState ρ\n                  (QatlibQuantumInformation.Papers.NonXStateQD20.blochProjPOVM ex\n                    QatlibQuantumInformation.Papers.NonXStateQD20.erratum_eq212_sup_typo._proof_2)\n                  k)) /\n          Real.log 2 =\n        1 ∧\n      QatlibQuantumInformation.Papers.DiscordUpper12.S_bit ρ.traceRight - 0 = 1 ∧\n        QatlibQuantumInformation.Papers.DiscordUpper12.S_bit ρ.traceRight - 1 = 0",
+    "statement_sha256": "0a4a6c5dc1b37f4c216e04e3bf0b39fa2b9c1ea38a990e986d94082a83a1fc71"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.erratum_eq310_missing_s_entropy": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/PhaseDampingDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.PhaseDampingDynamics",
+    "note": "**Confirmed Erratum `e002` (Sec. 3, Eq. (3.10), p. 9)**:\nPrinted Eq. (3.10) `Q(ρ̃) = 2 + ∑ λ̃_i log₂ λ̃_i - max G̃(z)` omits `- H_{ε=0}(|s̃|)` from\n`I(ρ̃) - C(ρ̃)` (Eq. (3.5) minus Eq. (3.8)). For the product state `r = 0, s = (0, 0, 1/2), c = 0`\nat any decoherence rate `γ ∈ [0, 1]`, true `D_bit ρ̃ = 0` and `max G̃ = 0`, whereas printed\nEq. (3.10) evaluates to `2 - S_bit ρ̃ - max G̃ = H_{ε=0}(1/2) > 0 ≠ 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem erratum_eq310_missing_s_entropy : ∀ (γ : ℝ) (hγ0 : 0 ≤ γ) (hγ1 : γ ≤ 1),\n  ∃ (hpsd : (QatlibQuantumInformation.Papers.NonXStateQD20.nonXMat 0 ![0, 0, 1 / 2] 0).PosSemidef),\n    have ρt :=\n      QatlibQuantumInformation.Papers.NonXStateQD20.phaseDampBilateral γ hγ0 hγ1\n        (QatlibQuantumInformation.Papers.NonXStateQD20.nonXState 0 ![0, 0, 1 / 2] 0 hpsd);\n    have maxGt :=\n      QatlibQuantumInformation.Papers.DiscordUpper12.J_bit ρt +\n        QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0\n          (QatlibQuantumInformation.Papers.NonXStateQD20.vecNorm\n            (QatlibQuantumInformation.Papers.NonXStateQD20.dampR γ 0));\n    QatlibQuantumInformation.Papers.DiscordUpper12.D_bit ρt = 0 ∧\n      2 - QatlibQuantumInformation.Papers.DiscordUpper12.S_bit ρt - maxGt =\n          QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 (1 / 2) ∧\n        0 < QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 (1 / 2) ∧\n          QatlibQuantumInformation.Papers.DiscordUpper12.D_bit ρt ≠\n            2 - QatlibQuantumInformation.Papers.DiscordUpper12.S_bit ρt - maxGt",
+    "statement_sha256": "1bbc94077308fe9391f0c391821b52feb7aa5eb275d408d4a02b20b06391ef41"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.erratum_eq317_spurious_one": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/PhaseDampingDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.PhaseDampingDynamics",
+    "note": "**Confirmed Erratum `e003` (Sec. 3, Eq. (3.17), p. 10)**:\nEq. (3.17) prints `ϱ_± = [1 + √((r₁² + r₂²)(1 - γ) + (r₃ ± c₃)²)]` with a spurious `1 +` outside\nthe square root. Consequently:\n1. `ϱ_± ≥ 1` identically (strictly `> 1` whenever the radicand is positive), putting `1 - ϱ_± < 0`\n   outside the real domain of `log₂(1 - x)` in `H_{ε=0}(x)`;\n2. Even at the maximally mixed state `r = 0, c₃ = 0`, printed `(1/2)(H_0(1) + H_0(1)) = 1 ≠ 0`\n   disagrees with true `max G̃(z) = 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c008"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem erratum_eq317_spurious_one : ∀ (γ : ℝ) (hγ0 : 0 ≤ γ) (hγ1 : γ ≤ 1),\n  (∀ (r : Fin 3 → ℝ) (c₃ : ℝ),\n      1 ≤ 1 + √((r 0 ^ 2 + r 1 ^ 2) * (1 - γ) + (r 2 + c₃) ^ 2) ∧\n        1 ≤ 1 + √((r 0 ^ 2 + r 1 ^ 2) * (1 - γ) + (r 2 - c₃) ^ 2)) ∧\n    ∃ (hpsd : (QatlibQuantumInformation.Papers.NonXStateQD20.nonXMat 0 0 ![0, 0, 0]).PosSemidef),\n      have ρt :=\n        QatlibQuantumInformation.Papers.NonXStateQD20.phaseDampBilateral γ hγ0 hγ1\n          (QatlibQuantumInformation.Papers.NonXStateQD20.nonXState 0 0 ![0, 0, 0] hpsd);\n      have ϱ_print := 1 + √((0 ^ 2 + 0 ^ 2) * (1 - γ) + (0 + 0) ^ 2);\n      QatlibQuantumInformation.Papers.DiscordUpper12.J_bit ρt +\n            QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0\n              (QatlibQuantumInformation.Papers.NonXStateQD20.vecNorm\n                (QatlibQuantumInformation.Papers.NonXStateQD20.dampR γ 0)) =\n          0 ∧\n        1 / 2 *\n              (QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 ϱ_print +\n                QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 ϱ_print) =\n            1 ∧\n          QatlibQuantumInformation.Papers.DiscordUpper12.J_bit ρt +\n              QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0\n                (QatlibQuantumInformation.Papers.NonXStateQD20.vecNorm\n                  (QatlibQuantumInformation.Papers.NonXStateQD20.dampR γ 0)) ≠\n            1 / 2 *\n              (QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 ϱ_print +\n                QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 ϱ_print)",
+    "statement_sha256": "74c730d1f138e7808c6fc4a4814e8e51846380921063cf01396181de4f1315d3"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.erratum_eq320_mu_and_sigma": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/PhaseDampingDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.PhaseDampingDynamics",
+    "note": "**Confirmed Erratum `e004` (Sec. 3, Eq. (3.20), p. 11)**:\nOn p. 11, Eq. (3.20) prints two algebraic errors for `s = 0, c₃ = 0, c₁ = c₂ = c` under phase\ndamping:\n1. `μ_± = √(2 c² (1 - γ) + (r₁² + r₂²)(1 - γ) + r₃² ± 2 ς)` drops the square on `(1 - γ)` in\n   the `2 c² (1 - γ)²` term (contradicting p. 10's own eigenvalues `λ̃_{1..4}` immediately above);\n   for every `c ≠ 0` and `0 < γ < 1`, `μ_+` strictly exceeds the true `μ̃_+`.\n2. `σ_± = √((1 - γ)((r₁ ± √(1 - γ) r₁ / rp)² + (r₂ ± √(1 - γ) r₂ / rp)²) + r₃²)` omits the factor\n   `c` before `√(1 - γ)`; at Example 2's parameters `r = (1/10, 2/10, 1/4), c = 3/10, γ = 1/5`,\n   printed `σ_+ > 1` (falling outside the `[-1, 1]` domain of `H_{ε=0}`) while true `σ̃_+ < 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c009"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem erratum_eq320_mu_and_sigma : (∀ (r : Fin 3 → ℝ) (c γ : ℝ),\n    c ≠ 0 →\n      0 < γ →\n        γ < 1 →\n          have rp2 := r 0 ^ 2 + r 1 ^ 2;\n          have ς := √(c ^ 4 * (1 - γ) ^ 4 + c ^ 2 * rp2 * (1 - γ) ^ 3);\n          have μtp := √(2 * c ^ 2 * (1 - γ) ^ 2 + rp2 * (1 - γ) + r 2 ^ 2 + 2 * ς);\n          have μ_print := √(2 * c ^ 2 * (1 - γ) + rp2 * (1 - γ) + r 2 ^ 2 + 2 * ς);\n          μtp < μ_print) ∧\n  have r := ![1 / 10, 2 / 10, 1 / 4];\n  have c := 3 / 10;\n  have γ := 1 / 5;\n  have rp := √(r 0 ^ 2 + r 1 ^ 2);\n  have σtp := √((1 - γ) * (rp + √(1 - γ) * c) ^ 2 + r 2 ^ 2);\n  have σ_print := √((1 - γ) * ((r 0 + √(1 - γ) * r 0 / rp) ^ 2 + (r 1 + √(1 - γ) * r 1 / rp) ^ 2) + r 2 ^ 2);\n  σtp < 1 ∧ 1 < σ_print",
+    "statement_sha256": "184163d4b0a6e0977b7faee746c9483fad59acc638510cc4899d7f2cb00ac56b"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.erratum_theorem2_3_partB_refuted": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/ExactNonXDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.ExactNonXDiscord",
+    "note": "**Confirmed Counterexample `e001` (Sec. 2, Theorem 2.3 part (b), Eq. (2.23), p. 6)**:\nWhen `r = 0` and `c₁ = c₂ = 0`, Eq. (2.23) claims `Q(ρ) = H_{ε=0}(|s| / √(s₁² + s₂² + (c₃ + s₃)²))`.\nThis is false even on diagonal states where true quantum discord vanishes identically:\n1. On the valid **product state** `r = 0, s = (0, 0, 1/2), c = 0`, `D_bit ρ = 0`, whereas printed\n   Eq. (2.23) evaluates to `H_{ε=0}(1) = 1 ≠ 0`.\n2. On the valid **correlated classical-classical state** `r = 0, s = (0, 0, 1/2), c = (0, 0, 1/4)`,\n   `D_bit ρ = 0`, whereas printed Eq. (2.23) evaluates to `H_{ε=0}(2/3) > 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem erratum_theorem2_3_partB_refuted : (∃ (hpsd : (QatlibQuantumInformation.Papers.NonXStateQD20.nonXMat 0 ![0, 0, 1 / 2] ![0, 0, 0]).PosSemidef),\n    QatlibQuantumInformation.Papers.DiscordUpper12.D_bit\n          (QatlibQuantumInformation.Papers.NonXStateQD20.nonXState 0 ![0, 0, 1 / 2] ![0, 0, 0] hpsd) =\n        0 ∧\n      QatlibQuantumInformation.Papers.NonXStateQD20.printedEq223 ![0, 0, 1 / 2] 0 = 1 ∧\n        QatlibQuantumInformation.Papers.DiscordUpper12.D_bit\n            (QatlibQuantumInformation.Papers.NonXStateQD20.nonXState 0 ![0, 0, 1 / 2] ![0, 0, 0] hpsd) ≠\n          QatlibQuantumInformation.Papers.NonXStateQD20.printedEq223 ![0, 0, 1 / 2] 0) ∧\n  ∃ (hpsd : (QatlibQuantumInformation.Papers.NonXStateQD20.nonXMat 0 ![0, 0, 1 / 2] ![0, 0, 1 / 4]).PosSemidef),\n    QatlibQuantumInformation.Papers.DiscordUpper12.D_bit\n          (QatlibQuantumInformation.Papers.NonXStateQD20.nonXState 0 ![0, 0, 1 / 2] ![0, 0, 1 / 4] hpsd) =\n        0 ∧\n      0 < QatlibQuantumInformation.Papers.NonXStateQD20.printedEq223 ![0, 0, 1 / 2] (1 / 4) ∧\n        QatlibQuantumInformation.Papers.DiscordUpper12.D_bit\n            (QatlibQuantumInformation.Papers.NonXStateQD20.nonXState 0 ![0, 0, 1 / 2] ![0, 0, 1 / 4] hpsd) ≠\n          QatlibQuantumInformation.Papers.NonXStateQD20.printedEq223 ![0, 0, 1 / 2] (1 / 4)",
+    "statement_sha256": "e531a09dfa100f7f9c60aefba31471a3b6df5b8d2a2f2430b0fb7a2e4d4a3d49"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.finProdFinEquiv_symm_vals": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/ExactNonXDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.ExactNonXDiscord",
+    "note": "theorem finProdFinEquiv_symm_vals : finProdFinEquiv.symm 0 = (0, 0) ∧\n  finProdFinEquiv.symm 1 = (0, 1) ∧ finProdFinEquiv.symm 2 = (1, 0) ∧ finProdFinEquiv.symm 3 = (1, 1)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem finProdFinEquiv_symm_vals : finProdFinEquiv.symm 0 = (0, 0) ∧\n  finProdFinEquiv.symm 1 = (0, 1) ∧ finProdFinEquiv.symm 2 = (1, 0) ∧ finProdFinEquiv.symm 3 = (1, 1)",
+    "statement_sha256": "50cd500b36f7b3bf157b032e6683739330070f32a294976e5506d3d0d31783a3"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.lemma2_2_extrema": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/ExactNonXDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.ExactNonXDiscord",
+    "note": "**Lemma 2.2 (p. 5)**: For any `r ∈ ℝ³`, `c ∈ ℝ`, and every unit vector `z ∈ S²`\n(`|z|² = 1`),\n`(|r| - |c|)² ≤ |r + c z|² ≤ (|r| + |c|)²`,\nand both bounds are attained on the unit sphere `S²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem lemma2_2_extrema : ∀ (r : Fin 3 → ℝ) (c : ℝ),\n  (∀ (z : Fin 3 → ℝ),\n      QatlibQuantumInformation.Papers.NonXStateQD20.vecNormSq z = 1 →\n        ((QatlibQuantumInformation.Papers.NonXStateQD20.vecNorm r - |c|) ^ 2 ≤\n            QatlibQuantumInformation.Papers.NonXStateQD20.vecNormSq fun i => r i + c * z i) ∧\n          (QatlibQuantumInformation.Papers.NonXStateQD20.vecNormSq fun i => r i + c * z i) ≤\n            (QatlibQuantumInformation.Papers.NonXStateQD20.vecNorm r + |c|) ^ 2) ∧\n    (∃ z,\n        QatlibQuantumInformation.Papers.NonXStateQD20.vecNormSq z = 1 ∧\n          (QatlibQuantumInformation.Papers.NonXStateQD20.vecNormSq fun i => r i + c * z i) =\n            (QatlibQuantumInformation.Papers.NonXStateQD20.vecNorm r + |c|) ^ 2) ∧\n      ∃ z,\n        QatlibQuantumInformation.Papers.NonXStateQD20.vecNormSq z = 1 ∧\n          (QatlibQuantumInformation.Papers.NonXStateQD20.vecNormSq fun i => r i + c * z i) =\n            (QatlibQuantumInformation.Papers.NonXStateQD20.vecNorm r - |c|) ^ 2",
+    "statement_sha256": "7c03a9b1b8c0c8a84670266b96c95bc3fc587a3884ac72bbc56613661847544d"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.nonXMat_isHermitian": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/ExactNonXDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.ExactNonXDiscord",
+    "note": "theorem nonXMat_isHermitian : ∀ (r s c : Fin 3 → ℝ), (QatlibQuantumInformation.Papers.NonXStateQD20.nonXMat r s c).IsHermitian",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem nonXMat_isHermitian : ∀ (r s c : Fin 3 → ℝ), (QatlibQuantumInformation.Papers.NonXStateQD20.nonXMat r s c).IsHermitian",
+    "statement_sha256": "1c80608d093dc49d5f2eaf6033cac745d0e3dc01336330811adacdf0d13983a8"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.nonXMat_trace": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/ExactNonXDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.ExactNonXDiscord",
+    "note": "theorem nonXMat_trace : ∀ (r s c : Fin 3 → ℝ), (QatlibQuantumInformation.Papers.NonXStateQD20.nonXMat r s c).trace = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem nonXMat_trace : ∀ (r s c : Fin 3 → ℝ), (QatlibQuantumInformation.Papers.NonXStateQD20.nonXMat r s c).trace = 1",
+    "statement_sha256": "da5c632f33fca12af08f1fd90bf6d452c36db7460796f2944080d8d7456a7cfb"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.nonXState_effect_condEnt_exact": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/ExactNonXDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.ExactNonXDiscord",
+    "note": "Exact per-effect conditional entropy term `p · S_bit(ρ_E)` for any local PSD effect\n`E = α · blochQubitMat w` (`α ≥ 0, |w|² ≤ 1`) on qubit `B`:\n`p · S_bit(ρ_E) = (α / 2) * (1 + s·w + (1 + s·w) log₂(1 + s·w) - H_{s·w}(|r + C w|))`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem nonXState_effect_condEnt_exact : ∀ {X : Type} [inst : Fintype X] [DecidableEq X] (r s c : Fin 3 → ℝ)\n  (hpsd : (QatlibQuantumInformation.Papers.NonXStateQD20.nonXMat r s c).PosSemidef) (Λ : POVM X (Fin 2)) (x : X) (α : ℝ)\n  (w : Fin 3 → ℝ),\n  0 ≤ α →\n    ↑(Λ.mats x) = ↑α • QatlibQuantumInformation.Papers.NonXStateQD20.blochQubitMat w →\n      have ρ := QatlibQuantumInformation.Papers.NonXStateQD20.nonXState r s c hpsd;\n      have u := QatlibQuantumInformation.Papers.NonXStateQD20.vecDot s w;\n      have v := fun i => r i + c i * w i;\n      ↑((QatlibQuantumInformation.Papers.DiscordUpper12.povmOutcomeProb ρ Λ) x) = α * (1 + u) / 2 ∧\n        (0 < α → 0 ≤ 1 + u ∧ QatlibQuantumInformation.Papers.NonXStateQD20.vecNorm v ≤ 1 + u) ∧\n          ↑((QatlibQuantumInformation.Papers.DiscordUpper12.povmOutcomeProb ρ Λ) x) *\n                Sᵥₙ (QatlibQuantumInformation.Papers.DiscordUpper12.postState ρ Λ x) /\n              Real.log 2 =\n            α / 2 *\n              (1 + u + (1 + u) * Real.logb 2 (1 + u) -\n                QatlibQuantumInformation.Papers.NonXStateQD20.HEps u\n                  (QatlibQuantumInformation.Papers.NonXStateQD20.vecNorm v))",
+    "statement_sha256": "b17e2ed9f0f8551774ee7264170ab9b075afe8831e65d7460731ae8b6389eb0b"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.nonXState_marginals_and_mutualInfo": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/ExactNonXDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.ExactNonXDiscord",
+    "note": "**Eqs. (2.2)–(2.3) & (2.5)**: Exact marginal states `ρ^a = (1/2)(I + r·σ)`,\n`ρ^b = (1/2)(I + s·σ)`, marginal entropies `S(ρ^a) = 1 - H_{ε=0}(|r|)`,\n`S(ρ^b) = 1 - H_{ε=0}(|s|)`, Bloch bounds `|r|² ≤ 1, |s|² ≤ 1`, and mutual information\n`I(ρ) = 2 - H_{ε=0}(|r|) - H_{ε=0}(|s|) - S(ρ)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem nonXState_marginals_and_mutualInfo : ∀ (r s c : Fin 3 → ℝ) (hpsd : (QatlibQuantumInformation.Papers.NonXStateQD20.nonXMat r s c).PosSemidef),\n  have ρ := QatlibQuantumInformation.Papers.NonXStateQD20.nonXState r s c hpsd;\n  ρ.traceRight.m = QatlibQuantumInformation.Papers.NonXStateQD20.blochQubitMat r ∧\n    ρ.traceLeft.m = QatlibQuantumInformation.Papers.NonXStateQD20.blochQubitMat s ∧\n      QatlibQuantumInformation.Papers.NonXStateQD20.vecNormSq r ≤ 1 ∧\n        QatlibQuantumInformation.Papers.NonXStateQD20.vecNormSq s ≤ 1 ∧\n          QatlibQuantumInformation.Papers.DiscordUpper12.S_bit ρ.traceRight =\n              1 -\n                QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0\n                  (QatlibQuantumInformation.Papers.NonXStateQD20.vecNorm r) ∧\n            QatlibQuantumInformation.Papers.DiscordUpper12.S_bit ρ.traceLeft =\n                1 -\n                  QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0\n                    (QatlibQuantumInformation.Papers.NonXStateQD20.vecNorm s) ∧\n              QatlibQuantumInformation.Papers.DiscordUpper12.I_bit ρ =\n                2 -\n                      QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0\n                        (QatlibQuantumInformation.Papers.NonXStateQD20.vecNorm r) -\n                    QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0\n                      (QatlibQuantumInformation.Papers.NonXStateQD20.vecNorm s) -\n                  QatlibQuantumInformation.Papers.DiscordUpper12.S_bit ρ",
+    "statement_sha256": "b623c053f3cba03df6a01714b1f5dc35809d9db8f9bcad416c3605f20d81ca65"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.nonXState_projMeas_exact": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/ExactNonXDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.ExactNonXDiscord",
+    "note": "**Eqs. (2.6)–(2.12) (final line)**: For any unit Bloch vector `z` (`|z|² = 1`), the\nprojective measurement `blochProjPOVM z hz` on qubit `B` achieves exact Holevo information\n`povmHolevo ρ (blochProjPOVM z hz) / ln 2 = -H_{ε=0}(|r|) + G(z)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem nonXState_projMeas_exact : ∀ (r s c z : Fin 3 → ℝ) (hpsd : (QatlibQuantumInformation.Papers.NonXStateQD20.nonXMat r s c).PosSemidef)\n  (hz : QatlibQuantumInformation.Papers.NonXStateQD20.vecNormSq z = 1),\n  have ρ := QatlibQuantumInformation.Papers.NonXStateQD20.nonXState r s c hpsd;\n  QatlibQuantumInformation.Papers.DiscordUpper12.povmHolevo ρ\n        (QatlibQuantumInformation.Papers.NonXStateQD20.blochProjPOVM z hz) /\n      Real.log 2 =\n    -QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 (QatlibQuantumInformation.Papers.NonXStateQD20.vecNorm r) +\n      QatlibQuantumInformation.Papers.NonXStateQD20.GFunc r s c z",
+    "statement_sha256": "2faa029e468f2be7137c0573d64e1924b24d1324aa77b8f9febed3518cf0c7a8"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.nonXState_unnormPostMat_of_bloch": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/ExactNonXDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.ExactNonXDiscord",
+    "note": "Exact unnormalized post-measurement matrix `Tr_B((I ⊗ E) ρ)` and outcome probability\nfor any Bloch-decomposed effect `E = α · blochQubitMat w` acting on `nonXState r s c`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem nonXState_unnormPostMat_of_bloch : ∀ (r s c : Fin 3 → ℝ) (hpsd : (QatlibQuantumInformation.Papers.NonXStateQD20.nonXMat r s c).PosSemidef)\n  (E : HermitianMat (Fin 2) ℂ) (α : ℝ) (w : Fin 3 → ℝ),\n  ↑E = ↑α • QatlibQuantumInformation.Papers.NonXStateQD20.blochQubitMat w →\n    have ρ := QatlibQuantumInformation.Papers.NonXStateQD20.nonXState r s c hpsd;\n    have p := α * (1 + QatlibQuantumInformation.Papers.NonXStateQD20.vecDot s w) / 2;\n    have v := fun i => r i + c i * w i;\n    QatlibQuantumInformation.Papers.DiscordUpper12.unnormPostMat ρ E =\n        ![![↑(α / 2 * (1 + QatlibQuantumInformation.Papers.NonXStateQD20.vecDot s w + v 2) / 2),\n            { re := α / 2 * v 0 / 2, im := -(α / 2) * v 1 / 2 }],\n          ![{ re := α / 2 * v 0 / 2, im := α / 2 * v 1 / 2 },\n            ↑(α / 2 * (1 + QatlibQuantumInformation.Papers.NonXStateQD20.vecDot s w - v 2) / 2)]] ∧\n      (QatlibQuantumInformation.Papers.DiscordUpper12.unnormPostMat ρ E).trace = ↑p",
+    "statement_sha256": "f002eefab256d6b2853154bb6dcb44eabadf721de6fc13e0a511acdc7422aa92"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.phaseDampBilateralMat_posSemidef": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/PhaseDampingDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.PhaseDampingDynamics",
+    "note": "theorem phaseDampBilateralMat_posSemidef : ∀ (γ : ℝ) (ρ : MState (Fin 2 × Fin 2)),\n  (QatlibQuantumInformation.Papers.NonXStateQD20.phaseDampBilateralMat γ ρ.m).PosSemidef",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem phaseDampBilateralMat_posSemidef : ∀ (γ : ℝ) (ρ : MState (Fin 2 × Fin 2)),\n  (QatlibQuantumInformation.Papers.NonXStateQD20.phaseDampBilateralMat γ ρ.m).PosSemidef",
+    "statement_sha256": "8f49c68a5689c9241bff125d801f66f93d3e93cfef97ee34012be4bec648cda2"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.phaseDampBilateralMat_trace": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/PhaseDampingDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.PhaseDampingDynamics",
+    "note": "theorem phaseDampBilateralMat_trace : ∀ (γ : ℝ),\n  0 ≤ γ →\n    γ ≤ 1 →\n      ∀ (ρ : MState (Fin 2 × Fin 2)),\n        (QatlibQuantumInformation.Papers.NonXStateQD20.phaseDampBilateralMat γ ρ.m).trace = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem phaseDampBilateralMat_trace : ∀ (γ : ℝ),\n  0 ≤ γ →\n    γ ≤ 1 →\n      ∀ (ρ : MState (Fin 2 × Fin 2)),\n        (QatlibQuantumInformation.Papers.NonXStateQD20.phaseDampBilateralMat γ ρ.m).trace = 1",
+    "statement_sha256": "7dcd620f9115b183e19fe30a6dec89fe06be89d0a60c23e148f9e51fb436df9a"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.phaseDampKraus_completeness": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/PhaseDampingDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.PhaseDampingDynamics",
+    "note": "theorem phaseDampKraus_completeness : ∀ (γ : ℝ),\n  0 ≤ γ →\n    γ ≤ 1 →\n      ∑ k,\n          (QatlibQuantumInformation.Papers.NonXStateQD20.phaseDampKraus γ k).conjTranspose *\n            QatlibQuantumInformation.Papers.NonXStateQD20.phaseDampKraus γ k =\n        1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem phaseDampKraus_completeness : ∀ (γ : ℝ),\n  0 ≤ γ →\n    γ ≤ 1 →\n      ∑ k,\n          (QatlibQuantumInformation.Papers.NonXStateQD20.phaseDampKraus γ k).conjTranspose *\n            QatlibQuantumInformation.Papers.NonXStateQD20.phaseDampKraus γ k =\n        1",
+    "statement_sha256": "efc3ceb0b0042e1dd50a5ba22db40d6b9f78e6d23eb80b5a62d9f50336cf5834"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.phaseDamp_c12_zero_invariant": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/PhaseDampingDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.PhaseDampingDynamics",
+    "note": "**Eq. (3.16) (p. 10)**:\nWhen `c₁ = c₂ = 0` and `s = 0`, bilateral phase damping preserves zero quantum discord identically\n(`D_bit ρ̃ = D_bit ρ = 0`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c008"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem phaseDamp_c12_zero_invariant : ∀ (γ : ℝ) (hγ0 : 0 ≤ γ) (hγ1 : γ ≤ 1) (r : Fin 3 → ℝ) (c₃ : ℝ)\n  (hpsd : (QatlibQuantumInformation.Papers.NonXStateQD20.nonXMat r 0 ![0, 0, c₃]).PosSemidef),\n  have ρ := QatlibQuantumInformation.Papers.NonXStateQD20.nonXState r 0 ![0, 0, c₃] hpsd;\n  have ρt := QatlibQuantumInformation.Papers.NonXStateQD20.phaseDampBilateral γ hγ0 hγ1 ρ;\n  QatlibQuantumInformation.Papers.DiscordUpper12.D_bit ρt = 0 ∧\n    QatlibQuantumInformation.Papers.DiscordUpper12.D_bit ρt = QatlibQuantumInformation.Papers.DiscordUpper12.D_bit ρ",
+    "statement_sha256": "715c255af6849187f3f8a37b9009d000e466daa17875dd2be392227511f583d0"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.phaseDamp_c3_zero_evolved_state": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/PhaseDampingDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.PhaseDampingDynamics",
+    "note": "**Sec. 3, p. 10 (`s = 0, c₃ = 0, c₁ = c₂ = c`, Eq. (3.18) structural evolution)**:\nUnder bilateral phase damping `γ ∈ [0, 1]`, the state `(r, 0, (c, c, 0))` remains inside the\nTheorem 2.4 family with `(r̃, 0, ((1 - γ) c, (1 - γ) c, 0))` and exact joint entropy determined by\np. 10's eigenvalues `λ̃_{1..4} = (1 ± μ̃_±) / 4`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c009"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem phaseDamp_c3_zero_evolved_state : ∀ (γ : ℝ) (hγ0 : 0 ≤ γ) (hγ1 : γ ≤ 1) (r : Fin 3 → ℝ) (c : ℝ)\n  (hpsd : (QatlibQuantumInformation.Papers.NonXStateQD20.nonXMat r 0 ![c, c, 0]).PosSemidef),\n  have ρ := QatlibQuantumInformation.Papers.NonXStateQD20.nonXState r 0 ![c, c, 0] hpsd;\n  have ρt := QatlibQuantumInformation.Papers.NonXStateQD20.phaseDampBilateral γ hγ0 hγ1 ρ;\n  have rp2 := r 0 ^ 2 + r 1 ^ 2;\n  have ς := √(c ^ 4 * (1 - γ) ^ 4 + c ^ 2 * rp2 * (1 - γ) ^ 3);\n  have μtp := √(2 * c ^ 2 * (1 - γ) ^ 2 + rp2 * (1 - γ) + r 2 ^ 2 + 2 * ς);\n  have μtm := √(2 * c ^ 2 * (1 - γ) ^ 2 + rp2 * (1 - γ) + r 2 ^ 2 - 2 * ς);\n  ρt.m =\n      QatlibQuantumInformation.Papers.NonXStateQD20.nonXMat (QatlibQuantumInformation.Papers.NonXStateQD20.dampR γ r) 0\n        ![(1 - γ) * c, (1 - γ) * c, 0] ∧\n    QatlibQuantumInformation.Papers.DiscordUpper12.S_bit ρt =\n      2 -\n        1 / 2 *\n          (QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 μtp +\n            QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 μtm)",
+    "statement_sha256": "98f9d1e1568de0520764d1fda517607a8414e481bc61fb0ed78f0932b9c3cab5"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.phaseDamp_marginals_and_mutualInfo": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/PhaseDampingDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.PhaseDampingDynamics",
+    "note": "**Eqs. (3.3)–(3.5) (p. 8)**: Exact marginal entropies and quantum mutual information of a\nphase-damped two-qubit state `ρ̃ = phaseDampBilateral γ ρ`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem phaseDamp_marginals_and_mutualInfo : ∀ (γ : ℝ) (hγ0 : 0 ≤ γ) (hγ1 : γ ≤ 1) (r s c : Fin 3 → ℝ)\n  (hpsd : (QatlibQuantumInformation.Papers.NonXStateQD20.nonXMat r s c).PosSemidef),\n  have ρt :=\n    QatlibQuantumInformation.Papers.NonXStateQD20.phaseDampBilateral γ hγ0 hγ1\n      (QatlibQuantumInformation.Papers.NonXStateQD20.nonXState r s c hpsd);\n  have rt_norm := √(QatlibQuantumInformation.Papers.NonXStateQD20.vecNormSq r - γ * r 0 ^ 2 - γ * r 1 ^ 2);\n  have st_norm := √(QatlibQuantumInformation.Papers.NonXStateQD20.vecNormSq s - γ * s 0 ^ 2 - γ * s 1 ^ 2);\n  QatlibQuantumInformation.Papers.DiscordUpper12.S_bit ρt.traceRight =\n      1 - QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 rt_norm ∧\n    QatlibQuantumInformation.Papers.DiscordUpper12.S_bit ρt.traceLeft =\n        1 - QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 st_norm ∧\n      QatlibQuantumInformation.Papers.DiscordUpper12.I_bit ρt =\n        2 - QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 rt_norm -\n            QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 st_norm -\n          QatlibQuantumInformation.Papers.DiscordUpper12.S_bit ρt",
+    "statement_sha256": "38e2610b755ce27c0079219bd201f61dd569d48d29f38ffe5de0aa1e29e67aec"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.phaseDamp_nonXState_eq": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/PhaseDampingDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.PhaseDampingDynamics",
+    "note": "**Eq. (3.2) (p. 8)**: Under bilateral phase damping Eq. (3.1) with rate `γ ∈ [0, 1]`,\n`nonXState r s c` evolves exactly into `nonXState (dampR γ r) (dampR γ s) (dampC γ c)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem phaseDamp_nonXState_eq : ∀ (γ : ℝ) (hγ0 : 0 ≤ γ) (hγ1 : γ ≤ 1) (r s c : Fin 3 → ℝ)\n  (hpsd : (QatlibQuantumInformation.Papers.NonXStateQD20.nonXMat r s c).PosSemidef),\n  (QatlibQuantumInformation.Papers.NonXStateQD20.phaseDampBilateral γ hγ0 hγ1\n        (QatlibQuantumInformation.Papers.NonXStateQD20.nonXState r s c hpsd)).m =\n    QatlibQuantumInformation.Papers.NonXStateQD20.nonXMat (QatlibQuantumInformation.Papers.NonXStateQD20.dampR γ r)\n      (QatlibQuantumInformation.Papers.NonXStateQD20.dampR γ s)\n      (QatlibQuantumInformation.Papers.NonXStateQD20.dampC γ c)",
+    "statement_sha256": "570bec1762b1dcd12e92dd865c4b47e1358642587ba3cd34f96284d3a74b92e8"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.povm_bloch_sum_eq": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/ExactNonXDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.ExactNonXDiscord",
+    "note": "Shared normalization identities for any Bloch-decomposed qubit POVM `Λ`:\n`∑ x, α_x / 2 = 1` and `∀ i : Fin 3, ∑ x, (α_x / 2) * w_x i = 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem povm_bloch_sum_eq : ∀ {X : Type} [inst : Fintype X] (Λ : POVM X (Fin 2)) (α : X → ℝ) (w : X → Fin 3 → ℝ),\n  (∀ (x : X), ↑(Λ.mats x) = ↑(α x) • QatlibQuantumInformation.Papers.NonXStateQD20.blochQubitMat (w x)) →\n    ∑ x, α x / 2 = 1 ∧ ∀ (i : Fin 3), ∑ x, α x / 2 * w x i = 0",
+    "statement_sha256": "64ffd81b443463ff104ff55036ee282f479c3a358e58e204e84a447bc563fc9a"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.qubit_psd_bloch_decomp": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/ExactNonXDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.ExactNonXDiscord",
+    "note": "General Bloch decomposition of any `2×2` PSD matrix `E` on qubit `B`:\n`E = (α / 2)(I + w · σ)` with `α = Tr(E) ≥ 0` and `|w|² ≤ 1` (for `α > 0`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem qubit_psd_bloch_decomp : ∀ (E : HermitianMat (Fin 2) ℂ),\n  0 ≤ E →\n    ∃ α w,\n      0 ≤ α ∧\n        QatlibQuantumInformation.Papers.NonXStateQD20.vecNormSq w ≤ 1 ∧\n          ↑E = ↑α • QatlibQuantumInformation.Papers.NonXStateQD20.blochQubitMat w",
+    "statement_sha256": "61947267df579ceac787c23424d61373eb14ef31cfee1baa03fbf6afffa33bbd"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.repair_s001_eq310_exact": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/PhaseDampingDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.PhaseDampingDynamics",
+    "note": "**Repair `s001` for Sec. 3, Eq. (3.10) (p. 9)**:\nRepaired general phase-damped quantum discord identity restoring the missing\n`- H_{ε=0}(√(|s|² - γ s₁² - γ s₂²))` term omitted from printed Eq. (3.10).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "NonXStateQD20",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem repair_s001_eq310_exact : ∀ (γ : ℝ) (hγ0 : 0 ≤ γ) (hγ1 : γ ≤ 1) (r s c : Fin 3 → ℝ)\n  (hpsd : (QatlibQuantumInformation.Papers.NonXStateQD20.nonXMat r s c).PosSemidef),\n  have ρt :=\n    QatlibQuantumInformation.Papers.NonXStateQD20.phaseDampBilateral γ hγ0 hγ1\n      (QatlibQuantumInformation.Papers.NonXStateQD20.nonXState r s c hpsd);\n  have rt_norm := √(QatlibQuantumInformation.Papers.NonXStateQD20.vecNormSq r - γ * r 0 ^ 2 - γ * r 1 ^ 2);\n  have st_norm := √(QatlibQuantumInformation.Papers.NonXStateQD20.vecNormSq s - γ * s 0 ^ 2 - γ * s 1 ^ 2);\n  QatlibQuantumInformation.Papers.DiscordUpper12.D_bit ρt =\n    2 - QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 st_norm -\n        QatlibQuantumInformation.Papers.DiscordUpper12.S_bit ρt -\n      (QatlibQuantumInformation.Papers.DiscordUpper12.J_bit ρt +\n        QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 rt_norm)",
+    "statement_sha256": "720988052f35fd3ab67f2d02a799671849964a40cf295462f56080bdaf85355f"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.repair_s002_eq317_exact": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/PhaseDampingDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.PhaseDampingDynamics",
+    "note": "**Repair `s002` for Sec. 3, Eq. (3.17) (p. 10)**:\nCorrected formula `max G̃(z) = (1/2)(H_0(ϱ̃_+) + H_0(ϱ̃_-))` with\n`ϱ̃_± = √((r₁² + r₂²)(1 - γ) + (r₃ ± c₃)²)` (removing the spurious `1 +` in printed Eq. (3.17)).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "NonXStateQD20",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem repair_s002_eq317_exact : ∀ (γ : ℝ) (hγ0 : 0 ≤ γ) (hγ1 : γ ≤ 1) (r : Fin 3 → ℝ) (c₃ : ℝ)\n  (hpsd : (QatlibQuantumInformation.Papers.NonXStateQD20.nonXMat r 0 ![0, 0, c₃]).PosSemidef),\n  have ρ := QatlibQuantumInformation.Papers.NonXStateQD20.nonXState r 0 ![0, 0, c₃] hpsd;\n  have ρt := QatlibQuantumInformation.Papers.NonXStateQD20.phaseDampBilateral γ hγ0 hγ1 ρ;\n  have ϱtp := √((r 0 ^ 2 + r 1 ^ 2) * (1 - γ) + (r 2 + c₃) ^ 2);\n  have ϱtm := √((r 0 ^ 2 + r 1 ^ 2) * (1 - γ) + (r 2 - c₃) ^ 2);\n  QatlibQuantumInformation.Papers.DiscordUpper12.J_bit ρt +\n      QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0\n        (QatlibQuantumInformation.Papers.NonXStateQD20.vecNorm\n          (QatlibQuantumInformation.Papers.NonXStateQD20.dampR γ r)) =\n    1 / 2 *\n      (QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 ϱtp +\n        QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 ϱtm)",
+    "statement_sha256": "788ff9c6d4c2a6853cbb42d12a4c952303b5c078d727dfaff9f15a11280308b6"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.repair_s003_eq320_exact": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/PhaseDampingDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.PhaseDampingDynamics",
+    "note": "**Repair `s003` for Sec. 3, Eqs. (3.19)–(3.20) (pp. 10–11)**:\nWhen `s = 0, c₃ = 0, c₁ = c₂ = c`, under bilateral phase damping `γ ∈ [0, 1]`, the exact\nrepaired discord difference `D_bit ρ - D_bit ρ̃` is:\n`(1/2){ [H_0(α_+) + H_0(α_-) - H_0(β_+) - H_0(β_-)] - [H_0(μ̃_+) + H_0(μ̃_-) - H_0(σ̃_+) - H_0(σ̃_-)] }`\nwhere `μ̃_± = √(2 c² (1 - γ)² + (r₁² + r₂²)(1 - γ) + r₃² ± 2 ς)` with\n`ς = √(c⁴ (1 - γ)⁴ + c² (r₁² + r₂²)(1 - γ)³)` (matching p. 10's `λ̃_{1..4}`) and\n`σ̃_± = √((1 - γ)(√(r₁² + r₂²) ± √(1 - γ) c)² + r₃²)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "NonXStateQD20",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem repair_s003_eq320_exact : ∀ (γ : ℝ) (hγ0 : 0 ≤ γ) (hγ1 : γ ≤ 1) (r : Fin 3 → ℝ) (c : ℝ)\n  (hpsd : (QatlibQuantumInformation.Papers.NonXStateQD20.nonXMat r 0 ![c, c, 0]).PosSemidef),\n  have ρ := QatlibQuantumInformation.Papers.NonXStateQD20.nonXState r 0 ![c, c, 0] hpsd;\n  have ρt := QatlibQuantumInformation.Papers.NonXStateQD20.phaseDampBilateral γ hγ0 hγ1 ρ;\n  have rp2 := r 0 ^ 2 + r 1 ^ 2;\n  have rp := √rp2;\n  have αp := √(2 * c ^ 2 + rp2 + r 2 ^ 2 + 2 * √(c ^ 4 + c ^ 2 * rp2));\n  have αm := √(2 * c ^ 2 + rp2 + r 2 ^ 2 - 2 * √(c ^ 4 + c ^ 2 * rp2));\n  have βp := √((rp + c) ^ 2 + r 2 ^ 2);\n  have βm := √((rp - c) ^ 2 + r 2 ^ 2);\n  have ς := √(c ^ 4 * (1 - γ) ^ 4 + c ^ 2 * rp2 * (1 - γ) ^ 3);\n  have μtp := √(2 * c ^ 2 * (1 - γ) ^ 2 + rp2 * (1 - γ) + r 2 ^ 2 + 2 * ς);\n  have μtm := √(2 * c ^ 2 * (1 - γ) ^ 2 + rp2 * (1 - γ) + r 2 ^ 2 - 2 * ς);\n  have σtp := √((1 - γ) * (rp + √(1 - γ) * c) ^ 2 + r 2 ^ 2);\n  have σtm := √((1 - γ) * (rp - √(1 - γ) * c) ^ 2 + r 2 ^ 2);\n  QatlibQuantumInformation.Papers.DiscordUpper12.J_bit ρt +\n        QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0\n          (QatlibQuantumInformation.Papers.NonXStateQD20.vecNorm\n            (QatlibQuantumInformation.Papers.NonXStateQD20.dampR γ r)) =\n      1 / 2 *\n        (QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 σtp +\n          QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 σtm) ∧\n    QatlibQuantumInformation.Papers.DiscordUpper12.D_bit ρt =\n        1 / 2 *\n          (QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 μtp +\n                QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 μtm -\n              QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 σtp -\n            QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 σtm) ∧\n      QatlibQuantumInformation.Papers.DiscordUpper12.D_bit ρ - QatlibQuantumInformation.Papers.DiscordUpper12.D_bit ρt =\n        1 / 2 *\n          (QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 αp +\n                  QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 αm -\n                QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 βp -\n              QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 βm -\n            (QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 μtp +\n                  QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 μtm -\n                QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 σtp -\n              QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 σtm))",
+    "statement_sha256": "c7591751a9375da767a9159f5ad272dadb90778a64d31d982bd1b53d4f32c3bb"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.theorem2_1_exact_discord": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/ExactNonXDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.ExactNonXDiscord",
+    "note": "**Theorem 2.1 (Eqs. (2.13)–(2.15), pp. 4–6)**:\nFor `s = 0` and `c₁ = c₂ = c₃ = c`, the exact **general-POVM** (and projective) quantum discord is:\n1. Eq. (2.13): `D_bit ρ = (1/2) H_c(|r|) + (1/2) H_{-c}(√(4 c² + |r|²)) - (1/2)(H_0(|r| + |c|) + H_0(||r| - |c||))`.\n2. Eq. (2.14): when `c = |r| > 0`,\n   `D_bit ρ = (1/4)(1 - c + √5 c) log₂(1 - c + √5 c) + (1/4)(1 - c - √5 c) log₂(1 - c - √5 c) - (1/4)(1 - 2 c) log₂(1 - 2 c)`.\n3. Eq. (2.15): when `|r| = 0` (Werner state),\n   `D_bit ρ = (1/4)[(1 - 3 c) log₂(1 - 3 c) - 2(1 - c) log₂(1 - c) + (1 + c) log₂(1 + c)]`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem theorem2_1_exact_discord : ∀ (r : Fin 3 → ℝ) (c : ℝ) (hpsd : (QatlibQuantumInformation.Papers.NonXStateQD20.nonXMat r 0 fun x => c).PosSemidef),\n  have ρ := QatlibQuantumInformation.Papers.NonXStateQD20.nonXState r 0 (fun x => c) hpsd;\n  QatlibQuantumInformation.Papers.DiscordUpper12.D_bit ρ =\n    1 / 2 *\n          QatlibQuantumInformation.Papers.NonXStateQD20.HEps c\n            (QatlibQuantumInformation.Papers.NonXStateQD20.vecNorm r) +\n        1 / 2 *\n          QatlibQuantumInformation.Papers.NonXStateQD20.HEps (-c)\n            √(4 * c ^ 2 + QatlibQuantumInformation.Papers.NonXStateQD20.vecNormSq r) -\n      1 / 2 *\n        (QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0\n            (QatlibQuantumInformation.Papers.NonXStateQD20.vecNorm r + |c|) +\n          QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0\n            |QatlibQuantumInformation.Papers.NonXStateQD20.vecNorm r - |c||)",
+    "statement_sha256": "b8761cdd1cbd2b059c94d0fcc52ab0d6da340ab6f7e6796b17d47856ef821395"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.theorem2_1_special_cases": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/ExactNonXDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.ExactNonXDiscord",
+    "note": "**Eqs. (2.14)–(2.15) (p. 5)**: Specializations of Theorem 2.1 to `c = |r| > 0` (Eq. (2.14))\nand the Werner state `|r| = |s| = 0` (Eq. (2.15)).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem theorem2_1_special_cases : (∀ (r : Fin 3 → ℝ) (c : ℝ),\n    0 ≤ c →\n      QatlibQuantumInformation.Papers.NonXStateQD20.vecNorm r = c →\n        ∀ (hpsd : (QatlibQuantumInformation.Papers.NonXStateQD20.nonXMat r 0 fun x => c).PosSemidef),\n          QatlibQuantumInformation.Papers.DiscordUpper12.D_bit\n              (QatlibQuantumInformation.Papers.NonXStateQD20.nonXState r 0 (fun x => c) hpsd) =\n            1 / 4 * (1 - c + √5 * c) * Real.logb 2 (1 - c + √5 * c) +\n                1 / 4 * (1 - c - √5 * c) * Real.logb 2 (1 - c - √5 * c) -\n              1 / 4 * (1 - 2 * c) * Real.logb 2 (1 - 2 * c)) ∧\n  ∀ (c : ℝ) (hpsd : (QatlibQuantumInformation.Papers.NonXStateQD20.nonXMat 0 0 fun x => c).PosSemidef),\n    QatlibQuantumInformation.Papers.DiscordUpper12.D_bit\n        (QatlibQuantumInformation.Papers.NonXStateQD20.nonXState 0 0 (fun x => c) hpsd) =\n      1 / 4 *\n        ((1 - 3 * c) * Real.logb 2 (1 - 3 * c) - 2 * (1 - c) * Real.logb 2 (1 - c) + (1 + c) * Real.logb 2 (1 + c))",
+    "statement_sha256": "655d8e0cf0ad413352d572b518845ea045b312e28ae95a2e64403e8b730ef446"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.theorem2_3_partA_exact": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/ExactNonXDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.ExactNonXDiscord",
+    "note": "**Theorem 2.3 part (a) (p. 6)**: When `s = 0` and `c₁ = c₂ = 0`, the state is quantum-classical\non qubit `B`, so both the projective and **general-POVM** quantum discord vanish identically:\n`D_bit ρ = 0` (and `max G(z) = (1/2)(H_0(√(r₁² + r₂² + (r₃ + c₃)²)) + H_0(√(r₁² + r₂² + (r₃ - c₃)²)))`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem theorem2_3_partA_exact : ∀ (r : Fin 3 → ℝ) (c₃ : ℝ) (hpsd : (QatlibQuantumInformation.Papers.NonXStateQD20.nonXMat r 0 ![0, 0, c₃]).PosSemidef),\n  have ρ := QatlibQuantumInformation.Papers.NonXStateQD20.nonXState r 0 ![0, 0, c₃] hpsd;\n  have rp := √(r 0 ^ 2 + r 1 ^ 2 + (r 2 + c₃) ^ 2);\n  have rm := √(r 0 ^ 2 + r 1 ^ 2 + (r 2 - c₃) ^ 2);\n  QatlibQuantumInformation.Papers.DiscordUpper12.J_bit ρ =\n      -QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 (QatlibQuantumInformation.Papers.NonXStateQD20.vecNorm r) +\n        1 / 2 *\n          (QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 rp +\n            QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 rm) ∧\n    QatlibQuantumInformation.Papers.DiscordUpper12.D_bit ρ = 0",
+    "statement_sha256": "8e75763792d50c3dc0c3b11f1f0b0bd3d1a2a9fd01624905c3e6f6755e1f3285"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.theorem2_4_exact_discord": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/ExactNonXDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.ExactNonXDiscord",
+    "note": "**Theorem 2.4 (Eq. (2.24), p. 6)**:\nFor `s = 0, c₃ = 0, c₁ = c₂ = c`, the exact **general-POVM** (and projective) quantum discord is:\n`D_bit ρ = (1/2) [H_0(α_+) + H_0(α_-) - H_0(β_+) - H_0(β_-)]`,\nwhere `α_± = √(2 c² + r₁² + r₂² + r₃² ± 2 √(c⁴ + c²(r₁² + r₂²)))` and\n`β_± = √((√(r₁² + r₂²) ± c)² + r₃²)` (which equals the paper's coordinate expression\n`√((r₁ ± r₁ c / √(r₁² + r₂²))² + (r₂ ± r₂ c / √(r₁² + r₂²))² + r₃²)` whenever `r₁² + r₂² > 0`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem theorem2_4_exact_discord : ∀ (r : Fin 3 → ℝ) (c : ℝ) (hpsd : (QatlibQuantumInformation.Papers.NonXStateQD20.nonXMat r 0 ![c, c, 0]).PosSemidef),\n  have ρ := QatlibQuantumInformation.Papers.NonXStateQD20.nonXState r 0 ![c, c, 0] hpsd;\n  have rp2 := r 0 ^ 2 + r 1 ^ 2;\n  have rp := √rp2;\n  have αp := √(2 * c ^ 2 + rp2 + r 2 ^ 2 + 2 * √(c ^ 4 + c ^ 2 * rp2));\n  have αm := √(2 * c ^ 2 + rp2 + r 2 ^ 2 - 2 * √(c ^ 4 + c ^ 2 * rp2));\n  have βp := √((rp + c) ^ 2 + r 2 ^ 2);\n  have βm := √((rp - c) ^ 2 + r 2 ^ 2);\n  QatlibQuantumInformation.Papers.DiscordUpper12.J_bit ρ =\n      -QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 (QatlibQuantumInformation.Papers.NonXStateQD20.vecNorm r) +\n        1 / 2 *\n          (QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 βp +\n            QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 βm) ∧\n    QatlibQuantumInformation.Papers.DiscordUpper12.D_bit ρ =\n        1 / 2 *\n          (QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 αp +\n                QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 αm -\n              QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 βp -\n            QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 βm) ∧\n      (0 < rp2 →\n        βp = √((r 0 + r 0 * c / rp) ^ 2 + (r 1 + r 1 * c / rp) ^ 2 + r 2 ^ 2) ∧\n          βm = √((r 0 - r 0 * c / rp) ^ 2 + (r 1 - r 1 * c / rp) ^ 2 + r 2 ^ 2))",
+    "statement_sha256": "b40f5ee353087c3ee61831dcc0af6619fd047e1a65a7e46afd8bb4dac2d7c331"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.werner_phaseDamp_deriv_and_decay": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/PhaseDampingDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.PhaseDampingDynamics",
+    "note": "**Eq. (3.15) (p. 9)**: For every Werner parameter `c ∈ [-1/3, 1]` and decoherence rate\n`γ ∈ (0, 1)`:\n1. `wernerDecayT c` has exact derivative `(c / 2) * log₂((1 + 3c - 2cγ) / (1 - c + 2cγ))`;\n2. Whenever `c ≠ 0`, `∂T/∂γ > 0` on `(0, 1)`, so `wernerDecayT c` is strictly increasing on `[0, 1]`\n   and `Q(ρ̃) < Q(ρ)` for every `γ ∈ (0, 1]` (while at `c = 0`, `T(0, γ) = 0` identically).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c007"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem werner_phaseDamp_deriv_and_decay : ∀ (c : ℝ),\n  -(1 / 3) ≤ c →\n    c ≤ 1 →\n      (∀ γ ∈ Set.Ioo 0 1,\n          HasDerivAt (QatlibQuantumInformation.Papers.NonXStateQD20.wernerDecayT c)\n            (c / 2 * Real.logb 2 ((1 + 3 * c - 2 * c * γ) / (1 - c + 2 * c * γ))) γ) ∧\n        (c ≠ 0 →\n            StrictMonoOn (QatlibQuantumInformation.Papers.NonXStateQD20.wernerDecayT c) (Set.Icc 0 1) ∧\n              ∀ γ ∈ Set.Ioc 0 1, 0 < QatlibQuantumInformation.Papers.NonXStateQD20.wernerDecayT c γ) ∧\n          (c = 0 → ∀ (γ : ℝ), QatlibQuantumInformation.Papers.NonXStateQD20.wernerDecayT c γ = 0)",
+    "statement_sha256": "7f898d2918ec54eaa7c8875bc78225609fdc0fede0fed51a67db48561480721d"
+  },
+  "QatlibQuantumInformation.Papers.NonXStateQD20.werner_phaseDamp_exact": {
+    "file": "QatlibQuantumInformation/Papers/NonXStateQD20/PhaseDampingDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.NonXStateQD20.PhaseDampingDynamics",
+    "note": "**Eqs. (3.11)–(3.14) (p. 9)**: For the Werner state `ρ = (1/4)(I - c ∑ σ_i ⊗ σ_i)`\nunder bilateral phase damping `γ ∈ [0, 1]`:\n1. `J_bit ρ̃ = H_{ε=0}(c)` (Eq. (3.12), over ALL finite-outcome POVMs);\n2. `D_bit ρ̃ = ((1 + 3c - 2cγ)/4) log₂(1 + 3c - 2cγ) + ((1 - c + 2cγ)/4) log₂(1 - c + 2cγ) - ((1 + c)/2) log₂(1 + c)` (Eq. (3.13));\n3. `D_bit ρ - D_bit ρ̃ = wernerDecayT c γ` (Eq. (3.14)).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c007"
+        ],
+        "paper_id": "NonXStateQD20"
+      }
+    ],
+    "statement": "theorem werner_phaseDamp_exact : ∀ (c γ : ℝ) (hγ0 : 0 ≤ γ) (hγ1 : γ ≤ 1)\n  (hpsd : (QatlibQuantumInformation.Papers.NonXStateQD20.nonXMat 0 0 fun x => -c).PosSemidef),\n  have ρ := QatlibQuantumInformation.Papers.NonXStateQD20.nonXState 0 0 (fun x => -c) hpsd;\n  have ρt := QatlibQuantumInformation.Papers.NonXStateQD20.phaseDampBilateral γ hγ0 hγ1 ρ;\n  QatlibQuantumInformation.Papers.DiscordUpper12.J_bit ρt = QatlibQuantumInformation.Papers.NonXStateQD20.HEps 0 c ∧\n    QatlibQuantumInformation.Papers.DiscordUpper12.D_bit ρt =\n        (1 + 3 * c - 2 * c * γ) / 4 * Real.logb 2 (1 + 3 * c - 2 * c * γ) +\n            (1 - c + 2 * c * γ) / 4 * Real.logb 2 (1 - c + 2 * c * γ) -\n          (1 + c) / 2 * Real.logb 2 (1 + c) ∧\n      QatlibQuantumInformation.Papers.DiscordUpper12.D_bit ρ - QatlibQuantumInformation.Papers.DiscordUpper12.D_bit ρt =\n        QatlibQuantumInformation.Papers.NonXStateQD20.wernerDecayT c γ",
+    "statement_sha256": "2217f1b868f6a0afc95e1243acc6e28f97ea77e1a32650eedf10387cc894e4f9"
+  },
   "QatlibQuantumInformation.Papers.NonclassUR22.aggregate_exp_gen": {
     "file": "QatlibQuantumInformation/Papers/NonclassUR22/NonclassUR.lean",
     "module": "QatlibQuantumInformation.Papers.NonclassUR22.NonclassUR",

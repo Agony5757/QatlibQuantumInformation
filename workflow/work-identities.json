@@ -1319,6 +1319,22 @@
           "rating_source": "paper_record"
         }
       ]
+    },
+    {
+      "id": "arxiv:2004.11668",
+      "aliases": [
+        "doi:10.1007/s10773-019-04333-y"
+      ],
+      "source_version": "2004.11668v1",
+      "source_sha256": "c947c62fd78296d0a0d9ad45cd288ab8db8689b1a0a908368baed05b6223a9fb",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/NonXStateQD20.json",
+          "lean_commit": "ed87cb344bb019d55b21735b2669e2b70a5800e7",
+          "rating_source": "paper_record"
+        }
+      ]
     }
   ]
 }

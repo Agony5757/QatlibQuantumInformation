@@ -1007,6 +1007,26 @@
     "title": "Non-Markovian dynamics of quantum discord",
     "year": "2010"
   },
+  "NonXStateQD20": {
+    "arxiv_id": "2004.11668",
+    "authors": [
+      "Jianming Zhou",
+      "Xiaoli Hu",
+      "Naihuan Jing"
+    ],
+    "cited_by": [],
+    "claims": 9,
+    "doi": "10.1007/s10773-019-04333-y",
+    "file": "metadata/papers/NonXStateQD20.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.NonXStateQD20.ExactNonXDiscord",
+      "QatlibQuantumInformation.Papers.NonXStateQD20.PhaseDampingDynamics"
+    ],
+    "supplemental_results": 3,
+    "theorems": 48,
+    "title": "Quantum Discord of Certain Two-Qubit States",
+    "year": "2020"
+  },
   "NonclassUR22": {
     "arxiv_id": "2207.11779",
     "authors": [

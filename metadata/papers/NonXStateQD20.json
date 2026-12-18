@@ -1,0 +1,751 @@
+{
+  "id": "NonXStateQD20",
+  "cite_key": "NonXStateQD20",
+  "title": "Quantum Discord of Certain Two-Qubit States",
+  "authors": [
+    "Jianming Zhou",
+    "Xiaoli Hu",
+    "Naihuan Jing"
+  ],
+  "year": "2020",
+  "arxiv_id": "2004.11668",
+  "doi": "10.1007/s10773-019-04333-y",
+  "venue": "International Journal of Theoretical Physics 59, 1037-1048 (2020)",
+  "summary": "Formalizes Zhou, Hu, and Jing (Int. J. Theor. Phys. 59, 1037-1048 (2020), arXiv:2004.11668v1) directly on Qatlib's MState, von Neumann entropy S_vn, and general finite-outcome POVM quantum discord DiscordUpper12.D_bit (strictly strengthening the paper's projective-measurement proofs to all finite-outcome POVMs). Proves the general two-qubit Bloch-Pauli representation, exact marginal entropies and mutual information Eqs. (2.1)-(2.5), projective Holevo functional G(z) Eqs. (2.6)-(2.12), and full Bloch-POVM decomposition (c001). Establishes exact closed-form quantum discord for all four valid non-X parametric families: Lemma 2.2 & Theorem 2.1 Eqs. (2.13)-(2.15) with Werner and Bloch-diagonal specializations (c002), Eq. (2.22) (c003), Theorem 2.3(a) vanishing discord for s = 0, c_1 = c_2 = 0 (c004), and Theorem 2.4 Eq. (2.24) (c005). Formalizes Section 3's bilateral phase-damping Kraus channel Eqs. (3.1)-(3.5) (c006), exact Werner-state phase-damping discord Eqs. (3.11)-(3.15) with derivative and strict monotonic decay for c != 0 (c007), zero-discord invariance Eq. (3.16) (c008), and evolved-state eigenvalues for s = 0, c_3 = 0, c_1 = c_2 = c (c009). Confirms and formally proves five source errata visually verified on the arXiv PDF: four counterexamples — e001 refuting Theorem 2.3(b) Eq. (2.23), e002 refuting Eq. (3.10)'s missing -H_0(|s~|) term, e003 refuting Eq. (3.17)'s spurious '1 +' in varrho_pm, and e004 refuting Eqs. (3.19)-(3.20)'s undefined xi_3, xi_4, dropped square in mu_pm, and omitted factor c in sigma_pm — plus one typographical erratum e005 (sup instead of inf in Eq. (2.12)). Repaired versions of Eqs. (3.10), (3.17), and (3.19)-(3.20) are proved separately as supplemental results s001-s003.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2004.11668v1",
+    "version": "v1",
+    "sha256": "c947c62fd78296d0a0d9ad45cd288ab8db8689b1a0a908368baed05b6223a9fb"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. 2, Eqs. (2.1)-(2.12), pp. 2-4",
+      "statement": "For any two-qubit state rho = (1/4)(I x I + r.sigma x I + I x s.sigma + sum_i c_i sigma_i x sigma_i) (Eq. (2.1)), the reduced Bloch states yield exact marginal entropies S(rho^a) = 1 - H_0(|r|), S(rho^b) = 1 - H_0(|s|) and mutual information I(rho) = 2 - H_0(|r|) - H_0(|s|) - S(rho) (Eqs. (2.2)-(2.5)), and projective measurements on qubit b yield exact conditional entropy and Holevo functional G(z) = (1/2)[(1 + z.s) H_0(w_+(z)) + (1 - z.s) H_0(w_-(z))] (Eqs. (2.6)-(2.12)), with general finite-outcome POVMs on qubit b similarly decomposing via Bloch vectors.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. 2, Lemma 2.2 & Theorem 2.1, Eqs. (2.13)-(2.15), pp. 4-5",
+      "statement": "Lemma 2.2 and Theorem 2.1: when s = 0 and c_1 = c_2 = c_3 = c, the extrema of w_+(z) and w_-(z) over the unit sphere S^2 are |r| + |c| and ||r| - |c|| (Lemma 2.2), and the exact quantum discord is Q(rho) = (1/2)[H_0(sqrt(3 c^2 + |r|^2 + 2 sqrt(c^4 + c^2 |r|^2))) + H_0(sqrt(3 c^2 + |r|^2 - 2 sqrt(c^4 + c^2 |r|^2))) - H_0(|r| + |c|) - H_0(|r| - |c|)] (Eqs. (2.13)-(2.14)), specializing directly to Werner states (r = 0) and Bloch-diagonal X-states (r_1 = r_2 = 0, Eq. (2.15)).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. 2, Eq. (2.22), pp. 5-6",
+      "statement": "When r = 0 and c_1 = c_2 = c_3 = c, the exact quantum discord (measuring qubit b) is Q(rho) = (1/2)[H_0(sqrt(3 c^2 + |s|^2 + 2 sqrt(c^4 + c^2 |s|^2))) + H_0(sqrt(3 c^2 + |s|^2 - 2 sqrt(c^4 + c^2 |s|^2)))] - H_0(|s|) - H_0(|c|) (Eq. (2.22)).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "Sec. 2, Theorem 2.3(a)-(b), Eq. (2.23), p. 6",
+      "statement": "Theorem 2.3 (c_1 = c_2 = 0): part (a) states that for s = 0, the quantum discord vanishes identically (Q(rho) = 0) for all valid r and c_3; part (b) claims that for r = 0, Q(rho) = H_{eps=0}(|s| / sqrt(s_1^2 + s_2^2 + (c_3 + s_3)^2)) (Eq. (2.23)).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c005",
+      "locator": "Sec. 2, Theorem 2.4, Eq. (2.24), pp. 6-7",
+      "statement": "Theorem 2.4: when s = 0, c_3 = 0, and c_1 = c_2 = c, the exact quantum discord is Q(rho) = (1/2)[H_0(alpha_+) + H_0(alpha_-) - H_0(beta_+) - H_0(beta_-)] (Eq. (2.24)), where alpha_pm = sqrt(2 c^2 + |r|^2 +/- 2 sqrt(c^4 + c^2 (r_1^2 + r_2^2))) and beta_pm = sqrt((sqrt(r_1^2 + r_2^2) +/- c)^2 + r_3^2).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c006",
+      "locator": "Sec. 3, Eqs. (3.1)-(3.10), pp. 7-9",
+      "statement": "Under bilateral phase damping with rate gamma in [0, 1] (Kraus operators Eq. (3.1)), a general state (r, s, c) evolves into (r~, s~, c~) with r~ = (sqrt(1-gamma) r_1, sqrt(1-gamma) r_2, r_3), s~ = (sqrt(1-gamma) s_1, sqrt(1-gamma) s_2, s_3), and c~ = ((1-gamma) c_1, (1-gamma) c_2, c_3) (Eq. (3.2)), yielding exact marginal entropies and mutual information Eqs. (3.3)-(3.5) and the claimed general phase-damped discord formula Q(rho~) = 2 + sum_i lambda~_i log_2 lambda~_i - max G~(z) (Eq. (3.10)).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c007",
+      "locator": "Sec. 3, Eqs. (3.11)-(3.15), pp. 9-10",
+      "statement": "For Werner states (r = s = 0, c_1 = c_2 = c_3 = c) under bilateral phase damping with rate gamma in [0, 1], the exact quantum discord is Q(rho~) = (1/2)[H_0(sqrt(c^2 (2 (1-gamma)^2 + 1) + 2 |c|^2 (1-gamma) sqrt((1-gamma)^2 + 1))) + H_0(sqrt(c^2 (2 (1-gamma)^2 + 1) - 2 |c|^2 (1-gamma) sqrt((1-gamma)^2 + 1))) - 2 H_0(|c|)] (Eqs. (3.11)-(3.15)), which decays strictly monotonically as gamma increases on [0, 1] whenever c != 0.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c008",
+      "locator": "Sec. 3, Eqs. (3.16)-(3.17), p. 10",
+      "statement": "When s = 0 and c_1 = c_2 = 0, bilateral phase damping leaves the quantum discord identically invariant at zero (Q(rho~) = Q(rho) = 0, Eq. (3.16)), with intermediate maximization formula max G~(z) = (1/2)[H_0(varrho_+) + H_0(varrho_-)] using varrho_pm = [1 + sqrt((r_1^2 + r_2^2)(1-gamma) + (r_3 +/- c_3)^2)] (Eq. (3.17)).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c009",
+      "locator": "Sec. 3, Eqs. (3.18)-(3.20), pp. 10-11",
+      "statement": "When s = 0, c_3 = 0, and c_1 = c_2 = c, bilateral phase damping maps rho into the Theorem 2.4 family with evolved eigenvalues lambda~_{1..4} = (1 +/- mu~_pm)/4 (p. 10) and claimed discord change Q(rho) - Q(rho~) given by Eqs. (3.18)-(3.20) in terms of mu_pm and sigma_pm.",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.HEps0_sqrt_strictMono_and_convex",
+      "claims": [
+        "c002",
+        "c003",
+        "c005",
+        "c007"
+      ],
+      "note": "Strict monotonicity and convexity of x -> H_{eps=0}(sqrt(x)) on [0, 1], driving all global POVM optimality proofs."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.HEps_abs",
+      "claims": [
+        "c001"
+      ],
+      "note": "Absolute-value invariance H_eps(|x|) = H_eps(x) of the paper's entropy profile Eq. (2.2)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.HEps_eq_logb",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact base-2 logarithm form of the paper's entropy function H_eps(x) (Eq. (2.2))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.HEps_neg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Even symmetry H_eps(-x) = H_eps(x) of H_eps."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.HEps_symm_sum",
+      "claims": [
+        "c002",
+        "c005"
+      ],
+      "note": "Exact identity combining paired binary-entropy branches into (1/2)(H_0(u+c) + H_0(u-c))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.HEps_zero_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Boundary value H_0(1) = 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.HEps_zero_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "Boundary value H_0(0) = 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.Sᵥₙ_fin2x2_eq_of_charpoly",
+      "claims": [
+        "c002",
+        "c003",
+        "c005",
+        "c007"
+      ],
+      "note": "Exact two-qubit von Neumann entropy S_vn from explicit 4-root characteristic polynomial factorization."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.binEntNat_div_log2_eq_one_sub_HEps",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact bridge between Qatlib nat-scale binary entropy and base-2 1 - H_0(x)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.blochProjPOVM_mats_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Second projector (I - z.sigma)/2 of a projective Bloch measurement on qubit b."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.blochProjPOVM_mats_zero",
+      "claims": [
+        "c001"
+      ],
+      "note": "First projector (I + z.sigma)/2 of a projective Bloch measurement on qubit b."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.blochQubitMat_det",
+      "claims": [
+        "c001"
+      ],
+      "note": "Determinant det((I + v.sigma)/2) = (1 - |v|^2)/4 of a qubit Bloch density matrix."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.blochQubit_S_bit",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact base-2 von Neumann entropy S_bit = 1 - H_0(|v|) of any qubit state with Bloch vector v."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.charpoly_fin4_expand",
+      "claims": [
+        "c002",
+        "c003",
+        "c005",
+        "c007"
+      ],
+      "note": "Exact algebraic expansion of the 4x4 characteristic polynomial of a two-qubit Hermitian matrix."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.classicalCorr_ge_povmHolevo",
+      "claims": [
+        "c001"
+      ],
+      "note": "Lower bound J_bit(rho) >= Holevo_bit(Lambda) for any finite-outcome POVM Lambda on qubit b."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.classicalCorr_le_of_forall_povmHolevo_le",
+      "claims": [
+        "c001"
+      ],
+      "note": "Upper bound J_bit(rho) <= C whenever every finite-outcome POVM on qubit b achieves Holevo_bit <= C."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.eq222_exact_discord",
+      "claims": [
+        "c003"
+      ],
+      "note": "Exact closed-form quantum discord Eq. (2.22) for r = 0, c_1 = c_2 = c_3 = c over ALL finite-outcome POVMs on qubit b."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.erratum_eq212_sup_typo",
+      "claims": [
+        "c001"
+      ],
+      "note": "Confirmed typographical erratum e005 in Sec. 2 Eq. (2.12): replacing inf with sup yields 0 != 1 on the singlet Bell state."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.erratum_eq310_missing_s_entropy",
+      "claims": [
+        "c006"
+      ],
+      "note": "Confirmed counterexample e002 refuting Sec. 3 Eq. (3.10) for all gamma in [0, 1] on the product state r = 0, s = (0, 0, 1/2), c = 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.erratum_eq317_spurious_one",
+      "claims": [
+        "c008"
+      ],
+      "note": "Confirmed counterexample e003 refuting Sec. 3 Eq. (3.17)'s spurious '1 +' in varrho_pm for all gamma in [0, 1]."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.erratum_eq320_mu_and_sigma",
+      "claims": [
+        "c009"
+      ],
+      "note": "Confirmed counterexample e004 refuting Sec. 3 Eq. (3.20)'s mu_pm (dropped square on 1 - gamma) and sigma_pm (omitted factor c, giving sigma_+ > 1 on Example 2)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.erratum_theorem2_3_partB_refuted",
+      "claims": [
+        "c004"
+      ],
+      "note": "Confirmed counterexample e001 refuting Sec. 2 Theorem 2.3(b) Eq. (2.23) on both a product state (0 != 1) and a classical-classical state (0 != H_0(2/3) > 0)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.finProdFinEquiv_symm_vals",
+      "claims": [
+        "c001"
+      ],
+      "note": "Explicit Fin 4 <-> Fin 2 x Fin 2 index equivalence table."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.lemma2_2_extrema",
+      "claims": [
+        "c002"
+      ],
+      "note": "Exact Lemma 2.2 extrema of w_pm(z) over S^2: maximum |r| + |c| and minimum ||r| - |c||."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.nonXMat_isHermitian",
+      "claims": [
+        "c001"
+      ],
+      "note": "Hermiticity of the Bloch-Pauli matrix nonXMat r s c (Eq. (2.1))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.nonXMat_trace",
+      "claims": [
+        "c001"
+      ],
+      "note": "Unit trace of nonXMat r s c (Eq. (2.1))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.nonXState_effect_condEnt_exact",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact per-effect conditional entropy formula for any PSD POVM effect on qubit b."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.nonXState_marginals_and_mutualInfo",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact reduced states, marginal entropies Eqs. (2.3)-(2.4), and quantum mutual information Eq. (2.5) of nonXState r s c."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.nonXState_projMeas_exact",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact projective measurement Holevo functional G(z) and classical correlation formula Eqs. (2.6)-(2.12)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.nonXState_unnormPostMat_of_bloch",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact unnormalized post-measurement qubit-a matrix for a Bloch-parameterized POVM effect on qubit b."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.phaseDampBilateralMat_posSemidef",
+      "claims": [
+        "c006"
+      ],
+      "note": "Complete positivity (PSD preservation) of the bilateral phase-damping Kraus channel Eq. (3.1)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.phaseDampBilateralMat_trace",
+      "claims": [
+        "c006"
+      ],
+      "note": "Trace preservation of the bilateral phase-damping Kraus channel Eq. (3.1)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.phaseDampKraus_completeness",
+      "claims": [
+        "c006"
+      ],
+      "note": "Kraus completeness E_0^dagger E_0 + E_1^dagger E_1 = I for single-qubit phase damping Eq. (3.1)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.phaseDamp_c12_zero_invariant",
+      "claims": [
+        "c008"
+      ],
+      "note": "Exact invariance of zero quantum discord D_bit(rho~) = D_bit(rho) = 0 under bilateral phase damping for s = 0, c_1 = c_2 = 0 (Eq. (3.16))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.phaseDamp_c3_zero_evolved_state",
+      "claims": [
+        "c009"
+      ],
+      "note": "Exact evolved non-X state parameters and p. 10 joint entropy S_bit(rho~) from eigenvalues lambda~_{1..4} under bilateral phase damping for s = 0, c_3 = 0, c_1 = c_2 = c."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.phaseDamp_marginals_and_mutualInfo",
+      "claims": [
+        "c006"
+      ],
+      "note": "Exact marginal entropies and quantum mutual information Eqs. (3.3)-(3.5) of a bilateral phase-damped state."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.phaseDamp_nonXState_eq",
+      "claims": [
+        "c006"
+      ],
+      "note": "Exact Bloch-vector and correlation-tensor evolution Eq. (3.2) under bilateral phase damping."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.povm_bloch_sum_eq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact Bloch-vector completeness sum identities for any finite-outcome POVM on a qubit."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.qubit_psd_bloch_decomp",
+      "claims": [
+        "c001"
+      ],
+      "note": "Exact Bloch decomposition of any positive semidefinite 2x2 qubit POVM effect."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.repair_s001_eq310_exact",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Repaired general phase-damped quantum discord identity restoring the missing -H_0(|s~|) term in Sec. 3 Eq. (3.10) (e002)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.repair_s002_eq317_exact",
+      "claims": [],
+      "supplemental": "s002",
+      "note": "Repaired max G~(z) formula removing the spurious '1 +' from varrho_pm in Sec. 3 Eq. (3.17) (e003)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.repair_s003_eq320_exact",
+      "claims": [],
+      "supplemental": "s003",
+      "note": "Repaired exact phase-damped discord and difference D_bit(rho) - D_bit(rho~) with corrected mu~_pm and sigma~_pm for Sec. 3 Eqs. (3.19)-(3.20) (e004)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.theorem2_1_exact_discord",
+      "claims": [
+        "c002"
+      ],
+      "note": "Exact closed-form Theorem 2.1 Eqs. (2.13)-(2.14) for s = 0, c_1 = c_2 = c_3 = c over ALL finite-outcome POVMs on qubit b."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.theorem2_1_special_cases",
+      "claims": [
+        "c002"
+      ],
+      "note": "Exact recovery of Werner-state (r = 0) and Bloch-diagonal X-state (r_1 = r_2 = 0, Eq. (2.15)) discord from Theorem 2.1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.theorem2_3_partA_exact",
+      "claims": [
+        "c004"
+      ],
+      "note": "Exact Theorem 2.3(a): vanishing quantum discord D_bit(rho) = 0 for all valid r, c_3 when s = 0, c_1 = c_2 = 0 (over all finite-outcome POVMs)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.theorem2_4_exact_discord",
+      "claims": [
+        "c005"
+      ],
+      "note": "Exact closed-form Theorem 2.4 Eq. (2.24) for s = 0, c_3 = 0, c_1 = c_2 = c over ALL finite-outcome POVMs on qubit b."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.werner_phaseDamp_deriv_and_decay",
+      "claims": [
+        "c007"
+      ],
+      "note": "Exact derivative and strict monotonic decay of Werner-state quantum discord under bilateral phase damping on [0, 1] for all c != 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.werner_phaseDamp_exact",
+      "claims": [
+        "c007"
+      ],
+      "note": "Exact closed-form Werner-state quantum discord under bilateral phase damping Eqs. (3.11)-(3.15) over ALL finite-outcome POVMs."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "Repaired general phase-damped quantum discord identity D_bit(rho~) = 2 - H_{eps=0}(sqrt(|s|^2 - gamma s_1^2 - gamma s_2^2)) - S_bit(rho~) - (J_bit(rho~) + H_{eps=0}(|r~|)), restoring the missing -H_0(|s~|) term omitted in Sec. 3 Eq. (3.10) (e002).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "s002",
+      "statement": "Repaired intermediate maximization formula max G~(z) = (1/2)(H_0(varrho~_+) + H_0(varrho~_-)) with varrho~_pm = sqrt((r_1^2 + r_2^2)(1 - gamma) + (r_3 +/- c_3)^2) for s = 0, c_1 = c_2 = 0 under phase damping, removing the spurious '1 +' outside the square root in Sec. 3 Eq. (3.17) (e003).",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "s003",
+      "statement": "Repaired exact phase-damped discord D_bit(rho~) and discord change D_bit(rho) - D_bit(rho~) for s = 0, c_3 = 0, c_1 = c_2 = c using mu~_pm = sqrt(2 c^2 (1 - gamma)^2 + (r_1^2 + r_2^2)(1 - gamma) + r_3^2 +/- 2 varsigma) and sigma~_pm = sqrt((1 - gamma)(sqrt(r_1^2 + r_2^2) +/- sqrt(1 - gamma) c)^2 + r_3^2), repairing both algebraic errors in Sec. 3 Eqs. (3.19)-(3.20) (e004).",
+      "aspects": [
+        "math"
+      ]
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c004"
+      ],
+      "classification": "counterexample",
+      "summary": "In Sec. 2, Theorem 2.3(b) Eq. (2.23) (p. 6), for c_1 = c_2 = 0 and r = 0, the paper prints Q(rho) = H_{eps=0}(|s| / sqrt(s_1^2 + s_2^2 + (c_3 + s_3)^2)). This formula is false even on zero-discord product and classical-classical states: on the product state r = 0, s = (0, 0, 1/2), c = 0, true quantum discord is D_bit(rho) = 0 whereas Eq. (2.23) evaluates to H_0(1) = 1 != 0; on the classical-classical state r = 0, s = (0, 0, 1/2), c = (0, 0, 1/4), true D_bit(rho) = 0 whereas Eq. (2.23) evaluates to H_0(2/3) > 0 != 0. Refuted formally in erratum_theorem2_3_partB_refuted.",
+      "source": {
+        "locator": "Sec. 2, Theorem 2.3(b), Eq. (2.23), p. 6",
+        "evidence_urls": [
+          "https://arxiv.org/abs/2004.11668v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Visually verified p. 6 Eq. (2.23) of arXiv:2004.11668v1 (page-06.png) and formally refuted on both product and classical-classical witnesses in Lean via erratum_theorem2_3_partB_refuted."
+      },
+      "repair": {
+        "status": "unrepaired"
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.erratum_theorem2_3_partB_refuted",
+          "file": "QatlibQuantumInformation/Papers/NonXStateQD20/ExactNonXDiscord.lean"
+        }
+      ]
+    },
+    {
+      "id": "e002",
+      "claims": [
+        "c006"
+      ],
+      "classification": "counterexample",
+      "summary": "In Sec. 3, Eq. (3.10) (p. 9), when subtracting Eq. (3.8) from Eq. (3.5) to obtain Q(rho~) = I(rho~) - C(rho~), the paper omits the marginal entropy term -H_{eps=0}(sqrt(|s|^2 - gamma s_1^2 - gamma s_2^2)) and prints Q(rho~) = 2 + sum_i lambda~_i log_2 lambda~_i - max G~(z). On the product state r = 0, s = (0, 0, 1/2), c = 0 for any phase-damping rate gamma in [0, 1], true D_bit(rho~) = 0 whereas printed Eq. (3.10) evaluates to H_0(1/2) > 0 != 0. Refuted in erratum_eq310_missing_s_entropy; the repaired formula is proved separately in s001.",
+      "source": {
+        "locator": "Sec. 3, Eq. (3.10), p. 9",
+        "evidence_urls": [
+          "https://arxiv.org/abs/2004.11668v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Visually verified p. 9 Eq. (3.10) of arXiv:2004.11668v1 (page-09.png) and formally refuted for all gamma in [0, 1] in Lean via erratum_eq310_missing_s_entropy."
+      },
+      "repair": {
+        "status": "unrepaired"
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.erratum_eq310_missing_s_entropy",
+          "file": "QatlibQuantumInformation/Papers/NonXStateQD20/PhaseDampingDynamics.lean"
+        }
+      ]
+    },
+    {
+      "id": "e003",
+      "claims": [
+        "c008"
+      ],
+      "classification": "counterexample",
+      "summary": "In Sec. 3, Eq. (3.17) (p. 10), for s = 0, c_1 = c_2 = 0, the paper prints varrho_pm = [1 + sqrt((r_1^2 + r_2^2)(1 - gamma) + (r_3 +/- c_3)^2)] with a spurious '1 +' outside the square root. Consequently varrho_pm >= 1 identically (exceeding the real domain [-1, 1] of log_2(1 - x) whenever the radicand is positive), and even at the maximally mixed state r = 0, c_3 = 0 printed (1/2)(H_0(varrho_+) + H_0(varrho_-)) = 1 != 0 = max G~(z). The paper's invariance conclusion Eq. (3.16) Q(rho~) = Q(rho) = 0 nonetheless holds; Eq. (3.17) is refuted in erratum_eq317_spurious_one and repaired separately in s002.",
+      "source": {
+        "locator": "Sec. 3, Eq. (3.17), p. 10",
+        "evidence_urls": [
+          "https://arxiv.org/abs/2004.11668v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Visually verified p. 10 Eq. (3.17) of arXiv:2004.11668v1 (page-10.png) and formally refuted for all gamma in [0, 1] in Lean via erratum_eq317_spurious_one."
+      },
+      "repair": {
+        "status": "unrepaired"
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.erratum_eq317_spurious_one",
+          "file": "QatlibQuantumInformation/Papers/NonXStateQD20/PhaseDampingDynamics.lean"
+        }
+      ]
+    },
+    {
+      "id": "e004",
+      "claims": [
+        "c009"
+      ],
+      "classification": "counterexample",
+      "summary": "In Sec. 3, Eqs. (3.19)-(3.20) (pp. 10-11), for s = 0, c_3 = 0, c_1 = c_2 = c: (1) Eq. (3.19) references undefined symbols xi_3, xi_4; (2) on p. 11, mu_pm drops the exponent 2 on (1 - gamma) in 2 c^2 (1 - gamma)^2 (contradicting p. 10's own eigenvalues lambda~_{1..4}), giving strict inequality mu~_+ < mu_+ for all c != 0 and gamma in (0, 1); (3) on p. 11, sigma_pm omits the factor c before sqrt(1 - gamma), pushing printed sigma_+ > 1 (outside [-1, 1]) on Example 2's parameters r = (1/10, 2/10, 1/4), c = 3/10, gamma = 1/5 while true sigma~_+ < 1. Refuted in erratum_eq320_mu_and_sigma and repaired separately in s003.",
+      "source": {
+        "locator": "Sec. 3, Eqs. (3.19)-(3.20), pp. 10-11",
+        "evidence_urls": [
+          "https://arxiv.org/abs/2004.11668v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Visually verified pp. 10-11 Eqs. (3.19)-(3.20) of arXiv:2004.11668v1 (page-10.png, page-11.png) and formally refuted in Lean via erratum_eq320_mu_and_sigma."
+      },
+      "repair": {
+        "status": "unrepaired"
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.erratum_eq320_mu_and_sigma",
+          "file": "QatlibQuantumInformation/Papers/NonXStateQD20/PhaseDampingDynamics.lean"
+        }
+      ]
+    },
+    {
+      "id": "e005",
+      "claims": [
+        "c001"
+      ],
+      "classification": "typo",
+      "summary": "In Sec. 2, Eq. (2.12) (p. 4), the paper prints C(rho) = S(rho^a) - sup_{{B_k}} sum_k p_k S(rho_k) instead of inf_{{B_k}} in the intermediate line; on any non-trivial state such as the singlet Bell state (r = s = 0, c = (-1, -1, -1)), the infimum yields classical correlation 1 bit whereas replacing inf with sup yields S(rho^a) - S(rho^a) = 0 != 1. The final line of Eq. (2.12), -H_0(|r|) + max G(z), is nonetheless correct and unaffected. Witnessed formally in erratum_eq212_sup_typo.",
+      "source": {
+        "locator": "Sec. 2, Eq. (2.12), p. 4",
+        "evidence_urls": [
+          "https://arxiv.org/abs/2004.11668v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Visually verified p. 4 Eq. (2.12) of arXiv:2004.11668v1 (page-04.png) and formally witnessed on the singlet Bell state in Lean via erratum_eq212_sup_typo."
+      },
+      "repair": {
+        "status": "unrepaired"
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.erratum_eq212_sup_typo",
+          "file": "QatlibQuantumInformation/Papers/NonXStateQD20/ExactNonXDiscord.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "B",
+      "target": "Formalization of exact two-qubit non-X-state quantum discord (Sec. 2, Eqs. (2.1)-(2.24), Lemma 2.2, Theorems 2.1, 2.3, 2.4) and bilateral phase-damping dynamics (Sec. 3, Eqs. (3.1)-(3.20)) directly on Qatlib MState and general finite-outcome POVM discord DiscordUpper12.D_bit, together with formal refutations of five visually verified source errata (e001-e005) and separate repaired theorems (s001-s003).",
+      "boundary": "All five valid core claims (c001, c002, c003, c005, c007) are proved in full for ALL finite-outcome POVMs on qubit b (strictly strengthening projective-measurement statements); c001 has only a benign intermediate typo e005 (sup for inf in Eq. (2.12)). The remaining four claims (c004, c006, c008, c009) are capped at partial because the source paper contains four confirmed counterexamples (e001 refuting Theorem 2.3(b) Eq. (2.23); e002 refuting Eq. (3.10); e003 refuting Eq. (3.17); e004 refuting Eqs. (3.19)-(3.20)): for each, every valid part of the claim is proved in full, every false formula is formally refuted in Lean (erratum_*), and the three repairable phase-damping formulas are proved independently as supplemental results s001-s003.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.HEps0_sqrt_strictMono_and_convex",
+          "coverage": "full",
+          "note": "Strict monotonicity and convexity of x -> H_{eps=0}(sqrt(x)) on [0, 1], driving all global POVM optimality proofs."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.Sᵥₙ_fin2x2_eq_of_charpoly",
+          "coverage": "full",
+          "note": "Exact two-qubit von Neumann entropy S_vn from explicit 4-root characteristic polynomial factorization."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.blochQubit_S_bit",
+          "coverage": "full",
+          "note": "Exact base-2 von Neumann entropy S_bit = 1 - H_0(|v|) of any qubit state with Bloch vector v."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.classicalCorr_ge_povmHolevo",
+          "coverage": "full",
+          "note": "Lower bound J_bit(rho) >= Holevo_bit(Lambda) for any finite-outcome POVM Lambda on qubit b."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.classicalCorr_le_of_forall_povmHolevo_le",
+          "coverage": "full",
+          "note": "Upper bound J_bit(rho) <= C whenever every finite-outcome POVM on qubit b achieves Holevo_bit <= C."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.eq222_exact_discord",
+          "coverage": "generalization",
+          "note": "Exact closed-form quantum discord Eq. (2.22) for r = 0, c_1 = c_2 = c_3 = c over ALL finite-outcome POVMs on qubit b."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.lemma2_2_extrema",
+          "coverage": "full",
+          "note": "Exact Lemma 2.2 extrema of w_pm(z) over S^2: maximum |r| + |c| and minimum ||r| - |c||."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.nonXState_effect_condEnt_exact",
+          "coverage": "full",
+          "note": "Exact per-effect conditional entropy formula for any PSD POVM effect on qubit b."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.nonXState_marginals_and_mutualInfo",
+          "coverage": "full",
+          "note": "Exact reduced states, marginal entropies Eqs. (2.3)-(2.4), and quantum mutual information Eq. (2.5) of nonXState r s c."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.nonXState_projMeas_exact",
+          "coverage": "full",
+          "note": "Exact projective measurement Holevo functional G(z) and classical correlation formula Eqs. (2.6)-(2.12)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.phaseDampBilateralMat_posSemidef",
+          "coverage": "partial_support",
+          "note": "Complete positivity (PSD preservation) of the bilateral phase-damping Kraus channel Eq. (3.1)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.phaseDampBilateralMat_trace",
+          "coverage": "partial_support",
+          "note": "Trace preservation of the bilateral phase-damping Kraus channel Eq. (3.1)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.phaseDampKraus_completeness",
+          "coverage": "partial_support",
+          "note": "Kraus completeness E_0^dagger E_0 + E_1^dagger E_1 = I for single-qubit phase damping Eq. (3.1)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.phaseDamp_c12_zero_invariant",
+          "coverage": "partial_support",
+          "note": "Exact invariance of zero quantum discord D_bit(rho~) = D_bit(rho) = 0 under bilateral phase damping for s = 0, c_1 = c_2 = 0 (Eq. (3.16))."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.phaseDamp_c3_zero_evolved_state",
+          "coverage": "partial_support",
+          "note": "Exact evolved non-X state parameters and p. 10 joint entropy S_bit(rho~) from eigenvalues lambda~_{1..4} under bilateral phase damping for s = 0, c_3 = 0, c_1 = c_2 = c."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.phaseDamp_marginals_and_mutualInfo",
+          "coverage": "partial_support",
+          "note": "Exact marginal entropies and quantum mutual information Eqs. (3.3)-(3.5) of a bilateral phase-damped state."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.phaseDamp_nonXState_eq",
+          "coverage": "partial_support",
+          "note": "Exact Bloch-vector and correlation-tensor evolution Eq. (3.2) under bilateral phase damping."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.povm_bloch_sum_eq",
+          "coverage": "full",
+          "note": "Exact Bloch-vector completeness sum identities for any finite-outcome POVM on a qubit."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.qubit_psd_bloch_decomp",
+          "coverage": "full",
+          "note": "Exact Bloch decomposition of any positive semidefinite 2x2 qubit POVM effect."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.theorem2_1_exact_discord",
+          "coverage": "generalization",
+          "note": "Exact closed-form Theorem 2.1 Eqs. (2.13)-(2.14) for s = 0, c_1 = c_2 = c_3 = c over ALL finite-outcome POVMs on qubit b."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.theorem2_1_special_cases",
+          "coverage": "generalization",
+          "note": "Exact recovery of Werner-state (r = 0) and Bloch-diagonal X-state (r_1 = r_2 = 0, Eq. (2.15)) discord from Theorem 2.1."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.theorem2_3_partA_exact",
+          "coverage": "partial_support",
+          "note": "Exact Theorem 2.3(a): vanishing quantum discord D_bit(rho) = 0 for all valid r, c_3 when s = 0, c_1 = c_2 = 0 (over all finite-outcome POVMs)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.theorem2_4_exact_discord",
+          "coverage": "generalization",
+          "note": "Exact closed-form Theorem 2.4 Eq. (2.24) for s = 0, c_3 = 0, c_1 = c_2 = c over ALL finite-outcome POVMs on qubit b."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.werner_phaseDamp_deriv_and_decay",
+          "coverage": "full",
+          "note": "Exact derivative and strict monotonic decay of Werner-state quantum discord under bilateral phase damping on [0, 1] for all c != 0."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.NonXStateQD20.werner_phaseDamp_exact",
+          "coverage": "generalization",
+          "note": "Exact closed-form Werner-state quantum discord under bilateral phase damping Eqs. (3.11)-(3.15) over ALL finite-outcome POVMs."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper evaluates finite-dimensional two-qubit quantum discord and single-channel phase-damping dynamics without asymptotic scaling or large-n limits."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper does not study quantum circuit synthesis, compilation, or gate constructions."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "No gate, sample, query, or fault-tolerance resource complexity bound is stated."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "ed87cb344bb019d55b21735b2669e2b70a5800e7"
+  }
+}
