@@ -1219,7 +1219,7 @@
         {
           "library": "QatlibQuantumInformation",
           "paper_path": "metadata/papers/SuperDiscord23.json",
-          "lean_commit": "eb9d3b7322d5776833ddff7553ff632df52c5ac6",
+          "lean_commit": "6572849260c7ae83a1eae2948a045924315febc4",
           "rating_source": "paper_record"
         }
       ]

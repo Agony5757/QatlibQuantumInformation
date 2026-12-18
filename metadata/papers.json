@@ -1441,10 +1441,13 @@
     "claims": 7,
     "file": "metadata/papers/SuperDiscord23.json",
     "modules": [
-      "QatlibQuantumInformation.Papers.SuperDiscord23.AlgebraicCounterexamples"
+      "QatlibQuantumInformation.Papers.SuperDiscord23.AlgebraicCounterexamples",
+      "QatlibQuantumInformation.Papers.SuperDiscord23.BitFlipDynamics",
+      "QatlibQuantumInformation.Papers.SuperDiscord23.BoundsAndExamples",
+      "QatlibQuantumInformation.Papers.SuperDiscord23.HighDimSuperDiscord"
     ],
-    "supplemental_results": 2,
-    "theorems": 4,
+    "supplemental_results": 7,
+    "theorems": 44,
     "title": "On super quantum discord for high-dimensional bipartite state",
     "year": "2023"
   },

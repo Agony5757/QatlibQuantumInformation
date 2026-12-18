@@ -1,70 +1,242 @@
 {
   "paper_id": "SuperDiscord23",
   "source_sha256": "7ba1d20dcc631a2460970a0a8df2d194559774ac8c4f91c8a12da1d11648b44c",
-  "library_commit": "eb9d3b7322d5776833ddff7553ff632df52c5ac6",
+  "library_commit": "6572849260c7ae83a1eae2948a045924315febc4",
   "extraction": {
     "kind": "original_theory",
     "contributions": {
-      "Special high-dimensional weak measurement and su(d) conjugation": ["c001"],
-      "First correlation family and Theorem 2.1": ["c002"],
-      "General 3x3 correlation matrix and Theorem 2.2": ["c003"],
-      "Three-term spectrum, explicit bounds, and limits": ["c004"],
-      "Pure/classical relations and the D lower bound": ["c005"],
-      "Phase-damping channel and Theorem 3.1": ["c006"],
-      "Werner dynamics and increase/decrease examples": ["c007"]
+      "Special high-dimensional weak measurement and su(d) conjugation": [
+        "c001"
+      ],
+      "First correlation family and Theorem 2.1": [
+        "c002"
+      ],
+      "General 3x3 correlation matrix and Theorem 2.2": [
+        "c003"
+      ],
+      "Three-term spectrum, explicit bounds, and limits": [
+        "c004"
+      ],
+      "Pure/classical relations and the D lower bound": [
+        "c005"
+      ],
+      "Phase-damping channel and Theorem 3.1": [
+        "c006"
+      ],
+      "Werner dynamics and increase/decrease examples": [
+        "c007"
+      ]
     },
     "checks": {
       "c001": {
-        "test": "At x=1 the square of the first coefficient is (1-tanh 1)/2, not 1. Lean confirms this counterexample and proves the repaired completeness identity: the sum of the two squared coefficients equals one.",
-        "errata": ["e001"]
+        "test": "Visually verified rendered PDF p. 2: Eq. (1.2)(i) prints sum_i P_i(x)^2 = I, clearing stub erratum e001 as no_defect. Simultaneously audited Eqs. (1.1), (2.2), and p. 4 V0 on d=3: confirmed three genuine operator defects (e007), while proving completeness, commutativity, strong limits, and all Eq. (2.5) conjugation formulas for the repaired block-unitary family.",
+        "errata": [
+          "e001",
+          "e007"
+        ]
       },
       "c002": {
-        "test": "Check theta at x=0, axis-aligned saturation, and the entropy normalization in Eq. (2.8); the full measurement optimization remains open.",
-        "errata": []
+        "test": "Computed exact conditional states and classical correlation (2/d^2) H(c |tanh x|) for arbitrary d >= 2; confirmed e003 refuting Eq. (2.10)'s printed 2/d factor via a d=3 state where the printed bound is negative (-8/9 at strong limit, <0 at x=2), and proved the repaired Theorem 2.1 bound, monotonicity in |x|, and strong limits.",
+        "errata": [
+          "e003"
+        ]
       },
       "c003": {
-        "test": "Check the three axis-aligned choices and the direction of both inequalities in Theorem 2.2; full coverage remains open.",
-        "errata": []
+        "test": "Proved exact conditional ensemble and axis-aligned lower bound (2/d^2) H(tbar |tanh x|) with strong limits for general 3x3 correlation states; confirmed e003 refuting Eq. (2.15)'s printed 2/d factor, Eq. (2.12)'s unnormalized complement trace 1/d != 1, and p. 7's Werner singlet |c1|+|c2|+|c3|=3 > 1.",
+        "errata": [
+          "e003"
+        ]
       },
       "c004": {
-        "test": "Check c=0, the d=2 normalization, and the large-d prefactor; the spectrum and asymptotic claims remain open.",
-        "errata": []
+        "test": "Proved exact three-term spectrum, mutual information Eq. (2.19), d=2 equality between full and special super discord, repaired Example 1 with (1+3c) log2(1+3c), and d -> infinity vanishing of both specialSuperDiscord and superQuantumDiscord; confirmed typo e004 on Eq. (2.22)'s 1-3c sign and Eqs. (2.17)/(3.6)'s d-4 multiplicity.",
+        "errata": [
+          "e004"
+        ]
       },
       "c005": {
-        "test": "The pure-state Schmidt identities and classical-classical limit require separate general proofs; numerical percentages are excluded as sampling observations.",
-        "errata": []
+        "test": "Proved weakClassicalCorr 0 0 rho = 0 for all two-qubit states, refuting Eq. (2.23) on |Phi+> and Eq. (2.25) on (|00><00|+|11><11|)/2 at finite x=0, and refuted unconditional strict increase of D at c=0 (e005); proved the valid strong-measurement pure-state identities I=2E, J=D=E and the Eq. (2.26) D lower bound with strict monotonicity on [0,infinity) for c > 0.",
+        "errata": [
+          "e005"
+        ]
       },
       "c006": {
-        "test": "Equation (3.3) is invariant at gamma=1, while gamma=0 negates c2 and c3. This coefficient change alone does not refute invariance of super discord because a local unitary can preserve the measure; no erratum is registered without a discord-level counterexample. The channel derivation remains open.",
-        "errata": []
+        "test": "Proved Eq. (3.2) Kraus completeness, Eq. (3.5) bit-flip channel action (c1,c2,c3) -> (c1,(2gamma-1)c2,(2gamma-1)c3), positivity preservation, exact gamma=0 invariance of I_bit/J/SD/specialSD via local unitary UX (+) I, and repaired Theorem 3.1 with 2/d^2; e003 refutes the printed 2/d factor in Eq. (3.4).",
+        "errata": [
+          "e003"
+        ]
       },
       "c007": {
-        "test": "At c=0 every logarithm argument in Eq. (3.9) is one, so T(0,gamma)=0 for all gamma. Lean proves this and that the endpoint is not StrictMono, contradicting strict increase on the full interval c in [0,1].",
-        "errata": ["e002"]
+        "test": "Confirmed boundary e002 (c=0 flatness) and counterexample e006 (Eq. (3.10) denominator -2 at c=1,gamma=0; universal strict decrease of T(c,gamma) on [1/2,1] for 0<c<=1; and Example 3 proving SD(0,x,rho) - SD(0,x,eps(rho)) > 0 for every real x); proved the repaired symmetry T(c,1-gamma)=T(c,gamma), exact derivative, monotonicity on [0,1/2] and [1/2,1], and global nonnegativity SD(rho) >= SD(eps(rho)).",
+        "errata": [
+          "e002",
+          "e006"
+        ]
       }
     }
   },
   "dimensions": {
     "math": {
-      "target": "All analytic weak-measurement, super-discord, channel, and dynamics results.",
-      "boundary": "No original mathematical Claim has full positive coverage. Independent errata e001/e002 are compiled; the weak-completeness repair does not discharge the full measurement or dynamics Claims.",
+      "target": "All analytic weak-measurement, super-discord, channel, and dynamics results across c001-c007.",
+      "boundary": "All seven original Claims are audited and covered up to their verified repaired forms with zero open Claims. Confirmed counterexamples cap c001 (e007), c002/c003/c006 (e003), c005 (e005), and c007 (e006) below full coverage, while typo e004 restricts c004's Eq. (2.22) and multiplicity notation; numerical figures (Figs. 1-4) and sampling percentages remain outside formal scope.",
       "claims": {
-        "c001": {"core": true, "extent": "open", "evidence": {}},
-        "c002": {"core": true, "extent": "open", "evidence": {}},
-        "c003": {"core": true, "extent": "open", "evidence": {}},
-        "c004": {"core": true, "extent": "open", "evidence": {}},
-        "c005": {"core": true, "extent": "open", "evidence": {}},
-        "c006": {"core": true, "extent": "open", "evidence": {}},
-        "c007": {"core": true, "extent": "open", "evidence": {}}
+        "c001": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SuperDiscord23.embSigma_algebra": {
+              "coverage": "full",
+              "note": "Proves the embedded su(d) Pauli algebra and Eq. (2.4) projector-sandwich relations."
+            },
+            "QatlibQuantumInformation.Papers.SuperDiscord23.embWeakOp_complete_and_comm": {
+              "coverage": "restricted",
+              "note": "Proves completeness sum P_i(x)^2 = I and commutativity Eq. (1.2)(i)-(ii) for the repaired family restoring j=2 (e007)."
+            },
+            "QatlibQuantumInformation.Papers.SuperDiscord23.weakCoefficient_strong_limits": {
+              "coverage": "full",
+              "note": "Proves the x -> +-infinity strong-measurement limits of the weak coefficients (Eq. 1.2(iii))."
+            },
+            "QatlibQuantumInformation.Papers.SuperDiscord23.su2Embed_eq25_conjugation": {
+              "coverage": "restricted",
+              "note": "Proves all three Eq. (2.5) conjugation identities and complement-projector invariance for the repaired block-unitary su2Embed (e007)."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SuperDiscord23.corrMat3x3_weak_classicalCorr": {
+              "coverage": "restricted",
+              "note": "Proves exact probabilities p_i = 1/d and classical correlation (2/d^2) H(theta) for general 3x3 correlation states (correcting e003)."
+            },
+            "QatlibQuantumInformation.Papers.SuperDiscord23.diagCorrMat_psd_bounds": {
+              "coverage": "full",
+              "note": "Proves state positivity implies all four Bell inequalities and max |c_i| <= 1."
+            },
+            "QatlibQuantumInformation.Papers.SuperDiscord23.theorem21_repaired_exact": {
+              "coverage": "restricted",
+              "note": "Proves exact special classical correlation (2/d^2) H(c |tanh x|), repaired Eq. (2.10), monotonicity in |x|, and strong limits (correcting e003's 2/d)."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SuperDiscord23.corrMat3x3_weak_classicalCorr": {
+              "coverage": "restricted",
+              "note": "Proves exact probabilities p_i = 1/d and classical correlation (2/d^2) H(theta) for general 3x3 correlation states (correcting e003)."
+            },
+            "QatlibQuantumInformation.Papers.SuperDiscord23.theorem22_repaired_bounds": {
+              "coverage": "restricted",
+              "note": "Proves axis-aligned lower bound (2/d^2) H(tbar |tanh x|), repaired Eq. (2.15), and strong limits (correcting e003's 2/d)."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SuperDiscord23.threeTermState_entropy_and_I_bit": {
+              "coverage": "full",
+              "note": "Proves exact spectrum and mutual information Eq. (2.19) for the three-term state."
+            },
+            "QatlibQuantumInformation.Papers.SuperDiscord23.superQuantumDiscord_eq_special_dim2": {
+              "coverage": "full",
+              "note": "Proves exact d=2 equality between full U(2) and SU(2)-restricted super quantum discord."
+            },
+            "QatlibQuantumInformation.Papers.SuperDiscord23.example1_repaired_and_vanishing": {
+              "coverage": "restricted",
+              "note": "Proves repaired Example 1 with (1+3c) log2(1+3c) (correcting typo e004), d=2 equality, and d -> infinity vanishing."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SuperDiscord23.c005_pure_strong_and_eq226_D_positive": {
+              "coverage": "restricted",
+              "note": "Proves strong-measurement pure-state relations I=2E, J=D=E and Eq. (2.26) D lower bound with strict increase on [0,infinity) for c > 0; finite-x Eqs. (2.23)/(2.25) and c=0 strict increase are refuted in e005."
+            }
+          }
+        },
+        "c006": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SuperDiscord23.bitFlipKraus_complete_and_action": {
+              "coverage": "full",
+              "note": "Proves Eq. (3.2) Kraus completeness and Eq. (3.5) bit-flip channel action on diagonal correlation states."
+            },
+            "QatlibQuantumInformation.Papers.SuperDiscord23.bitFlip_gamma_zero_invariance": {
+              "coverage": "full",
+              "note": "Proves exact gamma=0 local-unitary invariance of I_bit, weakClassicalCorr, superQuantumDiscord, and specialSuperDiscord."
+            },
+            "QatlibQuantumInformation.Papers.SuperDiscord23.theorem31_repaired": {
+              "coverage": "restricted",
+              "note": "Proves repaired Theorem 3.1 with (2/d^2) H(cbar |tanh x|) and exact output mutual information (correcting e003's 2/d)."
+            }
+          }
+        },
+        "c007": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SuperDiscord23.werner_bitFlip_superDiscord_diff": {
+              "coverage": "full",
+              "note": "Proves specialSuperDiscord(rho) - specialSuperDiscord(eps(rho)) = (4/d^2) wernerDifference(c, gamma)."
+            },
+            "QatlibQuantumInformation.Papers.SuperDiscord23.wernerDifference_symm_and_endpoints": {
+              "coverage": "full",
+              "note": "Proves T(c,1-gamma) = T(c,gamma) and T(c,0) = T(c,1) = 0."
+            },
+            "QatlibQuantumInformation.Papers.SuperDiscord23.wernerDifference_hasDerivAt": {
+              "coverage": "restricted",
+              "note": "Proves the exact repaired derivative of T(c,gamma) correcting Eq. (3.10) (e006)."
+            },
+            "QatlibQuantumInformation.Papers.SuperDiscord23.wernerDifference_monotonicity_and_nonneg": {
+              "coverage": "restricted",
+              "note": "Proves strict increase on [0,1/2], strict decrease on [1/2,1] for c > 0, and global nonnegativity SD(rho) >= SD(eps(rho)); global monotonicity on [0,1] and Example 3 are refuted in e002/e006."
+            }
+          }
+        }
       }
     },
     "asymptotic": {
-      "target": "Strong-measurement and large-dimension limits.",
-      "boundary": "All original asymptotic Claims remain open.",
+      "target": "Strong-measurement limits (x -> +-infinity), monotonicity in |x|, and large-dimension vanishing (d -> infinity) across c002-c004.",
+      "boundary": "Strong-measurement limits and monotonicity in Theorems 2.1 and 2.2 hold for the repaired (2/d^2) expressions (capped at substantial by confirmed counterexample e003 on the printed 2/d prefactor), while c004's large-d vanishing of both specialSuperDiscord and superQuantumDiscord is proved in full.",
       "claims": {
-        "c002": {"core": true, "extent": "open", "evidence": {}},
-        "c003": {"core": true, "extent": "open", "evidence": {}},
-        "c004": {"core": true, "extent": "open", "evidence": {}}
+        "c002": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SuperDiscord23.theorem21_repaired_exact": {
+              "coverage": "restricted",
+              "note": "Proves monotonicity in |x| and x -> +-infinity strong-measurement limits for the repaired (2/d^2) Theorem 2.1 bound."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SuperDiscord23.theorem22_repaired_bounds": {
+              "coverage": "restricted",
+              "note": "Proves x -> +-infinity strong-measurement limits for the repaired (2/d^2) Theorem 2.2 bound."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SuperDiscord23.example1_repaired_and_vanishing": {
+              "coverage": "full",
+              "note": "Proves both specialSuperDiscord and full superQuantumDiscord vanish as d -> infinity."
+            }
+          }
+        }
       }
     },
     "circuit": {

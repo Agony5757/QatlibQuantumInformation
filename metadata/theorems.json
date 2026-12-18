@@ -39350,6 +39350,291 @@
     "statement": "theorem variance_parallelogram_eq : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (A B : H →L[ℂ] H) (φ : H),\n  QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ +\n      QatlibQuantumInformation.Concepts.ObservableVariance.variance B φ =\n    1 / 2 *\n      (QatlibQuantumInformation.Concepts.ObservableVariance.variance (A + B) φ +\n        QatlibQuantumInformation.Concepts.ObservableVariance.variance (A - B) φ)",
     "statement_sha256": "ceb1eb3ef4cc7f271c813645e1e9d1ff22e32a66512f34d6eed3e67273948324"
   },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.bitFlipKraus_complete_and_action": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/BitFlipDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.BitFlipDynamics",
+    "note": "Eq. (3.2) Kraus completeness and Eq. (3.3)/(3.5) exact channel action on `I, σ₁, σ₂, σ₃`\nand on `diagCorrMat d c₁ c₂ c₃`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "SuperDiscord23"
+      }
+    ],
+    "statement": "theorem bitFlipKraus_complete_and_action : ∀ (d : ℕ) (γ : ℝ),\n  0 ≤ γ →\n    γ ≤ 1 →\n      (QatlibQuantumInformation.Papers.SuperDiscord23.bitFlipE0 d γ).conjTranspose *\n              QatlibQuantumInformation.Papers.SuperDiscord23.bitFlipE0 d γ +\n            (QatlibQuantumInformation.Papers.SuperDiscord23.bitFlipE1 d γ).conjTranspose *\n              QatlibQuantumInformation.Papers.SuperDiscord23.bitFlipE1 d γ =\n          1 ∧\n        ∀ (c₁ c₂ c₃ : ℝ),\n          QatlibQuantumInformation.Papers.SuperDiscord23.bitFlipChannelMat d γ\n              (QatlibQuantumInformation.Papers.SuperDiscord23.diagCorrMat d c₁ c₂ c₃) =\n            QatlibQuantumInformation.Papers.SuperDiscord23.diagCorrMat d c₁ ((2 * γ - 1) * c₂) ((2 * γ - 1) * c₃)",
+    "statement_sha256": "9c9a331ed4d122c0fa14decb03caa077201438833fba18a45fb32782df82b07a"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.bitFlip_gamma_zero_invariance": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/BitFlipDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.BitFlipDynamics",
+    "note": "Exact `γ = 0` local-unitary invariance (`c006`): at `γ = 0`, the bit-flip channel acts by the\nlocal unitary `U_X ⊗ I` (`U_X = su2Embed d 0 1 0 0`), leaving `I_bit`, `weakClassicalCorr`,\n`superQuantumDiscord`, and `specialSuperDiscord` strictly unchanged!",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "SuperDiscord23"
+      }
+    ],
+    "statement": "theorem bitFlip_gamma_zero_invariance : ∀ (d : ℕ) (c₁ c₂ c₃ x : ℝ) (h0 : 0 ≤ 1 + c₁ - c₂ + c₃) (h1 : 0 ≤ 1 - c₁ + c₂ + c₃) (h2 : 0 ≤ 1 + c₁ + c₂ - c₃)\n  (h3 : 0 ≤ 1 - c₁ - c₂ - c₃),\n  have ρ := QatlibQuantumInformation.Papers.SuperDiscord23.threeTermState d c₁ c₂ c₃ h0 h1 h2 h3;\n  have ρ₀ :=\n    QatlibQuantumInformation.Papers.SuperDiscord23.bitFlipThreeTermState d c₁ c₂ c₃ 0 h0 h1 h2 h3 ⋯\n      QatlibQuantumInformation.Papers.SuperDiscord23.bitFlip_gamma_zero_invariance._proof_1;\n  QatlibQuantumInformation.Papers.DiscordUpper12.I_bit ρ₀ = QatlibQuantumInformation.Papers.DiscordUpper12.I_bit ρ ∧\n    QatlibQuantumInformation.Papers.SuperDiscord23.weakClassicalCorr d x ρ₀ =\n        QatlibQuantumInformation.Papers.SuperDiscord23.weakClassicalCorr d x ρ ∧\n      QatlibQuantumInformation.Papers.SuperDiscord23.superQuantumDiscord d x ρ₀ =\n          QatlibQuantumInformation.Papers.SuperDiscord23.superQuantumDiscord d x ρ ∧\n        QatlibQuantumInformation.Papers.SuperDiscord23.specialSuperDiscord d x ρ₀ =\n          QatlibQuantumInformation.Papers.SuperDiscord23.specialSuperDiscord d x ρ",
+    "statement_sha256": "386827105d8bc28adcba85e484fddf60de436887e03fb949cbf71ec8e450e4b9"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.bitFlip_preserves_threeTerm_pos": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/BitFlipDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.BitFlipDynamics",
+    "note": "Positivity preservation of the bit-flip channel on three-term states (`0 ≤ γ ≤ 1`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "SuperDiscord23"
+      }
+    ],
+    "statement": "theorem bitFlip_preserves_threeTerm_pos : ∀ {c₁ c₂ c₃ γ : ℝ},\n  0 ≤ 1 + c₁ - c₂ + c₃ →\n    0 ≤ 1 - c₁ + c₂ + c₃ →\n      0 ≤ 1 + c₁ + c₂ - c₃ →\n        0 ≤ 1 - c₁ - c₂ - c₃ →\n          0 ≤ γ →\n            γ ≤ 1 →\n              0 ≤ 1 + c₁ - (2 * γ - 1) * c₂ + (2 * γ - 1) * c₃ ∧\n                0 ≤ 1 - c₁ + (2 * γ - 1) * c₂ + (2 * γ - 1) * c₃ ∧\n                  0 ≤ 1 + c₁ + (2 * γ - 1) * c₂ - (2 * γ - 1) * c₃ ∧ 0 ≤ 1 - c₁ - (2 * γ - 1) * c₂ - (2 * γ - 1) * c₃",
+    "statement_sha256": "6e9f68edc5ab3412ff7f078eed1a7dd81490a490cab91040fc7e9df4d0613150"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.blockState_S_bit": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/HighDimSuperDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.HighDimSuperDiscord",
+    "note": "Exact von Neumann entropy in bits of a `D`-dimensional qubit-block state\n`(1 / D) (I + v₁ σ₁ + v₂ σ₂ + v₃ σ₃)` (Eq. (2.8)):\n`S_bit(ρ_v) = log₂ D - (1 / D) paperH (‖v‖₂)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002",
+          "c003"
+        ],
+        "paper_id": "SuperDiscord23"
+      }
+    ],
+    "statement": "theorem blockState_S_bit : ∀ (d : ℕ) (ρ : MState (Fin (d + 2))) (v₁ v₂ v₃ : ℝ),\n  v₁ ^ 2 + v₂ ^ 2 + v₃ ^ 2 ≤ 1 →\n    ρ.m =\n        ↑(↑d + 2)⁻¹ •\n          (1 + ↑v₁ • QatlibQuantumInformation.Papers.SuperDiscord23.embSigma1 d +\n              ↑v₂ • QatlibQuantumInformation.Papers.SuperDiscord23.embSigma2 d +\n            ↑v₃ • QatlibQuantumInformation.Papers.SuperDiscord23.embSigma3 d) →\n      QatlibQuantumInformation.Papers.DiscordUpper12.S_bit ρ =\n        Real.logb 2 (↑d + 2) -\n          1 / (↑d + 2) * QatlibQuantumInformation.Papers.SuperDiscord23.paperH √(v₁ ^ 2 + v₂ ^ 2 + v₃ ^ 2)",
+    "statement_sha256": "a12c09ca5285a71a89b695d0086361348af0acb32109c874745c87c6bd1b60d6"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.blockState_bloch_norm_sq_le_one": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/HighDimSuperDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.HighDimSuperDiscord",
+    "note": "Automatically, any valid `MState` of the qubit-block form `(1/D)(I + v₁ σ₁ + v₂ σ₂ + v₃ σ₃)`\nhas Bloch vector inside the unit ball `v₁² + v₂² + v₃² ≤ 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002",
+          "c003"
+        ],
+        "paper_id": "SuperDiscord23"
+      }
+    ],
+    "statement": "theorem blockState_bloch_norm_sq_le_one : ∀ (d : ℕ) (ρ : MState (Fin (d + 2))) (v₁ v₂ v₃ : ℝ),\n  ρ.m =\n      ↑(↑d + 2)⁻¹ •\n        (1 + ↑v₁ • QatlibQuantumInformation.Papers.SuperDiscord23.embSigma1 d +\n            ↑v₂ • QatlibQuantumInformation.Papers.SuperDiscord23.embSigma2 d +\n          ↑v₃ • QatlibQuantumInformation.Papers.SuperDiscord23.embSigma3 d) →\n    v₁ ^ 2 + v₂ ^ 2 + v₃ ^ 2 ≤ 1",
+    "statement_sha256": "c0abc51cfa3b3352c2740b2ae77b385aa1f81c4f5399dd21f8208b5fc01d97f9"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.c005_pure_strong_and_eq226_D_positive": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/BoundsAndExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.BoundsAndExamples",
+    "note": "Positive part of `c005` (`s007`):\n1. **Strong-measurement pure-state relation**: for any pure bipartite state `MState.pure ψ`,\n   `I_bit = 2 E`, `J_bit = E`, and `D_bit = E` where `E = S_bit (MState.pure ψ).traceRight`.\n2. **Eq. (2.26) lower bound `D(c₁, c₂, c₃, x)`**: for `ρ = threeTermState d c₁ c₂ c₃`,\n   `paperD := (4 / D²) * paperH (c * |tanh x|) - I_bit ρ` satisfies\n   `paperD ≤ weakClassicalCorr d x ρ - superQuantumDiscord d x ρ`,\n   is strictly increasing on `[0, ∞)` whenever `c > 0`, and its sign is independent of `d`\n   (since `D² * paperD` is independent of `d`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "SuperDiscord23"
+      }
+    ],
+    "statement": "theorem c005_pure_strong_and_eq226_D_positive : (∀ (dA dB : Type) [inst : Fintype dA] [inst_1 : DecidableEq dA] [Nonempty dA] [inst_3 : Fintype dB]\n    [inst_4 : DecidableEq dB] [Nonempty dB] (ψ : Ket (dA × dB)),\n    have ρ := MState.pure ψ;\n    QatlibQuantumInformation.Papers.DiscordUpper12.J_bit ρ =\n        QatlibQuantumInformation.Papers.DiscordUpper12.S_bit ρ.traceRight ∧\n      QatlibQuantumInformation.Papers.DiscordUpper12.D_bit ρ =\n          QatlibQuantumInformation.Papers.DiscordUpper12.S_bit ρ.traceRight ∧\n        QatlibQuantumInformation.Papers.DiscordUpper12.I_bit ρ =\n          2 * QatlibQuantumInformation.Papers.DiscordUpper12.S_bit ρ.traceRight) ∧\n  ∀ (d : ℕ) (c₁ c₂ c₃ : ℝ) (h0 : 0 ≤ 1 + c₁ - c₂ + c₃) (h1 : 0 ≤ 1 - c₁ + c₂ + c₃) (h2 : 0 ≤ 1 + c₁ + c₂ - c₃)\n    (h3 : 0 ≤ 1 - c₁ - c₂ - c₃),\n    have ρ := QatlibQuantumInformation.Papers.SuperDiscord23.threeTermState d c₁ c₂ c₃ h0 h1 h2 h3;\n    have c := max |c₁| (max |c₂| |c₃|);\n    have paperD := fun x =>\n      4 / (↑d + 2) ^ 2 * QatlibQuantumInformation.Papers.SuperDiscord23.paperH (c * |Real.tanh x|) -\n        QatlibQuantumInformation.Papers.DiscordUpper12.I_bit ρ;\n    (∀ (x : ℝ),\n        paperD x ≤\n          QatlibQuantumInformation.Papers.SuperDiscord23.weakClassicalCorr d x ρ -\n            QatlibQuantumInformation.Papers.SuperDiscord23.superQuantumDiscord d x ρ) ∧\n      (0 < c → StrictMonoOn paperD (Set.Ici 0))",
+    "statement_sha256": "f7f1284d4611cecbaf2c53075562ac4298fe06eb7240dea4f47d6dfce341d489"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.corrMat3x3_weak_classicalCorr": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/HighDimSuperDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.HighDimSuperDiscord",
+    "note": "Exact weak-measurement classical correlation (REPAIRING Theorems 2.1, 2.2, 3.1 / `e003`!):\nfor ANY valid bipartite `MState` `ρ` with `ρ.m = corrMat3x3 d T` and ANY `SU(2)`-rotated\nweak measurement `rotWeakPOVM d x V` (`V = su2Embed d t y₁ y₂ y₃ hnorm`),\nthe outcome distribution is uniform `p_i = 1 / D`, and the exact Holevo classical\ncorrelation in bits is **`(2 / D²) paperH θ`** (NOT `(2 / D) paperH θ`!), where\n`θ = |tanh x| √(∑_k (∑_j z_j T_{jk})²)` and `(z₁, z₂, z₃)` is the Bloch image of `V σ₃ V†`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002",
+          "c003"
+        ],
+        "paper_id": "SuperDiscord23"
+      }
+    ],
+    "statement": "theorem corrMat3x3_weak_classicalCorr : ∀ (d : ℕ) (T : Fin 3 → Fin 3 → ℝ) (ρ : MState (Fin (d + 2) × Fin (d + 2))),\n  ρ.m = QatlibQuantumInformation.Papers.SuperDiscord23.corrMat3x3 d T →\n    ∀ (x t y₁ y₂ y₃ : ℝ) (hnorm : t ^ 2 + y₁ ^ 2 + y₂ ^ 2 + y₃ ^ 2 = 1),\n      have V := QatlibQuantumInformation.Papers.SuperDiscord23.su2Embed d t y₁ y₂ y₃ hnorm;\n      have z := fun x =>\n        match x with\n        | 0 => 2 * (y₁ * y₃ - t * y₂)\n        | 1 => 2 * (y₂ * y₃ + t * y₁)\n        | 2 => t ^ 2 + y₃ ^ 2 - y₁ ^ 2 - y₂ ^ 2;\n      have w := fun k => ∑ j, z j * T j k;\n      have θ := |Real.tanh x| * √(w 0 ^ 2 + w 1 ^ 2 + w 2 ^ 2);\n      (∀ (i : Fin (d + 2)),\n          ↑((QatlibQuantumInformation.Papers.DiscordUpper12.povmOutcomeProb ρ.SWAP\n                  (QatlibQuantumInformation.Papers.SuperDiscord23.rotWeakPOVM d x V))\n                i) =\n            (↑d + 2)⁻¹) ∧\n        QatlibQuantumInformation.Papers.DiscordUpper12.I_bit\n            (QatlibQuantumInformation.Papers.DiscordUpper12.qcState ρ.SWAP\n              (QatlibQuantumInformation.Papers.SuperDiscord23.rotWeakPOVM d x V)) =\n          2 / (↑d + 2) ^ 2 * QatlibQuantumInformation.Papers.SuperDiscord23.paperH θ",
+    "statement_sha256": "26bf7ff72468baefef30f911ab2cecc609d3800b270a3c7ed80068490c26ccfa"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.diagCorrMat_psd_bounds": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/BoundsAndExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.BoundsAndExamples",
+    "note": "Positivity of any `MState` with `ρ.m = diagCorrMat d c₁ c₂ c₃` automatically implies\nthe four Bell-eigenvalue inequalities `τ_k ≥ 0` and hence `|c₁|, |c₂|, |c₃| ≤ 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SuperDiscord23"
+      }
+    ],
+    "statement": "theorem diagCorrMat_psd_bounds : ∀ (d : ℕ) (c₁ c₂ c₃ : ℝ) (ρ : MState (Fin (d + 2) × Fin (d + 2))),\n  ρ.m = QatlibQuantumInformation.Papers.SuperDiscord23.diagCorrMat d c₁ c₂ c₃ →\n    0 ≤ 1 + c₁ - c₂ + c₃ ∧\n      0 ≤ 1 - c₁ + c₂ + c₃ ∧ 0 ≤ 1 + c₁ + c₂ - c₃ ∧ 0 ≤ 1 - c₁ - c₂ - c₃ ∧ max |c₁| (max |c₂| |c₃|) ≤ 1",
+    "statement_sha256": "125525ec75ba3af7c277fd3893a6f26ad38403fdc707a5a351d475b767b9da35"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.embSigma_algebra": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/HighDimSuperDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.HighDimSuperDiscord",
+    "note": "Embedded Pauli algebraic relations on `Fin (d + 2)`: squares equal `P₀₁`,\nanticommutativity/product identities, and Eq. (2.4) projector sandwiches.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperDiscord23"
+      }
+    ],
+    "statement": "theorem embSigma_algebra : ∀ (d : ℕ),\n  QatlibQuantumInformation.Papers.SuperDiscord23.embSigma1 d *\n        QatlibQuantumInformation.Papers.SuperDiscord23.embSigma1 d =\n      QatlibQuantumInformation.Papers.SuperDiscord23.embProj01 d ∧\n    QatlibQuantumInformation.Papers.SuperDiscord23.embSigma2 d *\n          QatlibQuantumInformation.Papers.SuperDiscord23.embSigma2 d =\n        QatlibQuantumInformation.Papers.SuperDiscord23.embProj01 d ∧\n      QatlibQuantumInformation.Papers.SuperDiscord23.embSigma3 d *\n            QatlibQuantumInformation.Papers.SuperDiscord23.embSigma3 d =\n          QatlibQuantumInformation.Papers.SuperDiscord23.embProj01 d ∧\n        QatlibQuantumInformation.Papers.SuperDiscord23.embSigma1 d *\n              QatlibQuantumInformation.Papers.SuperDiscord23.embSigma2 d =\n            Complex.I • QatlibQuantumInformation.Papers.SuperDiscord23.embSigma3 d ∧\n          QatlibQuantumInformation.Papers.SuperDiscord23.embSigma2 d *\n                QatlibQuantumInformation.Papers.SuperDiscord23.embSigma1 d =\n              -(Complex.I • QatlibQuantumInformation.Papers.SuperDiscord23.embSigma3 d) ∧\n            QatlibQuantumInformation.Papers.SuperDiscord23.embSigma2 d *\n                  QatlibQuantumInformation.Papers.SuperDiscord23.embSigma3 d =\n                Complex.I • QatlibQuantumInformation.Papers.SuperDiscord23.embSigma1 d ∧\n              QatlibQuantumInformation.Papers.SuperDiscord23.embSigma3 d *\n                    QatlibQuantumInformation.Papers.SuperDiscord23.embSigma2 d =\n                  -(Complex.I • QatlibQuantumInformation.Papers.SuperDiscord23.embSigma1 d) ∧\n                QatlibQuantumInformation.Papers.SuperDiscord23.embSigma3 d *\n                      QatlibQuantumInformation.Papers.SuperDiscord23.embSigma1 d =\n                    Complex.I • QatlibQuantumInformation.Papers.SuperDiscord23.embSigma2 d ∧\n                  QatlibQuantumInformation.Papers.SuperDiscord23.embSigma1 d *\n                        QatlibQuantumInformation.Papers.SuperDiscord23.embSigma3 d =\n                      -(Complex.I • QatlibQuantumInformation.Papers.SuperDiscord23.embSigma2 d) ∧\n                    QatlibQuantumInformation.Papers.SuperDiscord23.compProj d 0 *\n                            QatlibQuantumInformation.Papers.SuperDiscord23.embSigma3 d *\n                          QatlibQuantumInformation.Papers.SuperDiscord23.compProj d 0 =\n                        QatlibQuantumInformation.Papers.SuperDiscord23.compProj d 0 ∧\n                      QatlibQuantumInformation.Papers.SuperDiscord23.compProj d 1 *\n                            QatlibQuantumInformation.Papers.SuperDiscord23.embSigma3 d *\n                          QatlibQuantumInformation.Papers.SuperDiscord23.compProj d 1 =\n                        -QatlibQuantumInformation.Papers.SuperDiscord23.compProj d 1",
+    "statement_sha256": "554162218c9f6c87e700ab331ebfe455c6a8d2fe543dbcfde68003bb5cb3e8a6"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.embWeakOp_apply": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/HighDimSuperDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.HighDimSuperDiscord",
+    "note": "Diagonal form of `embWeakOp d x i` makes algebraic properties immediate.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperDiscord23"
+      }
+    ],
+    "statement": "theorem embWeakOp_apply : ∀ (d : ℕ) (x : ℝ) (i a b : Fin (d + 2)),\n  QatlibQuantumInformation.Papers.SuperDiscord23.embWeakOp d x i a b =\n    if a = b then\n      if i = 0 then\n        if a = 0 then ↑(QatlibQuantumInformation.Papers.SuperDiscord23.weakCoefficient (-1) x)\n        else if a = 1 then ↑(QatlibQuantumInformation.Papers.SuperDiscord23.weakCoefficient 1 x) else 0\n      else\n        if i = 1 then\n          if a = 0 then ↑(QatlibQuantumInformation.Papers.SuperDiscord23.weakCoefficient 1 x)\n          else if a = 1 then ↑(QatlibQuantumInformation.Papers.SuperDiscord23.weakCoefficient (-1) x) else 0\n        else if a = i then 1 else 0\n    else 0",
+    "statement_sha256": "2434c76c566b1165a0b56949f3cc9211524fc9a5d472b56dfb7e032294562da0"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.embWeakOp_complete_and_comm": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/HighDimSuperDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.HighDimSuperDiscord",
+    "note": "Eq. (1.2)(i)–(ii): the repaired weak-measurement operators satisfy exact completeness\n`∑_i P_i(x)² = I` and pairwise commutativity `P_i(x) P_j(x) = P_j(x) P_i(x)` for all `d, x`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperDiscord23"
+      }
+    ],
+    "statement": "theorem embWeakOp_complete_and_comm : ∀ (d : ℕ) (x : ℝ),\n  ∑ i,\n        QatlibQuantumInformation.Papers.SuperDiscord23.embWeakOp d x i *\n          QatlibQuantumInformation.Papers.SuperDiscord23.embWeakOp d x i =\n      1 ∧\n    ∀ (i j : Fin (d + 2)),\n      QatlibQuantumInformation.Papers.SuperDiscord23.embWeakOp d x i *\n          QatlibQuantumInformation.Papers.SuperDiscord23.embWeakOp d x j =\n        QatlibQuantumInformation.Papers.SuperDiscord23.embWeakOp d x j *\n          QatlibQuantumInformation.Papers.SuperDiscord23.embWeakOp d x i",
+    "statement_sha256": "99617f7bcc3d25f298cbf339759cc0ecb844a6623ba2b774a7ae2d3be138ad6b"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.embWeakOp_sq_eq": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/HighDimSuperDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.HighDimSuperDiscord",
+    "note": "Explicit expression for the two active effects `E₀, E₁` of `embWeakOp`:\n`P₀(x)² = (1/2)(P₀₁ - (tanh x) σ₃)` and `P₁(x)² = (1/2)(P₀₁ + (tanh x) σ₃)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperDiscord23"
+      }
+    ],
+    "statement": "theorem embWeakOp_sq_eq : ∀ (d : ℕ) (x : ℝ),\n  QatlibQuantumInformation.Papers.SuperDiscord23.embWeakOp d x 0 *\n        QatlibQuantumInformation.Papers.SuperDiscord23.embWeakOp d x 0 =\n      ↑(1 / 2) • QatlibQuantumInformation.Papers.SuperDiscord23.embProj01 d -\n        ↑(Real.tanh x / 2) • QatlibQuantumInformation.Papers.SuperDiscord23.embSigma3 d ∧\n    QatlibQuantumInformation.Papers.SuperDiscord23.embWeakOp d x 1 *\n          QatlibQuantumInformation.Papers.SuperDiscord23.embWeakOp d x 1 =\n        ↑(1 / 2) • QatlibQuantumInformation.Papers.SuperDiscord23.embProj01 d +\n          ↑(Real.tanh x / 2) • QatlibQuantumInformation.Papers.SuperDiscord23.embSigma3 d ∧\n      ∀ (j : Fin (d + 2)),\n        j ≠ 0 →\n          j ≠ 1 →\n            QatlibQuantumInformation.Papers.SuperDiscord23.embWeakOp d x j *\n                QatlibQuantumInformation.Papers.SuperDiscord23.embWeakOp d x j =\n              QatlibQuantumInformation.Papers.SuperDiscord23.compProj d j",
+    "statement_sha256": "cbf0ca2d786b42bc4890ae67a48e125833b9a1ff4460f33938fb4ca442a27c5f"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.erratum_e003_two_over_d_negative_and_auxiliary": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/BoundsAndExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.BoundsAndExamples",
+    "note": "Confirmed erratum `e003` (Theorems 2.1 (2.10), 2.2 (2.15), 3.1 (3.4); Eq. (2.12); p. 7):\n1. On the valid `D = 3` (`d = 1`) state `ρ = threeTermState 1 0 0 1` (`(1/9)(I ⊗ I + σ₃ ⊗ σ₃)`),\n   `I_bit ρ = 4 / 9`, while the printed `2 / D` upper bound `I_bit ρ - (2 / 3) * paperH (Real.tanh x)`\n   is **strictly negative** at `x = 2` (and converges to `-8 / 9 < 0` as `x → ∞`), contradicting\n   `0 ≤ superQuantumDiscord 1 x ρ`!\n2. Eq. (2.12)'s marginal `D⁻² I` has trace `D⁻¹ ≠ 1` for every `d : ℕ`.\n3. Page 7's claim that `|c₁| + |c₂| + |c₃| ≤ 1` is necessary for positivity fails on the valid\n   Werner singlet `c₁ = c₂ = c₃ = -1` (`|c₁| + |c₂| + |c₃| = 3 > 1`, `τ = (0, 0, 0, 4) ≥ 0`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SuperDiscord23",
+        "supplemental": "s004"
+      }
+    ],
+    "statement": "theorem erratum_e003_two_over_d_negative_and_auxiliary : have ρ :=\n  QatlibQuantumInformation.Papers.SuperDiscord23.threeTermState 1 0 0 1\n    QatlibQuantumInformation.Papers.SuperDiscord23.erratum_e003_two_over_d_negative_and_auxiliary._proof_1\n    QatlibQuantumInformation.Papers.SuperDiscord23.erratum_e003_two_over_d_negative_and_auxiliary._proof_2\n    QatlibQuantumInformation.Papers.SuperDiscord23.erratum_e003_two_over_d_negative_and_auxiliary._proof_3\n    QatlibQuantumInformation.Papers.SuperDiscord23.erratum_e003_two_over_d_negative_and_auxiliary._proof_4;\nQatlibQuantumInformation.Papers.DiscordUpper12.I_bit ρ = 4 / 9 ∧\n  QatlibQuantumInformation.Papers.DiscordUpper12.I_bit ρ -\n        2 / 3 * QatlibQuantumInformation.Papers.SuperDiscord23.paperH 1 =\n      -(8 / 9) ∧\n    QatlibQuantumInformation.Papers.DiscordUpper12.I_bit ρ -\n          2 / 3 * QatlibQuantumInformation.Papers.SuperDiscord23.paperH (Real.tanh 2) <\n        0 ∧\n      (∀ (d : ℕ), ((↑(↑d + 2) ^ 2)⁻¹ • 1).trace ≠ 1) ∧\n        |(-1)| + |(-1)| + |(-1)| > 1 ∧\n          0 ≤ 1 + -1 - -1 + -1 ∧ 0 ≤ 1 - -1 + -1 + -1 ∧ 0 ≤ 1 + -1 + -1 - -1 ∧ 0 ≤ 1 - -1 - -1 - -1",
+    "statement_sha256": "d75e3d5b48d8028fdd411b5775d1d0f23953005abd5317dac31c1b0b50dea885"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.erratum_e004_eq222_and_multiplicity": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/BoundsAndExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.BoundsAndExamples",
+    "note": "Confirmed erratum `e004` (Sec. 2, Eq. (2.22) p. 8 and Eq. (2.17) p. 7 / Eq. (3.6) p. 12):\n1. Eq. (2.22) prints `(1 - 3c) log₂(1 - 3c)` instead of `(1 + 3c) log₂(1 + 3c)`; the printed\n   argument `1 - 3c` is strictly negative for every `c ∈ (1 / 3, 1]` (e.g. `c = 1 / 2`).\n2. Eqs. (2.17) and (3.6) list the remaining `1 / D²` eigenvalues as `λ₄ = ⋯ = λ_{D-1}` (`D - 4`\n   entries) instead of `D² - 4` entries, which differs for every `D ≥ 3`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SuperDiscord23",
+        "supplemental": "s005"
+      }
+    ],
+    "statement": "theorem erratum_e004_eq222_and_multiplicity : (∀ (c : ℝ), 1 / 3 < c → 1 - 3 * c < 0) ∧ 1 - 3 * (1 / 2) = -(1 / 2) ∧ ∀ (d : ℕ), 1 ≤ d → (d + 2) ^ 2 - 4 ≠ d + 2 - 4",
+    "statement_sha256": "a4f97d2505609384a00eff74cea71b2ffe9202b26b3a9960c12415dfcc5a2727"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.erratum_e005_pure_classical_and_D_zero": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/BoundsAndExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.BoundsAndExamples",
+    "note": "Confirmed erratum `e005` (Sec. 2, Eqs. (2.23), (2.25) p. 9, and p. 11 monotonicity of `D`):\n1. **Refutes Eq. (2.23)** (`J = E, SD = E` for arbitrary pure states under weak measurement `x`):\n   on the pure Bell state `|Φ⁺⟩` (`threeTermState 0 1 (-1) 1`), `S_bit(ρ_A) = 1`, `I_bit(ρ) = 2`,\n   yet at `x = 0`, `weakClassicalCorr 0 0 ρ = 0 ≠ 1` and `superQuantumDiscord 0 0 ρ = 2 ≠ 1`!\n2. **Refutes Eq. (2.25)** (`J = I, SD = 0` for classical-classical states under weak measurement `x`):\n   on the classical-classical state `(1/2)(|00⟩⟨00| + |11⟩⟨11|)` (`threeTermState 0 0 0 1`),\n   `I_bit(ρ) = 1`, yet at `x = 0`, `weakClassicalCorr 0 0 ρ = 0 ≠ 1` and\n   `superQuantumDiscord 0 0 ρ = 1 ≠ 0`!\n3. **Refutes p. 11's unconditional strict increase of `D(c₁, c₂, c₃, x)` for `x > 0`**:\n   at `c₁ = c₂ = c₃ = 0` (maximally mixed state), `D(0, 0, 0, x) = 0` for every `x`, hence not\n   strictly increasing on `(0, ∞)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SuperDiscord23",
+        "supplemental": "s006"
+      }
+    ],
+    "statement": "theorem erratum_e005_pure_classical_and_D_zero : have ρBell :=\n  QatlibQuantumInformation.Papers.SuperDiscord23.threeTermState 0 1 (-1) 1\n    QatlibQuantumInformation.Papers.SuperDiscord23.erratum_e005_pure_classical_and_D_zero._proof_1\n    QatlibQuantumInformation.Papers.SuperDiscord23.erratum_e005_pure_classical_and_D_zero._proof_2\n    QatlibQuantumInformation.Papers.SuperDiscord23.erratum_e005_pure_classical_and_D_zero._proof_3\n    QatlibQuantumInformation.Papers.SuperDiscord23.erratum_e005_pure_classical_and_D_zero._proof_4;\nhave ρClass :=\n  QatlibQuantumInformation.Papers.SuperDiscord23.threeTermState 0 0 0 1\n    QatlibQuantumInformation.Papers.SuperDiscord23.erratum_e003_two_over_d_negative_and_auxiliary._proof_1\n    QatlibQuantumInformation.Papers.SuperDiscord23.erratum_e003_two_over_d_negative_and_auxiliary._proof_2\n    QatlibQuantumInformation.Papers.SuperDiscord23.erratum_e003_two_over_d_negative_and_auxiliary._proof_3\n    QatlibQuantumInformation.Papers.SuperDiscord23.erratum_e003_two_over_d_negative_and_auxiliary._proof_4;\n(QatlibQuantumInformation.Papers.DiscordUpper12.S_bit ρBell = 0 ∧\n    QatlibQuantumInformation.Papers.DiscordUpper12.I_bit ρBell = 2 ∧\n      QatlibQuantumInformation.Papers.SuperDiscord23.weakClassicalCorr 0 0 ρBell = 0 ∧\n        QatlibQuantumInformation.Papers.SuperDiscord23.superQuantumDiscord 0 0 ρBell = 2) ∧\n  (QatlibQuantumInformation.Papers.DiscordUpper12.I_bit ρClass = 1 ∧\n      QatlibQuantumInformation.Papers.SuperDiscord23.weakClassicalCorr 0 0 ρClass = 0 ∧\n        QatlibQuantumInformation.Papers.SuperDiscord23.superQuantumDiscord 0 0 ρClass = 1) ∧\n    ∀ (d : ℕ),\n      ¬StrictMonoOn\n          (fun x => 4 / (↑d + 2) ^ 2 * QatlibQuantumInformation.Papers.SuperDiscord23.paperH (0 * |Real.tanh x|))\n          (Set.Ioi 0)",
+    "statement_sha256": "59e34b7ce630c9c2c8c6b571356c3953193623a238f8a0d31fcba6794854bf05"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.erratum_e006_eq310_and_werner_decrease": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/BitFlipDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.BitFlipDynamics",
+    "note": "Confirmed erratum `e006` (part 1 — Eq. (3.10) printed denominator & universal failure of\nmonotonicity on `[0, 1]`):\n1. Eq. (3.10)'s printed denominator `1 - c + 2(2γ - 1)c` equals `-2 < 0` at `c = 1, γ = 0`;\n2. For EVERY `0 < c ≤ 1`, `wernerDifference c 1 < wernerDifference c (1 / 2)`,\n   `¬MonotoneOn (wernerDifference c) (Set.Icc 0 1)`, and `deriv (wernerDifference c) γ < 0` for\n   all `1 / 2 < γ < 1` (refuting the paper's `∂T/∂γ ≥ 0` and strict increase on `[0, 1]` for every\n   nonzero `c`, extending `e002`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SuperDiscord23",
+        "supplemental": "s007"
+      }
+    ],
+    "statement": "theorem erratum_e006_eq310_and_werner_decrease : 1 - 1 + 2 * (2 * 0 - 1) * 1 = -2 ∧\n  ∀ (c : ℝ),\n    0 < c →\n      c ≤ 1 →\n        QatlibQuantumInformation.Papers.SuperDiscord23.wernerDifference c 1 <\n            QatlibQuantumInformation.Papers.SuperDiscord23.wernerDifference c (1 / 2) ∧\n          ¬MonotoneOn (QatlibQuantumInformation.Papers.SuperDiscord23.wernerDifference c) (Set.Icc 0 1) ∧\n            ∀ (γ : ℝ),\n              1 / 2 < γ → γ < 1 → deriv (QatlibQuantumInformation.Papers.SuperDiscord23.wernerDifference c) γ < 0",
+    "statement_sha256": "3cd524f145a14222b49c0dd3a4dcb0d3cfcb7a172d55dea4f45d12cf1cfac13f"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.erratum_e006_example3_positive_diff": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/BitFlipDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.BitFlipDynamics",
+    "note": "Confirmed erratum `e006` (part 2 — **Refutation of Example 3**, Sec. 3 p. 13):\nat Example 3's exact two-qubit state (`d = 0`, `D = 2`, `c₁ = 0.2 = 1/5`, `c₂ = 0.35 = 7/20`,\n`c₃ = 0.1 = 1/10`) and bit-flip channel parameter `γ = 0.9 = 9/10`, for **EVERY** real\nweak-measurement strength `x : ℝ` (including `x = 4`),\n`0 < superQuantumDiscord 0 x ρ - superQuantumDiscord 0 x ρ̃`!\nThis refutes the paper's printed numerical value `SD(ρ) - SD(ρ̃) = -0.0180` and its claim\n`SD(ρ) ≤ SD(ρ̃)` that the channel increases super quantum discord on Example 3.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SuperDiscord23",
+        "supplemental": "s007"
+      }
+    ],
+    "statement": "theorem erratum_e006_example3_positive_diff : ∀ (x : ℝ),\n  have ρ :=\n    QatlibQuantumInformation.Papers.SuperDiscord23.threeTermState 0 (1 / 5) (7 / 20) (1 / 10)\n      QatlibQuantumInformation.Papers.SuperDiscord23.erratum_e006_example3_positive_diff._proof_1\n      QatlibQuantumInformation.Papers.SuperDiscord23.erratum_e006_example3_positive_diff._proof_2\n      QatlibQuantumInformation.Papers.SuperDiscord23.erratum_e006_example3_positive_diff._proof_3\n      QatlibQuantumInformation.Papers.SuperDiscord23.erratum_e006_example3_positive_diff._proof_4;\n  have ρOut :=\n    QatlibQuantumInformation.Papers.SuperDiscord23.bitFlipThreeTermState 0 (1 / 5) (7 / 20) (1 / 10) (9 / 10)\n      QatlibQuantumInformation.Papers.SuperDiscord23.erratum_e006_example3_positive_diff._proof_1\n      QatlibQuantumInformation.Papers.SuperDiscord23.erratum_e006_example3_positive_diff._proof_2\n      QatlibQuantumInformation.Papers.SuperDiscord23.erratum_e006_example3_positive_diff._proof_3\n      QatlibQuantumInformation.Papers.SuperDiscord23.erratum_e006_example3_positive_diff._proof_4\n      QatlibQuantumInformation.Papers.SuperDiscord23.erratum_e006_example3_positive_diff._proof_5\n      QatlibQuantumInformation.Papers.SuperDiscord23.erratum_e006_example3_positive_diff._proof_6;\n  0 <\n    QatlibQuantumInformation.Papers.SuperDiscord23.superQuantumDiscord 0 x ρ -\n      QatlibQuantumInformation.Papers.SuperDiscord23.superQuantumDiscord 0 x ρOut",
+    "statement_sha256": "f8d5d873c9ead897db5945358afdb8f53f8833227b110c770c65c2af383a5be2"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.erratum_e007_eq11_eq22_V0_defects": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/HighDimSuperDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.HighDimSuperDiscord",
+    "note": "Confirmed erratum `e007` (Sec. 1 Eq. (1.1) and Sec. 2 Eq. (2.2) & p. 4 `V₀`):\n1. Omitting `j = 2` in Eq. (1.1) leaves `∑_{i ∈ {0,1}} P_i(x)² ≠ I₃` on `d = 3` (`(2,2)` entry is `0`).\n2. Eq. (2.2)'s printed `w₁` with upper sum limit `k` equals `|0⟩⟨0|` (trace `1 ≠ 0`, not `σ₃`).\n3. Page 4's printed `V₀ = t I + i ∑_{j=1}^3 y_j σ_j` at `t = 0, y₁ = 1` on `d = 3` is not unitary\n   (`(V₀† V₀) 2 2 = 0 ≠ 1`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SuperDiscord23",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem erratum_e007_eq11_eq22_V0_defects : (QatlibQuantumInformation.Papers.SuperDiscord23.embWeakOp 1 0 0 *\n          QatlibQuantumInformation.Papers.SuperDiscord23.embWeakOp 1 0 0 +\n        QatlibQuantumInformation.Papers.SuperDiscord23.embWeakOp 1 0 1 *\n          QatlibQuantumInformation.Papers.SuperDiscord23.embWeakOp 1 0 1)\n      2 2 =\n    0 ∧\n  (Matrix.single 0 0 1 + Matrix.single 1 1 1 - Matrix.single 1 1 1).trace = 1 ∧\n    ((Complex.I • QatlibQuantumInformation.Papers.SuperDiscord23.embSigma1 1).conjTranspose *\n          Complex.I • QatlibQuantumInformation.Papers.SuperDiscord23.embSigma1 1)\n        2 2 =\n      0",
+    "statement_sha256": "5864e9385a31d15538a77dd3090055820104bedd3b1aa253742fbd89ca3119d0"
+  },
   "QatlibQuantumInformation.Papers.SuperDiscord23.erratum_weakCoefficient_square_ne_one": {
     "file": "QatlibQuantumInformation/Papers/SuperDiscord23/AlgebraicCounterexamples.lean",
     "module": "QatlibQuantumInformation.Papers.SuperDiscord23.AlgebraicCounterexamples",
@@ -39395,6 +39680,278 @@
     "statement": "theorem erratum_wernerDifference_zero : ∀ (γ : ℝ), QatlibQuantumInformation.Papers.SuperDiscord23.wernerDifference 0 γ = 0",
     "statement_sha256": "819a0f0b57f0da5922ae6348292c46c83ae2852244039f8310423dcc655eed77"
   },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.example1_repaired_and_vanishing": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/BoundsAndExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.BoundsAndExamples",
+    "note": "Repaired Example 1 (`c004` / `s006`, Eqs. (2.19)–(2.22) with corrected `(1 + 3c) log₂(1 + 3c)`):\nfor every `c ∈ [0, 1]`, the equal-negative-coefficient state `ρ(d, c) = threeTermState d (-c) (-c) (-c)`\nsatisfies:\n1. Exact `I_bit(ρ(d, c)) = (1 / D²) * (-(3 negMulLog(1 - c) + negMulLog(1 + 3c)) / log 2)`,\n2. Exact `specialSuperDiscord d x (ρ(d, c)) = I_bit(ρ(d, c)) - (2 / D²) * paperH (c * |Real.tanh x|)`\n   (and for `d = 0`, `superQuantumDiscord 0 x (ρ(0, c))` equals this exact expression!),\n3. Both `specialSuperDiscord d x (ρ(d, c))` and `superQuantumDiscord d x (ρ(d, c))` vanish as\n   `d → ∞`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "SuperDiscord23"
+      }
+    ],
+    "statement": "theorem example1_repaired_and_vanishing : ∀ (c : ℝ) (hc0 : 0 ≤ c) (hc1 : c ≤ 1) (x : ℝ),\n  have ρ := fun d => QatlibQuantumInformation.Papers.SuperDiscord23.threeTermState d (-c) (-c) (-c) ⋯ ⋯ ⋯ ⋯;\n  (∀ (d : ℕ),\n      QatlibQuantumInformation.Papers.DiscordUpper12.I_bit (ρ d) =\n        -(3 * (1 - c).negMulLog + (1 + 3 * c).negMulLog) / ((↑d + 2) ^ 2 * Real.log 2)) ∧\n    (∀ (d : ℕ),\n        QatlibQuantumInformation.Papers.SuperDiscord23.specialSuperDiscord d x (ρ d) =\n          QatlibQuantumInformation.Papers.DiscordUpper12.I_bit (ρ d) -\n            2 / (↑d + 2) ^ 2 * QatlibQuantumInformation.Papers.SuperDiscord23.paperH (c * |Real.tanh x|)) ∧\n      QatlibQuantumInformation.Papers.SuperDiscord23.superQuantumDiscord 0 x (ρ 0) =\n          QatlibQuantumInformation.Papers.DiscordUpper12.I_bit (ρ 0) -\n            1 / 2 * QatlibQuantumInformation.Papers.SuperDiscord23.paperH (c * |Real.tanh x|) ∧\n        Filter.Tendsto (fun d => QatlibQuantumInformation.Papers.SuperDiscord23.specialSuperDiscord d x (ρ d))\n            Filter.atTop (nhds 0) ∧\n          Filter.Tendsto (fun d => QatlibQuantumInformation.Papers.SuperDiscord23.superQuantumDiscord d x (ρ d))\n            Filter.atTop (nhds 0)",
+    "statement_sha256": "43fe55664dcdd4f1bff76b9f8ff465d21f5c1406599740571736e6fedc4c2783"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.paperH_continuous": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/BoundsAndExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.BoundsAndExamples",
+    "note": "Continuity of `paperH` on `ℝ` (via `Real.continuous_negMulLog`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SuperDiscord23"
+      }
+    ],
+    "statement": "theorem paperH_continuous : Continuous QatlibQuantumInformation.Papers.SuperDiscord23.paperH",
+    "statement_sha256": "28c859ca172529deb5470e3a98dbb93c298093522fcdf16e5c75b4c56cb0936b"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.paperH_even": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/HighDimSuperDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.HighDimSuperDiscord",
+    "note": "theorem paperH_even : ∀ (θ : ℝ),\n  QatlibQuantumInformation.Papers.SuperDiscord23.paperH (-θ) = QatlibQuantumInformation.Papers.SuperDiscord23.paperH θ",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SuperDiscord23"
+      }
+    ],
+    "statement": "theorem paperH_even : ∀ (θ : ℝ),\n  QatlibQuantumInformation.Papers.SuperDiscord23.paperH (-θ) = QatlibQuantumInformation.Papers.SuperDiscord23.paperH θ",
+    "statement_sha256": "e2ead89e593816259280ef27856c7821552192549147d8303147da10704b444b"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.paperH_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/HighDimSuperDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.HighDimSuperDiscord",
+    "note": "theorem paperH_nonneg : ∀ {θ : ℝ}, -1 ≤ θ → θ ≤ 1 → 0 ≤ QatlibQuantumInformation.Papers.SuperDiscord23.paperH θ",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SuperDiscord23"
+      }
+    ],
+    "statement": "theorem paperH_nonneg : ∀ {θ : ℝ}, -1 ≤ θ → θ ≤ 1 → 0 ≤ QatlibQuantumInformation.Papers.SuperDiscord23.paperH θ",
+    "statement_sha256": "c95929a10b4a7917c4a30f5247bbffa7cb17c3ca18ea5e156af0ff9da84660c1"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.paperH_one": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/HighDimSuperDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.HighDimSuperDiscord",
+    "note": "theorem paperH_one : QatlibQuantumInformation.Papers.SuperDiscord23.paperH 1 = 2",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SuperDiscord23"
+      }
+    ],
+    "statement": "theorem paperH_one : QatlibQuantumInformation.Papers.SuperDiscord23.paperH 1 = 2",
+    "statement_sha256": "0fab951affadb945fb6cf8248cb98cb5d31aa3d07ddce0dd1dd8693a950a4a64"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.paperH_strictMonoOn": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/HighDimSuperDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.HighDimSuperDiscord",
+    "note": "`paperH` is strictly increasing on `[0, 1]` and nonnegative on `[-1, 1]`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SuperDiscord23"
+      }
+    ],
+    "statement": "theorem paperH_strictMonoOn : StrictMonoOn QatlibQuantumInformation.Papers.SuperDiscord23.paperH (Set.Icc 0 1)",
+    "statement_sha256": "72464a9d9caa3a6404f19fddb06d1992f19937c01c14f4aaa5fc0a5a673dd578"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.paperH_zero": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/HighDimSuperDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.HighDimSuperDiscord",
+    "note": "theorem paperH_zero : QatlibQuantumInformation.Papers.SuperDiscord23.paperH 0 = 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SuperDiscord23"
+      }
+    ],
+    "statement": "theorem paperH_zero : QatlibQuantumInformation.Papers.SuperDiscord23.paperH 0 = 0",
+    "statement_sha256": "a3ea82b0e8e2d9bb27c7f655cfeb5f17a65f9c229c748e9ffc09f54f4a81fbe0"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.su2Embed_eq25_conjugation": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/HighDimSuperDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.HighDimSuperDiscord",
+    "note": "All three `SU(2)` conjugation formulas in Eq. (2.5) (plus invariance of complement\ngenerators), proved unconditionally for every `d : ℕ` and `t² + y₁² + y₂² + y₃² = 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperDiscord23"
+      }
+    ],
+    "statement": "theorem su2Embed_eq25_conjugation : ∀ (d : ℕ) (t y₁ y₂ y₃ : ℝ) (hnorm : t ^ 2 + y₁ ^ 2 + y₂ ^ 2 + y₃ ^ 2 = 1),\n  have V := ↑(QatlibQuantumInformation.Papers.SuperDiscord23.su2Embed d t y₁ y₂ y₃ hnorm);\n  V.conjTranspose * QatlibQuantumInformation.Papers.SuperDiscord23.embSigma1 d * V =\n      ↑(t ^ 2 + y₁ ^ 2 - y₂ ^ 2 - y₃ ^ 2) • QatlibQuantumInformation.Papers.SuperDiscord23.embSigma1 d +\n          ↑(2 * (y₁ * y₂ + t * y₃)) • QatlibQuantumInformation.Papers.SuperDiscord23.embSigma2 d +\n        ↑(2 * (y₁ * y₃ - t * y₂)) • QatlibQuantumInformation.Papers.SuperDiscord23.embSigma3 d ∧\n    V.conjTranspose * QatlibQuantumInformation.Papers.SuperDiscord23.embSigma2 d * V =\n        ↑(t ^ 2 + y₂ ^ 2 - y₁ ^ 2 - y₃ ^ 2) • QatlibQuantumInformation.Papers.SuperDiscord23.embSigma2 d +\n            ↑(2 * (y₂ * y₃ + t * y₁)) • QatlibQuantumInformation.Papers.SuperDiscord23.embSigma3 d +\n          ↑(2 * (y₁ * y₂ - t * y₃)) • QatlibQuantumInformation.Papers.SuperDiscord23.embSigma1 d ∧\n      V.conjTranspose * QatlibQuantumInformation.Papers.SuperDiscord23.embSigma3 d * V =\n          ↑(t ^ 2 + y₃ ^ 2 - y₁ ^ 2 - y₂ ^ 2) • QatlibQuantumInformation.Papers.SuperDiscord23.embSigma3 d +\n              ↑(2 * (y₁ * y₃ + t * y₂)) • QatlibQuantumInformation.Papers.SuperDiscord23.embSigma1 d +\n            ↑(2 * (y₂ * y₃ - t * y₁)) • QatlibQuantumInformation.Papers.SuperDiscord23.embSigma2 d ∧\n        ∀ (j : Fin (d + 2)),\n          j ≠ 0 →\n            j ≠ 1 →\n              V * QatlibQuantumInformation.Papers.SuperDiscord23.compProj d j * V.conjTranspose =\n                QatlibQuantumInformation.Papers.SuperDiscord23.compProj d j",
+    "statement_sha256": "bb4dfdbe493523d97034cb65c96fd7d353f0a92a699718cdfb02072b1a1e55ad"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.su2_bloch_unit_norm": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/HighDimSuperDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.HighDimSuperDiscord",
+    "note": "Unit-sphere identity for the Bloch vector `(z₁, z₂, z₃)` induced by `V₀† σ₃ V₀` in Eq. (2.5).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperDiscord23"
+      }
+    ],
+    "statement": "theorem su2_bloch_unit_norm : ∀ {t y₁ y₂ y₃ : ℝ},\n  t ^ 2 + y₁ ^ 2 + y₂ ^ 2 + y₃ ^ 2 = 1 →\n    (2 * (y₁ * y₃ + t * y₂)) ^ 2 + (2 * (y₂ * y₃ - t * y₁)) ^ 2 + (t ^ 2 + y₃ ^ 2 - y₁ ^ 2 - y₂ ^ 2) ^ 2 = 1",
+    "statement_sha256": "4f191ed2820d2957a076698bf29428eeaa55fb703c8a87fba0984dc0e3c5d410"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.superQuantumDiscord_eq_special_dim2": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/BoundsAndExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.BoundsAndExamples",
+    "note": "Exact `D = 2` (`d = 0`) equality (`c004`): every unitary `U ∈ U(2)` generates the exact same\ntwo-outcome weak POVM as an `SU(2)` unitary `su2Embed 0 t y₁ y₂ y₃`, hence\n`weakClassicalCorr 0 x ρ = specialWeakClassicalCorr 0 x ρ` and\n`superQuantumDiscord 0 x ρ = specialSuperDiscord 0 x ρ`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "SuperDiscord23"
+      }
+    ],
+    "statement": "theorem superQuantumDiscord_eq_special_dim2 : ∀ (x : ℝ) (ρ : MState (Fin 2 × Fin 2)),\n  QatlibQuantumInformation.Papers.SuperDiscord23.weakClassicalCorr 0 x ρ =\n      QatlibQuantumInformation.Papers.SuperDiscord23.specialWeakClassicalCorr 0 x ρ ∧\n    QatlibQuantumInformation.Papers.SuperDiscord23.superQuantumDiscord 0 x ρ =\n      QatlibQuantumInformation.Papers.SuperDiscord23.specialSuperDiscord 0 x ρ",
+    "statement_sha256": "1d4cb0d3ec637bd61663c1553d1b9bdedda041e630b73776735b69b468be6a8b"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.superQuantumDiscord_general_bounds": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/BoundsAndExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.BoundsAndExamples",
+    "note": "General ordering inequalities for super quantum discord:\n`0 ≤ D_bit(ρ.SWAP) ≤ superQuantumDiscord d x ρ ≤ specialSuperDiscord d x ρ`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002",
+          "c003"
+        ],
+        "paper_id": "SuperDiscord23"
+      }
+    ],
+    "statement": "theorem superQuantumDiscord_general_bounds : ∀ (d : ℕ) (x : ℝ) (ρ : MState (Fin (d + 2) × Fin (d + 2))),\n  QatlibQuantumInformation.Papers.DiscordUpper12.D_bit ρ.SWAP ≤\n      QatlibQuantumInformation.Papers.SuperDiscord23.superQuantumDiscord d x ρ ∧\n    QatlibQuantumInformation.Papers.SuperDiscord23.superQuantumDiscord d x ρ ≤\n        QatlibQuantumInformation.Papers.SuperDiscord23.specialSuperDiscord d x ρ ∧\n      0 ≤ QatlibQuantumInformation.Papers.SuperDiscord23.superQuantumDiscord d x ρ",
+    "statement_sha256": "996c4f103205f2b80249ecf67afd6a9a0acd8b623ded95beeb6346fa9c24411a"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.theorem21_repaired_exact": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/BoundsAndExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.BoundsAndExamples",
+    "note": "Repaired Theorem 2.1 (`c002` / `s004`, correcting `e003`'s `2 / D` prefactor to `2 / D²`):\nfor any valid bipartite state `ρ` with `ρ.m = diagCorrMat d c₁ c₂ c₃` and `c = max |c₁| (max |c₂| |c₃|)`:\n1. `specialWeakClassicalCorr d x ρ = (2 / (d + 2)²) * paperH (c * |Real.tanh x|)` (Eq. (2.9)),\n2. `superQuantumDiscord d x ρ ≤ I_bit ρ - (2 / (d + 2)²) * paperH (c * |Real.tanh x|)` (repaired Eq. (2.10)),\n3. `specialSuperDiscord d x ρ` is nonincreasing in `|x|`,\n4. As `x → +∞` and `x → -∞`, `specialWeakClassicalCorr d x ρ → (2 / (d + 2)²) * paperH c`\n   and `specialSuperDiscord d x ρ → I_bit ρ - (2 / (d + 2)²) * paperH c`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SuperDiscord23"
+      }
+    ],
+    "statement": "theorem theorem21_repaired_exact : ∀ (d : ℕ) (c₁ c₂ c₃ : ℝ) (ρ : MState (Fin (d + 2) × Fin (d + 2))),\n  ρ.m = QatlibQuantumInformation.Papers.SuperDiscord23.diagCorrMat d c₁ c₂ c₃ →\n    have c := max |c₁| (max |c₂| |c₃|);\n    (∀ (x : ℝ),\n        QatlibQuantumInformation.Papers.SuperDiscord23.specialWeakClassicalCorr d x ρ =\n          2 / (↑d + 2) ^ 2 * QatlibQuantumInformation.Papers.SuperDiscord23.paperH (c * |Real.tanh x|)) ∧\n      (∀ (x : ℝ),\n          QatlibQuantumInformation.Papers.SuperDiscord23.superQuantumDiscord d x ρ ≤\n            QatlibQuantumInformation.Papers.DiscordUpper12.I_bit ρ -\n              2 / (↑d + 2) ^ 2 * QatlibQuantumInformation.Papers.SuperDiscord23.paperH (c * |Real.tanh x|)) ∧\n        (∀ (x₁ x₂ : ℝ),\n            |x₁| ≤ |x₂| →\n              QatlibQuantumInformation.Papers.SuperDiscord23.specialSuperDiscord d x₂ ρ ≤\n                QatlibQuantumInformation.Papers.SuperDiscord23.specialSuperDiscord d x₁ ρ) ∧\n          Filter.Tendsto (fun x => QatlibQuantumInformation.Papers.SuperDiscord23.specialWeakClassicalCorr d x ρ)\n              Filter.atTop (nhds (2 / (↑d + 2) ^ 2 * QatlibQuantumInformation.Papers.SuperDiscord23.paperH c)) ∧\n            Filter.Tendsto (fun x => QatlibQuantumInformation.Papers.SuperDiscord23.specialWeakClassicalCorr d x ρ)\n              Filter.atBot (nhds (2 / (↑d + 2) ^ 2 * QatlibQuantumInformation.Papers.SuperDiscord23.paperH c))",
+    "statement_sha256": "e455a4739aeb65c57497ff7294d6ddba6ed56a6b199263ae5aaa9f34c1b41d81"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.theorem22_repaired_bounds": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/BoundsAndExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.BoundsAndExamples",
+    "note": "Repaired Theorem 2.2 (`c003` / `s005`, correcting `e003`'s `2 / D` prefactor to `2 / D²`):\nfor any valid bipartite state `ρ` with `ρ.m = corrMat3x3 d T`, letting\n`t̄ = max_j √(T_{j0}² + T_{j1}² + T_{j2}²)`:\n1. `(2 / (d + 2)²) * paperH (t̄ * |Real.tanh x|) ≤ specialWeakClassicalCorr d x ρ`,\n2. `superQuantumDiscord d x ρ ≤ specialSuperDiscord d x ρ ≤ I_bit ρ - (2 / (d + 2)²) * paperH (t̄ * |Real.tanh x|)`,\n3. Strong-measurement comparison and limit as `x → ±∞`: the lower bound\n   `(2 / (d + 2)²) * paperH (t̄ * |Real.tanh x|)` is monotone in `|x|` and tends to\n   `(2 / (d + 2)²) * paperH t̄`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "SuperDiscord23"
+      }
+    ],
+    "statement": "theorem theorem22_repaired_bounds : ∀ (d : ℕ) (T : Fin 3 → Fin 3 → ℝ) (ρ : MState (Fin (d + 2) × Fin (d + 2))),\n  ρ.m = QatlibQuantumInformation.Papers.SuperDiscord23.corrMat3x3 d T →\n    have r := fun j => √(T j 0 ^ 2 + T j 1 ^ 2 + T j 2 ^ 2);\n    have tbar := max (r 0) (max (r 1) (r 2));\n    (∀ (x : ℝ),\n        2 / (↑d + 2) ^ 2 * QatlibQuantumInformation.Papers.SuperDiscord23.paperH (tbar * |Real.tanh x|) ≤\n          QatlibQuantumInformation.Papers.SuperDiscord23.specialWeakClassicalCorr d x ρ) ∧\n      (∀ (x : ℝ),\n          QatlibQuantumInformation.Papers.SuperDiscord23.superQuantumDiscord d x ρ ≤\n              QatlibQuantumInformation.Papers.SuperDiscord23.specialSuperDiscord d x ρ ∧\n            QatlibQuantumInformation.Papers.SuperDiscord23.specialSuperDiscord d x ρ ≤\n              QatlibQuantumInformation.Papers.DiscordUpper12.I_bit ρ -\n                2 / (↑d + 2) ^ 2 * QatlibQuantumInformation.Papers.SuperDiscord23.paperH (tbar * |Real.tanh x|)) ∧\n        Filter.Tendsto\n            (fun x => 2 / (↑d + 2) ^ 2 * QatlibQuantumInformation.Papers.SuperDiscord23.paperH (tbar * |Real.tanh x|))\n            Filter.atTop (nhds (2 / (↑d + 2) ^ 2 * QatlibQuantumInformation.Papers.SuperDiscord23.paperH tbar)) ∧\n          Filter.Tendsto\n            (fun x => 2 / (↑d + 2) ^ 2 * QatlibQuantumInformation.Papers.SuperDiscord23.paperH (tbar * |Real.tanh x|))\n            Filter.atBot (nhds (2 / (↑d + 2) ^ 2 * QatlibQuantumInformation.Papers.SuperDiscord23.paperH tbar))",
+    "statement_sha256": "442dbed04bbe37064e0106299ee11e4d1e20e0ef47947ac02102e0ebd5f4b4b4"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.theorem31_repaired": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/BitFlipDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.BitFlipDynamics",
+    "note": "Repaired Theorem 3.1 (`c006` / `s008`, correcting `e003`'s `2 / D` to `2 / D²`):\nfor `ρ̃ = bitFlipThreeTermState d c₁ c₂ c₃ γ` (`0 ≤ γ ≤ 1`) and\n`c̄ = max |c₁| (max |(2γ - 1) c₂| |(2γ - 1) c₃|)`:\n1. `specialWeakClassicalCorr d x ρ̃ = (2 / D²) * paperH (c̄ * |Real.tanh x|)`,\n2. `superQuantumDiscord d x ρ̃ ≤ I_bit ρ̃ - (2 / D²) * paperH (c̄ * |Real.tanh x|)`,\n3. Exact `I_bit ρ̃` from the bit-flip eigenvalues (repaired Eq. (3.7)).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "SuperDiscord23"
+      }
+    ],
+    "statement": "theorem theorem31_repaired : ∀ (d : ℕ) (c₁ c₂ c₃ γ x : ℝ) (h0 : 0 ≤ 1 + c₁ - c₂ + c₃) (h1 : 0 ≤ 1 - c₁ + c₂ + c₃) (h2 : 0 ≤ 1 + c₁ + c₂ - c₃)\n  (h3 : 0 ≤ 1 - c₁ - c₂ - c₃) (hγ0 : 0 ≤ γ) (hγ1 : γ ≤ 1),\n  have ρOut := QatlibQuantumInformation.Papers.SuperDiscord23.bitFlipThreeTermState d c₁ c₂ c₃ γ h0 h1 h2 h3 hγ0 hγ1;\n  have cbar := max |c₁| (max |(2 * γ - 1) * c₂| |(2 * γ - 1) * c₃|);\n  QatlibQuantumInformation.Papers.SuperDiscord23.specialWeakClassicalCorr d x ρOut =\n      2 / (↑d + 2) ^ 2 * QatlibQuantumInformation.Papers.SuperDiscord23.paperH (cbar * |Real.tanh x|) ∧\n    QatlibQuantumInformation.Papers.SuperDiscord23.superQuantumDiscord d x ρOut ≤\n        QatlibQuantumInformation.Papers.DiscordUpper12.I_bit ρOut -\n          2 / (↑d + 2) ^ 2 * QatlibQuantumInformation.Papers.SuperDiscord23.paperH (cbar * |Real.tanh x|) ∧\n      QatlibQuantumInformation.Papers.DiscordUpper12.I_bit ρOut =\n        -((1 + c₁ - (2 * γ - 1) * c₂ + (2 * γ - 1) * c₃).negMulLog +\n                  (1 - c₁ + (2 * γ - 1) * c₂ + (2 * γ - 1) * c₃).negMulLog +\n                (1 + c₁ + (2 * γ - 1) * c₂ - (2 * γ - 1) * c₃).negMulLog +\n              (1 - c₁ - (2 * γ - 1) * c₂ - (2 * γ - 1) * c₃).negMulLog) /\n          ((↑d + 2) ^ 2 * Real.log 2)",
+    "statement_sha256": "8f55c2e359b4a2c757b3ae9431bc917c34e5bd51b2e42644d37397aeaf44fd1f"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.threeTermState_entropy_and_I_bit": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/BoundsAndExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.BoundsAndExamples",
+    "note": "Exact von Neumann entropy and mutual information (Eq. (2.19)) of `threeTermState d c₁ c₂ c₃`:\n`I_bit(ρ) = -(negMulLog τ₀ + negMulLog τ₁ + negMulLog τ₂ + negMulLog τ₃) / (D² log 2)`,\ni.e., `(1 / D²) ∑_{k=0}^3 τ_k log₂ τ_k`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "SuperDiscord23"
+      }
+    ],
+    "statement": "theorem threeTermState_entropy_and_I_bit : ∀ (d : ℕ) (c₁ c₂ c₃ : ℝ) (h0 : 0 ≤ 1 + c₁ - c₂ + c₃) (h1 : 0 ≤ 1 - c₁ + c₂ + c₃) (h2 : 0 ≤ 1 + c₁ + c₂ - c₃)\n  (h3 : 0 ≤ 1 - c₁ - c₂ - c₃),\n  have ρ := QatlibQuantumInformation.Papers.SuperDiscord23.threeTermState d c₁ c₂ c₃ h0 h1 h2 h3;\n  have D := ↑d + 2;\n  QatlibQuantumInformation.Papers.DiscordUpper12.S_bit ρ =\n      2 * Real.logb 2 D +\n        ((1 + c₁ - c₂ + c₃).negMulLog + (1 - c₁ + c₂ + c₃).negMulLog + (1 + c₁ + c₂ - c₃).negMulLog +\n            (1 - c₁ - c₂ - c₃).negMulLog) /\n          (D ^ 2 * Real.log 2) ∧\n    QatlibQuantumInformation.Papers.DiscordUpper12.I_bit ρ =\n      -((1 + c₁ - c₂ + c₃).negMulLog + (1 - c₁ + c₂ + c₃).negMulLog + (1 + c₁ + c₂ - c₃).negMulLog +\n            (1 - c₁ - c₂ - c₃).negMulLog) /\n        (D ^ 2 * Real.log 2)",
+    "statement_sha256": "8948a19a9fd8c6be9ffd15f2299dd12bd330673c8219fcae2ffc8be2c5d447be"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.threeTermState_m": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/BoundsAndExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.BoundsAndExamples",
+    "note": "Exact matrix identity `(threeTermState d c₁ c₂ c₃ ...).m = diagCorrMat d c₁ c₂ c₃`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "SuperDiscord23"
+      }
+    ],
+    "statement": "theorem threeTermState_m : ∀ (d : ℕ) (c₁ c₂ c₃ : ℝ) (h0 : 0 ≤ 1 + c₁ - c₂ + c₃) (h1 : 0 ≤ 1 - c₁ + c₂ + c₃) (h2 : 0 ≤ 1 + c₁ + c₂ - c₃)\n  (h3 : 0 ≤ 1 - c₁ - c₂ - c₃),\n  (QatlibQuantumInformation.Papers.SuperDiscord23.threeTermState d c₁ c₂ c₃ h0 h1 h2 h3).m =\n    QatlibQuantumInformation.Papers.SuperDiscord23.diagCorrMat d c₁ c₂ c₃",
+    "statement_sha256": "b08feb3d7ac4b8785460e60f6d66a998cccc912827c8ab13a75ade8038ce8e11"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.weakClassicalCorr_zero_dim2": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/BoundsAndExamples.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.BoundsAndExamples",
+    "note": "At `x = 0`, `weakClassicalCorr 0 0 ρ = 0` for EVERY two-qubit state `ρ`, because\n`rotWeakEffect 0 0 V i = (1/2) I₂`, making `qcState ρ.SWAP (rotWeakPOVM 0 0 V)` a product state!",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SuperDiscord23",
+        "supplemental": "s006"
+      }
+    ],
+    "statement": "theorem weakClassicalCorr_zero_dim2 : ∀ (ρ : MState (Fin 2 × Fin 2)),\n  QatlibQuantumInformation.Papers.SuperDiscord23.weakClassicalCorr 0 0 ρ = 0 ∧\n    QatlibQuantumInformation.Papers.SuperDiscord23.superQuantumDiscord 0 0 ρ =\n      QatlibQuantumInformation.Papers.DiscordUpper12.I_bit ρ",
+    "statement_sha256": "7062b1659f02dbf45e051e482f7e1cab9688b16275efea27e27d899444042b56"
+  },
   "QatlibQuantumInformation.Papers.SuperDiscord23.weakCoefficient_completeness_repair": {
     "file": "QatlibQuantumInformation/Papers/SuperDiscord23/AlgebraicCounterexamples.lean",
     "module": "QatlibQuantumInformation.Papers.SuperDiscord23.AlgebraicCounterexamples",
@@ -39409,6 +39966,86 @@
     ],
     "statement": "theorem weakCoefficient_completeness_repair : ∀ (x : ℝ),\n  QatlibQuantumInformation.Papers.SuperDiscord23.weakCoefficient (-1) x ^ 2 +\n      QatlibQuantumInformation.Papers.SuperDiscord23.weakCoefficient 1 x ^ 2 =\n    1",
     "statement_sha256": "5408f3b681a72d341afb79d0be2813f700c6e59a182e685108287933463fe6a6"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.weakCoefficient_strong_limits": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/HighDimSuperDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.HighDimSuperDiscord",
+    "note": "Eq. (1.2)(iii): strong-measurement limits of the weak-measurement coefficients as\n`x → +∞` (`P₀ → Π₁, P₁ → Π₀`) and `x → -∞` (`P₀ → Π₀, P₁ → Π₁`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperDiscord23"
+      }
+    ],
+    "statement": "theorem weakCoefficient_strong_limits : Filter.Tendsto (QatlibQuantumInformation.Papers.SuperDiscord23.weakCoefficient (-1)) Filter.atTop (nhds 0) ∧\n  Filter.Tendsto (QatlibQuantumInformation.Papers.SuperDiscord23.weakCoefficient 1) Filter.atTop (nhds 1) ∧\n    Filter.Tendsto (QatlibQuantumInformation.Papers.SuperDiscord23.weakCoefficient (-1)) Filter.atBot (nhds 1) ∧\n      Filter.Tendsto (QatlibQuantumInformation.Papers.SuperDiscord23.weakCoefficient 1) Filter.atBot (nhds 0)",
+    "statement_sha256": "f283bc1fbcc8850f24f06e9d63ee68db36fbcc836610f1b84316b6df37f9bf15"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.wernerDifference_hasDerivAt": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/BitFlipDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.BitFlipDynamics",
+    "note": "Exact repaired derivative of `wernerDifference c` (`s009`, correcting Eq. (3.10)):\nfor `0 < c ≤ 1` and `0 < γ < 1`,\n`HasDerivAt (wernerDifference c) (c * Real.logb 2 ((1 + 3 * c - 4 * γ * c) / (1 - c + 4 * γ * c))) γ`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c007"
+        ],
+        "paper_id": "SuperDiscord23"
+      }
+    ],
+    "statement": "theorem wernerDifference_hasDerivAt : ∀ {c γ : ℝ},\n  0 < c →\n    c ≤ 1 →\n      0 < γ →\n        γ < 1 →\n          HasDerivAt (QatlibQuantumInformation.Papers.SuperDiscord23.wernerDifference c)\n            (c * Real.logb 2 ((1 + 3 * c - 4 * γ * c) / (1 - c + 4 * γ * c))) γ",
+    "statement_sha256": "3fe70a7d062a18862e93640c5e2672e212119cd2a392aae070db43bf949cf4e7"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.wernerDifference_monotonicity_and_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/BitFlipDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.BitFlipDynamics",
+    "note": "Complete repaired monotonicity and global nonnegativity of `wernerDifference c` (`c007`, `s009`):\n1. For every `0 < c ≤ 1`, `wernerDifference c` is **strictly increasing on `[0, 1/2]`** and\n   **strictly decreasing on `[1/2, 1]`** (symmetric around `γ = 1/2`);\n2. For EVERY `0 ≤ c ≤ 1` and `0 ≤ γ ≤ 1`, `0 ≤ wernerDifference c γ`, yielding a repaired proof\n   of `specialSuperDiscord d x ρ ≥ specialSuperDiscord d x (ε_γ ρ)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c007"
+        ],
+        "paper_id": "SuperDiscord23"
+      }
+    ],
+    "statement": "theorem wernerDifference_monotonicity_and_nonneg : (∀ (c : ℝ),\n    0 < c →\n      c ≤ 1 →\n        StrictMonoOn (QatlibQuantumInformation.Papers.SuperDiscord23.wernerDifference c) (Set.Icc 0 (1 / 2)) ∧\n          StrictAntiOn (QatlibQuantumInformation.Papers.SuperDiscord23.wernerDifference c) (Set.Icc (1 / 2) 1)) ∧\n  ∀ (c γ : ℝ), 0 ≤ c → c ≤ 1 → 0 ≤ γ → γ ≤ 1 → 0 ≤ QatlibQuantumInformation.Papers.SuperDiscord23.wernerDifference c γ",
+    "statement_sha256": "5c6815e50dc520e14b35c9da0e69c22cf13fff9082c3e08c1d348fbce560c55e"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.wernerDifference_symm_and_endpoints": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/BitFlipDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.BitFlipDynamics",
+    "note": "Symmetry and endpoint vanishing of `wernerDifference c`:\n`T(c, 1 - γ) = T(c, γ)` and `T(c, 0) = T(c, 1) = 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c007"
+        ],
+        "paper_id": "SuperDiscord23"
+      }
+    ],
+    "statement": "theorem wernerDifference_symm_and_endpoints : ∀ (c γ : ℝ),\n  QatlibQuantumInformation.Papers.SuperDiscord23.wernerDifference c (1 - γ) =\n      QatlibQuantumInformation.Papers.SuperDiscord23.wernerDifference c γ ∧\n    QatlibQuantumInformation.Papers.SuperDiscord23.wernerDifference c 0 = 0 ∧\n      QatlibQuantumInformation.Papers.SuperDiscord23.wernerDifference c 1 = 0",
+    "statement_sha256": "192a468f79f19a89b8df1beac2e9ff28df646351dd7a4587cf07842dee606d24"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.werner_bitFlip_superDiscord_diff": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/BitFlipDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.BitFlipDynamics",
+    "note": "Exact relation between the Werner super-discord difference under bit-flip noise and\n`wernerDifference c γ`:\n`specialSuperDiscord d x ρ - specialSuperDiscord d x (ε_γ ρ) = (4 / D²) * wernerDifference c γ`\n(independent of `x`, and at `D = 2`, `superQuantumDiscord 0 x ρ - superQuantumDiscord 0 x (ε_γ ρ) = wernerDifference c γ`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c007"
+        ],
+        "paper_id": "SuperDiscord23"
+      }
+    ],
+    "statement": "theorem werner_bitFlip_superDiscord_diff : ∀ (d : ℕ) (c γ x : ℝ) (hc0 : 0 ≤ c) (hc1 : c ≤ 1) (hγ0 : 0 ≤ γ) (hγ1 : γ ≤ 1),\n  have ρ := QatlibQuantumInformation.Papers.SuperDiscord23.threeTermState d (-c) (-c) (-c) ⋯ ⋯ ⋯ ⋯;\n  have ρOut := QatlibQuantumInformation.Papers.SuperDiscord23.bitFlipThreeTermState d (-c) (-c) (-c) γ ⋯ ⋯ ⋯ ⋯ hγ0 hγ1;\n  QatlibQuantumInformation.Papers.SuperDiscord23.specialSuperDiscord d x ρ -\n      QatlibQuantumInformation.Papers.SuperDiscord23.specialSuperDiscord d x ρOut =\n    4 / (↑d + 2) ^ 2 * QatlibQuantumInformation.Papers.SuperDiscord23.wernerDifference c γ",
+    "statement_sha256": "0b4a99d22f410fb7c48c64f36c77decab3cd895d40fcd28f0ca3c9227f2a27c7"
   },
   "QatlibQuantumInformation.Papers.SuperUnsteer23.Assemblage.hmarginal": {
     "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
