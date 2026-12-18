@@ -37,6 +37,7 @@ public import QatlibQuantumInformation.Papers.DFTUncert08.DFTUncertainty
 public import QatlibQuantumInformation.Papers.DIIncomp21.DIIncompatibility
 public import QatlibQuantumInformation.Papers.DesignEUR23.CoincidenceEUR
 public import QatlibQuantumInformation.Papers.DirectTestMUR15.DirectMeasurementUR
+public import QatlibQuantumInformation.Papers.DiscordRobust09.DephasingCounterexamples
 public import QatlibQuantumInformation.Papers.DiscordUpper12.QuantumDiscord
 public import QatlibQuantumInformation.Papers.DiscordUpper12.UpperBoundSaturation
 public import QatlibQuantumInformation.Papers.DissTimeUR06.DissipativeTimeEnergyUR
