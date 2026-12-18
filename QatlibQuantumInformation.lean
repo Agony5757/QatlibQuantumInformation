@@ -163,6 +163,8 @@ public import QatlibQuantumInformation.Papers.SuperUnsteer23.Eq14Counterexample
 public import QatlibQuantumInformation.Papers.SuperUnsteer23.Lemma1Refutation
 public import QatlibQuantumInformation.Papers.SuperUnsteer23.QuantumModel
 public import QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions
+public import QatlibQuantumInformation.Papers.TeleportQD15.BellDiagonalTeleportation
+public import QatlibQuantumInformation.Papers.TeleportQD15.DephasingTransitionDynamics
 public import QatlibQuantumInformation.Papers.ThermoFlowUR24.EnergyFlowUR
 public import QatlibQuantumInformation.Papers.ThermoQFI25.ThermalQFIBounds
 public import QatlibQuantumInformation.Papers.TightSkewUR20.TightSkewUR
