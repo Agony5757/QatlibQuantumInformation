@@ -1790,8 +1790,29 @@
       "locators": "Sec. I–II, Eqs. (1)–(26), Theorem 1, Proof 1; Sec. III, Eqs. (27)–(29), Fig. 2",
       "target": "在 Qatlib 真实 MState 与 S_vn 上完整形式化 Eq. (1) 条件测量多体量子失谐、Theorem 1 三类模 4 周期公式 (c001，评 A)、N 比特局域相位翻转通道及 Eq. (28) (c002，评 A)、偶比特冻结量子失谐与 N=4 Fig. 2 转折点认证 (c004，评 A)；并对 c003 独立证实两条勘误 e001（三比特 Fig. 2 初始态 (4/5,2/5,1/2) 违反半正定，c1^2+c2^2+c3^2=21/20>1）与 e002（无条件 D'(p)<0 在单轴态上恒零失效且第 7 页核心不等式缺证），另行给出缺失不等式及修复版奇比特严格递减与无冻结二分定理 (s002)。"
     },
-    "TeleportQD15",
     {
+      "field": "D09",
+      "field_ordinal": 11,
+      "batch": 15,
+      "field_name": "量子失谐及超越纠缠的关联",
+      "paper_id": "TeleportQD15",
+      "arxiv_id": "1505.05741",
+      "source_version": "1505.05741v2",
+      "source_url": "https://arxiv.org/pdf/1505.05741v2",
+      "qatlas_id": "qa_01m0qv4588nh6tnqkkkefe4wzv",
+      "doi": "10.1209/0295-5075/112/10002",
+      "source_pdf_sha256": "0ed4953c0c15009b93526ef6863283624e082180eb0086731b17cae9f074a751",
+      "title": "The relation between the quantum discord and quantum teleportation: the physical interpretation of the transition point between different quantum discord decay regimes",
+      "authors": [
+        "Katarzyna Roszak",
+        "Łukasz Cywiński"
+      ],
+      "year": "2015",
+      "locators": "Sec. II Eqs. (1)-(7), Sec. III Eqs. (8)-(11), Fig. 1, Sec. IV p. 4",
+      "target": "在 Qatlib 真实 MState、DiscordUpper12.quantumDiscord/classicalCorr 与真实三比特 |Phi+> 隐形传态信道上形式化 Bell 对角态 Eq. (5) 互信息、Eq. (7) 退相干转折面、sigma_Psi=0 核心传态对应（Eqs. (8)-(10)、平均保真度与 2/3 纠缠阈值、极值保真度在 Delta = sigma_Phi 处极点/赤道互换与零失谐线，c002 评 A）、Eq. (11) a=x,z 以及无穷温 GAD + 高斯纯去相位精确转折时刻 t_c = Gamma/(2 gamma^2) 与纠缠阈值 Gamma/gamma < sqrt(2 ln 3)；通过形式化反例独立证实四项理论勘误 e001（Eq. (6) 漏因子 2）、e002（Eq. (11) a=y 关联符号错误）、e003（sigma_Psi != 0 时最坏情况切换面为 Delta = sigma_Phi - |sigma_Psi| 而非 Eq. (7)）与 e004（Sec. IV p. 4 的 Delta_c 指数与 ln/log_2 错误），并在 s001-s004 分别交付全部四项修复定理。"
+    },
+    {
+      "field": "D09",
       "field_ordinal": 10,
       "batch": 15,
       "field_name": "量子失谐及超越纠缠的关联",

@@ -1,0 +1,104 @@
+{
+  "batch": 17,
+  "field": "D09",
+  "field_name": "量子失谐及超越纠缠的关联",
+  "ordinal_range": [
+    25,
+    32
+  ],
+  "short_term_plan_issue": 38,
+  "screened_at_main": "3fc45dd937f0fb09fc3ed370e2740c59e14c429c",
+  "entries": [
+    {
+      "field_ordinal": 25,
+      "arxiv_id": "2108.01071",
+      "source_version": "2108.01071v2",
+      "qatlas_id": "qa_01m0qvbe25spdmbkcy9xmp38xj",
+      "doi": "10.1103/physreva.105.012410",
+      "title": "Time-extensive classical and quantum correlations in thermal machines",
+      "source_pdf_sha256": "0ae222f9d5f05e1fd8a837414575ab2ea389ea56108c3c4298b4ee3368b2644f",
+      "decision": "screened_out",
+      "reason": "连续变量开放系统微扰模型论文（Aguilar-Paz，Phys. Rev. A 105, 012410 (2022)）：研究双热浴耦合受驱量子布朗运动参数谐振子，在弱耦合（|C| ~ O(γ₀²)）与长时极限下对已有高斯互信息、高斯失谐及对数负性公式 [35, 36, 38, 39] 做一阶泰勒渐近近似展开（Eqs. 11–23, Appendix C）并绘图（Figs. 2–3），无精确独立的可形式化原创数学定理。"
+    },
+    {
+      "field_ordinal": 26,
+      "arxiv_id": "1102.1301",
+      "source_version": "1102.1301v2",
+      "qatlas_id": "qa_01m0qv0txxm1ng9sk3s0cvjd4v",
+      "title": "Tight bounds for the quantum discord",
+      "source_pdf_sha256": "b6ed635b8cfe55571f3cdc65d631771e0a40894073236b07ad075ea43f78e6ee",
+      "decision": "admitted",
+      "paper_id": "TightQDBound11",
+      "reason": "原创理论论文（Yu-Zhang-Chen-Oh 2011，含完整补充证明 Lemmas i–iv）：利用 Koashi-Winter 关系与 concurrence/tangle 证明任意 2×d 量子比特-qudit 态的可计算紧量子失谐上下界（主定理 Eq. 5）、两比特取等判据 q₂(ρ̃) = t₁(ρ̃)、7 参数过滤 X 态精确解析公式、二元量子比特信道可达信息投影测量在全部 POVM 中的最优性证明（Eqs. 9–10）及满足全部零失谐条件的 DQC1 紧界（Eq. 12）。"
+    },
+    {
+      "field_ordinal": 27,
+      "arxiv_id": "2107.14265",
+      "source_version": "2107.14265v2",
+      "qatlas_id": "qa_01m0qvb9rtwf8ac60y5erjs08s",
+      "doi": "10.1103/physreva.104.042401",
+      "title": "Equivalence regimes for geometric quantum discord and local quantum uncertainty",
+      "source_pdf_sha256": "f09597f427167c9e3a6a6784c120f9c89a879c7e340e932cd789ddf9fa117668",
+      "decision": "admitted",
+      "paper_id": "GQDLQUEquiv21",
+      "reason": "Phys. Rev. A 104, 042401 (2021) 原创理论论文（Cordero-Villegas-Alvarez-León-Montiel-Passos-Torres）：严格证明任意 2×D 二体量子态的根态/Hellinger 几何量子失谐 D_G 与局域量子不确定性 LQU 精确成比例等价 U = ((λ₁ - λ₂)²/2) Q（Eqs. 3–9）、3×D 纯态不等价性（Sec. III, Eqs. 10–13）以及有损 N00N 态（2×(N+1)）精确量子费舍尔信息与几何失谐闭式关系 F_Q^{loss} = D_G · F_Q^{lossless}（Eqs. 14–23）。"
+    },
+    {
+      "field_ordinal": 28,
+      "arxiv_id": "0709.0548",
+      "source_version": "0709.0548v1",
+      "qatlas_id": "qa_01m0qtyvx6bax3erwqwphh4mjb",
+      "doi": "10.1103/physrevlett.100.050502",
+      "title": "Quantum discord and the power of one qubit",
+      "source_pdf_sha256": "e4f01db3e610c6b38d4817c16018bbb97acb07160bc8b61d11ad03d6c6357618",
+      "decision": "admitted",
+      "paper_id": "DQC1Discord08",
+      "reason": "Phys. Rev. Lett. 100, 050502 (2008) 经典原创理论论文（Datta-Shaji-Caves）：计算 (n+1) 量子比特 DQC1 态精确谱、联合/边际冯诺依曼熵与控制比特测量后条件熵（Eqs. 9–20）、大 n 精确积分闭式 D_{DQC1} = 2 - H₂((1-α)/2) - log₂(1+√(1-α²)) - (1-√(1-α²)) log₂ e（Eqs. 21–23）、脚注 [15] 普适界 D(S,M) ≤ H(M) 及式 (1) 可分正失谐态，并严格核查第 3 页 a₃ = 0 论证与 Haar 典型性条件。"
+    },
+    {
+      "field_ordinal": 29,
+      "arxiv_id": "1110.2532",
+      "source_version": "1110.2532v1",
+      "qatlas_id": "qa_01m0qv19pzk5yng2ntckgvb0zn",
+      "doi": "10.1142/s0219749911008192",
+      "title": "Gaussian geometric discord",
+      "source_pdf_sha256": "dcf120921ebf82e754f674adbec02ee3b774c64fd1b710fd98304fafde8bf908",
+      "decision": "admitted",
+      "paper_id": "GaussGeomQD11",
+      "reason": "Int. J. Quantum Inf. 9, 1773 (2011) 原创理论论文（Adesso-Girolami）：在有限维 4×4 高斯协方差矩阵上建立高斯几何失谐 Schur 补优化公式（Eqs. 8, 11），导出双模压缩热态精确闭式（Eq. 12）及其意外 a ↔ b 对称性，构造熵失谐发散而几何失谐趋零的显式渐近态族（Eq. 13），并给出几何正交关联 Q_G(Σ_AB) = 2(c² + d²) 闭式（Sec. 4, Eqs. 15–18，须重点核查 Eq. 17 印刷辛不变量公式）。"
+    },
+    {
+      "field_ordinal": 30,
+      "arxiv_id": "2303.11167",
+      "source_version": "2303.11167v3",
+      "qatlas_id": "qa_01m0qve324rz15403xj1y6zpvr",
+      "doi": "10.1103/hht6-mvyz",
+      "title": "Quantum Discord Witness With Uncharacterized Devices",
+      "source_pdf_sha256": "3e719a1c1c1ecd1790a0d2757e44d3a7cb884b49ec809d7045df9d72657cd97d",
+      "decision": "admitted",
+      "paper_id": "UncharQDWit25",
+      "reason": "2025 年原创理论论文（Wang-Yao-Yin，DOI 10.1103/hht6-mvyz）：提出未标定测量设备下的非线性行列式量子失谐见证量，证明两比特 W = det Q 对全部零失谐态恒零与 MUB 极大值 W ≤ k₁ k₂（Eqs. 2–11）、任意 d_A × d_B 推广 W_{d_A} = det Ŵ_{d_A}（Eqs. 12–17）、2×2 多输出后处理归约（Sec. V, Eqs. 18–20）、Werner 态精确极大值与探测效率标度（Sec. VII）及迹距离/菱形范数线性鲁棒性界（Sec. VI, Eqs. 21–27）；可直接复用本仓 TwoQuditGD24 无迹厄米基框架。"
+    },
+    {
+      "field_ordinal": 31,
+      "arxiv_id": "2301.02891",
+      "source_version": "2301.02891v1",
+      "qatlas_id": "qa_01m0qvdtj3rj2q6th8mwyt3nm9",
+      "doi": "10.1088/1402-4896/acde1d",
+      "title": "Geometric quantum discord and coherence in a dipolar interacting magnetic system",
+      "source_pdf_sha256": "b1f6f52dba627d68736d6ed9c5b66bf484b65084a151b382a0d2f569e778a640",
+      "decision": "screened_out",
+      "reason": "物理自旋模型算例与数值积分论文（Cruz-Anka-Rastegar-Sedehi-Castro，Phys. Scr. 2023）：将具体双核自旋-1/2 偶极热平衡 X 态代入已有 Schatten 1-范数 X 态几何失谐公式 [53, 64]（Eq. 13）与 Wootters concurrence 公式（Eq. 17），并对平均 l₁ 相干采用 Clenshaw-Curtis 数值求积绘图（Figs. 2–4），无新普适理论定理或界。"
+    },
+    {
+      "field_ordinal": 32,
+      "arxiv_id": "1207.3557",
+      "source_version": "1207.3557v1",
+      "qatlas_id": "qa_01m0qv1xahh9mfqf9zasd50xr3",
+      "title": "Quantum discord and its asymptotic behaviors in a time-dependent XY spin chain",
+      "source_pdf_sha256": "14304c3aada0b37c0653071221bb2f544fabd6c55994450fdbda5df44db255d1",
+      "decision": "screened_out",
+      "reason": "自旋链数值动力学论文（Zhang-Shao-Wu-Zou 2012）：直接取用文献 [34] 的时间依赖 XY 自旋链最近邻关联函数（Eqs. 1–13）代入已有 Dakić-Vedral-Brukner 两比特几何失谐公式 [36]（Eq. 16），针对 N = 1000 链长绘制非遍历动力学与渐近曲线（Figs. 1–10），无新原创数学定理。"
+    }
+  ]
+}
