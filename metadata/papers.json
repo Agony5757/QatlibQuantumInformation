@@ -321,10 +321,12 @@
     "doi": "10.1103/PhysRevA.80.024103",
     "file": "metadata/papers/DiscordRobust09.json",
     "modules": [
-      "QatlibQuantumInformation.Papers.DiscordRobust09.DephasingCounterexamples"
+      "QatlibQuantumInformation.Papers.DiscordRobust09.ChannelDynamics",
+      "QatlibQuantumInformation.Papers.DiscordRobust09.DephasingCounterexamples",
+      "QatlibQuantumInformation.Papers.DiscordRobust09.DephasingDiscordAndRobustness"
     ],
-    "supplemental_results": 2,
-    "theorems": 2,
+    "supplemental_results": 6,
+    "theorems": 39,
     "title": "Robustness of quantum discord to sudden death",
     "year": "2009"
   },

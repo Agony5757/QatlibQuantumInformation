@@ -1696,7 +1696,7 @@
       ],
       "year": "2009",
       "locators": "Dephasing, Generalized Amplitude Damping, Depolarizing, and Dephasing plus Amplitude Damping sections, pp. 2–4, Eq. (5), Figs. 1–4",
-      "target": "核对去相位、广义振幅阻尼、去极化及联合信道下的纠缠与失谐动力学。独立交付两条已确认勘误：α=0 的 Werner 态从一开始失谐为零，反驳全称渐近消失断言；α=1, γ=0 时原式实对数参数 a-b=-2，而单重态失谐为 log 2。其余正向 Claim 保持开放。"
+      "target": "完成去相位、广义振幅阻尼、去极化及联合信道全部动力学、ESD 判据与非经典性形式化，确认勘误 e001–e005，独立交付 Luo Bell-diagonal 精确公式、修正去相位失谐公式 (a=1+alpha)、去极化 Bell 态精确失谐及 Yu–Eberly 非加性证明。"
     },
     {
       "field": "D09",

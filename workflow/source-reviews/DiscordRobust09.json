@@ -1,30 +1,46 @@
 {
   "paper_id": "DiscordRobust09",
   "source_sha256": "50e3515692dbde52c65655884cba9a983c82031dbfd214508fae7fc470c04f08",
-  "library_commit": "fd187efb6d1ecbe387286b6d3af28b1590716dc5",
+  "library_commit": "bcbaecb9e1a573700605153ab5eadb9ad061f332",
   "extraction": {
     "kind": "original_theory",
     "contributions": {
-      "Dephasing: matrix dynamics and universal asymptotic-only discord claim": ["c001"],
-      "Generalized amplitude damping: matrix dynamics and q=1,2/3 robustness": ["c002"],
-      "Depolarizing: matrix dynamics and asymptotic robustness": ["c003"],
-      "Combined dephasing/amplitude damping: concurrence non-additivity and discord asymptotics": ["c004"]
+      "Dephasing: matrix dynamics and universal asymptotic-only discord claim": [
+        "c001"
+      ],
+      "Generalized amplitude damping: matrix dynamics and q=1,2/3 robustness": [
+        "c002"
+      ],
+      "Depolarizing: matrix dynamics and asymptotic robustness": [
+        "c003"
+      ],
+      "Combined dephasing/amplitude damping: concurrence non-additivity and discord asymptotics": [
+        "c004"
+      ]
     },
     "checks": {
       "c001": {
-        "test": "At alpha=0 the state is I_4/4 and has zero discord from the outset. At alpha=1, gamma=0, a-b=-2 is outside the real logarithm's domain and the singlet has discord log 2.",
-        "errata": ["e001", "e002"]
+        "test": "Confirmed three defects on p. 2 via visual PDF inspection and Lean proofs: e001 (alpha=0 Werner state has zero discord), e002 (printed a=1-alpha gives a-b=-2 at alpha=1, gamma=0), and e003 (printed E1=diag(1,sqrt(gamma)) fails Kraus completeness and printed C=alpha(3/2-2gamma)-1/2 doubles gamma and omits max(0,.)). Separately proved the exact Luo Bell-diagonal discord theorem, repaired formula with a=1+alpha, exact positivity equivalence 0<D <-> 0<alpha and gamma<1, asymptotic limit gamma->1, and exact concurrence max(0,alpha(3/2-gamma)-1/2) with ESD classification in s003 and s004.",
+        "errata": [
+          "e001",
+          "e002",
+          "e003"
+        ]
       },
       "c002": {
-        "test": "Endpoints alpha=0 and alpha=1 are product states with zero discord as stated; the full matrix and asymptotic claims remain unproved.",
-        "errata": []
+        "test": "Confirmed typo e004 on printed E2=sqrt((1-q)gamma)diag(sqrt(1-gamma),1) (fails completeness at q=2/3, gamma=1/2). With standard GAD Kraus operators, proved Kraus completeness, exact reproduction of all four displayed density-matrix evolution equations on |Phi>, exact q=1 concurrence dichotomy (no ESD for alpha<=1/2 vs ESD at sqrt((1-alpha)/alpha) for alpha>1/2), finite-time ESD for all 0<q<1 (including q=2/3), exact quantumDiscord=0 at alpha in {0,1} and gamma=1, and strict finite-time non-classicality (dephaseRightBasis != rho, qRelativeEnt > 0, qMutualInfo > 0) for every 0<alpha<1, 0<=gamma<1. Direct strict positivity of POVM-minimized quantumDiscord for general 0<alpha<1 (computed numerically in source) remains open.",
+        "errata": [
+          "e004"
+        ]
       },
       "c003": {
-        "test": "The displayed matrix is normalized at gamma=0; full finite-time and asymptotic coverage remains open.",
-        "errata": []
+        "test": "Confirmed counterexample e005 on p. 3: independent depolarizing yields rho14(t)=rho14(0)(1-gamma)^2, not printed rho14(0)(1-gamma) (at alpha=1/2, gamma=1/2 true rho14=1/8 is separable with Lambda1=-1/16<0 while printed 1/4 gives +1/16>0). Separately proved in s005 exact Kraus completeness, exact evolution, finite-time ESD by gamma<=1/2 for all alpha, exact closed-form Bell-state (alpha=1/2) quantumDiscord with 0<D <-> gamma<1, zero discord at alpha in {0,1} and gamma=1, and strict finite-time non-classicality for every 0<alpha<1, 0<=gamma<1.",
+        "errata": [
+          "e005"
+        ]
       },
       "c004": {
-        "test": "The paper explicitly disclaims a general impossibility theorem for discord sudden death; the combined-channel claim remains open.",
+        "test": "Proved exact equal-rate combined dephasing + q=1 amplitude damping evolution on |Phi>, full Yu-Eberly non-additivity theorem (dephasing alone has no ESD for any 0<alpha<1 and q=1 AD alone has no ESD for alpha<=1/2, yet combined channel induces ESD at sqrt(1-alpha)/(sqrt(1-alpha)+sqrt(alpha))<1 for every 0<alpha<1), exact quantumDiscord=0 at alpha in {0,1} and gamma=1, and strict finite-time non-classicality for every 0<alpha<1, 0<=gamma<1. Direct strict positivity of POVM-minimized quantumDiscord for general 0<alpha<1 (computed numerically in source) remains open.",
         "errata": []
       }
     }
@@ -32,22 +48,126 @@
   "dimensions": {
     "math": {
       "target": "Closed-form channel dynamics and concurrence/discord comparisons for all four channel families.",
-      "boundary": "No original mathematical Claim has full positive coverage. The dephasing section has two confirmed defects. Corrected formulas and the other three channel analyses remain open.",
+      "boundary": "Claims c001 and c003 are refuted by confirmed counterexamples e001-e003 and e005, with exact repairs delivered separately as s003-s005. Claims c002 (after E2 typo repair e004) and c004 have full channel dynamics, exact ESD/non-additivity classifications, zero-discord endpoints at alpha in {0,1} and gamma=1, and strict finite-time non-classicality under every local projective basis for all 0<alpha<1, 0<=gamma<1; direct strict positivity of POVM-minimized quantumDiscord for general 0<alpha<1 remains open.",
       "claims": {
-        "c001": {"core": true, "extent": "open", "evidence": {}},
-        "c002": {"core": true, "extent": "open", "evidence": {}},
-        "c003": {"core": true, "extent": "open", "evidence": {}},
-        "c004": {"core": true, "extent": "open", "evidence": {}}
+        "c001": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.DiscordRobust09.gad_kraus_complete": {
+              "coverage": "partial_support",
+              "note": "Proves Kraus completeness of standard GAD operators (repairing typo e004)."
+            },
+            "QatlibQuantumInformation.Papers.DiscordRobust09.gad_phi_evolution": {
+              "coverage": "partial_support",
+              "note": "Verifies all four displayed GAD density-matrix entries on |Phi>."
+            },
+            "QatlibQuantumInformation.Papers.DiscordRobust09.gad_concurrence_q1": {
+              "coverage": "partial_support",
+              "note": "Proves the exact q=1 concurrence/ESD dichotomy."
+            },
+            "QatlibQuantumInformation.Papers.DiscordRobust09.gad_esd_for_q_lt_one": {
+              "coverage": "partial_support",
+              "note": "Proves finite-time ESD for all 0<q<1 (including q=2/3)."
+            },
+            "QatlibQuantumInformation.Papers.DiscordRobust09.channels_zero_discord_at_endpoints": {
+              "coverage": "partial_support",
+              "note": "Proves quantumDiscord=0 identically at separable endpoints alpha in {0,1} and asymptotic limit gamma=1 across GAD, depolarizing, and combined channels."
+            },
+            "QatlibQuantumInformation.Papers.DiscordRobust09.channels_finite_time_nonclassical": {
+              "coverage": "partial_support",
+              "note": "Proves strict finite-time non-classicality (dephaseRightBasis != rho, qRelativeEnt > 0, qMutualInfo > 0) for every 0<alpha<1, 0<=gamma<1 across GAD, depolarizing, and combined channels; direct POVM-minimized quantumDiscord positivity for general alpha remains open."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.DiscordRobust09.combined_ad_dephasing_evolution": {
+              "coverage": "partial_support",
+              "note": "Proves exact combined dephasing + q=1 AD evolution on |Phi>."
+            },
+            "QatlibQuantumInformation.Papers.DiscordRobust09.combined_ad_dephasing_nonadditivity": {
+              "coverage": "partial_support",
+              "note": "Proves Yu-Eberly non-additivity and exact ESD threshold for every 0<alpha<1."
+            },
+            "QatlibQuantumInformation.Papers.DiscordRobust09.channels_zero_discord_at_endpoints": {
+              "coverage": "partial_support",
+              "note": "Proves quantumDiscord=0 identically at separable endpoints alpha in {0,1} and asymptotic limit gamma=1 across GAD, depolarizing, and combined channels."
+            },
+            "QatlibQuantumInformation.Papers.DiscordRobust09.channels_finite_time_nonclassical": {
+              "coverage": "partial_support",
+              "note": "Proves strict finite-time non-classicality (dephaseRightBasis != rho, qRelativeEnt > 0, qMutualInfo > 0) for every 0<alpha<1, 0<=gamma<1 across GAD, depolarizing, and combined channels; direct POVM-minimized quantumDiscord positivity for general alpha remains open."
+            }
+          }
+        }
       }
     },
     "asymptotic": {
       "target": "Finite-time versus asymptotic disappearance of concurrence and discord in all four channel families.",
-      "boundary": "The universal dephasing asymptotic-only assertion is refuted at alpha=0. Corrected classifications and all positive asymptotic obligations remain open.",
+      "boundary": "Original claims c001 and c003 are refuted by e001/e003/e005 with exact repaired asymptotic behaviors proved in s003-s005. Claims c002 and c004 have exact ESD thresholds, zero discord at gamma=1 and alpha in {0,1}, and strict finite-time non-classicality for all 0<alpha<1, 0<=gamma<1; direct POVM-minimized quantumDiscord positivity for general 0<alpha<1 remains open.",
       "claims": {
-        "c001": {"core": true, "extent": "open", "evidence": {}},
-        "c002": {"core": true, "extent": "open", "evidence": {}},
-        "c003": {"core": true, "extent": "open", "evidence": {}},
-        "c004": {"core": true, "extent": "open", "evidence": {}}
+        "c001": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.DiscordRobust09.gad_concurrence_q1": {
+              "coverage": "partial_support",
+              "note": "Exact q=1 asymptotic vs finite-time ESD classification."
+            },
+            "QatlibQuantumInformation.Papers.DiscordRobust09.gad_esd_for_q_lt_one": {
+              "coverage": "partial_support",
+              "note": "Finite-time ESD for all 0<q<1 including q=2/3."
+            },
+            "QatlibQuantumInformation.Papers.DiscordRobust09.channels_zero_discord_at_endpoints": {
+              "coverage": "partial_support",
+              "note": "Proves quantumDiscord=0 identically at separable endpoints alpha in {0,1} and asymptotic limit gamma=1 across GAD, depolarizing, and combined channels."
+            },
+            "QatlibQuantumInformation.Papers.DiscordRobust09.channels_finite_time_nonclassical": {
+              "coverage": "partial_support",
+              "note": "Proves strict finite-time non-classicality (dephaseRightBasis != rho, qRelativeEnt > 0, qMutualInfo > 0) for every 0<alpha<1, 0<=gamma<1 across GAD, depolarizing, and combined channels; direct POVM-minimized quantumDiscord positivity for general alpha remains open."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.DiscordRobust09.combined_ad_dephasing_nonadditivity": {
+              "coverage": "partial_support",
+              "note": "Proves Yu-Eberly non-additivity and exact finite-time ESD threshold for every 0<alpha<1."
+            },
+            "QatlibQuantumInformation.Papers.DiscordRobust09.channels_zero_discord_at_endpoints": {
+              "coverage": "partial_support",
+              "note": "Proves quantumDiscord=0 identically at separable endpoints alpha in {0,1} and asymptotic limit gamma=1 across GAD, depolarizing, and combined channels."
+            },
+            "QatlibQuantumInformation.Papers.DiscordRobust09.channels_finite_time_nonclassical": {
+              "coverage": "partial_support",
+              "note": "Proves strict finite-time non-classicality (dephaseRightBasis != rho, qRelativeEnt > 0, qMutualInfo > 0) for every 0<alpha<1, 0<=gamma<1 across GAD, depolarizing, and combined channels; direct POVM-minimized quantumDiscord positivity for general alpha remains open."
+            }
+          }
+        }
       }
     },
     "circuit": {

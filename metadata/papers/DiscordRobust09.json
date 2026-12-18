@@ -2,12 +2,17 @@
   "id": "DiscordRobust09",
   "cite_key": "DiscordRobust09",
   "title": "Robustness of quantum discord to sudden death",
-  "authors": ["T. Werlang", "S. Souza", "F. F. Fanchini", "C. J. Villas-Boas"],
+  "authors": [
+    "T. Werlang",
+    "S. Souza",
+    "F. F. Fanchini",
+    "C. J. Villas-Boas"
+  ],
   "year": "2009",
   "arxiv_id": "0905.3376",
   "doi": "10.1103/PhysRevA.80.024103",
   "venue": "Phys. Rev. A 80, 024103 (2009)",
-  "summary": "Checks the four channel-specific discord robustness claims in the paper. Confirms two defects in the dephasing section: the maximally mixed Werner state at alpha=0 has zero discord from the outset, contrary to the universal asymptotic-only claim; and at alpha=1, gamma=0 the displayed real-log formula has a-b=-2, while the singlet has discord log 2 in nats. The GAD, depolarizing, and combined-channel obligations remain open.",
+  "summary": "Formalizes the Kraus channel dynamics, Wootters concurrence / ESD classifications, exact Bell-diagonal quantum discord (Luo 2008), and finite-time non-classicality across all four Markovian channel families in arXiv:0905.3376v3. Confirms five errata (e001-e005): universal dephasing asymptotic-only discord fails at alpha=0; the displayed dephasing discord formula prints a=1-alpha (giving a-b=-2 at alpha=1, gamma=0); printed dephasing E1=diag(1,sqrt(gamma)) fails Kraus completeness and printed concurrence alpha(3/2-2gamma)-1/2 doubles the gamma term and omits max(0,.); printed GAD E2 has a spurious factor gamma breaking Kraus completeness; and printed depolarizing rho14=rho14(0)(1-gamma) omits the square (predicting entanglement at alpha=1/2, gamma=1/2 where the true state is separable). Separately delivers the exact repaired dephasing discord formula with a=1+alpha (0<D iff 0<alpha and gamma<1), exact depolarizing Bell-state discord (0<D iff gamma<1 alongside finite-time ESD), full GAD and Yu-Eberly combined-channel ESD classifications, zero-discord endpoint proofs at alpha in {0,1} and gamma=1, and strict finite-time non-classicality under every local projective basis for all 0<alpha<1, 0<=gamma<1.",
   "source": {
     "kind": "paper",
     "url": "https://arxiv.org/abs/0905.3376v3",
@@ -19,25 +24,37 @@
       "id": "c001",
       "locator": "Dephasing section, pp. 2–3, displayed discord formula and Fig. 1",
       "statement": "For rho(0)=(1-alpha)I_4/4+alpha|Psi-><Psi-|, independent dephasing preserves diagonal entries and scales rho23 by 1-gamma. The paper gives C=alpha(3/2-2gamma)-1/2 and D=[F(a+b)+F(a-b)]/4-F(a)/2 with F(x)=x log2 x, a=1-alpha, b=2alpha(1-gamma), and asserts that for every alpha discord vanishes only asymptotically.",
-      "aspects": ["math", "asymptotic"]
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
     },
     {
       "id": "c002",
       "locator": "Generalized Amplitude Damping section, p. 3, Eq. (5), matrix dynamics and Fig. 2",
       "statement": "For |Phi>=sqrt(1-alpha)|00>+sqrt(alpha)|11>, independent generalized amplitude damping gives the displayed matrix entries. The paper analyzes q=1 and q=2/3, asserts the stated concurrence behavior, and claims that discord vanishes only asymptotically in both cases while being identically zero for alpha=0 or 1.",
-      "aspects": ["math", "asymptotic"]
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
     },
     {
       "id": "c003",
       "locator": "Depolarizing section, p. 3, matrix dynamics and Fig. 3",
       "statement": "Independent depolarizing gives rho11=rho11(0)(1-gamma)+gamma^2/4, rho22=rho33=gamma(1-gamma/2)/2, rho44=1-rho11-2rho22, and rho14=rho14(0)(1-gamma). The paper asserts asymptotic disappearance of entanglement and that discord does not vanish at finite time.",
-      "aspects": ["math", "asymptotic"]
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
     },
     {
       "id": "c004",
       "locator": "Dephasing plus Amplitude Damping section and conclusion, pp. 3–4, Fig. 4",
       "statement": "With independent dephasing and amplitude-damping reservoirs at q=1 and equal decay rates, concurrence suddenly vanishes for every alpha, exhibiting non-additivity in entanglement dynamics, while discord still decays only asymptotically, supporting additivity of the decoherence channels for discord.",
-      "aspects": ["math", "asymptotic"]
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
     }
   ],
   "theorem_bindings": [
@@ -52,35 +69,320 @@
       "claims": [],
       "supplemental": "s002",
       "note": "At alpha=1, gamma=0 the source formula has a-b=-2, while the singlet has quantum discord log 2 in nats."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.indepChannel_kraus_complete",
+      "claims": [
+        "c002",
+        "c004"
+      ],
+      "note": "Kraus completeness of independent two-qubit Markovian channels from single-qubit completeness (Eq. (4))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.deph_kraus_complete",
+      "claims": [],
+      "supplemental": "s004",
+      "note": "Kraus completeness of the standard single-qubit dephasing operators diag(1,sqrt(1-gamma)), diag(0,sqrt(gamma))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.erratum_dephasing_printed_kraus_incomplete",
+      "claims": [],
+      "supplemental": "s004",
+      "note": "Confirmed erratum e003 (part 1): printed E1=diag(1,sqrt(gamma)) gives (0,0) entry 2 != 1 in E0^dag E0 + E1^dag E1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.indepChannel_dephK_xState",
+      "claims": [
+        "c004"
+      ],
+      "note": "Exact independent dephasing action on arbitrary real X-states: diagonal preserved, off-diagonals scaled by 1-gamma."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.dephasing_werner_evolution",
+      "claims": [],
+      "supplemental": "s004",
+      "note": "Exact evolution of the Werner state under independent dephasing (p. 2)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.dephasing_werner_concurrence",
+      "claims": [],
+      "supplemental": "s004",
+      "note": "Repaired Wootters concurrence of the dephased Werner state: max(0, alpha(3/2 - gamma) - 1/2)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.dephasing_werner_esd_classification",
+      "claims": [],
+      "supplemental": "s004",
+      "note": "Complete ESD classification of dephased Werner states: asymptotic at alpha=1, finite-time ESD at (3alpha-1)/(2alpha) for 1/3<alpha<1, zero for alpha<=1/3."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.erratum_dephasing_printed_concurrence",
+      "claims": [],
+      "supplemental": "s004",
+      "note": "Confirmed erratum e003 (part 2): printed C=alpha(3/2-2gamma)-1/2 gives 0 vs true 1/2 at alpha=1, gamma=1/2, and -1/2<0 at alpha=0, gamma=0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.gad_kraus_complete",
+      "claims": [
+        "c002",
+        "c004"
+      ],
+      "note": "Kraus completeness of standard GAD operators for 0<=q,gamma<=1 (repairing e004)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.erratum_gad_printed_E2_incomplete",
+      "claims": [],
+      "supplemental": "s006",
+      "note": "Confirmed erratum e004: printed E2=sqrt((1-q)gamma)diag(sqrt(1-gamma),1) gives (0,0) entry 11/12 != 1 at q=2/3, gamma=1/2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.gad_phi_evolution",
+      "claims": [
+        "c002"
+      ],
+      "note": "Exact verification of all four displayed GAD density-matrix evolution equations on |Phi> (p. 3)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.gad_concurrence_q1",
+      "claims": [
+        "c002",
+        "c004"
+      ],
+      "note": "Exact GAD q=1 concurrence dichotomy: no ESD for 0<alpha<=1/2 vs finite-time ESD at sqrt((1-alpha)/alpha)<1 for 1/2<alpha<1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.gad_esd_for_q_lt_one",
+      "claims": [
+        "c002"
+      ],
+      "note": "For every 0<q<1 (including q=2/3), GAD induces finite-time ESD for every 0<=alpha<=1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.depol_kraus_complete",
+      "claims": [],
+      "supplemental": "s005",
+      "note": "Kraus completeness of single-qubit depolarizing operators for 0<=gamma<=1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.depolarizing_phi_evolution",
+      "claims": [],
+      "supplemental": "s005",
+      "note": "Exact depolarizing evolution of |Phi>: diagonal entries match p. 3 while coherence decays as (1-gamma)^2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.erratum_depolarizing_printed_rho14",
+      "claims": [],
+      "supplemental": "s005",
+      "note": "Confirmed erratum e005: printed rho14=rho14(0)(1-gamma) omits square; at alpha=1/2, gamma=1/2 true rho14=1/8 gives Lambda1=-1/16<0 while printed 1/4 gives +1/16>0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.depolarizing_esd_all_alpha",
+      "claims": [],
+      "supplemental": "s005",
+      "note": "Under true independent depolarizing, ESD occurs by gamma=1/2 (Lambda1<=-1/16) for every alpha in [0,1]."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.combined_ad_dephasing_evolution",
+      "claims": [
+        "c004"
+      ],
+      "note": "Exact evolution of |Phi> under equal-rate combined dephasing and q=1 amplitude damping."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.combined_ad_dephasing_nonadditivity",
+      "claims": [
+        "c004"
+      ],
+      "note": "Yu-Eberly non-additivity: dephasing alone has no ESD for any 0<alpha<1 and q=1 AD has no ESD for alpha<=1/2, yet their combination induces ESD at sqrt(1-alpha)/(sqrt(1-alpha)+sqrt(alpha))<1 for every 0<alpha<1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.xStateMState_m",
+      "claims": [
+        "c002",
+        "c004"
+      ],
+      "note": "Matrix-entry characterization of the general real X-state MState constructor."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.bellDiagState_m",
+      "claims": [],
+      "supplemental": "s003",
+      "note": "Explicit X-state matrix form of the Bell-diagonal state family."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.bellDiagState_marginals",
+      "claims": [],
+      "supplemental": "s003",
+      "note": "Both single-qubit reduced states of any Bell-diagonal state are maximally mixed."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.bellDiagState_entropy_and_mutualInfo",
+      "claims": [],
+      "supplemental": "s003",
+      "note": "Exact von Neumann entropy and quantum mutual information of any Bell-diagonal state."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.bellDiag_classicalCorr",
+      "claims": [],
+      "supplemental": "s003",
+      "note": "Exact Luo (2008) classical correlation J(rho)=log 2 - h2((1+max|c_i|)/2) over all finite-outcome POVMs."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.bellDiag_quantumDiscord",
+      "claims": [],
+      "supplemental": "s003",
+      "note": "Exact Luo (2008) quantum discord for arbitrary two-qubit Bell-diagonal states."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.dephasedWernerState_m_eq_channel",
+      "claims": [],
+      "supplemental": "s003",
+      "note": "Identifies dephasedWernerState with the dephasing Kraus evolution of wernerXMat."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.dephasedWerner_D_bit_repaired",
+      "claims": [],
+      "supplemental": "s003",
+      "note": "Repaired dephasing bit-discord formula D_bit=[F(a+b)+F(a-b)]/4-F(a)/2 with corrected a=1+alpha and b=2alpha(1-gamma) (repairing e002)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.dephasedWerner_quantumDiscord_pos_iff",
+      "claims": [],
+      "supplemental": "s003",
+      "note": "Complete positivity characterization 0 < quantumDiscord(dephasedWernerState alpha gamma) <-> 0 < alpha and gamma < 1 (repairing e001)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.dephasedWerner_quantumDiscord_tendsto_zero",
+      "claims": [],
+      "supplemental": "s003",
+      "note": "Asymptotic vanishing of dephased Werner-state quantum discord as gamma -> 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.gadPhiState_m_eq_channel",
+      "claims": [
+        "c002"
+      ],
+      "note": "Identifies gadPhiState MState with the independent GAD Kraus evolution."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.depolPhiState_m_eq_channel",
+      "claims": [],
+      "supplemental": "s005",
+      "note": "Identifies depolPhiState MState with the independent depolarizing Kraus evolution."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.combinedPhiState_m_eq_channel",
+      "claims": [
+        "c004"
+      ],
+      "note": "Identifies combinedPhiState MState with the combined dephasing and amplitude-damping Kraus evolution."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.depolPhiState_half_eq_bellDiag",
+      "claims": [],
+      "supplemental": "s005",
+      "note": "At alpha=1/2, the depolarized Bell state is Bell-diagonal with c1=c3=(1-gamma)^2 and c2=-(1-gamma)^2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.depolPhiState_half_quantumDiscord_pos_iff",
+      "claims": [],
+      "supplemental": "s005",
+      "note": "Exact closed-form quantum discord for the depolarized Bell state (alpha=1/2), proving 0<quantumDiscord <-> gamma<1 despite finite-time ESD."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.channels_zero_discord_at_endpoints",
+      "claims": [
+        "c002",
+        "c004"
+      ],
+      "note": "Exact quantumDiscord=0 at separable endpoints alpha in {0,1} and asymptotic limit gamma=1 across GAD, depolarizing, and combined channels."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.nonclassical_of_asymmetric_coherence",
+      "claims": [
+        "c002",
+        "c004"
+      ],
+      "note": "General non-classicality theorem: any two-qubit X-state with rho14 != 0 and rho23 = 0 is never invariant under any local rank-one projective basis, has strictly positive relative-entropy disturbance, and has strictly positive mutual information."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.channels_finite_time_nonclassical",
+      "claims": [
+        "c002",
+        "c004"
+      ],
+      "note": "Strict finite-time non-classicality for every 0<alpha<1 and 0<=gamma<1 across GAD, depolarizing, and combined AD+dephasing."
     }
   ],
   "supplemental_results": [
     {
       "id": "s001",
       "statement": "The alpha=0 Werner state is I_4/4 and has quantum discord zero. This is a finite-time counterexample to the statement that discord vanishes only asymptotically for every alpha.",
-      "aspects": ["math", "asymptotic"]
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
     },
     {
       "id": "s002",
       "statement": "For alpha=1 and gamma=0, the displayed formula uses a-b=-2, outside the real logarithm's domain. Independently, the singlet Werner state has quantum discord log 2 in nats.",
-      "aspects": ["math"]
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "s003",
+      "statement": "Exact Luo (2008) Bell-diagonal quantum discord theorem and repaired dephasing Werner-state formula: D_bit=[F(a+b)+F(a-b)]/4-F(a)/2 with corrected a=1+alpha and b=2alpha(1-gamma), proving 0<quantumDiscord <-> 0<alpha and gamma<1 and asymptotic vanishing as gamma->1.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    },
+    {
+      "id": "s004",
+      "statement": "Corrected dephasing Kraus operators diag(1,sqrt(1-gamma)), diag(0,sqrt(gamma)), exact Werner-state concurrence max(0,alpha(3/2-gamma)-1/2) with complete ESD classification, and Lean witnesses confirming erratum e003 on the printed E1 and concurrence formula.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    },
+    {
+      "id": "s005",
+      "statement": "Exact independent depolarizing evolution on |Phi> (showing true coherence rho14=sqrt(alpha(1-alpha))(1-gamma)^2 vs printed linear 1-gamma, confirming e005), finite-time ESD by gamma<=1/2 for all alpha, and exact closed-form Bell-state (alpha=1/2) quantum discord showing 0<quantumDiscord <-> gamma<1.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    },
+    {
+      "id": "s006",
+      "statement": "Lean counterexample confirming erratum e004: the printed GAD operator E2=sqrt((1-q)gamma)diag(sqrt(1-gamma),1) fails Kraus completeness at q=2/3, gamma=1/2 with (0,0) entry 11/12 != 1.",
+      "aspects": [
+        "math"
+      ]
     }
   ],
   "errata": [
     {
       "id": "e001",
-      "claims": ["c001"],
+      "claims": [
+        "c001"
+      ],
       "classification": "counterexample",
       "summary": "The statement that discord vanishes only asymptotically for every Werner parameter alpha is false at alpha=0: the initial state is I_4/4 and already has zero discord.",
       "source": {
         "locator": "Dephasing section, the sentence 'As shown in Fig. 1(b), for any alpha, the quantum discord vanishes (D(rho)=0) only in the asymptotic limit', p. 2",
-        "evidence_urls": ["https://arxiv.org/abs/0905.3376v3"]
+        "evidence_urls": [
+          "https://arxiv.org/abs/0905.3376v3"
+        ]
       },
       "assessment": {
         "status": "confirmed",
-        "basis": "Direct endpoint inspection and Lean proof erratum_dephasing_alpha_zero_discord. The existing wernerState representation at p=0 is proved equal to MState.uniform, whose mutual information and classical correlation are both zero."
+        "basis": "Direct endpoint inspection and Lean proof erratum_dephasing_alpha_zero_discord. Repaired in dephasedWerner_quantumDiscord_pos_iff (s003): 0 < quantumDiscord <-> 0 < alpha and gamma < 1."
       },
-      "repair": {"status": "unrepaired"},
+      "repair": {
+        "status": "unrepaired"
+      },
       "lean_evidence": [
         {
           "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.erratum_dephasing_alpha_zero_discord",
@@ -90,22 +392,113 @@
     },
     {
       "id": "e002",
-      "claims": ["c001"],
+      "claims": [
+        "c001"
+      ],
       "classification": "boundary",
-      "summary": "At alpha=1, gamma=0, the displayed dephasing-discord formula uses a-b=-2 in F(x)=x log2 x, outside the real logarithm's domain. The singlet's actual discord is log 2 in nats.",
+      "summary": "At alpha=1, gamma=0, the displayed dephasing-discord formula prints a=1-alpha, giving a-b=-2 in F(x)=x log2 x outside the real logarithm's domain. The correct parameter is a=1+alpha.",
       "source": {
         "locator": "Dephasing section, D(rho)=[F(a+b)+F(a-b)]/4-F(a)/2 with a=1-alpha and b=2alpha(1-gamma), p. 2",
-        "evidence_urls": ["https://arxiv.org/abs/0905.3376v3"]
+        "evidence_urls": [
+          "https://arxiv.org/abs/0905.3376v3"
+        ]
       },
       "assessment": {
         "status": "confirmed",
-        "basis": "Substitution gives a=0 and b=2, hence a-b=-2. Lean proves this negative domain witness together with quantumDiscord (wernerState 1) = log 2 via the singlet's pure-state entanglement entropy."
+        "basis": "Visual inspection of arXiv:0905.3376v3 p. 2 confirms a=1-alpha, giving a-b=-2 at alpha=1, gamma=0 (erratum_dephasing_formula_singlet). Exact Bell-diagonal optimization in dephasedWerner_D_bit_repaired proves the exact formula holds with a=1+alpha."
       },
-      "repair": {"status": "unrepaired"},
+      "repair": {
+        "status": "unrepaired"
+      },
       "lean_evidence": [
         {
           "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.erratum_dephasing_formula_singlet",
           "file": "QatlibQuantumInformation/Papers/DiscordRobust09/DephasingCounterexamples.lean"
+        }
+      ]
+    },
+    {
+      "id": "e003",
+      "claims": [
+        "c001"
+      ],
+      "classification": "counterexample",
+      "summary": "On p. 2, the printed dephasing Kraus operator E1=diag(1,sqrt(gamma)) fails completeness (giving diag(2,1) != I), and the printed concurrence C=alpha(3/2-2gamma)-1/2 omits max(0,.) and doubles the gamma coefficient (giving 0 vs true 1/2 at alpha=1, gamma=1/2, and -1/2<0 at alpha=0, gamma=0).",
+      "source": {
+        "locator": "Dephasing section, Kraus operators E0, E1 and concurrence expression C(rho), p. 2",
+        "evidence_urls": [
+          "https://arxiv.org/abs/0905.3376v3"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Visual PDF check on p. 2 and Lean proofs erratum_dephasing_printed_kraus_incomplete and erratum_dephasing_printed_concurrence. Corrected standard Kraus operators and concurrence max(0, alpha(3/2-gamma)-1/2) are proved in s004."
+      },
+      "repair": {
+        "status": "unrepaired"
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.erratum_dephasing_printed_kraus_incomplete",
+          "file": "QatlibQuantumInformation/Papers/DiscordRobust09/ChannelDynamics.lean"
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.erratum_dephasing_printed_concurrence",
+          "file": "QatlibQuantumInformation/Papers/DiscordRobust09/ChannelDynamics.lean"
+        }
+      ]
+    },
+    {
+      "id": "e004",
+      "claims": [
+        "c002"
+      ],
+      "classification": "typo",
+      "summary": "On p. 3, the printed GAD Kraus operator E2=sqrt((1-q)gamma)diag(sqrt(1-gamma),1) includes a spurious factor gamma, violating Kraus completeness (at q=2/3, gamma=1/2 the (0,0) entry of sum E_mu^dag E_mu is 11/12 != 1).",
+      "source": {
+        "locator": "Generalized Amplitude Damping section, displayed Kraus operator E2, p. 3",
+        "evidence_urls": [
+          "https://arxiv.org/abs/0905.3376v3"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Visual PDF check on p. 3 and Lean proof erratum_gad_printed_E2_incomplete. Removing the spurious gamma restores Kraus completeness (gad_kraus_complete) and reproduces all four displayed GAD matrix evolution equations (gad_phi_evolution)."
+      },
+      "repair": {
+        "status": "unrepaired"
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.erratum_gad_printed_E2_incomplete",
+          "file": "QatlibQuantumInformation/Papers/DiscordRobust09/ChannelDynamics.lean"
+        }
+      ]
+    },
+    {
+      "id": "e005",
+      "claims": [
+        "c003"
+      ],
+      "classification": "counterexample",
+      "summary": "On p. 3, independent two-qubit depolarizing is printed with coherence rho14(t)=rho14(0)(1-gamma), omitting the square. True independent depolarizing gives rho14(t)=rho14(0)(1-gamma)^2: at alpha=1/2, gamma=1/2 the true coherence is 1/8 (separable, Lambda1=-1/16<0), whereas the printed 1/4 falsely predicts entanglement (Lambda1=+1/16>0).",
+      "source": {
+        "locator": "Depolarizing section, displayed equation rho14(t)=rho14(0)(1-gamma), p. 3",
+        "evidence_urls": [
+          "https://arxiv.org/abs/0905.3376v3"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Visual PDF check on p. 3 and Lean proofs depolarizing_phi_evolution and erratum_depolarizing_printed_rho14. Repaired evolution, finite-time ESD for all alpha, and exact Bell-state (alpha=1/2) quantum discord are delivered separately in s005."
+      },
+      "repair": {
+        "status": "unrepaired"
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.erratum_depolarizing_printed_rho14",
+          "file": "QatlibQuantumInformation/Papers/DiscordRobust09/ChannelDynamics.lean"
         }
       ]
     }
@@ -113,20 +506,87 @@
   "relations": [],
   "coverage_claims": {
     "math": {
-      "rank": "D",
-      "target": "Closed-form channel dynamics and concurrence/discord comparisons for dephasing, generalized amplitude damping, depolarizing, and their combination.",
-      "boundary": "No original mathematical Claim has full positive coverage. The dephasing section has two confirmed defects e001/e002. Corrected general discord formulas and the GAD, depolarizing, and combined-channel proofs remain open; the counterexamples are registered independently and do not count as positive coverage.",
-      "covered_by": []
+      "rank": "C",
+      "target": "Closed-form channel dynamics and concurrence/discord comparisons for all four channel families.",
+      "boundary": "Claims c001 and c003 are refuted by confirmed counterexamples e001-e003 and e005, with exact repairs delivered separately as s003-s005. Claims c002 (after E2 typo repair e004) and c004 have full channel dynamics, exact ESD/non-additivity classifications, zero-discord endpoints at alpha in {0,1} and gamma=1, and strict finite-time non-classicality under every local projective basis for all 0<alpha<1, 0<=gamma<1; direct strict positivity of POVM-minimized quantumDiscord for general 0<alpha<1 remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.channels_finite_time_nonclassical",
+          "coverage": "partial_support",
+          "note": "Proves strict finite-time non-classicality (dephaseRightBasis != rho, qRelativeEnt > 0, qMutualInfo > 0) for every 0<alpha<1, 0<=gamma<1 across GAD, depolarizing, and combined channels; direct POVM-minimized quantumDiscord positivity for general alpha remains open."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.channels_zero_discord_at_endpoints",
+          "coverage": "partial_support",
+          "note": "Proves quantumDiscord=0 identically at separable endpoints alpha in {0,1} and asymptotic limit gamma=1 across GAD, depolarizing, and combined channels."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.combined_ad_dephasing_evolution",
+          "coverage": "partial_support",
+          "note": "Proves exact combined dephasing + q=1 AD evolution on |Phi>."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.combined_ad_dephasing_nonadditivity",
+          "coverage": "partial_support",
+          "note": "Proves Yu-Eberly non-additivity and exact ESD threshold for every 0<alpha<1."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.gad_concurrence_q1",
+          "coverage": "partial_support",
+          "note": "Proves the exact q=1 concurrence/ESD dichotomy."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.gad_esd_for_q_lt_one",
+          "coverage": "partial_support",
+          "note": "Proves finite-time ESD for all 0<q<1 (including q=2/3)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.gad_kraus_complete",
+          "coverage": "partial_support",
+          "note": "Proves Kraus completeness of standard GAD operators (repairing typo e004)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.gad_phi_evolution",
+          "coverage": "partial_support",
+          "note": "Verifies all four displayed GAD density-matrix entries on |Phi>."
+        }
+      ]
     },
     "asymptotic": {
-      "rank": "D",
+      "rank": "C",
       "target": "Finite-time versus asymptotic disappearance of concurrence and discord in all four channel families.",
-      "boundary": "The universal dephasing asymptotic-only assertion is refuted at alpha=0. No full positive asymptotic Claim has been established. Corrected finite-time classifications and the other three asymptotic claims remain open.",
-      "covered_by": []
+      "boundary": "Original claims c001 and c003 are refuted by e001/e003/e005 with exact repaired asymptotic behaviors proved in s003-s005. Claims c002 and c004 have exact ESD thresholds, zero discord at gamma=1 and alpha in {0,1}, and strict finite-time non-classicality for all 0<alpha<1, 0<=gamma<1; direct POVM-minimized quantumDiscord positivity for general 0<alpha<1 remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.channels_finite_time_nonclassical",
+          "coverage": "partial_support",
+          "note": "Proves strict finite-time non-classicality (dephaseRightBasis != rho, qRelativeEnt > 0, qMutualInfo > 0) for every 0<alpha<1, 0<=gamma<1 across GAD, depolarizing, and combined channels; direct POVM-minimized quantumDiscord positivity for general alpha remains open."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.channels_zero_discord_at_endpoints",
+          "coverage": "partial_support",
+          "note": "Proves quantumDiscord=0 identically at separable endpoints alpha in {0,1} and asymptotic limit gamma=1 across GAD, depolarizing, and combined channels."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.combined_ad_dephasing_nonadditivity",
+          "coverage": "partial_support",
+          "note": "Proves Yu-Eberly non-additivity and exact finite-time ESD threshold for every 0<alpha<1."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.gad_concurrence_q1",
+          "coverage": "partial_support",
+          "note": "Exact q=1 asymptotic vs finite-time ESD classification."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.gad_esd_for_q_lt_one",
+          "coverage": "partial_support",
+          "note": "Finite-time ESD for all 0<q<1 including q=2/3."
+        }
+      ]
     },
     "circuit": {
       "rank": "not_applicable",
-      "reason": "The paper studies physical noise channels, not circuit constructions or compilation correctness."
+      "reason": "Physical noise-channel dynamics, not a circuit construction or compilation result."
     },
     "resource": {
       "rank": "not_applicable",
@@ -135,7 +595,7 @@
   },
   "coverage_review": {
     "status": "reviewed",
-    "library_commit": "fd187efb6d1ecbe387286b6d3af28b1590716dc5",
-    "note": "Scope covers all four channel families. Only independent errata are delivered: e001 at alpha=0 and e002 at the singlet formula boundary. No positive original Claim is marked covered. GAD, depolarizing, combined-channel proofs and corrected dephasing formulas remain open."
+    "library_commit": "bcbaecb9e1a573700605153ab5eadb9ad061f332",
+    "note": "Scope covers all four channel families in arXiv:0905.3376v3. Confirmed errata e001-e005 with machine-checked witnesses; delivered separate repairs s003-s005 including exact Luo Bell-diagonal quantumDiscord, repaired dephasing formula with a=1+alpha (0<D iff 0<alpha and gamma<1), exact depolarizing alpha=1/2 discord, and full GAD/combined channel dynamics, ESD classifications, zero-discord endpoints, and strict finite-time non-classicality."
   }
 }

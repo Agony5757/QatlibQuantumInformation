@@ -1,6 +1,6 @@
 {
-  "base_metadata_commit": "207aee6a62c2409d28f4953cff1151d79b746ad5",
-  "candidate_library_commit": "1ec7959093aac4040155f19409295cf86c4e5bd5",
+  "base_metadata_commit": "f7c64f962eb4c0f26303e8b14c079eca2bd95b20",
+  "candidate_library_commit": "bcbaecb9e1a573700605153ab5eadb9ad061f332",
   "retained_papers": {
     "AccelMultiEUR20": "25b7f3846f0a2423a4646997ac1c50814bb5d38025159eeb0cd8f0cb8e5dac4b",
     "AllButOneEUR11": "b6f9da3b32eeae8fb54b1d1b44531fcee7bda08f69b2d02980c7d5835aa59e81",
@@ -17,7 +17,6 @@
     "DIIncomp21": "48fb3598fed8fc0668db71e00fc7166eca7333e632821d5c792473d261bd77b1",
     "DesignEUR23": "228d866d0a99b76cdf64469d9b4253e0a00467c110c023b5bfb7cdb976fd212d",
     "DirectTestMUR15": "2da010bf734f571e7beef0c0492b2608175bba8d3f920e32955a06c4510df3de",
-    "DiscordRobust09": "843681724e7e93dd744b646987e36cb199e7db62ee0ff94f7c6d36a1e04c150f",
     "DiscordUpper12": "4df0290d222a67799c6c9fa981d274c616310683461050591d9fc667cbfee89c",
     "DissTimeUR06": "1d59594704b06f578ec396df5f51a0bb71738e40947be19d262d1867e9ed026c",
     "FineGrainEUR12": "a4b7254c484beb5a778ddc602fe06350cf140b2b2d210ba2016feabe0ccc2ae3",
@@ -40,6 +39,7 @@
     "MargSurgJM20": "2a9216b5d60bc108fde98901b97a80f79064478ad298c73caad812e1f570873b",
     "MetricSkewUR23": "2789f78255b7298a402798166fde741246058a10311c66b50b510b04eab7c952",
     "MetricUR13": "2ccdd54c3b97e79ca83e4e5cbcefb0355094ce3f6fd372c0c0092bc787b0a319",
+    "MultiGD21": "1b0bd2d7268fbe0a10db9342974d1583d2cb23ccded0834b58cdaf222e0fdaf3",
     "MultiMeasEUR15": "1f1369671ace5cea417087de0f83adc06c4483d4ce688996e77a559f04479caa",
     "MultiQMAEUR23": "b31a98ac4a75cee821849eb0e6ecc9dbc61a528a2e857599dea02397a56baf12",
     "NetIncompat25": "a40c82cb1ec368098721c9cdcc30b36b0581b2ca904e513bde39276479fb6963",

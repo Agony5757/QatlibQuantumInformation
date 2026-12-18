@@ -1191,7 +1191,7 @@
         {
           "library": "QatlibQuantumInformation",
           "paper_path": "metadata/papers/DiscordRobust09.json",
-          "lean_commit": "fd187efb6d1ecbe387286b6d3af28b1590716dc5",
+          "lean_commit": "bcbaecb9e1a573700605153ab5eadb9ad061f332",
           "rating_source": "paper_record"
         }
       ]

@@ -5,6 +5,7 @@
     "0e7d384ce4dd69f49398f0304339e3e554a75e18",
     "1351d79f00c4a3044c61f1b83aa41d2577b7efb6",
     "1d89e2897b5b47421886f4f093eea8f3363956d7",
+    "1ec7959093aac4040155f19409295cf86c4e5bd5",
     "2ca422b5f4a47cce00bc1c42e9a28f1708398ada",
     "41fc59d6bc85c7114809e6ff43657a8bf2572bac",
     "4a3384dd3613871b84221339a872183e20db77c6",
@@ -22,12 +23,11 @@
     "efa96109f84277d2eb751717b7c2557f7f323a24",
     "f7d376a9cacecf243f787487b8c441979245f5fd",
     "f7f877706cc39ea48ec2ffb0fecb350834a3a22c",
-    "fd187efb6d1ecbe387286b6d3af28b1590716dc5",
     "fe2a9afe364321cd60dc9a0da697eacce996881f"
   ],
   "libraries": [
     {
-      "commit": "1ec7959093aac4040155f19409295cf86c4e5bd5",
+      "commit": "bcbaecb9e1a573700605153ab5eadb9ad061f332",
       "lean_toolchain": "leanprover/lean4:v4.35.0",
       "namespace": "QatlibQuantumInformation",
       "repository": "quantum-atlas-ai/QatlibQuantumInformation"
@@ -40,5 +40,5 @@
     }
   ],
   "schema_version": 4,
-  "transition_sha256": "283ad88d82cb9b154a01e6bdfea0b1c5f799ff880108883f423a50ba4fe2b44c"
+  "transition_sha256": "06e66859ea6ea5fa57ed3f09c531aaaf91ffc9ea3d9e3bf1e9da31438d64a23a"
 }
