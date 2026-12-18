@@ -308,6 +308,26 @@
     "title": "Direct tests of measurement uncertainty relations: what it takes",
     "year": "2015"
   },
+  "DiscordRobust09": {
+    "arxiv_id": "0905.3376",
+    "authors": [
+      "T. Werlang",
+      "S. Souza",
+      "F. F. Fanchini",
+      "C. J. Villas-Boas"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "doi": "10.1103/PhysRevA.80.024103",
+    "file": "metadata/papers/DiscordRobust09.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.DiscordRobust09.DephasingCounterexamples"
+    ],
+    "supplemental_results": 2,
+    "theorems": 2,
+    "title": "Robustness of quantum discord to sudden death",
+    "year": "2009"
+  },
   "DiscordUpper12": {
     "arxiv_id": "1111.3837",
     "authors": [

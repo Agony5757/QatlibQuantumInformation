@@ -1,0 +1,8 @@
+{
+  "paper_id": "DiscordRobust09",
+  "source_sha256": "50e3515692dbde52c65655884cba9a983c82031dbfd214508fae7fc470c04f08",
+  "library_commit": "fd187efb6d1ecbe387286b6d3af28b1590716dc5",
+  "scope": "e001",
+  "passed": true,
+  "assessment": "confirmed"
+}

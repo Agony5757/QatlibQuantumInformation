@@ -1,0 +1,141 @@
+{
+  "id": "DiscordRobust09",
+  "cite_key": "DiscordRobust09",
+  "title": "Robustness of quantum discord to sudden death",
+  "authors": ["T. Werlang", "S. Souza", "F. F. Fanchini", "C. J. Villas-Boas"],
+  "year": "2009",
+  "arxiv_id": "0905.3376",
+  "doi": "10.1103/PhysRevA.80.024103",
+  "venue": "Phys. Rev. A 80, 024103 (2009)",
+  "summary": "Checks the four channel-specific discord robustness claims in the paper. Confirms two defects in the dephasing section: the maximally mixed Werner state at alpha=0 has zero discord from the outset, contrary to the universal asymptotic-only claim; and at alpha=1, gamma=0 the displayed real-log formula has a-b=-2, while the singlet has discord log 2 in nats. The GAD, depolarizing, and combined-channel obligations remain open.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/0905.3376v3",
+    "version": "v3",
+    "sha256": "50e3515692dbde52c65655884cba9a983c82031dbfd214508fae7fc470c04f08"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Dephasing section, pp. 2–3, displayed discord formula and Fig. 1",
+      "statement": "For rho(0)=(1-alpha)I_4/4+alpha|Psi-><Psi-|, independent dephasing preserves diagonal entries and scales rho23 by 1-gamma. The paper gives C=alpha(3/2-2gamma)-1/2 and D=[F(a+b)+F(a-b)]/4-F(a)/2 with F(x)=x log2 x, a=1-alpha, b=2alpha(1-gamma), and asserts that for every alpha discord vanishes only asymptotically.",
+      "aspects": ["math", "asymptotic"]
+    },
+    {
+      "id": "c002",
+      "locator": "Generalized Amplitude Damping section, p. 3, Eq. (5), matrix dynamics and Fig. 2",
+      "statement": "For |Phi>=sqrt(1-alpha)|00>+sqrt(alpha)|11>, independent generalized amplitude damping gives the displayed matrix entries. The paper analyzes q=1 and q=2/3, asserts the stated concurrence behavior, and claims that discord vanishes only asymptotically in both cases while being identically zero for alpha=0 or 1.",
+      "aspects": ["math", "asymptotic"]
+    },
+    {
+      "id": "c003",
+      "locator": "Depolarizing section, p. 3, matrix dynamics and Fig. 3",
+      "statement": "Independent depolarizing gives rho11=rho11(0)(1-gamma)+gamma^2/4, rho22=rho33=gamma(1-gamma/2)/2, rho44=1-rho11-2rho22, and rho14=rho14(0)(1-gamma). The paper asserts asymptotic disappearance of entanglement and that discord does not vanish at finite time.",
+      "aspects": ["math", "asymptotic"]
+    },
+    {
+      "id": "c004",
+      "locator": "Dephasing plus Amplitude Damping section and conclusion, pp. 3–4, Fig. 4",
+      "statement": "With independent dephasing and amplitude-damping reservoirs at q=1 and equal decay rates, concurrence suddenly vanishes for every alpha, exhibiting non-additivity in entanglement dynamics, while discord still decays only asymptotically, supporting additivity of the decoherence channels for discord.",
+      "aspects": ["math", "asymptotic"]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.erratum_dephasing_alpha_zero_discord",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Machine-checked counterexample to the universal asymptotic-only claim: the alpha=0 Werner state is maximally mixed and has zero discord."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.erratum_dephasing_formula_singlet",
+      "claims": [],
+      "supplemental": "s002",
+      "note": "At alpha=1, gamma=0 the source formula has a-b=-2, while the singlet has quantum discord log 2 in nats."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "The alpha=0 Werner state is I_4/4 and has quantum discord zero. This is a finite-time counterexample to the statement that discord vanishes only asymptotically for every alpha.",
+      "aspects": ["math", "asymptotic"]
+    },
+    {
+      "id": "s002",
+      "statement": "For alpha=1 and gamma=0, the displayed formula uses a-b=-2, outside the real logarithm's domain. Independently, the singlet Werner state has quantum discord log 2 in nats.",
+      "aspects": ["math"]
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": ["c001"],
+      "classification": "counterexample",
+      "summary": "The statement that discord vanishes only asymptotically for every Werner parameter alpha is false at alpha=0: the initial state is I_4/4 and already has zero discord.",
+      "source": {
+        "locator": "Dephasing section, the sentence 'As shown in Fig. 1(b), for any alpha, the quantum discord vanishes (D(rho)=0) only in the asymptotic limit', p. 2",
+        "evidence_urls": ["https://arxiv.org/abs/0905.3376v3"]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Direct endpoint inspection and Lean proof erratum_dephasing_alpha_zero_discord. The existing wernerState representation at p=0 is proved equal to MState.uniform, whose mutual information and classical correlation are both zero."
+      },
+      "repair": {"status": "unrepaired"},
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.erratum_dephasing_alpha_zero_discord",
+          "file": "QatlibQuantumInformation/Papers/DiscordRobust09/DephasingCounterexamples.lean"
+        }
+      ]
+    },
+    {
+      "id": "e002",
+      "claims": ["c001"],
+      "classification": "boundary",
+      "summary": "At alpha=1, gamma=0, the displayed dephasing-discord formula uses a-b=-2 in F(x)=x log2 x, outside the real logarithm's domain. The singlet's actual discord is log 2 in nats.",
+      "source": {
+        "locator": "Dephasing section, D(rho)=[F(a+b)+F(a-b)]/4-F(a)/2 with a=1-alpha and b=2alpha(1-gamma), p. 2",
+        "evidence_urls": ["https://arxiv.org/abs/0905.3376v3"]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Substitution gives a=0 and b=2, hence a-b=-2. Lean proves this negative domain witness together with quantumDiscord (wernerState 1) = log 2 via the singlet's pure-state entanglement entropy."
+      },
+      "repair": {"status": "unrepaired"},
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.DiscordRobust09.erratum_dephasing_formula_singlet",
+          "file": "QatlibQuantumInformation/Papers/DiscordRobust09/DephasingCounterexamples.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "D",
+      "target": "Closed-form channel dynamics and concurrence/discord comparisons for dephasing, generalized amplitude damping, depolarizing, and their combination.",
+      "boundary": "No original mathematical Claim has full positive coverage. The dephasing section has two confirmed defects e001/e002. Corrected general discord formulas and the GAD, depolarizing, and combined-channel proofs remain open; the counterexamples are registered independently and do not count as positive coverage.",
+      "covered_by": []
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Finite-time versus asymptotic disappearance of concurrence and discord in all four channel families.",
+      "boundary": "The universal dephasing asymptotic-only assertion is refuted at alpha=0. No full positive asymptotic Claim has been established. Corrected finite-time classifications and the other three asymptotic claims remain open.",
+      "covered_by": []
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper studies physical noise channels, not circuit constructions or compilation correctness."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "No gate, sample, query, or fault-tolerance resource bound is stated."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "fd187efb6d1ecbe387286b6d3af28b1590716dc5",
+    "note": "Scope covers all four channel families. Only independent errata are delivered: e001 at alpha=0 and e002 at the singlet formula boundary. No positive original Claim is marked covered. GAD, depolarizing, combined-channel proofs and corrected dephasing formulas remain open."
+  }
+}

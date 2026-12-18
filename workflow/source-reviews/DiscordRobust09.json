@@ -1,0 +1,62 @@
+{
+  "paper_id": "DiscordRobust09",
+  "source_sha256": "50e3515692dbde52c65655884cba9a983c82031dbfd214508fae7fc470c04f08",
+  "library_commit": "fd187efb6d1ecbe387286b6d3af28b1590716dc5",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "Dephasing: matrix dynamics and universal asymptotic-only discord claim": ["c001"],
+      "Generalized amplitude damping: matrix dynamics and q=1,2/3 robustness": ["c002"],
+      "Depolarizing: matrix dynamics and asymptotic robustness": ["c003"],
+      "Combined dephasing/amplitude damping: concurrence non-additivity and discord asymptotics": ["c004"]
+    },
+    "checks": {
+      "c001": {
+        "test": "At alpha=0 the state is I_4/4 and has zero discord from the outset. At alpha=1, gamma=0, a-b=-2 is outside the real logarithm's domain and the singlet has discord log 2.",
+        "errata": ["e001", "e002"]
+      },
+      "c002": {
+        "test": "Endpoints alpha=0 and alpha=1 are product states with zero discord as stated; the full matrix and asymptotic claims remain unproved.",
+        "errata": []
+      },
+      "c003": {
+        "test": "The displayed matrix is normalized at gamma=0; full finite-time and asymptotic coverage remains open.",
+        "errata": []
+      },
+      "c004": {
+        "test": "The paper explicitly disclaims a general impossibility theorem for discord sudden death; the combined-channel claim remains open.",
+        "errata": []
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "Closed-form channel dynamics and concurrence/discord comparisons for all four channel families.",
+      "boundary": "No original mathematical Claim has full positive coverage. The dephasing section has two confirmed defects. Corrected formulas and the other three channel analyses remain open.",
+      "claims": {
+        "c001": {"core": true, "extent": "open", "evidence": {}},
+        "c002": {"core": true, "extent": "open", "evidence": {}},
+        "c003": {"core": true, "extent": "open", "evidence": {}},
+        "c004": {"core": true, "extent": "open", "evidence": {}}
+      }
+    },
+    "asymptotic": {
+      "target": "Finite-time versus asymptotic disappearance of concurrence and discord in all four channel families.",
+      "boundary": "The universal dephasing asymptotic-only assertion is refuted at alpha=0. Corrected classifications and all positive asymptotic obligations remain open.",
+      "claims": {
+        "c001": {"core": true, "extent": "open", "evidence": {}},
+        "c002": {"core": true, "extent": "open", "evidence": {}},
+        "c003": {"core": true, "extent": "open", "evidence": {}},
+        "c004": {"core": true, "extent": "open", "evidence": {}}
+      }
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "Physical noise-channel dynamics, not a circuit construction or compilation result."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No gate, sample, query, or fault-tolerance resource bound is stated."
+    }
+  }
+}

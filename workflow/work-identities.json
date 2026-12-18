@@ -1179,6 +1179,22 @@
           "rating_source": "paper_record"
         }
       ]
+    },
+    {
+      "id": "arxiv:0905.3376",
+      "aliases": [
+        "doi:10.1103/physreva.80.024103"
+      ],
+      "source_version": "0905.3376v3",
+      "source_sha256": "50e3515692dbde52c65655884cba9a983c82031dbfd214508fae7fc470c04f08",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/DiscordRobust09.json",
+          "lean_commit": "fd187efb6d1ecbe387286b6d3af28b1590716dc5",
+          "rating_source": "paper_record"
+        }
+      ]
     }
   ]
 }

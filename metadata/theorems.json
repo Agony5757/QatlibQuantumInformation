@@ -11374,6 +11374,36 @@
     "statement": "theorem two_outcome_wasserstein_sq : ∀ (p q : ℝ),\n  0 ≤ p →\n    p ≤ 1 →\n      0 ≤ q →\n        q ≤ 1 →\n          (∀ (γ : Bool → Bool → ℝ),\n              QatlibQuantumInformation.Papers.DirectTestMUR15.IsCoupling (fun b => if b = true then 1 - p else p)\n                  (fun b => if b = true then 1 - q else q) γ →\n                4 * |p - q| ≤\n                  QatlibQuantumInformation.Papers.DirectTestMUR15.couplingCostSq (fun b => if b = true then -1 else 1)\n                    (fun b => if b = true then -1 else 1) γ) ∧\n            ∃ γ,\n              QatlibQuantumInformation.Papers.DirectTestMUR15.IsCoupling (fun b => if b = true then 1 - p else p)\n                  (fun b => if b = true then 1 - q else q) γ ∧\n                QatlibQuantumInformation.Papers.DirectTestMUR15.couplingCostSq (fun b => if b = true then -1 else 1)\n                    (fun b => if b = true then -1 else 1) γ =\n                  4 * |p - q|",
     "statement_sha256": "a64a7cb1b692b7c13fb1c69a87a1b66117b9e610fd2ab26513a2e76f1fd29bcd"
   },
+  "QatlibQuantumInformation.Papers.DiscordRobust09.erratum_dephasing_alpha_zero_discord": {
+    "file": "QatlibQuantumInformation/Papers/DiscordRobust09/DephasingCounterexamples.lean",
+    "module": "QatlibQuantumInformation.Papers.DiscordRobust09.DephasingCounterexamples",
+    "note": "The `α = 0` Werner state has zero discord from the outset, contradicting the assertion\nthat discord is nonzero except in the asymptotic limit for every `α`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "DiscordRobust09",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem erratum_dephasing_alpha_zero_discord : QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord\n    (QatlibQuantumInformation.Papers.InferredVarUR22.wernerState\n      QatlibQuantumInformation.Papers.DiscordRobust09.erratum_dephasing_alpha_zero_discord._proof_1\n      QatlibQuantumInformation.Papers.DiscordRobust09.erratum_dephasing_alpha_zero_discord._proof_2) =\n  0",
+    "statement_sha256": "7a9358967a8fa90170c47b8ff6bd282c8e2d3db714079821c00b0933b3e9551f"
+  },
+  "QatlibQuantumInformation.Papers.DiscordRobust09.erratum_dephasing_formula_singlet": {
+    "file": "QatlibQuantumInformation/Papers/DiscordRobust09/DephasingCounterexamples.lean",
+    "module": "QatlibQuantumInformation.Papers.DiscordRobust09.DephasingCounterexamples",
+    "note": "The singlet has discord `log 2` in nats, while the source formula's real-log argument\n`a - b` is negative at `α = 1, γ = 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "DiscordRobust09",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem erratum_dephasing_formula_singlet : 1 - 1 - 2 * 1 * (1 - 0) < 0 ∧\n  QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord\n      (QatlibQuantumInformation.Papers.InferredVarUR22.wernerState\n        QatlibQuantumInformation.Papers.DiscordRobust09.erratum_dephasing_alpha_zero_discord._proof_2\n        QatlibQuantumInformation.Papers.DiscordRobust09.erratum_dephasing_formula_singlet._proof_1) =\n    Real.log 2",
+    "statement_sha256": "24ee2839b18631911c7b70a84925b007f9ad653442d182c295bea4fbd06d419e"
+  },
   "QatlibQuantumInformation.Papers.DiscordUpper12.EoF_symm": {
     "file": "QatlibQuantumInformation/Papers/DiscordUpper12/QuantumDiscord.lean",
     "module": "QatlibQuantumInformation.Papers.DiscordUpper12.QuantumDiscord",
