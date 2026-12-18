@@ -113,6 +113,7 @@ public import QatlibQuantumInformation.Papers.MetricSkewUR23.MetricSkewUR
 public import QatlibQuantumInformation.Papers.MetricUR13.MetricUncertaintyLocking
 public import QatlibQuantumInformation.Papers.MultiMeasEUR15.MultipleMeasurementEUR
 public import QatlibQuantumInformation.Papers.MultiQMAEUR23.MultipartiteQMAEUR
+public import QatlibQuantumInformation.Papers.MultipartiteGD21.SuddenChangeBoundary
 public import QatlibQuantumInformation.Papers.NetIncompat25.NetworkIncompatibility
 public import QatlibQuantumInformation.Papers.NonclassUR22.NonclassUR
 public import QatlibQuantumInformation.Papers.NumPhaseSpin23.NumPhaseSpinUncertainty
