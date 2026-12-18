@@ -1,7 +1,7 @@
 {
   "paper_id": "QWalkMIDQD11",
   "source_sha256": "395f0fd97ec388f8dc4ef4f32f86dd2622dd80b53e99e2665350b37871739c38",
-  "library_commit": "f7f877706cc39ea48ec2ffb0fecb350834a3a22c",
+  "library_commit": "0b25589299695fe124b9a97ef9d78d0ebf665e06",
   "extraction": {
     "kind": "original_theory",
     "contributions": {
@@ -10,7 +10,7 @@
     },
     "checks": {
       "c001": {
-        "test": "Checked degenerate marginals and independent eigenbases. For |Phi+>, both marginals are I_2/2; Hadamard on one side and computational basis on the other are legal spectral bases but produce I_4/4, MID = 2 log 2, and QD = log 2.",
+        "test": "Checked degenerate marginals and independent eigenbases. For |Phi+>, both marginals are I_2/2; Hadamard on one side and computational basis on the other are legal spectral bases but produce I_4/4, MID = 2 log 2, and QD = log 2 (e001/s001). Separately proved both repaired versions in SchmidtAlignedTheorem1.lean (s002): exact equality MID = QD = S(A) = S(B) for arbitrary Schmidt-aligned bases and automatically for canonical spectralMID whenever both reduced states have simple nonzero spectra.",
         "errata": ["e001"]
       },
       "c002": {
@@ -22,7 +22,7 @@
   "dimensions": {
     "math": {
       "target": "Theorem 1 pure-state equality of MID, QD, and entanglement entropy, and Theorem 2 general QD <= MID for local spectral dephasing.",
-      "boundary": "Theorem 2 is proved in full for arbitrary local rank-one projective bases and specialized to eigenbases of the marginals. The universal Theorem 1 is refuted by e001 unless the local bases are Schmidt aligned; that repaired equality remains open. Numerical quantum-walk plots are not theorem claims.",
+      "boundary": "Theorem 2 is proved in full for arbitrary local rank-one projective bases and specialized to eigenbases of the marginals. The universal unaligned Theorem 1 is refuted by confirmed counterexample e001 (s001); both repaired versions (Schmidt-aligned bases and nondegenerate-spectrum spectralMID) are delivered separately as supplemental result s002. Numerical quantum-walk plots are not theorem claims.",
       "claims": {
         "c001": {
           "core": true,

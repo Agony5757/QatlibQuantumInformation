@@ -1,6 +1,6 @@
 {
-  "base_metadata_commit": "a96a83b8a6d01d53e92d00516627c5561d51875b",
-  "candidate_library_commit": "f7d376a9cacecf243f787487b8c441979245f5fd",
+  "base_metadata_commit": "dab78a8187dfe06104ede828d7b59f826853f211",
+  "candidate_library_commit": "0b25589299695fe124b9a97ef9d78d0ebf665e06",
   "retained_papers": {
     "AccelMultiEUR20": "25b7f3846f0a2423a4646997ac1c50814bb5d38025159eeb0cd8f0cb8e5dac4b",
     "AllButOneEUR11": "b6f9da3b32eeae8fb54b1d1b44531fcee7bda08f69b2d02980c7d5835aa59e81",
@@ -51,7 +51,6 @@
     "OperMeasUR14": "2846a69ca4dc00f8ec618d391f0b789528b107779dc1f685366fb232aec22da3",
     "ParamMultiUR23": "6f94b1554701f25ae3d4548bcbbf37e99ed2fddde94400c2c8de4c94b76f2dab",
     "PseudoHermUR24": "427f8c47591e9b667070f2d6939a5e92cc5f9ce5ab66bd32782783eaa5d01b20",
-    "QWalkMIDQD11": "c4e8ce830a778e2ed17f97b1e474a065c6a33ee695b891aa866bd1e5d847dc53",
     "QCAssistUR19": "26ae97d9cd044cd67175aad4c18a3718f3ecb9340e1c04e4042d3230d3f0fdc3",
     "QFIVariance22": "db590164c7c1a3c3b7dd8907b3639f3b2083b8be8509896c88c57cbc0536e997",
     "QubitIncompNL25": "bc1aa48daf6e5f1b1ca308d9c565cfc6decd804ff42439fc1393ad2009ed9642",
@@ -69,6 +68,7 @@
     "SumURMUS26": "7c8d5a5816d7196568addae19c0182b68d3c7844f0b6671a4d2a2a3f8dee5d7a",
     "SumUncertWeak26": "895f7597a78e3bf968fa65092e948de8c65ac2985c969a9ae8127caa7dac2694",
     "SuperDiscord23": "b6e6fea1db2b55bcadf5e57b59384f5a25309c9db4507ca25731d21b6afe97cb",
+    "SuperUnsteer23": "ac2ce8400af5d765149abb3c01b9a2364423b5c820a84914d94366da6d7979f8",
     "ThermoFlowUR24": "c3cfec1b31655c8268ae7fa90bd3eb30c58c088a4e1320c1038f1c2add29bab7",
     "ThermoQFI25": "15213738cdd3408495c78607f868e67360e165c79c58681217effac6e317698a",
     "TightSkewUR20": "2684475f514835cadb9e08f44d8d80f7d283295900443ab05ae05ab33bd47018",

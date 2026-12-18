@@ -31126,6 +31126,21 @@
     "statement": "theorem weighted_sum_eq99_eq101 : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (ρ : MState d) {A B : Matrix d d ℂ},\n  A.conjTranspose = A →\n    B.conjTranspose = B →\n      ∀ {α β : ℝ},\n        0 ≤ α →\n          0 ≤ β →\n            ∀ {ι : Type} [inst_2 : Fintype ι] (D : QatlibQuantumInformation.Papers.QFIVariance22.Deco d ι ρ),\n              √(α * β) *\n                    (2 *\n                      √(QatlibQuantumInformation.Papers.GenMandelTamm96.genVar ρ A *\n                          QatlibQuantumInformation.Papers.GenMandelTamm96.genVar ρ B)) ≤\n                  α * QatlibQuantumInformation.Papers.GenMandelTamm96.genVar ρ A +\n                    β * QatlibQuantumInformation.Papers.GenMandelTamm96.genVar ρ B ∧\n                √(α * β) * QatlibQuantumInformation.Papers.QFIVariance22.rsBound ρ A B ≤\n                    α * QatlibQuantumInformation.Papers.GenMandelTamm96.genVar ρ A +\n                      β * QatlibQuantumInformation.Papers.GenMandelTamm96.genVar ρ B ∧\n                  √(α * β) * ∑ k, D.prob k * QatlibQuantumInformation.Papers.QFIVariance22.rsBound (D.state k) A B ≤\n                    α * QatlibQuantumInformation.Papers.GenMandelTamm96.genVar ρ A +\n                      β * QatlibQuantumInformation.Papers.GenMandelTamm96.genVar ρ B",
     "statement_sha256": "453834d20d57002db24884a067b5390004d0a85665bd3cf794313e4edd11c8e4"
   },
+  "QatlibQuantumInformation.Papers.QWalkMIDQD11.Sᵥₙ_dephaseBasis_schmidtDiagonal": {
+    "file": "QatlibQuantumInformation/Papers/QWalkMIDQD11/SchmidtAlignedTheorem1.lean",
+    "module": "QatlibQuantumInformation.Papers.QWalkMIDQD11.SchmidtAlignedTheorem1",
+    "note": "For a Schmidt-diagonal pure state, computational-basis dephasing has the same von Neumann\nentropy as the left reduced state.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "QWalkMIDQD11",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem Sᵥₙ_dephaseBasis_schmidtDiagonal : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  (φ : Ket (dA × dB)),\n  QatlibQuantumInformation.Papers.QWalkMIDQD11.IsSchmidtDiagonal φ →\n    Sᵥₙ (QatlibQuantumInformation.Papers.QWalkMIDQD11.dephaseBasis (MState.pure φ) 1 1) = Sᵥₙ (MState.pure φ).traceRight",
+    "statement_sha256": "fa097ef9fff2cbecae45c294486f1e25fbfc51e7dad34607bf91d6d555a9c24b"
+  },
   "QatlibQuantumInformation.Papers.QWalkMIDQD11.basisEffect_apply": {
     "file": "QatlibQuantumInformation/Papers/QWalkMIDQD11/MeasurementDisturbance.lean",
     "module": "QatlibQuantumInformation.Papers.QWalkMIDQD11.MeasurementDisturbance",
@@ -31141,6 +31156,66 @@
     ],
     "statement": "theorem basisEffect_apply : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] (U : ↥𝐔[d]) (i x y : d),\n  (QatlibQuantumInformation.Papers.QWalkMIDQD11.basisEffect U i) x y =\n    (↑U * Matrix.single i i 1 * (↑U).conjTranspose) x y",
     "statement_sha256": "fd2ff4bcf04f1a4d290a70785340d01a8b6dc46dfc60788a21ab9b8d39ea4d8f"
+  },
+  "QatlibQuantumInformation.Papers.QWalkMIDQD11.bell_computational_schmidt_aligned": {
+    "file": "QatlibQuantumInformation/Papers/QWalkMIDQD11/SchmidtAlignedTheorem1.lean",
+    "module": "QatlibQuantumInformation.Papers.QWalkMIDQD11.SchmidtAlignedTheorem1",
+    "note": "For the Bell state `|Φ⁺⟩`, the computational bases `(1, 1)` are Schmidt-aligned, so\n`midWith = quantumDiscord = log 2`, contrasting with the misaligned `(H, 1)` counterexample.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "QWalkMIDQD11",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem bell_computational_schmidt_aligned : QatlibQuantumInformation.Papers.QWalkMIDQD11.IsSchmidtAligned (Ket.MES (Fin 2)) 1 1 ∧\n  QatlibQuantumInformation.Papers.QWalkMIDQD11.midWith (MState.pure (Ket.MES (Fin 2))) 1 1 =\n    QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord (MState.pure (Ket.MES (Fin 2)))",
+    "statement_sha256": "1aa6a4a0d60725de0ee2d134f0a7a050c54e7a12adf0020b69bdaaafd5925545"
+  },
+  "QatlibQuantumInformation.Papers.QWalkMIDQD11.dephaseBasis_one_one_apply": {
+    "file": "QatlibQuantumInformation/Papers/QWalkMIDQD11/SchmidtAlignedTheorem1.lean",
+    "module": "QatlibQuantumInformation.Papers.QWalkMIDQD11.SchmidtAlignedTheorem1",
+    "note": "Entrywise formula for computational-basis two-sided dephasing.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "QWalkMIDQD11",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem dephaseBasis_one_one_apply : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  (σ : MState (dA × dB)) (a₁ a₂ : dA) (b₁ b₂ : dB),\n  (QatlibQuantumInformation.Papers.QWalkMIDQD11.dephaseBasis σ 1 1).m (a₁, b₁) (a₂, b₂) =\n    if a₁ = a₂ ∧ b₁ = b₂ then σ.m (a₁, b₁) (a₁, b₁) else 0",
+    "statement_sha256": "854bbfd8ce42dec3a9e939773110a8e90c1a3d785f79202572828311e6213cf0"
+  },
+  "QatlibQuantumInformation.Papers.QWalkMIDQD11.dephaseBasis_pure_one_one": {
+    "file": "QatlibQuantumInformation/Papers/QWalkMIDQD11/SchmidtAlignedTheorem1.lean",
+    "module": "QatlibQuantumInformation.Papers.QWalkMIDQD11.SchmidtAlignedTheorem1",
+    "note": "Computational-basis dephasing of a pure state equals the classical mixture of its\ncomputational-basis probabilities.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "QWalkMIDQD11",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem dephaseBasis_pure_one_one : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  (φ : Ket (dA × dB)),\n  QatlibQuantumInformation.Papers.QWalkMIDQD11.dephaseBasis (MState.pure φ) 1 1 =\n    MState.ofClassical (QatlibQuantumInformation.Papers.QWalkMIDQD11.pureProbDist φ)",
+    "statement_sha256": "62d1c5b27aadc1668eb93b784c5b282326b2ea27c498655d7dcbbc86aa10f510"
+  },
+  "QatlibQuantumInformation.Papers.QWalkMIDQD11.dephaseBasis_uConj": {
+    "file": "QatlibQuantumInformation/Papers/QWalkMIDQD11/SchmidtAlignedTheorem1.lean",
+    "module": "QatlibQuantumInformation.Papers.QWalkMIDQD11.SchmidtAlignedTheorem1",
+    "note": "Two-sided basis dephasing is equivariant under local unitary conjugation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "QWalkMIDQD11",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem dephaseBasis_uConj : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  (σ : MState (dA × dB)) (UA : ↥𝐔[dA]) (UB : ↥𝐔[dB]),\n  QatlibQuantumInformation.Papers.QWalkMIDQD11.dephaseBasis\n      (σ.uConj (QatlibQuantumInformation.Papers.DiscordUpper12.kronUnitary UA UB)) UA UB =\n    (QatlibQuantumInformation.Papers.QWalkMIDQD11.dephaseBasis σ 1 1).uConj\n      (QatlibQuantumInformation.Papers.DiscordUpper12.kronUnitary UA UB)",
+    "statement_sha256": "8efacbcb611ac89eab51a1645ba4d4726b65d28bb1a8fa9be99c334e1317febb"
   },
   "QatlibQuantumInformation.Papers.QWalkMIDQD11.dephaseRightBasis_apply": {
     "file": "QatlibQuantumInformation/Papers/QWalkMIDQD11/MeasurementDisturbance.lean",
@@ -31158,6 +31233,21 @@
     "statement": "theorem dephaseRightBasis_apply : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  (ρ : MState (dA × dB)) (U : ↥𝐔[dB]) (a₁ a₂ : dA) (b₁ b₂ : dB),\n  (QatlibQuantumInformation.Papers.QWalkMIDQD11.dephaseRightBasis ρ U).m (a₁, b₁) (a₂, b₂) =\n    ∑ x,\n      ↑U b₁ x *\n          QatlibQuantumInformation.Papers.DiscordUpper12.unnormPostMat ρ\n            ((QatlibQuantumInformation.Papers.QWalkMIDQD11.basisPOVM U).mats x) a₁ a₂ *\n        star (↑U b₂ x)",
     "statement_sha256": "0e166bad282a0d6e6e5c6a157235b0a0ee9c264eff8e22b84e4d1fd87cefec3f"
   },
+  "QatlibQuantumInformation.Papers.QWalkMIDQD11.dephaseRightBasis_uConj": {
+    "file": "QatlibQuantumInformation/Papers/QWalkMIDQD11/SchmidtAlignedTheorem1.lean",
+    "module": "QatlibQuantumInformation.Papers.QWalkMIDQD11.SchmidtAlignedTheorem1",
+    "note": "Right-local basis dephasing is equivariant under local unitary conjugation.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "QWalkMIDQD11",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem dephaseRightBasis_uConj : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  (σ : MState (dA × dB)) (UA : ↥𝐔[dA]) (UB : ↥𝐔[dB]),\n  QatlibQuantumInformation.Papers.QWalkMIDQD11.dephaseRightBasis\n      (σ.uConj (QatlibQuantumInformation.Papers.DiscordUpper12.kronUnitary UA UB)) UB =\n    (QatlibQuantumInformation.Papers.QWalkMIDQD11.dephaseRightBasis σ 1).uConj\n      (QatlibQuantumInformation.Papers.DiscordUpper12.kronUnitary UA UB)",
+    "statement_sha256": "426b8e7aa117f712b718202ade3caff07c0e8a915b702ebeb3d6dbbc19859a5a"
+  },
   "QatlibQuantumInformation.Papers.QWalkMIDQD11.erratum_theorem1_misaligned_spectral_bases": {
     "file": "QatlibQuantumInformation/Papers/QWalkMIDQD11/DegenerateCounterexample.lean",
     "module": "QatlibQuantumInformation.Papers.QWalkMIDQD11.DegenerateCounterexample",
@@ -31172,6 +31262,141 @@
     ],
     "statement": "theorem erratum_theorem1_misaligned_spectral_bases : (MState.pure (Ket.MES (Fin 2))).traceRight = MState.uniform ∧\n  (MState.pure (Ket.MES (Fin 2))).traceLeft = MState.uniform ∧\n    QatlibQuantumInformation.Papers.QWalkMIDQD11.midWith (MState.pure (Ket.MES (Fin 2))) Qubit.H 1 = 2 * Real.log 2 ∧\n      QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord (MState.pure (Ket.MES (Fin 2))) = Real.log 2 ∧\n        QatlibQuantumInformation.Papers.QWalkMIDQD11.midWith (MState.pure (Ket.MES (Fin 2))) Qubit.H 1 ≠\n          QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord (MState.pure (Ket.MES (Fin 2)))",
     "statement_sha256": "ab2b686162e91371a203e614fa3fc10332d5d2d42b49c925761daa6b07a06119"
+  },
+  "QatlibQuantumInformation.Papers.QWalkMIDQD11.isSchmidtAligned_diagonalizes_marginals": {
+    "file": "QatlibQuantumInformation/Papers/QWalkMIDQD11/SchmidtAlignedTheorem1.lean",
+    "module": "QatlibQuantumInformation.Papers.QWalkMIDQD11.SchmidtAlignedTheorem1",
+    "note": "A Schmidt-aligned basis pair diagonalizes both reduced states of `|ψ⟩`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "QWalkMIDQD11",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem isSchmidtAligned_diagonalizes_marginals : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  (ψ : Ket (dA × dB)) (UA : ↥𝐔[dA]) (UB : ↥𝐔[dB]),\n  QatlibQuantumInformation.Papers.QWalkMIDQD11.IsSchmidtAligned ψ UA UB →\n    have φ := QatlibQuantumInformation.Papers.QWalkMIDQD11.localUnitaryKet (star UA) (star UB) ψ;\n    (MState.pure ψ).traceRight.uConj (star UA) =\n        MState.ofClassical (QatlibQuantumInformation.Papers.QWalkMIDQD11.pureProbDistLeft φ) ∧\n      (MState.pure ψ).traceLeft.uConj (star UB) =\n        MState.ofClassical (QatlibQuantumInformation.Papers.QWalkMIDQD11.pureProbDistRight φ)",
+    "statement_sha256": "1354fb8218d12d98959da17b18e1f7681a196bfc9349a6a0fc0460c5b09600a0"
+  },
+  "QatlibQuantumInformation.Papers.QWalkMIDQD11.isSchmidtAligned_of_simple_nonzero_spectrum": {
+    "file": "QatlibQuantumInformation/Papers/QWalkMIDQD11/SchmidtAlignedTheorem1.lean",
+    "module": "QatlibQuantumInformation.Papers.QWalkMIDQD11.SchmidtAlignedTheorem1",
+    "note": "If both reduced density matrices of a bipartite pure state have simple (nondegenerate)\nnonzero eigenvalues, then their canonical eigenbases are automatically Schmidt-aligned.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "QWalkMIDQD11",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem isSchmidtAligned_of_simple_nonzero_spectrum : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  [inst_4 : Nonempty dA] [inst_5 : Nonempty dB] (ψ : Ket (dA × dB)),\n  QatlibQuantumInformation.Papers.QWalkMIDQD11.HasSimpleNonzeroSpectrum (MState.pure ψ).traceRight →\n    QatlibQuantumInformation.Papers.QWalkMIDQD11.HasSimpleNonzeroSpectrum (MState.pure ψ).traceLeft →\n      QatlibQuantumInformation.Papers.QWalkMIDQD11.IsSchmidtAligned ψ ⋯.eigenvectorUnitary ⋯.eigenvectorUnitary",
+    "statement_sha256": "2be31a17e07cf50ca2384e401c8610e4890685953d2cb9331e20494226f1e07a"
+  },
+  "QatlibQuantumInformation.Papers.QWalkMIDQD11.isSchmidtDiagonal_marginals": {
+    "file": "QatlibQuantumInformation/Papers/QWalkMIDQD11/SchmidtAlignedTheorem1.lean",
+    "module": "QatlibQuantumInformation.Papers.QWalkMIDQD11.SchmidtAlignedTheorem1",
+    "note": "For a Schmidt-diagonal pure state, both reduced states are diagonal in the computational\nbasis, and their entries match the marginals of `dephaseBasis (MState.pure φ) 1 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "QWalkMIDQD11",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem isSchmidtDiagonal_marginals : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  (φ : Ket (dA × dB)),\n  QatlibQuantumInformation.Papers.QWalkMIDQD11.IsSchmidtDiagonal φ →\n    (MState.pure φ).traceRight = MState.ofClassical (QatlibQuantumInformation.Papers.QWalkMIDQD11.pureProbDistLeft φ) ∧\n      (MState.pure φ).traceLeft =\n          MState.ofClassical (QatlibQuantumInformation.Papers.QWalkMIDQD11.pureProbDistRight φ) ∧\n        (QatlibQuantumInformation.Papers.QWalkMIDQD11.dephaseBasis (MState.pure φ) 1 1).traceRight =\n            (MState.pure φ).traceRight ∧\n          (QatlibQuantumInformation.Papers.QWalkMIDQD11.dephaseBasis (MState.pure φ) 1 1).traceLeft =\n            (MState.pure φ).traceLeft",
+    "statement_sha256": "5a4c2f3c67effb7934fbf7c172997f1bfb698a401d6f7607c05db9d9eb975c4b"
+  },
+  "QatlibQuantumInformation.Papers.QWalkMIDQD11.localUnitaryKet_apply": {
+    "file": "QatlibQuantumInformation/Papers/QWalkMIDQD11/SchmidtAlignedTheorem1.lean",
+    "module": "QatlibQuantumInformation.Papers.QWalkMIDQD11.SchmidtAlignedTheorem1",
+    "note": "Entrywise formula for `localUnitaryKet`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "QWalkMIDQD11",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem localUnitaryKet_apply : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  (UA : ↥𝐔[dA]) (UB : ↥𝐔[dB]) (ψ : Ket (dA × dB)) (a : dA) (b : dB),\n  (QatlibQuantumInformation.Papers.QWalkMIDQD11.localUnitaryKet UA UB ψ) (a, b) = ∑ x, ∑ y, ↑UA a x * ↑UB b y * ψ (x, y)",
+    "statement_sha256": "4d4c43be913fa9c148f39b6cd7f5c2b10b9927d48807334b46d98b7493935e1b"
+  },
+  "QatlibQuantumInformation.Papers.QWalkMIDQD11.midWith_eq_computational": {
+    "file": "QatlibQuantumInformation/Papers/QWalkMIDQD11/SchmidtAlignedTheorem1.lean",
+    "module": "QatlibQuantumInformation.Papers.QWalkMIDQD11.SchmidtAlignedTheorem1",
+    "note": "Rotating by `UA† ⊗ UB†` reduces `midWith ρ UA UB` to computational-basis dephasing.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "QWalkMIDQD11",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem midWith_eq_computational : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  (ρ : MState (dA × dB)) (UA : ↥𝐔[dA]) (UB : ↥𝐔[dB]),\n  QatlibQuantumInformation.Papers.QWalkMIDQD11.midWith ρ UA UB =\n    QatlibQuantumInformation.Papers.QWalkMIDQD11.midWith\n      (ρ.uConj (QatlibQuantumInformation.Papers.DiscordUpper12.kronUnitary (star UA) (star UB))) 1 1",
+    "statement_sha256": "0ff7ffa4d124eb4da8a0696501158d33e3091fbc1c8128146f85952ac2bfb334"
+  },
+  "QatlibQuantumInformation.Papers.QWalkMIDQD11.midWith_uConj": {
+    "file": "QatlibQuantumInformation/Papers/QWalkMIDQD11/SchmidtAlignedTheorem1.lean",
+    "module": "QatlibQuantumInformation.Papers.QWalkMIDQD11.SchmidtAlignedTheorem1",
+    "note": "`midWith` is invariant when rotating both the state and the two measurement bases by the\nsame local unitaries.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "QWalkMIDQD11",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem midWith_uConj : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  (σ : MState (dA × dB)) (UA : ↥𝐔[dA]) (UB : ↥𝐔[dB]),\n  QatlibQuantumInformation.Papers.QWalkMIDQD11.midWith\n      (σ.uConj (QatlibQuantumInformation.Papers.DiscordUpper12.kronUnitary UA UB)) UA UB =\n    QatlibQuantumInformation.Papers.QWalkMIDQD11.midWith σ 1 1",
+    "statement_sha256": "c61e5f5578cda0743b6bb4042f0a13ed89156335d5b910d83af0402698e5a951"
+  },
+  "QatlibQuantumInformation.Papers.QWalkMIDQD11.pure_localUnitaryKet": {
+    "file": "QatlibQuantumInformation/Papers/QWalkMIDQD11/SchmidtAlignedTheorem1.lean",
+    "module": "QatlibQuantumInformation.Papers.QWalkMIDQD11.SchmidtAlignedTheorem1",
+    "note": "Pure state of a locally rotated ket equals local unitary conjugation of the pure state.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "QWalkMIDQD11",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem pure_localUnitaryKet : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  (UA : ↥𝐔[dA]) (UB : ↥𝐔[dB]) (ψ : Ket (dA × dB)),\n  MState.pure (QatlibQuantumInformation.Papers.QWalkMIDQD11.localUnitaryKet UA UB ψ) =\n    (MState.pure ψ).uConj (QatlibQuantumInformation.Papers.DiscordUpper12.kronUnitary UA UB)",
+    "statement_sha256": "36d885742bb53e1ef5e6472a1ab71c86024f7c1edc04f263d1d69b56dbfede85"
+  },
+  "QatlibQuantumInformation.Papers.QWalkMIDQD11.repaired_theorem1_nondegenerate_spectralMID": {
+    "file": "QatlibQuantumInformation/Papers/QWalkMIDQD11/SchmidtAlignedTheorem1.lean",
+    "module": "QatlibQuantumInformation.Papers.QWalkMIDQD11.SchmidtAlignedTheorem1",
+    "note": "Repaired Theorem 1 (nondegenerate-spectrum spectral MID form): whenever the nonzero\neigenvalues of both marginals of a pure state are simple, `spectralMID`, `quantumDiscord`,\nand both entanglement entropies coincide.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "QWalkMIDQD11",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem repaired_theorem1_nondegenerate_spectralMID : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  [inst_4 : Nonempty dA] [inst_5 : Nonempty dB] (ψ : Ket (dA × dB)),\n  QatlibQuantumInformation.Papers.QWalkMIDQD11.HasSimpleNonzeroSpectrum (MState.pure ψ).traceRight →\n    QatlibQuantumInformation.Papers.QWalkMIDQD11.HasSimpleNonzeroSpectrum (MState.pure ψ).traceLeft →\n      QatlibQuantumInformation.Papers.QWalkMIDQD11.spectralMID (MState.pure ψ) =\n          QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord (MState.pure ψ) ∧\n        QatlibQuantumInformation.Papers.QWalkMIDQD11.spectralMID (MState.pure ψ) = Sᵥₙ (MState.pure ψ).traceRight ∧\n          QatlibQuantumInformation.Papers.QWalkMIDQD11.spectralMID (MState.pure ψ) = Sᵥₙ (MState.pure ψ).traceLeft ∧\n            QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord (MState.pure ψ) =\n              QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord (MState.pure ψ).SWAP",
+    "statement_sha256": "c82d3683d1f4410f73f4d0794899447e1a44eab5f5bb11f0ff9094e1f6e1416f"
+  },
+  "QatlibQuantumInformation.Papers.QWalkMIDQD11.repaired_theorem1_schmidt_aligned": {
+    "file": "QatlibQuantumInformation/Papers/QWalkMIDQD11/SchmidtAlignedTheorem1.lean",
+    "module": "QatlibQuantumInformation.Papers.QWalkMIDQD11.SchmidtAlignedTheorem1",
+    "note": "Repaired Theorem 1 (Schmidt-aligned form): for any finite-dimensional bipartite pure state\nand any Schmidt-aligned local basis pair `(UA, UB)`, measurement-induced disturbance, quantum\ndiscord, and both entanglement entropies coincide, and quantum discord is symmetric.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "QWalkMIDQD11",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem repaired_theorem1_schmidt_aligned : ∀ {dA dB : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  [Nonempty dA] [Nonempty dB] (ψ : Ket (dA × dB)) (UA : ↥𝐔[dA]) (UB : ↥𝐔[dB]),\n  QatlibQuantumInformation.Papers.QWalkMIDQD11.IsSchmidtAligned ψ UA UB →\n    QatlibQuantumInformation.Papers.QWalkMIDQD11.midWith (MState.pure ψ) UA UB =\n        QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord (MState.pure ψ) ∧\n      QatlibQuantumInformation.Papers.QWalkMIDQD11.midWith (MState.pure ψ) UA UB = Sᵥₙ (MState.pure ψ).traceRight ∧\n        QatlibQuantumInformation.Papers.QWalkMIDQD11.midWith (MState.pure ψ) UA UB = Sᵥₙ (MState.pure ψ).traceLeft ∧\n          QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord (MState.pure ψ) =\n            QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord (MState.pure ψ).SWAP",
+    "statement_sha256": "ce34302414468406ce626466519118aaaa0bd60309c3cd175086c07b281ec0cb"
   },
   "QatlibQuantumInformation.Papers.QWalkMIDQD11.theorem2_quantumDiscord_le_midWith": {
     "file": "QatlibQuantumInformation/Papers/QWalkMIDQD11/MeasurementDisturbance.lean",

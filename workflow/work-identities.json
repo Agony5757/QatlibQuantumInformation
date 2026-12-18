@@ -1175,7 +1175,7 @@
         {
           "library": "QatlibQuantumInformation",
           "paper_path": "metadata/papers/QWalkMIDQD11.json",
-          "lean_commit": "f7f877706cc39ea48ec2ffb0fecb350834a3a22c",
+          "lean_commit": "0b25589299695fe124b9a97ef9d78d0ebf665e06",
           "rating_source": "paper_record"
         }
       ]

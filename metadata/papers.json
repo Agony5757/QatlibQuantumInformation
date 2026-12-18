@@ -1167,10 +1167,11 @@
     "file": "metadata/papers/QWalkMIDQD11.json",
     "modules": [
       "QatlibQuantumInformation.Papers.QWalkMIDQD11.DegenerateCounterexample",
-      "QatlibQuantumInformation.Papers.QWalkMIDQD11.MeasurementDisturbance"
+      "QatlibQuantumInformation.Papers.QWalkMIDQD11.MeasurementDisturbance",
+      "QatlibQuantumInformation.Papers.QWalkMIDQD11.SchmidtAlignedTheorem1"
     ],
-    "supplemental_results": 1,
-    "theorems": 5,
+    "supplemental_results": 2,
+    "theorems": 20,
     "title": "Quantumness of noisy quantum walks: a comparison between measurement-induced disturbance and quantum discord",
     "year": "2011"
   },

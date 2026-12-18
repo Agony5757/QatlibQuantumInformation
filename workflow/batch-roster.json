@@ -1673,7 +1673,7 @@
       ],
       "year": "2011",
       "locators": "Sec. III, Eqs. (3.1)–(3.5), Theorems 1–2",
-      "target": "以约化态谱基定义 MID 并与 QD 比较；全证 Theorem 2（任意局部 rank-one 基下 QD ≤ MID，含约化态谱基特例）。Theorem 1 在简并谱下需 Schmidt 对齐：Bell 态两侧取计算基与 Hadamard 基时均为合法谱基，去相干得到 I₄/4，MID = 2 log 2 而 QD 与纠缠熵为 log 2，登记反例 e001。"
+      "target": "形式化 Theorem 2（任意局部秩一投影基与约化态本征基下的 QD <= MID，c002 评 A）；确认 Bell 态退化边际反例 e001（Hadamard/计算基得 MID = 2 log 2 != QD = log 2，证伪未对齐版 Theorem 1，记录为 s001）；并单独形式化两版修复定理 s002：对任意有限维纯态与任意 Schmidt 对齐局部基 (UA, UB) 证明 MID = QD = S(A) = S(B) 及失谐对称性，以及对两约化态非零特征值均单纯的纯态自动证明 canonical spectralMID = QD = S(A) = S(B)。"
     },
     {
       "field": "D09",
