@@ -28645,6 +28645,468 @@
     "statement": "theorem trace_add_ge_two_blochNorm : ∀ {A B : HermitianMat (Fin 2) ℂ},\n  0 ≤ A →\n    0 ≤ B →\n      ∀ (w : Fin 3 → ℝ),\n        A - B = QatlibQuantumInformation.Papers.NetIncompat25.blochOp w →\n          2 * QatlibQuantumInformation.Papers.NetIncompat25.blochNorm w ≤ (A + B).trace",
     "statement_sha256": "33aca68d4b203292e2fdf841c8570c2875972d56ac892de0f7cfa6823b842857"
   },
+  "QatlibQuantumInformation.Papers.NonMarkQD10.commonReservoir_separable_discord_pos": {
+    "file": "QatlibQuantumInformation/Papers/NonMarkQD10/NonMarkovianDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.NonMarkQD10.NonMarkovianDynamics",
+    "note": "**Common-reservoir sudden birth of quantum discord without entanglement** (Sec. III,\nFig. 3(a), p. 5):\nStarting from `|11⟩` (`α = 0`) in a common zero-temperature reservoir, the two qubits evolve\ninside the symmetric triplet subspace `{|11⟩, |+⟩, |00⟩}`, giving symmetric X-states with\n`w = 0, z = b` (`a |00⟩⟨00| + 2b |+⟩⟨+| + d |11⟩⟨11|`).\nAt the symmetric-subspace benchmark `a = b = d = z = 1/4, w = 0`:\n- Wootters concurrence `C = 0` and Entanglement of Formation `E = 0` (completely separable);\n- Yet the exact quantum discord is strictly positive:\n  `D_bit ρ = (3 / 4) * log(4 / 3) / log 2 > 0`!",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "NonMarkQD10"
+      }
+    ],
+    "statement": "theorem commonReservoir_separable_discord_pos : have ρ :=\n  QatlibQuantumInformation.Papers.NonMarkQD10.symXState (1 / 4) (1 / 4) (1 / 4) 0 (1 / 4)\n    QatlibQuantumInformation.Papers.NonMarkQD10.commonReservoir_separable_discord_pos._proof_1\n    QatlibQuantumInformation.Papers.NonMarkQD10.commonReservoir_separable_discord_pos._proof_1\n    QatlibQuantumInformation.Papers.NonMarkQD10.commonReservoir_separable_discord_pos._proof_1\n    QatlibQuantumInformation.Papers.NonMarkQD10.commonReservoir_separable_discord_pos._proof_2\n    QatlibQuantumInformation.Papers.NonMarkQD10.commonReservoir_separable_discord_pos._proof_3\n    QatlibQuantumInformation.Papers.NonMarkQD10.commonReservoir_separable_discord_pos._proof_4;\nQatlibQuantumInformation.Papers.DiscordRobust09.xConcurrence (1 / 4) (1 / 4) (1 / 4) (1 / 4) 0 (1 / 4) = 0 ∧\n  QatlibQuantumInformation.Papers.NonMarkQD10.eofBits\n        (QatlibQuantumInformation.Papers.DiscordRobust09.xConcurrence (1 / 4) (1 / 4) (1 / 4) (1 / 4) 0 (1 / 4)) =\n      0 ∧\n    QatlibQuantumInformation.Papers.DiscordUpper12.D_bit ρ = 3 / 4 * Real.log (4 / 3) / Real.log 2 ∧\n      0 < QatlibQuantumInformation.Papers.DiscordUpper12.D_bit ρ",
+    "statement_sha256": "fbd529ae44f92e94c0562c0436cf166ea4b3de057122174ffbf0634879a4d1f4"
+  },
+  "QatlibQuantumInformation.Papers.NonMarkQD10.condEntCurveNat_at_one_eq_eq7": {
+    "file": "QatlibQuantumInformation/Papers/NonMarkQD10/SymmetricXStateDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonMarkQD10.SymmetricXStateDiscord",
+    "note": "**Eq. (7) algebraic form**: `condEntCurveNat a b d w z 1 / ln 2` matches Eq. (7)'s explicit\nconditional entropy `-a log₂(a/(a+b)) - b log₂(b/(a+b)) - d log₂(d/(b+d)) - b log₂(b/(d+b))`\nfor all `a + b > 0` and `b + d > 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonMarkQD10"
+      }
+    ],
+    "statement": "theorem condEntCurveNat_at_one_eq_eq7 : ∀ {a b d w z : ℝ},\n  0 ≤ a →\n    0 ≤ b →\n      0 ≤ d →\n        0 < a + b →\n          0 < b + d →\n            QatlibQuantumInformation.Papers.NonMarkQD10.condEntCurveNat a b d w z 1 =\n              a.negMulLog + b.negMulLog - (a + b).negMulLog + (d.negMulLog + b.negMulLog - (b + d).negMulLog)",
+    "statement_sha256": "0a4b1ca920bd75df2965d3134c4092c4c6d8c2d5e4e1a33a2f1e5827a1ad6b7f"
+  },
+  "QatlibQuantumInformation.Papers.NonMarkQD10.counterexample_condEnt_hasDerivAt_one": {
+    "file": "QatlibQuantumInformation/Papers/NonMarkQD10/SymmetricXStateDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonMarkQD10.SymmetricXStateDiscord",
+    "note": "Exact left derivative of `condEntCurveNat (26/30) (1/30) (2/30) (5/30) (1/30)` at `k = 1`\nequals `(4/5) ln 3 + (7/12) ln 2 - (589/1500) ln 26`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonMarkQD10"
+      }
+    ],
+    "statement": "theorem counterexample_condEnt_hasDerivAt_one : HasDerivAt (QatlibQuantumInformation.Papers.NonMarkQD10.condEntCurveNat (26 / 30) (1 / 30) (2 / 30) (5 / 30) (1 / 30))\n  (4 / 5 * Real.log 3 + 7 / 12 * Real.log 2 - 589 / 1500 * Real.log 26) 1",
+    "statement_sha256": "2c71e5cfb98b30de5916dde5865698e49fa40990bfce2c421c95ff87d0a8ce89"
+  },
+  "QatlibQuantumInformation.Papers.NonMarkQD10.counterexample_numerical_inequalities": {
+    "file": "QatlibQuantumInformation/Papers/NonMarkQD10/SymmetricXStateDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonMarkQD10.SymmetricXStateDiscord",
+    "note": "Numerical certification via `log_ratio_bounds` that on `(26/30, 1/30, 2/30, 5/30, 1/30)`:\n1. `S'(1⁻) = (4/5) ln 3 + (7/12) ln 2 - (589/1500) ln 26 > 0`;\n2. `condEntCurveNat ... 1 < condEntPi4Nat ...` (i.e. `D₁ < D₂`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonMarkQD10"
+      }
+    ],
+    "statement": "theorem counterexample_numerical_inequalities : 0 < 4 / 5 * Real.log 3 + 7 / 12 * Real.log 2 - 589 / 1500 * Real.log 26 ∧\n  QatlibQuantumInformation.Papers.NonMarkQD10.condEntCurveNat (26 / 30) (1 / 30) (2 / 30) (5 / 30) (1 / 30) 1 <\n    QatlibQuantumInformation.Papers.NonMarkQD10.condEntPi4Nat (26 / 30) (1 / 30) (2 / 30) (5 / 30) (1 / 30)",
+    "statement_sha256": "b8d4b98da110787512f56a04507387d6b63360acb41a268d365fe2e921240455"
+  },
+  "QatlibQuantumInformation.Papers.NonMarkQD10.eofBits_pos_iff": {
+    "file": "QatlibQuantumInformation/Papers/NonMarkQD10/NonMarkovianDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.NonMarkQD10.NonMarkovianDynamics",
+    "note": "For any concurrence `0 ≤ C ≤ 1`, `eofBits C = 0` when `C = 0`, and `0 < eofBits C ↔ 0 < C`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "NonMarkQD10"
+      }
+    ],
+    "statement": "theorem eofBits_pos_iff : ∀ {C : ℝ},\n  0 ≤ C →\n    C ≤ 1 →\n      (0 < QatlibQuantumInformation.Papers.NonMarkQD10.eofBits C ↔ 0 < C) ∧\n        QatlibQuantumInformation.Papers.NonMarkQD10.eofBits 0 = 0",
+    "statement_sha256": "33d474c24cce99050a59303e2703aa78026604a2f69c249525918911b59991f5"
+  },
+  "QatlibQuantumInformation.Papers.NonMarkQD10.erratum_eq6_counterexample": {
+    "file": "QatlibQuantumInformation/Papers/NonMarkQD10/SymmetricXStateDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonMarkQD10.SymmetricXStateDiscord",
+    "note": "**Confirmed Erratum `e001` (Sec. II.A, Eq. (6) and p. 2 right col bottom)**:\nOn the valid symmetric X-state `counterexampleSymXState` (`a = 26/30, b = 1/30, d = 2/30,\nw = 5/30, z = 1/30`), there exists an interior projective-measurement angle `θ* ∈ (0, π/4)`\nwhose measurement `projMeasPOVM θ* 0` achieves strictly smaller conditional entropy than both\n`θ = 0` (`D₁`, Eq. (7)) and `θ = π/4` (`D₂`, Eq. (8)), proving:\n`D_bit counterexampleSymXState < min (paperD1 ...) (paperD2 ...)`.\nThis refutes both Eq. (6) (`D(ρ) = min {D₁, D₂}`) and p. 2's claim that the minimizing\ncritical points of `F(θ, φ)` are independent of the density matrix elements.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonMarkQD10"
+      }
+    ],
+    "statement": "theorem erratum_eq6_counterexample : ∃ θ,\n  0 < θ ∧\n    θ < Real.pi / 4 ∧\n      ∑ x,\n            ↑((QatlibQuantumInformation.Papers.DiscordUpper12.povmOutcomeProb\n                    QatlibQuantumInformation.Papers.NonMarkQD10.counterexampleSymXState\n                    (QatlibQuantumInformation.Papers.NonMarkQD10.projMeasPOVM θ 0))\n                  x) *\n              Sᵥₙ\n                (QatlibQuantumInformation.Papers.DiscordUpper12.postState\n                  QatlibQuantumInformation.Papers.NonMarkQD10.counterexampleSymXState\n                  (QatlibQuantumInformation.Papers.NonMarkQD10.projMeasPOVM θ 0) x) <\n          min\n            (QatlibQuantumInformation.Papers.NonMarkQD10.condEntCurveNat (26 / 30) (1 / 30) (2 / 30) (5 / 30) (1 / 30)\n              1)\n            (QatlibQuantumInformation.Papers.NonMarkQD10.condEntPi4Nat (26 / 30) (1 / 30) (2 / 30) (5 / 30) (1 / 30)) ∧\n        QatlibQuantumInformation.Papers.DiscordUpper12.D_bit\n            QatlibQuantumInformation.Papers.NonMarkQD10.counterexampleSymXState <\n          min\n            (QatlibQuantumInformation.Papers.NonMarkQD10.paperD1 (26 / 30) (1 / 30) (2 / 30) (5 / 30) (1 / 30)\n              QatlibQuantumInformation.Papers.NonMarkQD10.counterexampleSymXState._proof_1\n              QatlibQuantumInformation.Papers.NonMarkQD10.counterexampleSymXState._proof_2\n              QatlibQuantumInformation.Papers.NonMarkQD10.counterexampleSymXState._proof_3\n              QatlibQuantumInformation.Papers.NonMarkQD10.counterexampleSymXState._proof_4\n              QatlibQuantumInformation.Papers.NonMarkQD10.counterexampleSymXState._proof_5\n              QatlibQuantumInformation.Papers.NonMarkQD10.counterexampleSymXState._proof_6)\n            (QatlibQuantumInformation.Papers.NonMarkQD10.paperD2 (26 / 30) (1 / 30) (2 / 30) (5 / 30) (1 / 30)\n              QatlibQuantumInformation.Papers.NonMarkQD10.counterexampleSymXState._proof_1\n              QatlibQuantumInformation.Papers.NonMarkQD10.counterexampleSymXState._proof_2\n              QatlibQuantumInformation.Papers.NonMarkQD10.counterexampleSymXState._proof_3\n              QatlibQuantumInformation.Papers.NonMarkQD10.counterexampleSymXState._proof_4\n              QatlibQuantumInformation.Papers.NonMarkQD10.counterexampleSymXState._proof_5\n              QatlibQuantumInformation.Papers.NonMarkQD10.counterexampleSymXState._proof_6)",
+    "statement_sha256": "4ec4eed5af79ccda146f4dab454d370e66e2306a2bff22e09bd2a5d14489beff"
+  },
+  "QatlibQuantumInformation.Papers.NonMarkQD10.erratum_p4_esd_condition_inverted": {
+    "file": "QatlibQuantumInformation/Papers/NonMarkQD10/NonMarkovianDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.NonMarkQD10.NonMarkovianDynamics",
+    "note": "**Confirmed Erratum `e002` (Sec. III, p. 4 left col bottom)**:\nOn p. 4 left col bottom, the paper writes: *\"However, when `α² > 1/2` the behavior of the EoF\npresents two different features: (i) there is ESD...\"*, inverting the true ESD threshold\n`0 < α² < 1/2`. In fact, for EVERY `α` with `1/2 < α² < 1` (and concretely at `α = √3 / 2`,\n`α² = 3/4 > 1/2`), BOTH concurrence `C(t)` and EoF `E(t)` are strictly positive at every\n`t ≥ 0` with `c₁(t) ≠ 0`, so NO finite-time ESD dark interval exists anywhere in `α² > 1/2`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "NonMarkQD10"
+      }
+    ],
+    "statement": "theorem erratum_p4_esd_condition_inverted : (∀ (α γ₀ lam t : ℝ),\n    0 ≤ α →\n      1 / 2 < α ^ 2 →\n        α < 1 →\n          0 < lam →\n            lam < 2 * γ₀ →\n              0 ≤ t →\n                QatlibQuantumInformation.Papers.NonMarkQD10.jcAmp γ₀ lam t ≠ 0 →\n                  0 < QatlibQuantumInformation.Papers.NonMarkQD10.indepJCConcurrence α γ₀ lam t ∧\n                    0 <\n                      QatlibQuantumInformation.Papers.NonMarkQD10.eofBits\n                        (QatlibQuantumInformation.Papers.NonMarkQD10.indepJCConcurrence α γ₀ lam t)) ∧\n  ∀ (γ₀ lam t : ℝ),\n    0 < lam →\n      lam < 2 * γ₀ →\n        0 ≤ t →\n          QatlibQuantumInformation.Papers.NonMarkQD10.jcAmp γ₀ lam t ≠ 0 →\n            0 < QatlibQuantumInformation.Papers.NonMarkQD10.indepJCConcurrence (√3 / 2) γ₀ lam t ∧\n              0 <\n                QatlibQuantumInformation.Papers.NonMarkQD10.eofBits\n                  (QatlibQuantumInformation.Papers.NonMarkQD10.indepJCConcurrence (√3 / 2) γ₀ lam t)",
+    "statement_sha256": "c54a68f2def22b841a2f3f1e93076836142ec4b02ea9b8e56d7a277aa00740de"
+  },
+  "QatlibQuantumInformation.Papers.NonMarkQD10.hasDerivAt_jcAmp": {
+    "file": "QatlibQuantumInformation/Papers/NonMarkQD10/NonMarkovianDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.NonMarkQD10.NonMarkovianDynamics",
+    "note": "Exact first derivative of `c₁(t)`:\n`c₁'(t) = - (γ₀ λ / d) e^{-λ t / 2} sin(d t / 2)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "NonMarkQD10"
+      }
+    ],
+    "statement": "theorem hasDerivAt_jcAmp : ∀ {γ₀ lam : ℝ},\n  0 < lam →\n    lam < 2 * γ₀ →\n      ∀ (t : ℝ),\n        HasDerivAt (QatlibQuantumInformation.Papers.NonMarkQD10.jcAmp γ₀ lam)\n          (-(γ₀ * lam / QatlibQuantumInformation.Papers.NonMarkQD10.jcFreq γ₀ lam) * Real.exp (-lam * t / 2) *\n            Real.sin (QatlibQuantumInformation.Papers.NonMarkQD10.jcFreq γ₀ lam * t / 2))\n          t",
+    "statement_sha256": "1f281c25ac1a0179ecac2757e9131e2d0bb9c0bf373dc700cc5a651d47b53f6b"
+  },
+  "QatlibQuantumInformation.Papers.NonMarkQD10.indepJCConcurrence_eq": {
+    "file": "QatlibQuantumInformation/Papers/NonMarkQD10/NonMarkovianDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.NonMarkQD10.NonMarkovianDynamics",
+    "note": "theorem indepJCConcurrence_eq : ∀ {α γ₀ lam t : ℝ},\n  0 ≤ α →\n    α ≤ 1 →\n      0 < lam →\n        lam < 2 * γ₀ →\n          0 ≤ t →\n            have p := QatlibQuantumInformation.Papers.NonMarkQD10.jcProb γ₀ lam t;\n            QatlibQuantumInformation.Papers.NonMarkQD10.indepJCConcurrence α γ₀ lam t =\n              2 * max 0 (p * √(1 - α ^ 2) * (α - √(1 - α ^ 2) * (1 - p)))",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "NonMarkQD10"
+      }
+    ],
+    "statement": "theorem indepJCConcurrence_eq : ∀ {α γ₀ lam t : ℝ},\n  0 ≤ α →\n    α ≤ 1 →\n      0 < lam →\n        lam < 2 * γ₀ →\n          0 ≤ t →\n            have p := QatlibQuantumInformation.Papers.NonMarkQD10.jcProb γ₀ lam t;\n            QatlibQuantumInformation.Papers.NonMarkQD10.indepJCConcurrence α γ₀ lam t =\n              2 * max 0 (p * √(1 - α ^ 2) * (α - √(1 - α ^ 2) * (1 - p)))",
+    "statement_sha256": "c5f221288a0758134796da81901987b46fac230b259c9369e80cd552afce91e8"
+  },
+  "QatlibQuantumInformation.Papers.NonMarkQD10.indepJCConcurrence_mem_Icc": {
+    "file": "QatlibQuantumInformation/Papers/NonMarkQD10/NonMarkovianDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.NonMarkQD10.NonMarkovianDynamics",
+    "note": "theorem indepJCConcurrence_mem_Icc : ∀ {α γ₀ lam t : ℝ},\n  0 ≤ α →\n    α ≤ 1 →\n      0 < lam →\n        lam < 2 * γ₀ →\n          0 ≤ t →\n            0 ≤ QatlibQuantumInformation.Papers.NonMarkQD10.indepJCConcurrence α γ₀ lam t ∧\n              QatlibQuantumInformation.Papers.NonMarkQD10.indepJCConcurrence α γ₀ lam t ≤ 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "NonMarkQD10"
+      }
+    ],
+    "statement": "theorem indepJCConcurrence_mem_Icc : ∀ {α γ₀ lam t : ℝ},\n  0 ≤ α →\n    α ≤ 1 →\n      0 < lam →\n        lam < 2 * γ₀ →\n          0 ≤ t →\n            0 ≤ QatlibQuantumInformation.Papers.NonMarkQD10.indepJCConcurrence α γ₀ lam t ∧\n              QatlibQuantumInformation.Papers.NonMarkQD10.indepJCConcurrence α γ₀ lam t ≤ 1",
+    "statement_sha256": "0ec2fb66a935a42f630eb380431eaa943356a417c5c154891858a598ed5eee1b"
+  },
+  "QatlibQuantumInformation.Papers.NonMarkQD10.indepJCState_m_eq_channel": {
+    "file": "QatlibQuantumInformation/Papers/NonMarkQD10/NonMarkovianDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.NonMarkQD10.NonMarkovianDynamics",
+    "note": "Exact Kraus-channel correspondence: `indepJCState` equals the independent two-qubit\namplitude-damping channel `indepChannel (gadK 1 (1 - |c₁(t)|²))` applied to `|ψ⟩⟨ψ|`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "NonMarkQD10"
+      }
+    ],
+    "statement": "theorem indepJCState_m_eq_channel : ∀ {α γ₀ lam t : ℝ} (hα₀ : 0 ≤ α) (hα₁ : α ≤ 1) (hlam : 0 < lam) (h2γ : lam < 2 * γ₀) (ht : 0 ≤ t),\n  (QatlibQuantumInformation.Papers.NonMarkQD10.indepJCState α γ₀ lam t hα₀ hα₁ hlam h2γ ht).m =\n    QatlibQuantumInformation.Papers.DiscordRobust09.indepChannel\n      (QatlibQuantumInformation.Papers.DiscordRobust09.gadK 1\n        (1 - QatlibQuantumInformation.Papers.NonMarkQD10.jcProb γ₀ lam t))\n      (QatlibQuantumInformation.Papers.NonMarkQD10.eq12InitMat α)",
+    "statement_sha256": "c1889643ea49694069e21cd43dd1515efc6856cf3da2a4226924192b5133f6da"
+  },
+  "QatlibQuantumInformation.Papers.NonMarkQD10.indepJCState_m_eq_xState": {
+    "file": "QatlibQuantumInformation/Papers/NonMarkQD10/NonMarkovianDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.NonMarkQD10.NonMarkovianDynamics",
+    "note": "Explicit symmetric X-state matrix elements of `indepJCState` at time `t`:\n`a(t) = α² + (1 - α²)(1 - p)²`, `b(t) = (1 - α²) p (1 - p)`, `d(t) = (1 - α²) p²`,\n`w(t) = α √(1 - α²) p`, `z(t) = 0`, where `p = |c₁(t)|²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "NonMarkQD10"
+      }
+    ],
+    "statement": "theorem indepJCState_m_eq_xState : ∀ {α γ₀ lam t : ℝ} (hα₀ : 0 ≤ α) (hα₁ : α ≤ 1) (hlam : 0 < lam) (h2γ : lam < 2 * γ₀) (ht : 0 ≤ t),\n  have p := QatlibQuantumInformation.Papers.NonMarkQD10.jcProb γ₀ lam t;\n  (QatlibQuantumInformation.Papers.NonMarkQD10.indepJCState α γ₀ lam t hα₀ hα₁ hlam h2γ ht).m =\n    QatlibQuantumInformation.Papers.DiscordRobust09.xStateMat (α ^ 2 + (1 - α ^ 2) * (1 - p) ^ 2)\n      ((1 - α ^ 2) * p * (1 - p)) ((1 - α ^ 2) * p * (1 - p)) ((1 - α ^ 2) * p ^ 2) (α * √(1 - α ^ 2) * p) 0",
+    "statement_sha256": "95493e35b0cd4152b0b5251c02e09f367974cb2d68f2832b966736caeb78043c"
+  },
+  "QatlibQuantumInformation.Papers.NonMarkQD10.indepJC_discord_immune_to_esd": {
+    "file": "QatlibQuantumInformation/Papers/NonMarkQD10/NonMarkovianDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.NonMarkQD10.NonMarkovianDynamics",
+    "note": "**Discord immunity to entanglement sudden death (`c003`, Sec. III, Fig. 2)**:\nFor EVERY `0 < α < 1` and EVERY `t ≥ 0` with `c₁(t) ≠ 0` — **including EVERY point `t ≠ t_n`\nstrictly inside every finite-time ESD dark interval `(t_n - δ, t_n + δ)` when `0 < α² < 1/2`!** —\nthe evolved state `indepJCState α γ₀ lam t` remains strictly non-classical-quantum:\nno local rank-one projective basis measurement on subsystem `B` leaves `ρ(t)` invariant, every\nsuch measurement incurs strictly positive relative-entropy disturbance `0 < D(ρ ‖ Π_U(ρ))`,\nand `0 < I(A:B)`. In particular, in the ESD regime `0 < α² < 1/2`, there exist finite times\n`t > 0` where entanglement has undergone sudden death (`C(t) = 0, E(t) = 0`) while quantum\ncorrelations remain strictly non-classical!",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "NonMarkQD10"
+      }
+    ],
+    "statement": "theorem indepJC_discord_immune_to_esd : (∀ (α γ₀ lam t : ℝ) (hα₀ : 0 < α) (hα₁ : α < 1) (hlam : 0 < lam) (h2γ : lam < 2 * γ₀) (ht : 0 ≤ t),\n    QatlibQuantumInformation.Papers.NonMarkQD10.jcAmp γ₀ lam t ≠ 0 →\n      have ρ := QatlibQuantumInformation.Papers.NonMarkQD10.indepJCState α γ₀ lam t ⋯ ⋯ hlam h2γ ht;\n      (∀ (U : ↥𝐔[Fin 2]), QatlibQuantumInformation.Papers.QWalkMIDQD11.dephaseRightBasis ρ U ≠ ρ) ∧\n        (∀ (U : ↥𝐔[Fin 2]), 0 < 𝐃(ρ‖QatlibQuantumInformation.Papers.QWalkMIDQD11.dephaseRightBasis ρ U)) ∧\n          0 < qMutualInfo ρ) ∧\n  ∀ (α γ₀ lam : ℝ) (n : ℤ) (hα₀ : 0 < α) (hα_lt : α ^ 2 < 1 / 2) (hlam : 0 < lam) (h2γ : lam < 2 * γ₀),\n    1 ≤ n →\n      ∃ t,\n        ∃ (ht : 0 ≤ t),\n          QatlibQuantumInformation.Papers.NonMarkQD10.indepJCConcurrence α γ₀ lam t = 0 ∧\n            QatlibQuantumInformation.Papers.NonMarkQD10.eofBits\n                  (QatlibQuantumInformation.Papers.NonMarkQD10.indepJCConcurrence α γ₀ lam t) =\n                0 ∧\n              have ρ := QatlibQuantumInformation.Papers.NonMarkQD10.indepJCState α γ₀ lam t ⋯ ⋯ hlam h2γ ht;\n              (∀ (U : ↥𝐔[Fin 2]), QatlibQuantumInformation.Papers.QWalkMIDQD11.dephaseRightBasis ρ U ≠ ρ) ∧\n                (∀ (U : ↥𝐔[Fin 2]), 0 < 𝐃(ρ‖QatlibQuantumInformation.Papers.QWalkMIDQD11.dephaseRightBasis ρ U)) ∧\n                  0 < qMutualInfo ρ",
+    "statement_sha256": "1002aaddfb788404adfb084ad56ff6650f86d24acc3e0aa6d3a6ba6b759bd0c5"
+  },
+  "QatlibQuantumInformation.Papers.NonMarkQD10.indepJC_esd_and_revival_of_alpha_sq_lt_half": {
+    "file": "QatlibQuantumInformation/Papers/NonMarkQD10/NonMarkovianDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.NonMarkQD10.NonMarkovianDynamics",
+    "note": "**Repaired ESD + Revivals Theorem (`s002`, `0 < α² < 1/2`)**:\nIn the true ESD regime `0 < α` with `α² < 1/2` (matching Fig. 2(a) `α² = 1/10` and Fig. 2(b)\n`α² = 1/3`), defining the threshold `p_crit = 1 - α / √(1 - α²) ∈ (0, 1)`:\n1. For all `t ≥ 0`: `C(t) = 0 ∧ E(t) = 0 ↔ |c₁(t)|² ≤ p_crit`, and\n   `0 < C(t) ∧ 0 < E(t) ↔ p_crit < |c₁(t)|²`.\n2. Around EVERY discrete zero `t_n` (`n ≥ 1`), there exists `δ > 0` with `0 < t_n - δ` such\n   that `C(t) = 0` and `E(t) = 0` on the entire non-empty open dark interval `(t_n - δ, t_n + δ)`\n   (finite-time entanglement sudden death).\n3. Whenever `p_crit < exp(-2 π λ / d)` (sufficiently strong non-Markovian coupling), at the\n   first post-zero revival peak `t_rev = 2 π / d > t_1`, entanglement strictly revives:\n   `0 < C(t_rev)` and `0 < E(t_rev)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "NonMarkQD10",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem indepJC_esd_and_revival_of_alpha_sq_lt_half : ∀ {α γ₀ lam : ℝ},\n  0 < α →\n    α ^ 2 < 1 / 2 →\n      0 < lam →\n        lam < 2 * γ₀ →\n          have p_crit := 1 - α / √(1 - α ^ 2);\n          0 < p_crit ∧\n            p_crit < 1 ∧\n              (∀ (t : ℝ),\n                  0 ≤ t →\n                    (QatlibQuantumInformation.Papers.NonMarkQD10.indepJCConcurrence α γ₀ lam t = 0 ∧\n                          QatlibQuantumInformation.Papers.NonMarkQD10.eofBits\n                              (QatlibQuantumInformation.Papers.NonMarkQD10.indepJCConcurrence α γ₀ lam t) =\n                            0 ↔\n                        QatlibQuantumInformation.Papers.NonMarkQD10.jcProb γ₀ lam t ≤ p_crit) ∧\n                      (0 < QatlibQuantumInformation.Papers.NonMarkQD10.indepJCConcurrence α γ₀ lam t ∧\n                          0 <\n                            QatlibQuantumInformation.Papers.NonMarkQD10.eofBits\n                              (QatlibQuantumInformation.Papers.NonMarkQD10.indepJCConcurrence α γ₀ lam t) ↔\n                        p_crit < QatlibQuantumInformation.Papers.NonMarkQD10.jcProb γ₀ lam t)) ∧\n                (∀ (n : ℤ),\n                    1 ≤ n →\n                      ∃ δ,\n                        0 < δ ∧\n                          0 < QatlibQuantumInformation.Papers.NonMarkQD10.jcZeroTime γ₀ lam n - δ ∧\n                            ∀ (t : ℝ),\n                              QatlibQuantumInformation.Papers.NonMarkQD10.jcZeroTime γ₀ lam n - δ < t →\n                                t < QatlibQuantumInformation.Papers.NonMarkQD10.jcZeroTime γ₀ lam n + δ →\n                                  QatlibQuantumInformation.Papers.NonMarkQD10.indepJCConcurrence α γ₀ lam t = 0 ∧\n                                    QatlibQuantumInformation.Papers.NonMarkQD10.eofBits\n                                        (QatlibQuantumInformation.Papers.NonMarkQD10.indepJCConcurrence α γ₀ lam t) =\n                                      0) ∧\n                  (p_crit < Real.exp (-2 * Real.pi * lam / QatlibQuantumInformation.Papers.NonMarkQD10.jcFreq γ₀ lam) →\n                    QatlibQuantumInformation.Papers.NonMarkQD10.jcZeroTime γ₀ lam 1 <\n                        2 * Real.pi / QatlibQuantumInformation.Papers.NonMarkQD10.jcFreq γ₀ lam ∧\n                      0 <\n                          QatlibQuantumInformation.Papers.NonMarkQD10.indepJCConcurrence α γ₀ lam\n                            (2 * Real.pi / QatlibQuantumInformation.Papers.NonMarkQD10.jcFreq γ₀ lam) ∧\n                        0 <\n                          QatlibQuantumInformation.Papers.NonMarkQD10.eofBits\n                            (QatlibQuantumInformation.Papers.NonMarkQD10.indepJCConcurrence α γ₀ lam\n                              (2 * Real.pi / QatlibQuantumInformation.Papers.NonMarkQD10.jcFreq γ₀ lam)))",
+    "statement_sha256": "aef01d3b8e579762e2fcc100a9549999bf3d87a4f8bf03905ed43fd0aae615aa"
+  },
+  "QatlibQuantumInformation.Papers.NonMarkQD10.indepJC_no_esd_of_alpha_sq_ge_half": {
+    "file": "QatlibQuantumInformation/Papers/NonMarkQD10/NonMarkovianDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.NonMarkQD10.NonMarkovianDynamics",
+    "note": "**No-ESD theorem for `α² ≥ 1/2`** (`α < 1`): whenever `α² ≥ 1/2` (which includes the entire\nrange `α² > 1/2`!), both concurrence `C(t)` and EoF `E(t)` are strictly positive at EVERY time\n`t ≥ 0` where `c₁(t) ≠ 0`, and vanish ONLY at the isolated discrete zeros `t_n`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "NonMarkQD10"
+      }
+    ],
+    "statement": "theorem indepJC_no_esd_of_alpha_sq_ge_half : ∀ {α γ₀ lam t : ℝ},\n  1 / 2 ≤ α ^ 2 →\n    α < 1 →\n      0 ≤ α →\n        0 < lam →\n          lam < 2 * γ₀ →\n            0 ≤ t →\n              (0 < QatlibQuantumInformation.Papers.NonMarkQD10.indepJCConcurrence α γ₀ lam t ↔\n                  QatlibQuantumInformation.Papers.NonMarkQD10.jcAmp γ₀ lam t ≠ 0) ∧\n                (0 <\n                    QatlibQuantumInformation.Papers.NonMarkQD10.eofBits\n                      (QatlibQuantumInformation.Papers.NonMarkQD10.indepJCConcurrence α γ₀ lam t) ↔\n                  QatlibQuantumInformation.Papers.NonMarkQD10.jcAmp γ₀ lam t ≠ 0)",
+    "statement_sha256": "4cdb7986e7d762ea80cb1bde41fc222c4bddd2ed44b2741aba6e110fb626388d"
+  },
+  "QatlibQuantumInformation.Papers.NonMarkQD10.indepJC_zero_discord_at_zeros_and_ground": {
+    "file": "QatlibQuantumInformation/Papers/NonMarkQD10/NonMarkovianDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.NonMarkQD10.NonMarkovianDynamics",
+    "note": "Exact collapse to the pure ground state `|00⟩⟨00|` at every discrete zero `t_n` (`n ≥ 1`),\nand for the ground initial state `α = 1` at all `t ≥ 0`: quantum mutual information, quantum\ndiscord, concurrence, and EoF all vanish identically.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "NonMarkQD10"
+      }
+    ],
+    "statement": "theorem indepJC_zero_discord_at_zeros_and_ground : (∀ (α γ₀ lam : ℝ) (n : ℤ) (hα₀ : 0 ≤ α) (hα₁ : α ≤ 1) (hlam : 0 < lam) (h2γ : lam < 2 * γ₀) (hn : 1 ≤ n),\n    let t := QatlibQuantumInformation.Papers.NonMarkQD10.jcZeroTime γ₀ lam n;\n    have ht := ⋯;\n    have ρ := QatlibQuantumInformation.Papers.NonMarkQD10.indepJCState α γ₀ lam t hα₀ hα₁ hlam h2γ ht;\n    qMutualInfo ρ = 0 ∧\n      QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord ρ = 0 ∧\n        QatlibQuantumInformation.Papers.NonMarkQD10.indepJCConcurrence α γ₀ lam t = 0 ∧\n          QatlibQuantumInformation.Papers.NonMarkQD10.eofBits\n              (QatlibQuantumInformation.Papers.NonMarkQD10.indepJCConcurrence α γ₀ lam t) =\n            0) ∧\n  ∀ (γ₀ lam t : ℝ) (hlam : 0 < lam) (h2γ : lam < 2 * γ₀) (ht : 0 ≤ t),\n    have ρ :=\n      QatlibQuantumInformation.Papers.NonMarkQD10.indepJCState 1 γ₀ lam t\n        QatlibQuantumInformation.Papers.NonMarkQD10.indepJCState._proof_1\n        QatlibQuantumInformation.Papers.NonMarkQD10.indepJCState._proof_2 hlam h2γ ht;\n    qMutualInfo ρ = 0 ∧\n      QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord ρ = 0 ∧\n        QatlibQuantumInformation.Papers.NonMarkQD10.indepJCConcurrence 1 γ₀ lam t = 0 ∧\n          QatlibQuantumInformation.Papers.NonMarkQD10.eofBits\n              (QatlibQuantumInformation.Papers.NonMarkQD10.indepJCConcurrence 1 γ₀ lam t) =\n            0",
+    "statement_sha256": "0168f655653412ad0a8cb1ed777b853bc5f9d44b0817fc469939138680b97fd8"
+  },
+  "QatlibQuantumInformation.Papers.NonMarkQD10.jcAmp_eq_sin_phase": {
+    "file": "QatlibQuantumInformation/Papers/NonMarkQD10/NonMarkovianDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.NonMarkQD10.NonMarkovianDynamics",
+    "note": "Sine phase identity for `c₁(t)`:\n`c₁(t) = e^{-λ t / 2} (λ / (d cos φ₀)) sin(d t / 2 + φ₀)` where `φ₀ = arctan(d / λ)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "NonMarkQD10"
+      }
+    ],
+    "statement": "theorem jcAmp_eq_sin_phase : ∀ {γ₀ lam : ℝ},\n  0 < lam →\n    lam < 2 * γ₀ →\n      ∀ (t : ℝ),\n        have d := QatlibQuantumInformation.Papers.NonMarkQD10.jcFreq γ₀ lam;\n        have φ₀ := Real.arctan (d / lam);\n        QatlibQuantumInformation.Papers.NonMarkQD10.jcAmp γ₀ lam t =\n          Real.exp (-lam * t / 2) * (lam / (d * Real.cos φ₀)) * Real.sin (d * t / 2 + φ₀)",
+    "statement_sha256": "05bba979aba841577a2aba2bf4f907f468fed73fd030c447c5a57faf902611ed"
+  },
+  "QatlibQuantumInformation.Papers.NonMarkQD10.jcAmp_eq_zero_iff": {
+    "file": "QatlibQuantumInformation/Papers/NonMarkQD10/NonMarkovianDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.NonMarkQD10.NonMarkovianDynamics",
+    "note": "Exact discrete-zero characterization (Sec. III, p. 4):\n`c₁(t) = 0 ↔ ∃ n : ℤ, t = (2 / d) [n π - arctan(d / λ)]`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "NonMarkQD10"
+      }
+    ],
+    "statement": "theorem jcAmp_eq_zero_iff : ∀ {γ₀ lam : ℝ},\n  0 < lam →\n    lam < 2 * γ₀ →\n      ∀ (t : ℝ),\n        QatlibQuantumInformation.Papers.NonMarkQD10.jcAmp γ₀ lam t = 0 ↔\n          ∃ n, t = QatlibQuantumInformation.Papers.NonMarkQD10.jcZeroTime γ₀ lam n",
+    "statement_sha256": "ecf8ff61590cfba966d4acbc15539247dc03b6fc746aa1d826564e189021ae14"
+  },
+  "QatlibQuantumInformation.Papers.NonMarkQD10.jcAmp_zero": {
+    "file": "QatlibQuantumInformation/Papers/NonMarkQD10/NonMarkovianDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.NonMarkQD10.NonMarkovianDynamics",
+    "note": "theorem jcAmp_zero : ∀ (γ₀ lam : ℝ), QatlibQuantumInformation.Papers.NonMarkQD10.jcAmp γ₀ lam 0 = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "NonMarkQD10"
+      }
+    ],
+    "statement": "theorem jcAmp_zero : ∀ (γ₀ lam : ℝ), QatlibQuantumInformation.Papers.NonMarkQD10.jcAmp γ₀ lam 0 = 1",
+    "statement_sha256": "d1e9da3460dba637df3dc5a8df33ebcec244a7b9870787a9806501d0d57fcc59"
+  },
+  "QatlibQuantumInformation.Papers.NonMarkQD10.jcFreq_pos": {
+    "file": "QatlibQuantumInformation/Papers/NonMarkQD10/NonMarkovianDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.NonMarkQD10.NonMarkovianDynamics",
+    "note": "theorem jcFreq_pos : ∀ {γ₀ lam : ℝ}, 0 < lam → lam < 2 * γ₀ → 0 < QatlibQuantumInformation.Papers.NonMarkQD10.jcFreq γ₀ lam",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "NonMarkQD10"
+      }
+    ],
+    "statement": "theorem jcFreq_pos : ∀ {γ₀ lam : ℝ}, 0 < lam → lam < 2 * γ₀ → 0 < QatlibQuantumInformation.Papers.NonMarkQD10.jcFreq γ₀ lam",
+    "statement_sha256": "1f2c6e32dc54398654692d83cc7fe4a2aab8189aebc02848b6776309f0131118"
+  },
+  "QatlibQuantumInformation.Papers.NonMarkQD10.jcFreq_sq": {
+    "file": "QatlibQuantumInformation/Papers/NonMarkQD10/NonMarkovianDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.NonMarkQD10.NonMarkovianDynamics",
+    "note": "theorem jcFreq_sq : ∀ {γ₀ lam : ℝ},\n  0 < lam → lam < 2 * γ₀ → QatlibQuantumInformation.Papers.NonMarkQD10.jcFreq γ₀ lam ^ 2 = 2 * γ₀ * lam - lam ^ 2",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "NonMarkQD10"
+      }
+    ],
+    "statement": "theorem jcFreq_sq : ∀ {γ₀ lam : ℝ},\n  0 < lam → lam < 2 * γ₀ → QatlibQuantumInformation.Papers.NonMarkQD10.jcFreq γ₀ lam ^ 2 = 2 * γ₀ * lam - lam ^ 2",
+    "statement_sha256": "339339c30091c0897eae6964b9679e3eb81edb17479076a9ab8048e19f445da4"
+  },
+  "QatlibQuantumInformation.Papers.NonMarkQD10.jcProb_mem_Icc": {
+    "file": "QatlibQuantumInformation/Papers/NonMarkQD10/NonMarkovianDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.NonMarkQD10.NonMarkovianDynamics",
+    "note": "Lyapunov energy bound: in the non-Markovian strong-coupling regime `2 γ₀ > λ > 0`,\n`0 ≤ |c₁(t)|² ≤ 1` for every `t ≥ 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "NonMarkQD10"
+      }
+    ],
+    "statement": "theorem jcProb_mem_Icc : ∀ {γ₀ lam t : ℝ},\n  0 < lam →\n    lam < 2 * γ₀ →\n      0 ≤ t →\n        0 ≤ QatlibQuantumInformation.Papers.NonMarkQD10.jcProb γ₀ lam t ∧\n          QatlibQuantumInformation.Papers.NonMarkQD10.jcProb γ₀ lam t ≤ 1",
+    "statement_sha256": "242b3e257602d7377db17087c69b16c3ee0416393fc4733ef4d01c2399ccca64"
+  },
+  "QatlibQuantumInformation.Papers.NonMarkQD10.jcZeroTime_pos_and_step": {
+    "file": "QatlibQuantumInformation/Papers/NonMarkQD10/NonMarkovianDynamics.lean",
+    "module": "QatlibQuantumInformation.Papers.NonMarkQD10.NonMarkovianDynamics",
+    "note": "Every zero time `t_n` with `n ≥ 1` is strictly positive, and consecutive zero times\nincrease by the half-period `2 π / d`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "NonMarkQD10"
+      }
+    ],
+    "statement": "theorem jcZeroTime_pos_and_step : ∀ {γ₀ lam : ℝ},\n  0 < lam →\n    lam < 2 * γ₀ →\n      (∀ (n : ℤ), 1 ≤ n → 0 < QatlibQuantumInformation.Papers.NonMarkQD10.jcZeroTime γ₀ lam n) ∧\n        ∀ (n : ℤ),\n          QatlibQuantumInformation.Papers.NonMarkQD10.jcZeroTime γ₀ lam (n + 1) =\n            QatlibQuantumInformation.Papers.NonMarkQD10.jcZeroTime γ₀ lam n +\n              2 * Real.pi / QatlibQuantumInformation.Papers.NonMarkQD10.jcFreq γ₀ lam",
+    "statement_sha256": "d5821c651a1c5eef481a815d191882fe2c390214522e3e6dce6659a611bae401"
+  },
+  "QatlibQuantumInformation.Papers.NonMarkQD10.symXState_bellDiag_eq_min_D1_D2": {
+    "file": "QatlibQuantumInformation/Papers/NonMarkQD10/SymmetricXStateDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonMarkQD10.SymmetricXStateDiscord",
+    "note": "**Exactness on the Bell-diagonal subclass `a = d` (`s001`)**:\nWhen `a = d`, the symmetric X-state Eq. (2) is Bell-diagonal and Eq. (6)\n`D_bit ρ = min(D₁, D₂)` holds with exact equality.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "NonMarkQD10",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem symXState_bellDiag_eq_min_D1_D2 : ∀ (a b w z : ℝ) (ha : 0 ≤ a) (hb : 0 ≤ b) (htr : a + 2 * b + a = 1) (hw : w ^ 2 ≤ a * a) (hz : z ^ 2 ≤ b * b),\n  QatlibQuantumInformation.Papers.DiscordUpper12.D_bit\n      (QatlibQuantumInformation.Papers.NonMarkQD10.symXState a b a w z ha hb ha htr hw hz) =\n    min (QatlibQuantumInformation.Papers.NonMarkQD10.paperD1 a b a w z ha hb ha htr hw hz)\n      (QatlibQuantumInformation.Papers.NonMarkQD10.paperD2 a b a w z ha hb ha htr hw hz)",
+    "statement_sha256": "9760477249c85dc41b5e6e28522f311b48158cd4031140bd7a74fd6867252a91"
+  },
+  "QatlibQuantumInformation.Papers.NonMarkQD10.symXState_m": {
+    "file": "QatlibQuantumInformation/Papers/NonMarkQD10/SymmetricXStateDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonMarkQD10.SymmetricXStateDiscord",
+    "note": "theorem symXState_m : ∀ (a b d w z : ℝ) (ha : 0 ≤ a) (hb : 0 ≤ b) (hd : 0 ≤ d) (htr : a + 2 * b + d = 1) (hw : w ^ 2 ≤ a * d)\n  (hz : z ^ 2 ≤ b * b),\n  (QatlibQuantumInformation.Papers.NonMarkQD10.symXState a b d w z ha hb hd htr hw hz).m =\n    QatlibQuantumInformation.Papers.DiscordRobust09.xStateMat a b b d w z",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonMarkQD10"
+      }
+    ],
+    "statement": "theorem symXState_m : ∀ (a b d w z : ℝ) (ha : 0 ≤ a) (hb : 0 ≤ b) (hd : 0 ≤ d) (htr : a + 2 * b + d = 1) (hw : w ^ 2 ≤ a * d)\n  (hz : z ^ 2 ≤ b * b),\n  (QatlibQuantumInformation.Papers.NonMarkQD10.symXState a b d w z ha hb hd htr hw hz).m =\n    QatlibQuantumInformation.Papers.DiscordRobust09.xStateMat a b b d w z",
+    "statement_sha256": "edb1ff08aa6a9018a440b94a7bd6ab0165b238fb4a57f6d61a52d5fd7f9d9745"
+  },
+  "QatlibQuantumInformation.Papers.NonMarkQD10.symXState_marginals_eq": {
+    "file": "QatlibQuantumInformation/Papers/NonMarkQD10/SymmetricXStateDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonMarkQD10.SymmetricXStateDiscord",
+    "note": "Reduced states of a symmetric X-state Eq. (2) are equal and diagonal:\n`ρ^A = ρ^B = diag(a + b, b + d)` (hence `S(ρ^A) = S(ρ^B)`, p. 2 right col).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonMarkQD10"
+      }
+    ],
+    "statement": "theorem symXState_marginals_eq : ∀ (a b d w z : ℝ) (ha : 0 ≤ a) (hb : 0 ≤ b) (hd : 0 ≤ d) (htr : a + 2 * b + d = 1) (hw : w ^ 2 ≤ a * d)\n  (hz : z ^ 2 ≤ b * b),\n  have ρ := QatlibQuantumInformation.Papers.NonMarkQD10.symXState a b d w z ha hb hd htr hw hz;\n  ρ.traceRight = ρ.traceLeft ∧\n    ρ.traceRight.m = ![![↑(a + b), 0], ![0, ↑(b + d)]] ∧\n      Sᵥₙ ρ.traceRight = QatlibQuantumInformation.Papers.DiscordRobust09.binEntNat (a + b)",
+    "statement_sha256": "26687d6e82e413212d557101eede2a5b1a3dddc979eed2b4c74d887eca87cfbd"
+  },
+  "QatlibQuantumInformation.Papers.NonMarkQD10.symXState_projMeas_phi0_condEnt": {
+    "file": "QatlibQuantumInformation/Papers/NonMarkQD10/SymmetricXStateDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonMarkQD10.SymmetricXStateDiscord",
+    "note": "Exact evaluation of `povmHolevo` for `symXState a b d w z` under the real-plane\nprojective measurement `projMeasPOVM θ 0` (`φ = 0`, `k = cos(2θ)`):\n`∑ x, p_x S(ρ_{A|x}) = condEntCurveNat a b d w z (Real.cos (2 * θ))`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonMarkQD10"
+      }
+    ],
+    "statement": "theorem symXState_projMeas_phi0_condEnt : ∀ (a b d w z θ : ℝ) (ha : 0 ≤ a) (hb : 0 ≤ b) (hd : 0 ≤ d) (htr : a + 2 * b + d = 1) (hw : w ^ 2 ≤ a * d)\n  (hz : z ^ 2 ≤ b * b),\n  have ρ := QatlibQuantumInformation.Papers.NonMarkQD10.symXState a b d w z ha hb hd htr hw hz;\n  have Λ := QatlibQuantumInformation.Papers.NonMarkQD10.projMeasPOVM θ 0;\n  ∑ x,\n      ↑((QatlibQuantumInformation.Papers.DiscordUpper12.povmOutcomeProb ρ Λ) x) *\n        Sᵥₙ (QatlibQuantumInformation.Papers.DiscordUpper12.postState ρ Λ x) =\n    QatlibQuantumInformation.Papers.NonMarkQD10.condEntCurveNat a b d w z (Real.cos (2 * θ))",
+    "statement_sha256": "8d3ebb59fcbf7da8eabf9455dcb32031ad492aef3e3b671e1a6d10f529f9c228"
+  },
+  "QatlibQuantumInformation.Papers.NonMarkQD10.symXState_projMeas_pi4_condEnt_exists": {
+    "file": "QatlibQuantumInformation/Papers/NonMarkQD10/SymmetricXStateDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonMarkQD10.SymmetricXStateDiscord",
+    "note": "Exact evaluation at `θ = π/4, φ = π/2` (where `w` and `z` combine with opposite sign `w - z`),\ngiving `condEntPi4Nat` whenever `w * z ≤ 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonMarkQD10"
+      }
+    ],
+    "statement": "theorem symXState_projMeas_pi4_condEnt_exists : ∀ (a b d w z : ℝ) (ha : 0 ≤ a) (hb : 0 ≤ b) (hd : 0 ≤ d) (htr : a + 2 * b + d = 1) (hw : w ^ 2 ≤ a * d)\n  (hz : z ^ 2 ≤ b * b),\n  have ρ := QatlibQuantumInformation.Papers.NonMarkQD10.symXState a b d w z ha hb hd htr hw hz;\n  ∃ φ,\n    ∑ x,\n        ↑((QatlibQuantumInformation.Papers.DiscordUpper12.povmOutcomeProb ρ\n                (QatlibQuantumInformation.Papers.NonMarkQD10.projMeasPOVM (Real.pi / 4) φ))\n              x) *\n          Sᵥₙ\n            (QatlibQuantumInformation.Papers.DiscordUpper12.postState ρ\n              (QatlibQuantumInformation.Papers.NonMarkQD10.projMeasPOVM (Real.pi / 4) φ) x) =\n      QatlibQuantumInformation.Papers.NonMarkQD10.condEntPi4Nat a b d w z",
+    "statement_sha256": "f53bcc5f250a8bb607488d22b8019c02c5cb294f8cf473985971cf4455f1d97f"
+  },
+  "QatlibQuantumInformation.Papers.NonMarkQD10.symXState_quantumDiscord_le_min_D1_D2": {
+    "file": "QatlibQuantumInformation/Papers/NonMarkQD10/SymmetricXStateDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.NonMarkQD10.SymmetricXStateDiscord",
+    "note": "**Universal upper bound (`D_bit ≤ min(D₁, D₂)`)** for every valid symmetric X-state Eq. (2):\nboth `D₁` (Eq. (7)) and `D₂` (Eq. (8)) are always upper bounds on the true quantum discord\n`DiscordUpper12.D_bit` (and even on the projective-measurement discord).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "NonMarkQD10"
+      }
+    ],
+    "statement": "theorem symXState_quantumDiscord_le_min_D1_D2 : ∀ (a b d w z : ℝ) (ha : 0 ≤ a) (hb : 0 ≤ b) (hd : 0 ≤ d) (htr : a + 2 * b + d = 1) (hw : w ^ 2 ≤ a * d)\n  (hz : z ^ 2 ≤ b * b),\n  QatlibQuantumInformation.Papers.DiscordUpper12.D_bit\n      (QatlibQuantumInformation.Papers.NonMarkQD10.symXState a b d w z ha hb hd htr hw hz) ≤\n    min (QatlibQuantumInformation.Papers.NonMarkQD10.paperD1 a b d w z ha hb hd htr hw hz)\n      (QatlibQuantumInformation.Papers.NonMarkQD10.paperD2 a b d w z ha hb hd htr hw hz)",
+    "statement_sha256": "5424b7258dd463cc3d68259f093c001a16e78cf72c14b91fdee1990f4e0cc19c"
+  },
   "QatlibQuantumInformation.Papers.NonclassUR22.aggregate_exp_gen": {
     "file": "QatlibQuantumInformation/Papers/NonclassUR22/NonclassUR.lean",
     "module": "QatlibQuantumInformation.Papers.NonclassUR22.NonclassUR",

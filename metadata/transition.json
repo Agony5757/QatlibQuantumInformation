@@ -1,6 +1,6 @@
 {
-  "base_metadata_commit": "d30b39f41b832c508cc7734fa4da0e44b4934e46",
-  "candidate_library_commit": "9c237b1cf26014c32355c3bcb3a24d0b915d82d0",
+  "base_metadata_commit": "b35d1bb9c820f92133b2bfb24f15447222938103",
+  "candidate_library_commit": "5806845a4692d3a43d60c61c052ca39de418696b",
   "retained_papers": {
     "AccelMultiEUR20": "25b7f3846f0a2423a4646997ac1c50814bb5d38025159eeb0cd8f0cb8e5dac4b",
     "AllButOneEUR11": "b6f9da3b32eeae8fb54b1d1b44531fcee7bda08f69b2d02980c7d5835aa59e81",
@@ -71,6 +71,7 @@
     "SumUncertWeak26": "895f7597a78e3bf968fa65092e948de8c65ac2985c969a9ae8127caa7dac2694",
     "SuperDiscord23": "83a23ab47b8bbcc0a6429e0c54a12e7e280ff49263307cd490b58ed900f239f4",
     "SuperUnsteer23": "ac2ce8400af5d765149abb3c01b9a2364423b5c820a84914d94366da6d7979f8",
+    "TeleportQD15": "fbf2b4a75c5eb2de0354483fd4eb861d46312d0591f418e565cb45ff19b56946",
     "ThermoFlowUR24": "c3cfec1b31655c8268ae7fa90bd3eb30c58c088a4e1320c1038f1c2add29bab7",
     "ThermoQFI25": "15213738cdd3408495c78607f868e67360e165c79c58681217effac6e317698a",
     "TightSkewUR20": "2684475f514835cadb9e08f44d8d80f7d283295900443ab05ae05ab33bd47018",

@@ -965,6 +965,28 @@
     "title": "Measurement Incompatibility Based In-equivalence Between Bell and Network Nonlocality",
     "year": "2025"
   },
+  "NonMarkQD10": {
+    "arxiv_id": "0911.1096",
+    "authors": [
+      "F. F. Fanchini",
+      "T. Werlang",
+      "C. A. Brasil",
+      "L. G. E. Arruda",
+      "A. O. Caldeira"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "doi": "10.1103/PhysRevA.81.052107",
+    "file": "metadata/papers/NonMarkQD10.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.NonMarkQD10.NonMarkovianDynamics",
+      "QatlibQuantumInformation.Papers.NonMarkQD10.SymmetricXStateDiscord"
+    ],
+    "supplemental_results": 2,
+    "theorems": 29,
+    "title": "Non-Markovian dynamics of quantum discord",
+    "year": "2010"
+  },
   "NonclassUR22": {
     "arxiv_id": "2207.11779",
     "authors": [

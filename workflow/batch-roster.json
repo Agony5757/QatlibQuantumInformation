@@ -1790,6 +1790,29 @@
       "locators": "Sec. I–II, Eqs. (1)–(26), Theorem 1, Proof 1; Sec. III, Eqs. (27)–(29), Fig. 2",
       "target": "在 Qatlib 真实 MState 与 S_vn 上完整形式化 Eq. (1) 条件测量多体量子失谐、Theorem 1 三类模 4 周期公式 (c001，评 A)、N 比特局域相位翻转通道及 Eq. (28) (c002，评 A)、偶比特冻结量子失谐与 N=4 Fig. 2 转折点认证 (c004，评 A)；并对 c003 独立证实两条勘误 e001（三比特 Fig. 2 初始态 (4/5,2/5,1/2) 违反半正定，c1^2+c2^2+c3^2=21/20>1）与 e002（无条件 D'(p)<0 在单轴态上恒零失效且第 7 页核心不等式缺证），另行给出缺失不等式及修复版奇比特严格递减与无冻结二分定理 (s002)。"
     },
-    "TeleportQD15"
+    "TeleportQD15",
+    {
+      "field_ordinal": 10,
+      "batch": 15,
+      "field_name": "量子失谐及超越纠缠的关联",
+      "paper_id": "NonMarkQD10",
+      "arxiv_id": "0911.1096",
+      "source_version": "0911.1096v4",
+      "source_url": "https://arxiv.org/pdf/0911.1096v4",
+      "qatlas_id": "qa_01m0qv02j2eex407b9westjxey",
+      "doi": "10.1103/physreva.81.052107",
+      "source_pdf_sha256": "229a58350c66747ec3fc4c590c9d161c614dcf8db6ba9aa18ab825353a3c7fc3",
+      "title": "Non-Markovian dynamics of quantum discord",
+      "authors": [
+        "F. F. Fanchini",
+        "T. Werlang",
+        "C. A. Brasil",
+        "L. G. E. Arruda",
+        "A. O. Caldeira"
+      ],
+      "year": "2010",
+      "locators": "Sec. II.A Eqs. (1)-(8), Sec. III Eqs. (12)-(13), Figs. 2-3",
+      "target": "在 Qatlib 真实 MState、DiscordUpper12.quantumDiscord/D_bit 与 DiscordRobust09.indepChannel/gadPhiState 上形式化对称 X 态 Eq. (2) 的约化态相等、投影测量族 Eq. (5) 与 Eq. (7)-(8) 精确条件熵、普适上界 D_bit <= min(D_1, D_2)、阻尼 Jaynes-Cummings 非马尔可夫振幅李雅普诺夫界与精确离散零点 t_n、独立振幅阻尼 Kraus 演化与 concurrence/EoF Eq. (13)、alpha^2 >= 1/2 无 ESD 定理、所有 t != t_n（含 ESD 暗区间内部）的量子失谐免疫性及共热库对称三态子空间零纠缠正失谐基准；独立反例证实两条勘误 e001（Eq. (6) 在 (26/30,1/30,2/30,5/30,1/30) 上失效，另证 s001 Bell 对角子类 a=d 精确成立）与 e002（p. 4 误将 ESD 阈值印为 alpha^2 > 1/2，另证 s002 0 < alpha^2 < 1/2 完整 ESD 暗区间与复苏定理）。"
+    }
   ]
 }

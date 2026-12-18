@@ -1,0 +1,169 @@
+{
+  "paper_id": "NonMarkQD10",
+  "source_sha256": "229a58350c66747ec3fc4c590c9d161c614dcf8db6ba9aa18ab825353a3c7fc3",
+  "library_commit": "5806845a4692d3a43d60c61c052ca39de418696b",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "Symmetric two-qubit X-state marginals, projective measurement family Eq. (5), and claimed closed-form quantum discord Eq. (6) D(rho) = min{D_1, D_2}": [
+        "c001"
+      ],
+      "Independent zero-temperature Lorentzian damped Jaynes-Cummings evolution of Eq. (12), discrete zero times t_n, concurrence/EoF Eq. (13), and claimed ESD threshold": [
+        "c002"
+      ],
+      "Non-Markovian immunity of quantum discord to finite-time sudden death at t != t_n and common-reservoir separable positive-discord generation": [
+        "c003"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "Constructed symmetric X-state Eq. (2) directly on DiscordRobust09.xStateMState, proved rho^A = rho^B, derived exact conditional entropy under Eq. (5) at theta = 0 (Eq. (7)) and theta = pi/4 (Eq. (8)), and proved universal upper bound D_bit <= min(D_1, D_2). Visually checked pp. 2-3 and confirmed erratum e001 on valid symmetric X-state (26/30, 1/30, 2/30, 5/30, 1/30): D_1 < D_2 yet S'(1^-) = (4/5)ln 3 + (7/12)ln 2 - (589/1500)ln 26 > 0, giving an interior angle theta* in (0, pi/4) with D_bit < min(D_1, D_2). Delivered repaired Bell-diagonal exactness (a = d) separately in s001.",
+        "errata": [
+          "e001"
+        ]
+      },
+      "c002": {
+        "test": "Proved Lyapunov bound 0 <= |c_1(t)|^2 <= 1, exact discrete zero times t_n = (2/d)[n*pi - arctan(d/lambda)], exact independent amplitude-damping Kraus channel evolution of Eq. (12), exact Wootters concurrence and EoF Eq. (13), and no-ESD for alpha^2 >= 1/2. Visually verified p. 4 left col bottom and confirmed erratum e002: the paper prints alpha^2 > 1/2 as the ESD condition, inverting the inequality; for every 1/2 < alpha^2 < 1 (including alpha^2 = 3/4), C(t) > 0 and E(t) > 0 at every t >= 0 with c_1(t) != 0 (zero dark intervals). Delivered repaired ESD + revivals theorem for 0 < alpha^2 < 1/2 separately in s002.",
+        "errata": [
+          "e002"
+        ]
+      },
+      "c003": {
+        "test": "Proved exact collapse to |00><00| (I = D = C = E = 0) at every t_n (n >= 1) and for alpha = 1 at all t >= 0, strict projective non-classicality (dephaseRightBasis != rho, 0 < D(rho || Pi_U(rho)), 0 < I(A:B)) for all 0 < alpha < 1 and t >= 0 with c_1(t) != 0 including explicitly constructed times strictly inside every ESD dark interval around every t_n, and exact separable (C = E = 0) positive-discord benchmark D_bit = (3/4)log_2(4/3) > 0 in the common-reservoir symmetric triplet subspace.",
+        "errata": []
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "Symmetric X-state Eq. (2) marginals and projective-measurement quantum discord Eqs. (4)-(8); independent damped Jaynes-Cummings evolution of Eq. (12), discrete zero times t_n, concurrence/EoF Eq. (13) and ESD classification; discord immunity to finite-time ESD and common-reservoir separable positive-discord generation.",
+      "boundary": "Claims c001 and c002 each have a confirmed counterexample erratum: e001 refutes Eq. (6) D(rho) = min{D_1, D_2} and state-independence of critical points on (26/30, 1/30, 2/30, 5/30, 1/30) (repaired on the Bell-diagonal subclass a = d in s001), while e002 refutes p. 4's printed alpha^2 > 1/2 ESD condition for all 1/2 < alpha^2 < 1 (repaired for 0 < alpha^2 < 1/2 in s002). All true parts of c001 and c002 are proved in full. For c003 (no errata), we prove exact collapse to |00><00| at every t_n and for alpha = 1, strict projective non-classicality (dephaseRightBasis != rho, 0 < D(rho || Pi_U(rho)), 0 < I(A:B)) throughout all t != t_n including inside every ESD dark interval, and exact zero-entanglement positive-discord benchmark D_bit = (3/4)log_2(4/3) > 0 in the common-reservoir symmetric triplet subspace; general-POVM positivity for arbitrary non-Bell-diagonal states and the full coupled common-reservoir master equation ODE remain open.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.NonMarkQD10.symXState_marginals_eq": {
+              "coverage": "full",
+              "note": "Equal reduced states rho^A = rho^B and marginal von Neumann entropy for symmetric X-states Eq. (2)."
+            },
+            "QatlibQuantumInformation.Papers.NonMarkQD10.symXState_projMeas_phi0_condEnt": {
+              "coverage": "full",
+              "note": "Closed-form conditional entropy under the projective measurement family Eq. (5) at phi = 0."
+            },
+            "QatlibQuantumInformation.Papers.NonMarkQD10.symXState_projMeas_pi4_condEnt_exists": {
+              "coverage": "full",
+              "note": "Attainment of Eq. (8)'s conditional entropy at theta = pi/4 with optimal phase phi in {0, pi/2}."
+            },
+            "QatlibQuantumInformation.Papers.NonMarkQD10.condEntCurveNat_at_one_eq_eq7": {
+              "coverage": "full",
+              "note": "Exact algebraic verification of Eq. (7) conditional entropy at theta = 0."
+            },
+            "QatlibQuantumInformation.Papers.NonMarkQD10.symXState_quantumDiscord_le_min_D1_D2": {
+              "coverage": "partial_support",
+              "note": "Universal upper bound D_bit <= min(D_1, D_2); strict inequality counterexample e001 refutes Eq. (6) equality, repaired for a = d in s001."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.NonMarkQD10.jcProb_mem_Icc": {
+              "coverage": "full",
+              "note": "Lyapunov energy proof that 0 <= |c_1(t)|^2 <= 1 for all t >= 0."
+            },
+            "QatlibQuantumInformation.Papers.NonMarkQD10.jcAmp_eq_zero_iff": {
+              "coverage": "full",
+              "note": "Exact discrete zero characterization t_n = (2/d)[n*pi - arctan(d/lambda)]."
+            },
+            "QatlibQuantumInformation.Papers.NonMarkQD10.jcZeroTime_pos_and_step": {
+              "coverage": "full",
+              "note": "Strict positivity and periodic spacing 2*pi/d of the discrete zero sequence t_n."
+            },
+            "QatlibQuantumInformation.Papers.NonMarkQD10.indepJCState_m_eq_channel": {
+              "coverage": "full",
+              "note": "Exact correspondence with independent two-qubit amplitude-damping Kraus channel."
+            },
+            "QatlibQuantumInformation.Papers.NonMarkQD10.indepJCState_m_eq_xState": {
+              "coverage": "full",
+              "note": "Explicit symmetric X-state density matrix evolution of Eq. (12)."
+            },
+            "QatlibQuantumInformation.Papers.NonMarkQD10.eofBits_pos_iff": {
+              "coverage": "full",
+              "note": "Exact positivity characterization of Wootters EoF Eq. (13)."
+            },
+            "QatlibQuantumInformation.Papers.NonMarkQD10.indepJCConcurrence_eq": {
+              "coverage": "full",
+              "note": "Closed-form Wootters concurrence for independent damped-JC evolution of Eq. (12)."
+            },
+            "QatlibQuantumInformation.Papers.NonMarkQD10.indepJC_no_esd_of_alpha_sq_ge_half": {
+              "coverage": "partial_support",
+              "note": "Proves the true alpha^2 >= 1/2 no-ESD half of c002; p. 4's printed alpha^2 > 1/2 ESD condition is refuted in e002 and repaired for 0 < alpha^2 < 1/2 in s002."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.NonMarkQD10.indepJC_zero_discord_at_zeros_and_ground": {
+              "coverage": "full",
+              "note": "Exact collapse to |00><00| (I = D = C = E = 0) at every discrete zero t_n (n >= 1) and for alpha = 1 at all t >= 0."
+            },
+            "QatlibQuantumInformation.Papers.NonMarkQD10.indepJC_discord_immune_to_esd": {
+              "coverage": "partial_support",
+              "note": "Proves strict projective non-classicality (dephaseRightBasis != rho, 0 < D(rho || Pi_U(rho)), 0 < I(A:B)) for all 0 < alpha < 1 and t >= 0 with c_1(t) != 0, including inside every ESD dark interval around t_n (general-POVM discord positivity remains open)."
+            },
+            "QatlibQuantumInformation.Papers.NonMarkQD10.commonReservoir_separable_discord_pos": {
+              "coverage": "partial_support",
+              "note": "Exact separable (C = E = 0) positive-discord benchmark D_bit = (3/4)log_2(4/3) > 0 in the common-reservoir symmetric triplet subspace (without solving the coupled common-reservoir ODE)."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Long-time periodic zero sequence t_n = (2/d)[n*pi - arctan(d/lambda)] (step 2*pi/d), persistent non-ESD vs finite-time ESD + revival dynamical regimes, and all-time immunity of quantum correlations to finite-time sudden death at t != t_n.",
+      "boundary": "The periodic zero sequence t_n -> infinity, exact collapse at every t_n, all-time no-ESD for alpha^2 >= 1/2, and all-time projective non-classicality at every t != t_n (including strictly inside every ESD dark interval around every t_n) are proved. Claim c002's printed alpha^2 > 1/2 ESD condition is inverted (confirmed erratum e002; repaired for 0 < alpha^2 < 1/2 including revivals at 2*pi/d in s002), and c003 establishes projective non-classicality rather than general-POVM discord positivity at non-Bell-diagonal times.",
+      "claims": {
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.NonMarkQD10.jcZeroTime_pos_and_step": {
+              "coverage": "full",
+              "note": "Proves t_n > 0 for all n >= 1 with exact periodic step 2*pi/d."
+            },
+            "QatlibQuantumInformation.Papers.NonMarkQD10.indepJC_no_esd_of_alpha_sq_ge_half": {
+              "coverage": "partial_support",
+              "note": "All-time discrete-zero-only entanglement disappearance for alpha^2 >= 1/2 (printed alpha^2 > 1/2 ESD condition refuted in e002 and repaired in s002)."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "substantial",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.NonMarkQD10.indepJC_zero_discord_at_zeros_and_ground": {
+              "coverage": "full",
+              "note": "Exact collapse to |00><00| (I = D = C = E = 0) at every periodic zero t_n (n >= 1) and for alpha = 1 at all t >= 0."
+            },
+            "QatlibQuantumInformation.Papers.NonMarkQD10.indepJC_discord_immune_to_esd": {
+              "coverage": "partial_support",
+              "note": "All-time projective non-classicality for t != t_n including inside every ESD dark interval around every t_n (n >= 1)."
+            }
+          }
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The paper analyzes symmetric X-state quantum discord and non-Markovian open-system decoherence rather than quantum circuit synthesis or compilation.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "No gate, sample, query, or fault-tolerance resource complexity bound is stated.",
+      "claims": {}
+    }
+  }
+}
