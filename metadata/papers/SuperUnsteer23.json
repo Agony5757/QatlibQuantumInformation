@@ -7,7 +7,7 @@
   "arxiv_id": "2307.09116",
   "doi": "10.1103/PhysRevA.108.042211",
   "venue": "Phys. Rev. A 108, 042211 (2023)",
-  "summary": "Checks the hidden-variable models and steering claims for the quantum-classical box in Eq. (23). Confirms that the printed LHS-LHV model in Eq. (14) gives zero at P(01|00), whereas the target box assigns 1/4; both parties' printed response tables are normalized. This invalidates the displayed certificate without deciding whether a corrected reverse model exists. Lemma 1, the d=3 model, and Observation 1 remain open.",
+  "summary": "Checks the hidden-variable models and steering claims for the quantum-classical box in Eq. (23). Proves all sixteen Born-rule entries and the exact dimension-three LHV-LHS model for the canonical sigma_z/sigma_x mutually unbiased realization. Also confirms that the printed Eq. (14) gives zero at P(01|00), whereas the target assigns 1/4. Arbitrary-MUB extension, Lemma 1, a corrected reverse model, and Observation 1 remain open.",
   "source": {
     "kind": "paper",
     "url": "https://arxiv.org/abs/2307.09116v4",
@@ -47,6 +47,81 @@
     }
   ],
   "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.box23_quantum_realization",
+      "claims": ["c002"],
+      "note": "Proves every entry of box (23) from the Eq. (11) mixed state and canonical Pauli projectors."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.lhvLshModel3_reproduces",
+      "claims": ["c002"],
+      "note": "Constructs the exact dimension-three LHV-LHS model (13), including probabilities, normalized responses, projectors, hidden states, and all box entries."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVLSHModel.hprob_nonneg",
+      "claims": ["c002"],
+      "note": "Hidden-variable weights are nonnegative in the LHV-LHS model interface."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVLSHModel.hprob_sum",
+      "claims": ["c002"],
+      "note": "Hidden-variable weights sum to one in the LHV-LHS model interface."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVLSHModel.hrespA",
+      "claims": ["c002"],
+      "note": "Alice's responses are normalized in the LHV-LHS model interface."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVLSHModel.hproj",
+      "claims": ["c002"],
+      "note": "Bob's measurements are positive and complete in the LHV-LHS model interface."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVLSHModel.hmodel",
+      "claims": ["c002"],
+      "note": "The LHV-LHS model interface requires exact reproduction of every box entry."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.projB_herm",
+      "claims": ["c002"],
+      "note": "Bob's canonical projectors are Hermitian."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.projB_sq",
+      "claims": ["c002"],
+      "note": "Bob's canonical projectors are idempotent."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.projB_posSemidef",
+      "claims": ["c002"],
+      "note": "Bob's canonical projectors are positive semidefinite."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.projB_sum",
+      "claims": ["c002"],
+      "note": "Bob's canonical projectors sum to the identity."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.probB_bloch",
+      "claims": ["c002"],
+      "note": "Computes Bob's Born probabilities for an arbitrary Bloch state."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.rho11Mat_herm",
+      "claims": ["c002"],
+      "note": "The Eq. (11) matrix is Hermitian."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.rho11Mat_posSemidef",
+      "claims": ["c002"],
+      "note": "The Eq. (11) matrix is positive semidefinite."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.rho11Mat_trace",
+      "claims": ["c002"],
+      "note": "The Eq. (11) matrix has trace one."
+    },
     {
       "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.alice14_normalized",
       "claims": [],
@@ -101,7 +176,7 @@
     "math": {
       "rank": "D",
       "target": "The quantum realization, all hidden-variable models, Lemma 1, Theorem 1, and Observation 1.",
-      "boundary": "No original mathematical Claim has full positive coverage. Independent erratum e001 proves the printed Eq. (14) model invalid. The quantum realization, d=3 model, Lemma 1, any corrected reverse model, and Observation 1 remain open.",
+      "boundary": "c002 is proved for the canonical sigma_z/sigma_x MUB realization, including the full quantum box and dimension-three model; extension to arbitrary MUB pairs remains open. Independent erratum e001 proves the printed Eq. (14) model invalid. Lemma 1, any corrected reverse model, and Observation 1 remain open.",
       "covered_by": []
     },
     "asymptotic": {
@@ -115,13 +190,13 @@
     "resource": {
       "rank": "D",
       "target": "Exact upper and lower bounds on hidden-variable dimension in the LHV-LHV, LHV-LHS, and assemblage models.",
-      "boundary": "The printed dimension-two certificate in Eq. (14) is proved invalid. No complete hidden-variable resource Claim has been proved; in particular, this finding does not decide the existence of a corrected dimension-two model.",
+      "boundary": "The dimension-three upper-bound construction in c002 is proved for the canonical MUB realization. The printed dimension-two certificate in Eq. (14) is proved invalid. Lemma 1, the arbitrary-MUB extension, and any corrected dimension-two model remain open.",
       "covered_by": []
     }
   },
   "coverage_review": {
     "status": "reviewed",
-    "library_commit": "fc2c08d4dd4ca1b307ad9a4bfe458682ea0a3ebc",
-    "note": "Reviewed against arXiv:2307.09116v4 with all five Claims in scope. Only independent erratum e001 is delivered. The parked draft remains excluded as evidence because it contains placeholders; all original Claims, including the existence of a corrected reverse model, remain open."
+    "library_commit": "5e8f96e54d7ae6fbc848e75a7019bddfd754612a",
+    "note": "Reviewed against arXiv:2307.09116v4 with all five Claims in scope. c002 has rank B for canonical-MUB coverage through the full Born realization and exact dimension-three model; arbitrary MUB extension remains open. Independent erratum e001 is also delivered. The parked draft remains excluded as evidence because it contains placeholders."
   }
 }

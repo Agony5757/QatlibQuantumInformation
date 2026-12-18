@@ -1764,7 +1764,7 @@
       ],
       "year": "2023",
       "locators": "Definitions 1–5, Eqs. (2)–(15), Theorem 1, Observation 1, Appendix B Eqs. (23)–(26)",
-      "target": "核对量子-经典态盒子的 LHV-LHV/LHV-LHS 模型、隐变量维数、Lemma 1、Theorem 1 与 Observation 1。独立交付 e001：Eq. (14) 在 P(01|00) 给出 0，目标盒子为 1/4，且两侧打印响应均归一；该反例只否定所印证书，不决定修正模型是否存在。含占位的旧草稿不作为证据，Lemma 1 等保持开放。"
+      "target": "核对量子-经典态盒子的 LHV-LHV/LHV-LHS 模型、隐变量维数、Lemma 1、Theorem 1 与 Observation 1。c002 在标准 σz/σx 互无偏基下全证 16 个 Born 条目和 Eq. (13) 三维 LHV-LHS 模型，math/resource 评分 B，任意 MUB 推广开放。独立勘误 e001：Eq. (14) 在 P(01|00) 给出 0，目标为 1/4，且响应归一；不决定修正模型是否存在。含占位旧草稿不作为证据，Lemma 1 等保持开放。"
     }
   ]
 }
