@@ -15475,6 +15475,1109 @@
     "statement": "theorem theorem3_2_1_gpt_entropic_mur_nat : ∀ {V : Type u_1} [inst : NormedAddCommGroup V] [inst_1 : InnerProductSpace ℝ V]\n  {G : QatlibQuantumInformation.Papers.GPTEUR20.WeaklySelfDualGPT V} {X : Type u_2} {Y : Type u_3} {Xhat : Type u_4}\n  {Yhat : Type u_5} [inst_2 : Fintype X] [inst_3 : Fintype Y] [inst_4 : Fintype Xhat] [inst_5 : Fintype Yhat]\n  [DecidableEq Xhat] [DecidableEq Yhat] (A : QatlibQuantumInformation.Papers.GPTEUR20.GPTMeasurement G X)\n  (B : QatlibQuantumInformation.Papers.GPTEUR20.GPTMeasurement G Y)\n  (M : QatlibQuantumInformation.Papers.GPTEUR20.GPTMeasurement G (Xhat × Yhat))\n  (haddA : ∀ (xhat : Xhat), ∑ yhat, M.effect (xhat, yhat) ∈ G.effectCone)\n  (haddB : ∀ (yhat : Yhat), ∑ xhat, M.effect (xhat, yhat) ∈ G.effectCone) {Γ : ℝ},\n  (∀ ω ∈ G.stateSpace,\n      QatlibQuantumInformation.Concepts.ShannonEntropy.shannonEntropyNat (A.prob ω) +\n          QatlibQuantumInformation.Concepts.ShannonEntropy.shannonEntropyNat (B.prob ω) ≥\n        Γ) →\n    Γ ≤\n        QatlibQuantumInformation.Papers.GPTEUR20.gptEntropicNoiseNat A M +\n          QatlibQuantumInformation.Papers.GPTEUR20.gptEntropicNoiseNat B M ∧\n      Γ ≤\n        QatlibQuantumInformation.Papers.GPTEUR20.gptEntropicNoiseNat A (M.marginalLeft haddA) +\n          QatlibQuantumInformation.Papers.GPTEUR20.gptEntropicNoiseNat B (M.marginalRight haddB)",
     "statement_sha256": "e64e935f5ba06e3de10b79c8f8a3249ff53db60eb3133b8ed491e7e870474186"
   },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB.complete": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "theorem complete : ∀ {dA : Type u_4} [inst : Fintype dA] [inst_1 : DecidableEq dA]\n  (self : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA) (a b : dA),\n  ∑ j, self.vec j a * star (self.vec j b) = if a = b then 1 else 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem complete : ∀ {dA : Type u_4} [inst : Fintype dA] [inst_1 : DecidableEq dA]\n  (self : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA) (a b : dA),\n  ∑ j, self.vec j a * star (self.vec j b) = if a = b then 1 else 0",
+    "statement_sha256": "a88d97917b292797dee8600380ccf48eab51272b5c3afe8948e86333f54f2162"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB.instNonempty": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "theorem instNonempty : ∀ (dA : Type u_4) [inst : Fintype dA] [inst_1 : DecidableEq dA],\n  Nonempty (QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem instNonempty : ∀ (dA : Type u_4) [inst : Fintype dA] [inst_1 : DecidableEq dA],\n  Nonempty (QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA)",
+    "statement_sha256": "5c67e34c3b16e5743924393ab3703b25cf22563f14d3abad18cd2b2b7af3daf8"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB.orthonormal": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "theorem orthonormal : ∀ {dA : Type u_4} [inst : Fintype dA] [inst_1 : DecidableEq dA]\n  (self : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA) (j k : dA),\n  ∑ a, star (self.vec j a) * self.vec k a = if j = k then 1 else 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem orthonormal : ∀ {dA : Type u_4} [inst : Fintype dA] [inst_1 : DecidableEq dA]\n  (self : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA) (j k : dA),\n  ∑ a, star (self.vec j a) * self.vec k a = if j = k then 1 else 0",
+    "statement_sha256": "2d039e935c7cf5fe20f2cc922c0ab7cf7e1b312fb8ab0c50a90c2517ba1ea0ee"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.blockMat_conjTranspose": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "theorem blockMat_conjTranspose : ∀ {dA : Type u_2} {dB : Type u_3} [inst : Fintype dA] [inst_1 : DecidableEq dA] {M : Matrix (dA × dB) (dA × dB) ℂ},\n  M.IsHermitian →\n    ∀ (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA) (j k : dA),\n      (QatlibQuantumInformation.Papers.GQDLQUEquiv21.blockMat M u j k).conjTranspose =\n        QatlibQuantumInformation.Papers.GQDLQUEquiv21.blockMat M u k j",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem blockMat_conjTranspose : ∀ {dA : Type u_2} {dB : Type u_3} [inst : Fintype dA] [inst_1 : DecidableEq dA] {M : Matrix (dA × dB) (dA × dB) ℂ},\n  M.IsHermitian →\n    ∀ (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA) (j k : dA),\n      (QatlibQuantumInformation.Papers.GQDLQUEquiv21.blockMat M u j k).conjTranspose =\n        QatlibQuantumInformation.Papers.GQDLQUEquiv21.blockMat M u k j",
+    "statement_sha256": "9b44ccc4f9918da17ee33fd18ffeb131bd93c466d18f420ea2a9f7aa71ec9c4c"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.blockMat_mul_eq_sum": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "theorem blockMat_mul_eq_sum : ∀ {dA : Type u_2} {dB : Type u_3} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB]\n  (A B : Matrix (dA × dB) (dA × dB) ℂ) (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA) (j k : dA),\n  QatlibQuantumInformation.Papers.GQDLQUEquiv21.blockMat (A * B) u j k =\n    ∑ l,\n      QatlibQuantumInformation.Papers.GQDLQUEquiv21.blockMat A u j l *\n        QatlibQuantumInformation.Papers.GQDLQUEquiv21.blockMat B u l k",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem blockMat_mul_eq_sum : ∀ {dA : Type u_2} {dB : Type u_3} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB]\n  (A B : Matrix (dA × dB) (dA × dB) ℂ) (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA) (j k : dA),\n  QatlibQuantumInformation.Papers.GQDLQUEquiv21.blockMat (A * B) u j k =\n    ∑ l,\n      QatlibQuantumInformation.Papers.GQDLQUEquiv21.blockMat A u j l *\n        QatlibQuantumInformation.Papers.GQDLQUEquiv21.blockMat B u l k",
+    "statement_sha256": "ce4b38afe0ee5a0bc5d3a8f7634492bd73b0ee69709cc4ccbc11be021ff86514"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.erratum_eq16_zero_transmission_separable": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/LossyNoonQFI.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.LossyNoonQFI",
+    "note": "**Confirmed Boundary Erratum `e004` (Sec. IV.B, p. 6)**:\nPage 6 states \"The quantum state given by Eq. (16) is always entangled.\" At total loss (`t = 0`,\n`r = 1`), Eq. (16) collapses to the classical product state `((1/2) I₂) ⊗ |0⟩⟨0|`, whose\nnegativity, geometric quantum discord, and local quantum uncertainty all vanish identically.\nEntanglement holds iff `|t| > 0` (non-total transmission).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c011"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem erratum_eq16_zero_transmission_separable : ∀ (N : ℕ) (hN : 1 ≤ N) (φ : ℝ),\n  have htr := QatlibQuantumInformation.Papers.GQDLQUEquiv21.erratum_eq16_zero_transmission_separable._proof_1;\n  have ρ := QatlibQuantumInformation.Papers.GQDLQUEquiv21.lossyNoonState N hN 0 1 htr φ;\n  ρ.m =\n      Matrix.kroneckerMap (fun x1 x2 => x1 * x2) ((1 / 2) • 1)\n        (Matrix.of fun b₁ b₂ => if b₁ = 0 ∧ b₂ = 0 then 1 else 0) ∧\n    Qatlib.Concepts.Entanglement.Separability.negativity ρ.m ⋯ = 0 ∧\n      QatlibQuantumInformation.Papers.GQDLQUEquiv21.geometricDiscord ρ = 0 ∧\n        QatlibQuantumInformation.Papers.GQDLQUEquiv21.localQuantumUncertainty ρ ![1, -1] = 0",
+    "statement_sha256": "a9dbeb5dd24d4a07d67734c48ff362abaa394de949a47644717fc6accbcdb6f9"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.erratum_eq22_eq23_N1_counterexample": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/LossyNoonQFI.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.LossyNoonQFI",
+    "note": "**Confirmed Erratum `e003` (Sec. IV.B, `λ_max = (1 - |t|^{2N})/(1 + |t|^{2N})`, Eqs. (22)–(23))**:\nThe paper states `N` is any nonzero photon number (`N ≥ 1`) and asserts without restricting `N ≥ 2`\nthat `λ_max(W_{AB}) = (1 - |t|^{2N}) / (1 + |t|^{2N})`, `D_G = 2|t|^{2N} / (1 + |t|^{2N})`, and\n`F_Q^{loss} = D_G · F_Q^{lossless}`. For `N = 1` and `t = √(3/5), r = √(2/5)` (and in fact for\nEVERY `0 < |t| < 1`), the true largest eigenvalue of `W_{AB}` is `W_{xx} = W_{yy} = 1/2 > 1/4 = W_{zz}`,\nso true `LQU_GTA = 1/2 ≠ 3/4 = printed Eq. (22)`, true `D_G = 1/4`, and\n`F_Q^{loss} = 3/4 ≠ 1/2 = LQU_GTA · F_Q^{lossless}` — refuting Eqs. (22)–(23) even under the LQU normalization!",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c010"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem erratum_eq22_eq23_N1_counterexample : ∀ (φ : ℝ),\n  let t := ↑√(3 / 5);\n  let r := ↑√(2 / 5);\n  have htr := QatlibQuantumInformation.Papers.GQDLQUEquiv21.erratum_eq22_eq23_N1_counterexample._proof_1;\n  have ρ := QatlibQuantumInformation.Papers.GQDLQUEquiv21.lossyNoonState 1 ⋯ t r htr φ;\n  have printedLam := (1 - ‖t‖ ^ 2) / (1 + ‖t‖ ^ 2);\n  have printedEq22 := 2 * ‖t‖ ^ 2 / (1 + ‖t‖ ^ 2);\n  have FQ_loss := 1 ^ 2 * (2 * ‖t‖ ^ 2 / (1 + ‖t‖ ^ 2));\n  have FQ_lossless := 1 ^ 2;\n  QatlibQuantumInformation.Papers.GQDLQUEquiv21.lquMatrixW ρ = Matrix.diagonal ![1 / 2, 1 / 2, 1 / 4] ∧\n    printedLam = 1 / 4 ∧\n      1 / 2 > printedLam ∧\n        QatlibQuantumInformation.Papers.GQDLQUEquiv21.localQuantumUncertainty ρ ![1, -1] = 1 / 2 ∧\n          QatlibQuantumInformation.Papers.GQDLQUEquiv21.geometricDiscord ρ = 1 / 4 ∧\n            printedEq22 = 3 / 4 ∧\n              FQ_loss = 3 / 4 ∧\n                QatlibQuantumInformation.Papers.GQDLQUEquiv21.localQuantumUncertainty ρ ![1, -1] ≠ printedEq22 ∧\n                  FQ_loss ≠\n                    QatlibQuantumInformation.Papers.GQDLQUEquiv21.localQuantumUncertainty ρ ![1, -1] * FQ_lossless",
+    "statement_sha256": "66e1bba6ccb6427d36d03dc17c276e01c9156ce94510a702d359b2e34a9aa961"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.erratum_eq22_eq23_normalization_factor_two": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/LossyNoonQFI.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.LossyNoonQFI",
+    "note": "**Confirmed Erratum `e002` (Sec. IV.B, Eqs. (21)–(23))**:\nSec. I–III define geometric quantum discord as `D_G = min Q` (giving `D_G = 1/2` for any maximally\nentangled `2 × D` pure state, Fig. 1(a)), whereas Sec. IV.B sets `D_G := 1 - λ_max(W_{AB}) = 2 D_G`\n(dropping the factor of `2` from Eq. (9) at `λ = (1, -1)`). On the lossless N00N state (`|t| = 1`,\nany `N ≥ 1`), true `D_G = min Q = 1/2 ≠ 1 = Eq. (22)`, and `F_Q^{loss} = 2 D_G F_Q^{lossless} ≠ D_G F_Q^{lossless}`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c010"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem erratum_eq22_eq23_normalization_factor_two : ∀ (N : ℕ) (hN : 1 ≤ N) (φ : ℝ),\n  have htr := QatlibQuantumInformation.Papers.GQDLQUEquiv21.erratum_eq22_eq23_normalization_factor_two._proof_1;\n  have ρ := QatlibQuantumInformation.Papers.GQDLQUEquiv21.lossyNoonState N hN 1 0 htr φ;\n  have printedEq22 := 2 * ‖1‖ ^ (2 * N) / (1 + ‖1‖ ^ (2 * N));\n  have FQ_loss := ↑N ^ 2 * (2 * ‖1‖ ^ (2 * N) / (1 + ‖1‖ ^ (2 * N)));\n  have FQ_lossless := ↑N ^ 2;\n  QatlibQuantumInformation.Papers.GQDLQUEquiv21.geometricDiscord ρ = 1 / 2 ∧\n    QatlibQuantumInformation.Papers.GQDLQUEquiv21.localQuantumUncertainty ρ ![1, -1] = 1 ∧\n      printedEq22 = 1 ∧\n        QatlibQuantumInformation.Papers.GQDLQUEquiv21.geometricDiscord ρ ≠ printedEq22 ∧\n          FQ_loss ≠ QatlibQuantumInformation.Papers.GQDLQUEquiv21.geometricDiscord ρ * FQ_lossless",
+    "statement_sha256": "dc0d0a1aaa28f27fe432d88571d9bb61aacb6bf20f4bf2e83158bb57b8469b00"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.erratum_eq6_eq8_operator_ne": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "**Confirmed Erratum `e001` (Sec. II, below Eq. (6) & Eq. (8))**:\nOn the valid full-rank `2 × 2` state `counterexampleStateEq8` in the computational basis on `A`,\n`V₀ = V₀₁ = (1/18) |0⟩⟨0| ≠ (1/18) |1⟩⟨1| = V₁₀ = V₁` as operators on `H_B` (disproving both\n`V_{jk} = V_{kj}` below Eq. (6) and `V_1 = V_2 = V_{12}` in Eq. (8)), even though their traces\ncoincide: `Tr_B V₀ = Tr_B V₁ = Tr_B V₀₁ = 1/18`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem erratum_eq6_eq8_operator_ne : have u := QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB.std (Fin 2);\nQatlibQuantumInformation.Papers.GQDLQUEquiv21.opV QatlibQuantumInformation.Papers.GQDLQUEquiv21.counterexampleStateEq8 u\n      0 =\n    QatlibQuantumInformation.Papers.GQDLQUEquiv21.opVjk\n      QatlibQuantumInformation.Papers.GQDLQUEquiv21.counterexampleStateEq8 u 0 1 ∧\n  QatlibQuantumInformation.Papers.GQDLQUEquiv21.opV QatlibQuantumInformation.Papers.GQDLQUEquiv21.counterexampleStateEq8\n        u 1 =\n      QatlibQuantumInformation.Papers.GQDLQUEquiv21.opVjk\n        QatlibQuantumInformation.Papers.GQDLQUEquiv21.counterexampleStateEq8 u 1 0 ∧\n    QatlibQuantumInformation.Papers.GQDLQUEquiv21.opVjk\n          QatlibQuantumInformation.Papers.GQDLQUEquiv21.counterexampleStateEq8 u 0 1 ≠\n        QatlibQuantumInformation.Papers.GQDLQUEquiv21.opVjk\n          QatlibQuantumInformation.Papers.GQDLQUEquiv21.counterexampleStateEq8 u 1 0 ∧\n      QatlibQuantumInformation.Papers.GQDLQUEquiv21.opV\n            QatlibQuantumInformation.Papers.GQDLQUEquiv21.counterexampleStateEq8 u 0 ≠\n          QatlibQuantumInformation.Papers.GQDLQUEquiv21.opV\n            QatlibQuantumInformation.Papers.GQDLQUEquiv21.counterexampleStateEq8 u 1 ∧\n        (QatlibQuantumInformation.Papers.GQDLQUEquiv21.opV\n                QatlibQuantumInformation.Papers.GQDLQUEquiv21.counterexampleStateEq8 u 0).trace =\n            1 / 18 ∧\n          (QatlibQuantumInformation.Papers.GQDLQUEquiv21.opV\n                QatlibQuantumInformation.Papers.GQDLQUEquiv21.counterexampleStateEq8 u 1).trace =\n            1 / 18",
+    "statement_sha256": "66b9113af29e75793529059f0b08479ae3bf09fd97f6aed8223119d174359630"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.hermitianMat_sqrt_eq_of_sq": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "Uniqueness of the positive semidefinite square root `HermitianMat.sqrt`:\nif `R ≥ 0` is Hermitian and `R * R = A`, then `A.sqrt = R`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem hermitianMat_sqrt_eq_of_sq : ∀ {d : Type u_1} [inst : Fintype d] [inst_1 : DecidableEq d] {A R : HermitianMat d ℂ}, 0 ≤ R → ↑R * ↑R = ↑A → A.sqrt = R",
+    "statement_sha256": "950597b9a50d3352f4b3ae6f2cc68aaa7e69ca6f2458a8b2d9411ffea78f87a7"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.localONB_fin2_eq_pauliDir": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/LossyNoonQFI.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.LossyNoonQFI",
+    "note": "Every `u : LocalONB (Fin 2)` defines a unit Bloch vector `n⃗ ∈ S²` such that\n`|u₀⟩⟨u₀| - |u₁⟩⟨u₁| = n⃗ · σ⃗`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c009"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem localONB_fin2_eq_pauliDir : ∀ (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB (Fin 2)),\n  ∃ n,\n    n 0 ^ 2 + n 1 ^ 2 + n 2 ^ 2 = 1 ∧\n      QatlibQuantumInformation.Papers.GQDLQUEquiv21.onbProjector u 0 -\n          QatlibQuantumInformation.Papers.GQDLQUEquiv21.onbProjector u 1 =\n        QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliDir n",
+    "statement_sha256": "178a87be61dc8858c052a7d3c0d09775756b5ea0555bcfc2c617968cade3dbe2"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.localObs_eq_sum": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "theorem localObs_eq_sum : ∀ {dA : Type u_2} {dB : Type u_3} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : DecidableEq dB]\n  (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA) (lam : dA → ℝ),\n  QatlibQuantumInformation.Papers.GQDLQUEquiv21.localObs u lam =\n    ∑ j, ↑(lam j) • QatlibQuantumInformation.Papers.GQDLQUEquiv21.localProj u j",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem localObs_eq_sum : ∀ {dA : Type u_2} {dB : Type u_3} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : DecidableEq dB]\n  (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA) (lam : dA → ℝ),\n  QatlibQuantumInformation.Papers.GQDLQUEquiv21.localObs u lam =\n    ∑ j, ↑(lam j) • QatlibQuantumInformation.Papers.GQDLQUEquiv21.localProj u j",
+    "statement_sha256": "642af050c3999ab04bea12b4abf8f65a0e694d0e554dbd8128a84b1312e89900"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.localObs_isHermitian": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "theorem localObs_isHermitian : ∀ {dA : Type u_2} {dB : Type u_3} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : DecidableEq dB]\n  (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA) (lam : dA → ℝ),\n  (QatlibQuantumInformation.Papers.GQDLQUEquiv21.localObs u lam).IsHermitian",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem localObs_isHermitian : ∀ {dA : Type u_2} {dB : Type u_3} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : DecidableEq dB]\n  (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA) (lam : dA → ℝ),\n  (QatlibQuantumInformation.Papers.GQDLQUEquiv21.localObs u lam).IsHermitian",
+    "statement_sha256": "2599c0e0cf84dcd3d1e36b5f175e826eb636e551769b3b23ae843e7920cf4166"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.localObs_sq": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "theorem localObs_sq : ∀ {dA : Type u_2} {dB : Type u_3} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB]\n  [inst_3 : DecidableEq dB] (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA) (lam : dA → ℝ),\n  QatlibQuantumInformation.Papers.GQDLQUEquiv21.localObs u lam *\n      QatlibQuantumInformation.Papers.GQDLQUEquiv21.localObs u lam =\n    ∑ j, ↑(lam j ^ 2) • QatlibQuantumInformation.Papers.GQDLQUEquiv21.localProj u j",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem localObs_sq : ∀ {dA : Type u_2} {dB : Type u_3} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB]\n  [inst_3 : DecidableEq dB] (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA) (lam : dA → ℝ),\n  QatlibQuantumInformation.Papers.GQDLQUEquiv21.localObs u lam *\n      QatlibQuantumInformation.Papers.GQDLQUEquiv21.localObs u lam =\n    ∑ j, ↑(lam j ^ 2) • QatlibQuantumInformation.Papers.GQDLQUEquiv21.localProj u j",
+    "statement_sha256": "1c990d628ead5a05dc1bf7df368d9e2b55557f73fcf98f00f0adbbd09d773ca4"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.localProj_isHermitian": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "theorem localProj_isHermitian : ∀ {dA : Type u_2} {dB : Type u_3} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : DecidableEq dB]\n  (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA) (j : dA),\n  (QatlibQuantumInformation.Papers.GQDLQUEquiv21.localProj u j).IsHermitian",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem localProj_isHermitian : ∀ {dA : Type u_2} {dB : Type u_3} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : DecidableEq dB]\n  (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA) (j : dA),\n  (QatlibQuantumInformation.Papers.GQDLQUEquiv21.localProj u j).IsHermitian",
+    "statement_sha256": "aca8347a803b7ad8748785e64d844768312464244fc300cb694ea2d1264dcdd5"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.localProj_mul": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "theorem localProj_mul : ∀ {dA : Type u_2} {dB : Type u_3} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB]\n  [inst_3 : DecidableEq dB] (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA) (j k : dA),\n  QatlibQuantumInformation.Papers.GQDLQUEquiv21.localProj u j *\n      QatlibQuantumInformation.Papers.GQDLQUEquiv21.localProj u k =\n    if j = k then QatlibQuantumInformation.Papers.GQDLQUEquiv21.localProj u j else 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem localProj_mul : ∀ {dA : Type u_2} {dB : Type u_3} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB]\n  [inst_3 : DecidableEq dB] (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA) (j k : dA),\n  QatlibQuantumInformation.Papers.GQDLQUEquiv21.localProj u j *\n      QatlibQuantumInformation.Papers.GQDLQUEquiv21.localProj u k =\n    if j = k then QatlibQuantumInformation.Papers.GQDLQUEquiv21.localProj u j else 0",
+    "statement_sha256": "79a5d155bdadd63eca42c5084b1ae542dfdfd4474cda415011837ffa33476c13"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.lossyNoonSqrtMat_sq": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/LossyNoonQFI.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.LossyNoonQFI",
+    "note": "Exact spectral decomposition `ρ_{AB} = λ₁ |λ₁⟩⟨λ₁| + ∑_{n<N} c_n |0,n⟩⟨0,n|` (Eqs. (16)–(18))\nand `lossyNoonSqrtMat² = lossyNoonMat`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c008"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem lossyNoonSqrtMat_sq : ∀ (N : ℕ),\n  1 ≤ N →\n    ∀ (t r : ℂ) (φ : ℝ),\n      QatlibQuantumInformation.Papers.GQDLQUEquiv21.lossyNoonSqrtMat N t r φ *\n          QatlibQuantumInformation.Papers.GQDLQUEquiv21.lossyNoonSqrtMat N t r φ =\n        QatlibQuantumInformation.Papers.GQDLQUEquiv21.lossyNoonMat N t r φ",
+    "statement_sha256": "984fad79ea51b4b33e51d9eb3c38ebc6417c7d57ab5b71369be1f323c0ba3c42"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.lossyNoonState_sqrt_eq": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/LossyNoonQFI.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.LossyNoonQFI",
+    "note": "Exact PSD square root of `lossyNoonState`: `ρ_{AB}^{1/2} = lossyNoonSqrtMat N t r φ`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c008"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem lossyNoonState_sqrt_eq : ∀ (N : ℕ) (hN : 1 ≤ N) (t r : ℂ) (htr : ‖t‖ ^ 2 + ‖r‖ ^ 2 = 1) (φ : ℝ),\n  ↑(↑(QatlibQuantumInformation.Papers.GQDLQUEquiv21.lossyNoonState N hN t r htr φ)).sqrt =\n    QatlibQuantumInformation.Papers.GQDLQUEquiv21.lossyNoonSqrtMat N t r φ",
+    "statement_sha256": "ef3bc2bea90ac23b8f5990e6b4b1cfd753a2f0a79a4672ca301043ced5ea3767"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.lossyNoon_ge_two_lqu_gqd_qfi": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/LossyNoonQFI.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.LossyNoonQFI",
+    "note": "**Repaired relation (`N ≥ 2` regime)**:\nFor EVERY `N ≥ 2` and EVERY `|t|² + |r|² = 1`, `W_{xx} = W_{yy} ≤ W_{zz}`, so\n- `λ_max(W_{AB}) = (1 - |t|^{2N}) / (1 + |t|^{2N})`,\n- `LQU(ρ_{AB}, (1, -1)) = 2 D_G(ρ_{AB}) = 2 |t|^{2N} / (1 + |t|^{2N})`,\n- `F_Q^{loss} = LQU(ρ_{AB}, (1, -1)) · F_Q^{lossless} = 2 D_G(ρ_{AB}) · F_Q^{lossless}`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c010"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem lossyNoon_ge_two_lqu_gqd_qfi : ∀ (N : ℕ) (hN2 : 2 ≤ N) (t r : ℂ) (htr : ‖t‖ ^ 2 + ‖r‖ ^ 2 = 1) (φ : ℝ),\n  have ρ := QatlibQuantumInformation.Papers.GQDLQUEquiv21.lossyNoonState N ⋯ t r htr φ;\n  have FQ_loss := ↑N ^ 2 * (2 * ‖t‖ ^ (2 * N) / (1 + ‖t‖ ^ (2 * N)));\n  have FQ_lossless := ↑N ^ 2;\n  ‖r‖ ^ N / √(1 + ‖t‖ ^ (2 * N)) ≤ (1 - ‖t‖ ^ (2 * N)) / (1 + ‖t‖ ^ (2 * N)) ∧\n    QatlibQuantumInformation.Papers.GQDLQUEquiv21.localQuantumUncertainty ρ ![1, -1] =\n        2 * ‖t‖ ^ (2 * N) / (1 + ‖t‖ ^ (2 * N)) ∧\n      QatlibQuantumInformation.Papers.GQDLQUEquiv21.geometricDiscord ρ = ‖t‖ ^ (2 * N) / (1 + ‖t‖ ^ (2 * N)) ∧\n        FQ_loss = QatlibQuantumInformation.Papers.GQDLQUEquiv21.localQuantumUncertainty ρ ![1, -1] * FQ_lossless ∧\n          FQ_loss = 2 * QatlibQuantumInformation.Papers.GQDLQUEquiv21.geometricDiscord ρ * FQ_lossless",
+    "statement_sha256": "1d2974ad43422e9fe5197231ab880e86447012c43b0f11d2d3f7a6e40d6cd76c"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.lossyNoon_lquMatrixW_eq": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/LossyNoonQFI.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.LossyNoonQFI",
+    "note": "Exact closed form of the `3 × 3` matrix `W_{AB}` (Eq. (21)) for the lossy N00N state Eq. (16)\nfor EVERY `N ≥ 1` and EVERY `t, r` with `|t|² + |r|² = 1`:\n`W_{AB} = diag(|r|^N / √(1 + |t|^{2N}), |r|^N / √(1 + |t|^{2N}), (1 - |t|^{2N}) / (1 + |t|^{2N}))`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c010"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem lossyNoon_lquMatrixW_eq : ∀ (N : ℕ) (hN : 1 ≤ N) (t r : ℂ) (htr : ‖t‖ ^ 2 + ‖r‖ ^ 2 = 1) (φ : ℝ),\n  QatlibQuantumInformation.Papers.GQDLQUEquiv21.lquMatrixW\n      (QatlibQuantumInformation.Papers.GQDLQUEquiv21.lossyNoonState N hN t r htr φ) =\n    Matrix.diagonal\n      ![‖r‖ ^ N / √(1 + ‖t‖ ^ (2 * N)), ‖r‖ ^ N / √(1 + ‖t‖ ^ (2 * N)), (1 - ‖t‖ ^ (2 * N)) / (1 + ‖t‖ ^ (2 * N))]",
+    "statement_sha256": "fcf048c87f2b443c182f6c817b78793afba2e55705b99d7dc0973977d30adbf5"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.lossyNoon_negativity_eq": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/LossyNoonQFI.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.LossyNoonQFI",
+    "note": "Exact negativity of the lossy N00N state Eq. (16) directly on Qatlib's canonical\n`Qatlib.Concepts.Entanglement.Separability.negativity`:\n`N(ρ_{AB}) = (√(|r|^{4N} + 4 |t|^{2N}) - |r|^{2N}) / 4`.\nHence `N(ρ_{AB}) > 0` iff `|t| > 0` (entangled for all `0 < |t| ≤ 1`, separable product state at `|t| = 0`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c011"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem lossyNoon_negativity_eq : ∀ (N : ℕ) (hN : 1 ≤ N) (t r : ℂ) (htr : ‖t‖ ^ 2 + ‖r‖ ^ 2 = 1) (φ : ℝ),\n  have ρ := QatlibQuantumInformation.Papers.GQDLQUEquiv21.lossyNoonState N hN t r htr φ;\n  Qatlib.Concepts.Entanglement.Separability.negativity ρ.m ⋯ =\n      (√(‖r‖ ^ (4 * N) + 4 * ‖t‖ ^ (2 * N)) - ‖r‖ ^ (2 * N)) / 4 ∧\n    (0 < Qatlib.Concepts.Entanglement.Separability.negativity ρ.m ⋯ ↔ 0 < ‖t‖)",
+    "statement_sha256": "43f6e63af9fb3f300aabdb0dd24402084a8b3051230fa1a93313594c22946f28"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.lossyNoon_one_lqu_gqd": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/LossyNoonQFI.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.LossyNoonQFI",
+    "note": "**Supplemental result `s001`: corrected `N = 1` regime**:\nFor `N = 1` (single-photon dual-rail N00N state) and EVERY `|t|² + |r|² = 1`,\n`W_{xx} = W_{yy} = √((1 - |t|²) / (1 + |t|²)) ≥ (1 - |t|²) / (1 + |t|²) = W_{zz}`, so\n`LQU(ρ_{AB}, (1, -1)) = 2 D_G(ρ_{AB}) = 1 - √((1 - |t|²) / (1 + |t|²))`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "GQDLQUEquiv21",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem lossyNoon_one_lqu_gqd : ∀ (t r : ℂ) (htr : ‖t‖ ^ 2 + ‖r‖ ^ 2 = 1) (φ : ℝ),\n  have ρ := QatlibQuantumInformation.Papers.GQDLQUEquiv21.lossyNoonState 1 ⋯ t r htr φ;\n  (1 - ‖t‖ ^ 2) / (1 + ‖t‖ ^ 2) ≤ √((1 - ‖t‖ ^ 2) / (1 + ‖t‖ ^ 2)) ∧\n    QatlibQuantumInformation.Papers.GQDLQUEquiv21.localQuantumUncertainty ρ ![1, -1] =\n        1 - √((1 - ‖t‖ ^ 2) / (1 + ‖t‖ ^ 2)) ∧\n      QatlibQuantumInformation.Papers.GQDLQUEquiv21.geometricDiscord ρ = (1 - √((1 - ‖t‖ ^ 2) / (1 + ‖t‖ ^ 2))) / 2",
+    "statement_sha256": "6c6d17070a5626990706749ea3b777a6619dfdd22ae269b67b6cd630260551e1"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.lossyNoon_qfi_eq": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/LossyNoonQFI.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.LossyNoonQFI",
+    "note": "Exact `φ`-derivative of the eigenvector `|λ₁(φ)⟩` (Eq. (17)) and exact spectral QFI\n(Eqs. (19)–(20)):\n- `|λ₁(φ)⟩` and `|λ₂(φ)⟩` are orthonormal eigenvectors of `ρ_{AB}` with eigenvalues\n  `λ₁ = (1 + |t|^{2N}) / 2` and `λ₂ = 0`;\n- `∂_φ |λ₁(φ)⟩` is orthogonal to every remaining eigenstate `|0, n⟩` (`n < N`), so all spectral\n  cross terms vanish and `F_Q = λ₁ F₁` (Eq. (19));\n- `F_1 = 4 (⟨∂_φ λ₁ | ∂_φ λ₁⟩ - |⟨λ₁ | ∂_φ λ₁⟩|²) = 4 N² |t|^{2N} / (1 + |t|^{2N})²`;\n- `F_Q^{loss} = N² · (2 |t|^{2N}) / (1 + |t|^{2N})` (Eq. (20)), reducing to `F_Q^{lossless} = N²` at `|t| = 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c008"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem lossyNoon_qfi_eq : ∀ (N : ℕ) (hN : 1 ≤ N) (t r : ℂ) (htr : ‖t‖ ^ 2 + ‖r‖ ^ 2 = 1) (φ : ℝ),\n  have lam1 := (1 + ‖t‖ ^ (2 * N)) / 2;\n  have dEig1 := fun p => deriv (fun θ => QatlibQuantumInformation.Papers.GQDLQUEquiv21.eigVec1 N t θ p) φ;\n  have F1 :=\n    4 *\n      ((∑ p, star (dEig1 p) * dEig1 p).re -\n        ‖∑ p, star (QatlibQuantumInformation.Papers.GQDLQUEquiv21.eigVec1 N t φ p) * dEig1 p‖ ^ 2);\n  (QatlibQuantumInformation.Papers.GQDLQUEquiv21.lossyNoonState N hN t r htr φ).m.mulVec\n        (QatlibQuantumInformation.Papers.GQDLQUEquiv21.eigVec1 N t φ) =\n      ↑lam1 • QatlibQuantumInformation.Papers.GQDLQUEquiv21.eigVec1 N t φ ∧\n    (QatlibQuantumInformation.Papers.GQDLQUEquiv21.lossyNoonState N hN t r htr φ).m.mulVec\n          (QatlibQuantumInformation.Papers.GQDLQUEquiv21.eigVec2 N t φ) =\n        0 ∧\n      (∀ (n : Fin (N + 1)), ↑n < N → dEig1 (1, n) = 0) ∧\n        F1 = 4 * ↑N ^ 2 * ‖t‖ ^ (2 * N) / (1 + ‖t‖ ^ (2 * N)) ^ 2 ∧\n          lam1 * F1 = ↑N ^ 2 * (2 * ‖t‖ ^ (2 * N) / (1 + ‖t‖ ^ (2 * N)))",
+    "statement_sha256": "8beb8edb8dcdc36b7f28883999c1e686faf87e47ec5a28680f187a33dc8b762f"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.lquMatrixW_isSymm": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/LossyNoonQFI.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.LossyNoonQFI",
+    "note": "theorem lquMatrixW_isSymm : ∀ {dB : Type u_1} [inst : Fintype dB] [inst_1 : DecidableEq dB] (ρ : MState (Fin 2 × dB)),\n  (QatlibQuantumInformation.Papers.GQDLQUEquiv21.lquMatrixW ρ).IsSymm",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c009"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem lquMatrixW_isSymm : ∀ {dB : Type u_1} [inst : Fintype dB] [inst_1 : DecidableEq dB] (ρ : MState (Fin 2 × dB)),\n  (QatlibQuantumInformation.Papers.GQDLQUEquiv21.lquMatrixW ρ).IsSymm",
+    "statement_sha256": "2eb550bf68d7ecd2ce0b14d90385ec1ff725506ec168b27ca8d8c6d946aa2f93"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.noonBinomWeight_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/LossyNoonQFI.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.LossyNoonQFI",
+    "note": "theorem noonBinomWeight_nonneg : ∀ (N : ℕ) (t r : ℂ) (n : ℕ), 0 ≤ QatlibQuantumInformation.Papers.GQDLQUEquiv21.noonBinomWeight N t r n",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c008"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem noonBinomWeight_nonneg : ∀ (N : ℕ) (t r : ℂ) (n : ℕ), 0 ≤ QatlibQuantumInformation.Papers.GQDLQUEquiv21.noonBinomWeight N t r n",
+    "statement_sha256": "2dbd53874c4e66d3282697b8eb98ca5013fdcd89ee9a3049648d728f8eab14ea"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.noonBinomWeight_sum_lt": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/LossyNoonQFI.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.LossyNoonQFI",
+    "note": "theorem noonBinomWeight_sum_lt : ∀ (N : ℕ) (t r : ℂ),\n  ‖t‖ ^ 2 + ‖r‖ ^ 2 = 1 →\n    (∑ n, if ↑n < N then QatlibQuantumInformation.Papers.GQDLQUEquiv21.noonBinomWeight N t r ↑n else 0) =\n      (1 - ‖t‖ ^ (2 * N)) / 2",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c008"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem noonBinomWeight_sum_lt : ∀ (N : ℕ) (t r : ℂ),\n  ‖t‖ ^ 2 + ‖r‖ ^ 2 = 1 →\n    (∑ n, if ↑n < N then QatlibQuantumInformation.Papers.GQDLQUEquiv21.noonBinomWeight N t r ↑n else 0) =\n      (1 - ‖t‖ ^ (2 * N)) / 2",
+    "statement_sha256": "f6ff1df25ffd1bebb8fb83c54331f3d21a133717e3bdd75897c5546e2002af0a"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.onbProjector_isHermitian": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "theorem onbProjector_isHermitian : ∀ {dA : Type u_2} [inst : Fintype dA] [inst_1 : DecidableEq dA]\n  (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA) (j : dA),\n  (QatlibQuantumInformation.Papers.GQDLQUEquiv21.onbProjector u j).IsHermitian",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem onbProjector_isHermitian : ∀ {dA : Type u_2} [inst : Fintype dA] [inst_1 : DecidableEq dA]\n  (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA) (j : dA),\n  (QatlibQuantumInformation.Papers.GQDLQUEquiv21.onbProjector u j).IsHermitian",
+    "statement_sha256": "901555929aed85f2b31b26e4f2f6dfffe3b3e278feea5c9aa9037069044a8904"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.onbProjector_mul": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "theorem onbProjector_mul : ∀ {dA : Type u_2} [inst : Fintype dA] [inst_1 : DecidableEq dA]\n  (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA) (j k : dA),\n  QatlibQuantumInformation.Papers.GQDLQUEquiv21.onbProjector u j *\n      QatlibQuantumInformation.Papers.GQDLQUEquiv21.onbProjector u k =\n    if j = k then QatlibQuantumInformation.Papers.GQDLQUEquiv21.onbProjector u j else 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem onbProjector_mul : ∀ {dA : Type u_2} [inst : Fintype dA] [inst_1 : DecidableEq dA]\n  (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA) (j k : dA),\n  QatlibQuantumInformation.Papers.GQDLQUEquiv21.onbProjector u j *\n      QatlibQuantumInformation.Papers.GQDLQUEquiv21.onbProjector u k =\n    if j = k then QatlibQuantumInformation.Papers.GQDLQUEquiv21.onbProjector u j else 0",
+    "statement_sha256": "2dde881e96cf67c9e8e315cab713e3063cbec038ee6bef7d59ac15a917bf81f8"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.onbProjector_sum": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "theorem onbProjector_sum : ∀ {dA : Type u_2} [inst : Fintype dA] [inst_1 : DecidableEq dA]\n  (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA),\n  ∑ j, QatlibQuantumInformation.Papers.GQDLQUEquiv21.onbProjector u j = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem onbProjector_sum : ∀ {dA : Type u_2} [inst : Fintype dA] [inst_1 : DecidableEq dA]\n  (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA),\n  ∑ j, QatlibQuantumInformation.Papers.GQDLQUEquiv21.onbProjector u j = 1",
+    "statement_sha256": "9c4e190dda800f1294de2417e41e4d8fb76fbe65e2748dcff5bddef5510e2975"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.opV_eq_sum_opVjk": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "Resolution of identity on subsystem `A` gives `V_j = ∑_{k ≠ j} V_{jk}` as operators on `H_B`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem opV_eq_sum_opVjk : ∀ {dA : Type u_2} {dB : Type u_3} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB]\n  [inst_3 : DecidableEq dB] (ρ : MState (dA × dB)) (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA)\n  (j : dA),\n  QatlibQuantumInformation.Papers.GQDLQUEquiv21.opV ρ u j =\n    ∑ k ∈ Finset.univ.erase j, QatlibQuantumInformation.Papers.GQDLQUEquiv21.opVjk ρ u j k",
+    "statement_sha256": "2f1d580f915668e346676250fe16f4b9671bb380fc77be8e6519956adab2df45"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.overlap_doublyStochastic": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "Overlap transition matrix `M_{mj} = |⟨α_m | u_j⟩|²` is doubly stochastic.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem overlap_doublyStochastic : ∀ {d : ℕ} (α u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB (Fin d)),\n  (∀ (m j : Fin d), 0 ≤ ‖∑ a, star (α.vec m a) * u.vec j a‖ ^ 2) ∧\n    (∀ (m : Fin d), ∑ j, ‖∑ a, star (α.vec m a) * u.vec j a‖ ^ 2 = 1) ∧\n      ∀ (j : Fin d), ∑ m, ‖∑ a, star (α.vec m a) * u.vec j a‖ ^ 2 = 1",
+    "statement_sha256": "012f95de5c5045dfdf2338e7a28686cdb7183283e0b625482d6034085e27664a"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.partialTraceC_noonTripartite_eq": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/LossyNoonQFI.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.LossyNoonQFI",
+    "note": "Eq. (15) → Eq. (16): Exact partial trace over environment `C` of the tripartite beam-splitter\nstate `|Ψ⟩_{ABC}` yields `lossyNoonMat N t r φ`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c008"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem partialTraceC_noonTripartite_eq : ∀ (N : ℕ),\n  1 ≤ N →\n    ∀ (t r : ℂ) (φ : ℝ),\n      (Matrix.of fun p q =>\n          ∑ c,\n            QatlibQuantumInformation.Papers.GQDLQUEquiv21.noonTripartiteKet N t r φ (p, c) *\n              star (QatlibQuantumInformation.Papers.GQDLQUEquiv21.noonTripartiteKet N t r φ (q, c))) =\n        QatlibQuantumInformation.Papers.GQDLQUEquiv21.lossyNoonMat N t r φ",
+    "statement_sha256": "539bc36ac4fb3cf4ab23a2cd10fb50a6f9d2a15a4a2bdc4b3d8cb1cd181e6e36"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliDir_eq_localONB_fin2": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/LossyNoonQFI.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.LossyNoonQFI",
+    "note": "Every unit Bloch vector `n⃗ ∈ S²` arises from an explicit `LocalONB (Fin 2)` whose Pauli\nobservable `localObs u ![1, -1]` equals `(n⃗ · σ⃗) ⊗ I`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c009"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem pauliDir_eq_localONB_fin2 : ∀ {n : Fin 3 → ℝ},\n  n 0 ^ 2 + n 1 ^ 2 + n 2 ^ 2 = 1 →\n    ∃ u,\n      QatlibQuantumInformation.Papers.GQDLQUEquiv21.onbProjector u 0 -\n          QatlibQuantumInformation.Papers.GQDLQUEquiv21.onbProjector u 1 =\n        QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliDir n",
+    "statement_sha256": "1e053d7f6e99ba4818a419d7f35784aade99cd8635b667d04c99f75663bf1a2b"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliDir_isHermitian": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/LossyNoonQFI.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.LossyNoonQFI",
+    "note": "theorem pauliDir_isHermitian : ∀ (n : Fin 3 → ℝ), (QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliDir n).IsHermitian",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c009"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem pauliDir_isHermitian : ∀ (n : Fin 3 → ℝ), (QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliDir n).IsHermitian",
+    "statement_sha256": "6eb546d08302c2cf180549ad89e467deadbdbc0e0c7d5739800ca7f965d857f6"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliDir_sq_of_unit": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/LossyNoonQFI.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.LossyNoonQFI",
+    "note": "theorem pauliDir_sq_of_unit : ∀ {n : Fin 3 → ℝ},\n  n 0 ^ 2 + n 1 ^ 2 + n 2 ^ 2 = 1 →\n    QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliDir n *\n        QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliDir n =\n      1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c009"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem pauliDir_sq_of_unit : ∀ {n : Fin 3 → ℝ},\n  n 0 ^ 2 + n 1 ^ 2 + n 2 ^ 2 = 1 →\n    QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliDir n *\n        QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliDir n =\n      1",
+    "statement_sha256": "e41d4e19824ffe9f728ac4c40da9d162b16ab29cba9c80b4bb7389ca3410582b"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliMat_anticomm": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/LossyNoonQFI.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.LossyNoonQFI",
+    "note": "theorem pauliMat_anticomm : ∀ {i j : Fin 3},\n  i ≠ j →\n    QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliMat i *\n          QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliMat j +\n        QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliMat j *\n          QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliMat i =\n      0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c009"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem pauliMat_anticomm : ∀ {i j : Fin 3},\n  i ≠ j →\n    QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliMat i *\n          QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliMat j +\n        QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliMat j *\n          QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliMat i =\n      0",
+    "statement_sha256": "35ec14715c8d6f29ce244a87e4c2c722aa23ede49eea2e579311776e2368812d"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliMat_isHermitian": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/LossyNoonQFI.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.LossyNoonQFI",
+    "note": "theorem pauliMat_isHermitian : ∀ (i : Fin 3), (QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliMat i).IsHermitian",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c009"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem pauliMat_isHermitian : ∀ (i : Fin 3), (QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliMat i).IsHermitian",
+    "statement_sha256": "d796498ed6320b96a918a24880105f85cab4d4eeb2a07231bd7e896580e6abe0"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliMat_sq": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/LossyNoonQFI.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.LossyNoonQFI",
+    "note": "theorem pauliMat_sq : ∀ (i : Fin 3),\n  QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliMat i * QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliMat i =\n    1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c009"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem pauliMat_sq : ∀ (i : Fin 3),\n  QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliMat i * QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliMat i =\n    1",
+    "statement_sha256": "17951ab3a41a95b17debcbdf5773bc69fecf24a5bf9d975d42f512b65a28affd"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.pureProb_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "theorem pureProb_nonneg : ∀ {d : ℕ} {s : Fin d → ℝ},\n  (∀ (m : Fin d), 0 ≤ s m) →\n    ∀ (α u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB (Fin d)) (j : Fin d),\n      0 ≤ QatlibQuantumInformation.Papers.GQDLQUEquiv21.pureProb s α u j",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem pureProb_nonneg : ∀ {d : ℕ} {s : Fin d → ℝ},\n  (∀ (m : Fin d), 0 ≤ s m) →\n    ∀ (α u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB (Fin d)) (j : Fin d),\n      0 ≤ QatlibQuantumInformation.Papers.GQDLQUEquiv21.pureProb s α u j",
+    "statement_sha256": "120e9801e753c475e5dabb528c394cf3a4748b196ca992af4b55bb3fda532d30"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.pureProb_sum": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "theorem pureProb_sum : ∀ {d : ℕ} {s : Fin d → ℝ},\n  ∑ m, s m = 1 →\n    ∀ (α u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB (Fin d)),\n      ∑ j, QatlibQuantumInformation.Papers.GQDLQUEquiv21.pureProb s α u j = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem pureProb_sum : ∀ {d : ℕ} {s : Fin d → ℝ},\n  ∑ m, s m = 1 →\n    ∀ (α u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB (Fin d)),\n      ∑ j, QatlibQuantumInformation.Papers.GQDLQUEquiv21.pureProb s α u j = 1",
+    "statement_sha256": "59661481273e66b842a26ad6f02c2f688fcedc653b76995852be97a68fb2bf6d"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyQ_eq_sum_offdiag": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "Eq. (5) in full generality: `Q = ∑_j Re Tr_B V_j = ∑_{j ≠ k} Re Tr_B V_{jk}`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem quantumUncertaintyQ_eq_sum_offdiag : ∀ {dA : Type u_2} {dB : Type u_3} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB]\n  [inst_3 : DecidableEq dB] (ρ : MState (dA × dB)) (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA),\n  QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyQ ρ u =\n    ∑ j, ∑ k ∈ Finset.univ.erase j, (QatlibQuantumInformation.Papers.GQDLQUEquiv21.opVjk ρ u j k).trace.re",
+    "statement_sha256": "ca9321c7da081089b02d907b22a464ac6d896be3b2c3136ccb9473fad6961243"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyQ_eq_sum_pairs": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "Ordered-pair form of Eq. (5) on `Fin n × dB`: `Q = 2 ∑_{j < k} Re Tr_B V_{jk}`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem quantumUncertaintyQ_eq_sum_pairs : ∀ {dB : Type u_3} [inst : Fintype dB] [inst_1 : DecidableEq dB] {n : ℕ} (ρ : MState (Fin n × dB))\n  (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB (Fin n)),\n  QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyQ ρ u =\n    2 * ∑ j, ∑ k with j < k, (QatlibQuantumInformation.Papers.GQDLQUEquiv21.opVjk ρ u j k).trace.re",
+    "statement_sha256": "bd5f90087cd275d1b6d202d396b480df02c0a91275158813ec7c52553a99dcc0"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyQ_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "theorem quantumUncertaintyQ_nonneg : ∀ {dA : Type u_2} {dB : Type u_3} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB]\n  [inst_3 : DecidableEq dB] (ρ : MState (dA × dB)) (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA),\n  0 ≤ QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyQ ρ u",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem quantumUncertaintyQ_nonneg : ∀ {dA : Type u_2} {dB : Type u_3} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB]\n  [inst_3 : DecidableEq dB] (ρ : MState (dA × dB)) (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA),\n  0 ≤ QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyQ ρ u",
+    "statement_sha256": "a42b3f455ede9408de1204c334321d962d35d65ffa32484389f67730b4cbc331"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyU_eq_half_double_sum": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "Eq. (7) in full generality: `U = (1/2) ∑_{j, k} (λ_j - λ_k)² Re Tr_B V_{jk}`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem quantumUncertaintyU_eq_half_double_sum : ∀ {dA : Type u_2} {dB : Type u_3} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB]\n  [inst_3 : DecidableEq dB] (ρ : MState (dA × dB)) (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA)\n  (lam : dA → ℝ),\n  QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyU ρ u lam =\n    1 / 2 * ∑ j, ∑ k, (lam j - lam k) ^ 2 * (QatlibQuantumInformation.Papers.GQDLQUEquiv21.opVjk ρ u j k).trace.re",
+    "statement_sha256": "0db558346f5d92a209eec078edaede76c8c1d71afc30342267cc215c5654a6f7"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyU_eq_sum_pairs": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "Ordered-pair form of Eq. (7) on `Fin n × dB`: `U = ∑_{j < k} (λ_j - λ_k)² Re Tr_B V_{jk}`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem quantumUncertaintyU_eq_sum_pairs : ∀ {dB : Type u_3} [inst : Fintype dB] [inst_1 : DecidableEq dB] {n : ℕ} (ρ : MState (Fin n × dB))\n  (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB (Fin n)) (lam : Fin n → ℝ),\n  QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyU ρ u lam =\n    ∑ j, ∑ k with j < k, (lam j - lam k) ^ 2 * (QatlibQuantumInformation.Papers.GQDLQUEquiv21.opVjk ρ u j k).trace.re",
+    "statement_sha256": "e6c36d1d05708c8ce7fdff1653bd944f8eef49a56a825c2dbf226a459b0507be"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyU_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "theorem quantumUncertaintyU_nonneg : ∀ {dA : Type u_2} {dB : Type u_3} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB]\n  [inst_3 : DecidableEq dB] (ρ : MState (dA × dB)) (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA)\n  (lam : dA → ℝ), 0 ≤ QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyU ρ u lam",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem quantumUncertaintyU_nonneg : ∀ {dA : Type u_2} {dB : Type u_3} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB]\n  [inst_3 : DecidableEq dB] (ρ : MState (dA × dB)) (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA)\n  (lam : dA → ℝ), 0 ≤ QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyU ρ u lam",
+    "statement_sha256": "16e25973582c1a5476b3fc5cf542bf4b822e167c40825582bdad1255f2c4c822"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.schmidtKet_norm_sq": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "theorem schmidtKet_norm_sq : ∀ {d D : ℕ} (hd : d ≤ D) {s : Fin d → ℝ},\n  (∀ (m : Fin d), 0 ≤ s m) →\n    ∑ m, s m = 1 →\n      ∀ (α : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB (Fin d))\n        (β : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB (Fin D)),\n        ∑ p,\n            star (QatlibQuantumInformation.Papers.GQDLQUEquiv21.schmidtKet hd s α β p) *\n              QatlibQuantumInformation.Papers.GQDLQUEquiv21.schmidtKet hd s α β p =\n          1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem schmidtKet_norm_sq : ∀ {d D : ℕ} (hd : d ≤ D) {s : Fin d → ℝ},\n  (∀ (m : Fin d), 0 ≤ s m) →\n    ∑ m, s m = 1 →\n      ∀ (α : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB (Fin d))\n        (β : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB (Fin D)),\n        ∑ p,\n            star (QatlibQuantumInformation.Papers.GQDLQUEquiv21.schmidtKet hd s α β p) *\n              QatlibQuantumInformation.Papers.GQDLQUEquiv21.schmidtKet hd s α β p =\n          1",
+    "statement_sha256": "f14f2b01d9c0c38da0f2067a7f14e2906ca9db96d84f4c737a2d873d61646591"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.schmidtPureState_sqrt_eq_self": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "Any pure Schmidt state satisfies `ρ^{1/2} = ρ`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem schmidtPureState_sqrt_eq_self : ∀ {d D : ℕ} (hd : d ≤ D) (s : Fin d → ℝ) (hs_nonneg : ∀ (m : Fin d), 0 ≤ s m) (hs_sum : ∑ m, s m = 1)\n  (α : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB (Fin d))\n  (β : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB (Fin D)),\n  (↑(QatlibQuantumInformation.Papers.GQDLQUEquiv21.schmidtPureState hd s hs_nonneg hs_sum α β)).sqrt =\n    ↑(QatlibQuantumInformation.Papers.GQDLQUEquiv21.schmidtPureState hd s hs_nonneg hs_sum α β)",
+    "statement_sha256": "88193f70e12fcb394c7d53a9a34d320f152e07275c37de12f7018c97c68286c5"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.schmidtPure_Q_formula": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "Exact pure-state uncertainty `Q` formula: `Q(ρ, u) = 2 ∑_{j<k} p_j p_k = 1 - ∑_j p_j²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem schmidtPure_Q_formula : ∀ {d D : ℕ} (hd : d ≤ D) (s : Fin d → ℝ) (hs_nonneg : ∀ (m : Fin d), 0 ≤ s m) (hs_sum : ∑ m, s m = 1)\n  (α u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB (Fin d))\n  (β : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB (Fin D)),\n  QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyQ\n      (QatlibQuantumInformation.Papers.GQDLQUEquiv21.schmidtPureState hd s hs_nonneg hs_sum α β) u =\n    1 - ∑ j, QatlibQuantumInformation.Papers.GQDLQUEquiv21.pureProb s α u j ^ 2",
+    "statement_sha256": "4e263c7822e5747180be64435601bce061bebe7d8eca668d1608fd2688f7c13d"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.schmidtPure_U_formula": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "Eq. (12): Exact pure-state uncertainty `U` formula:\n`U(ρ, u, λ) = ∑_{j<k} (λ_j - λ_k)² p_j p_k = ∑_j λ_j² p_j - (∑_j λ_j p_j)²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem schmidtPure_U_formula : ∀ {d D : ℕ} (hd : d ≤ D) (s : Fin d → ℝ) (hs_nonneg : ∀ (m : Fin d), 0 ≤ s m) (hs_sum : ∑ m, s m = 1)\n  (α u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB (Fin d))\n  (β : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB (Fin D)) (lam : Fin d → ℝ),\n  QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyU\n        (QatlibQuantumInformation.Papers.GQDLQUEquiv21.schmidtPureState hd s hs_nonneg hs_sum α β) u lam =\n      ∑ j,\n        ∑ k with j < k,\n          (lam j - lam k) ^ 2 * QatlibQuantumInformation.Papers.GQDLQUEquiv21.pureProb s α u j *\n            QatlibQuantumInformation.Papers.GQDLQUEquiv21.pureProb s α u k ∧\n    QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyU\n        (QatlibQuantumInformation.Papers.GQDLQUEquiv21.schmidtPureState hd s hs_nonneg hs_sum α β) u lam =\n      ∑ j, lam j ^ 2 * QatlibQuantumInformation.Papers.GQDLQUEquiv21.pureProb s α u j -\n        (∑ j, lam j * QatlibQuantumInformation.Papers.GQDLQUEquiv21.pureProb s α u j) ^ 2",
+    "statement_sha256": "a7d890cdecc81e11ad2b76708637390963cf006b634ae5d53f79b4a8a62618f6"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.schmidtPure_gqd_and_maxQ": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "Section III (p. 3 right col & p. 4 left col): For EVERY `d × D` pure state (`1 ≤ d ≤ D`):\n- `D_G(|Ψ⟩) = min_u Q = 2 ∑_{j<k} s_j s_k = 1 - ∑_m s_m²` (attained at `u = α`);\n- `max_u Q = 1 - 1/d` (specifically `1/2` for `2 × D` and `2/3` for `3 × D`), independent of\n  the Schmidt coefficients `{s_m}` and attained at the discrete Fourier basis `fourierBasis`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem schmidtPure_gqd_and_maxQ : ∀ {d D : ℕ} (hd0 : 0 < d) (hd : d ≤ D) (s : Fin d → ℝ) (hs_nonneg : ∀ (m : Fin d), 0 ≤ s m) (hs_sum : ∑ m, s m = 1)\n  (α : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB (Fin d))\n  (β : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB (Fin D)),\n  have ρ := QatlibQuantumInformation.Papers.GQDLQUEquiv21.schmidtPureState hd s hs_nonneg hs_sum α β;\n  (∀ (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB (Fin d)),\n      1 - ∑ m, s m ^ 2 ≤ QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyQ ρ u ∧\n        QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyQ ρ u ≤ 1 - 1 / ↑d) ∧\n    QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyQ ρ α = 1 - ∑ m, s m ^ 2 ∧\n      QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyQ ρ\n            (QatlibQuantumInformation.Papers.GQDLQUEquiv21.fourierBasis hd0 α) =\n          1 - 1 / ↑d ∧\n        QatlibQuantumInformation.Papers.GQDLQUEquiv21.geometricDiscord ρ = 1 - ∑ m, s m ^ 2 ∧\n          QatlibQuantumInformation.Papers.GQDLQUEquiv21.geometricDiscord ρ = 2 * ∑ j, ∑ k with j < k, s j * s k",
+    "statement_sha256": "17d7f944782628fc63c319bbaaf6f7bd74f0d6c4a7ee59c63b4f7fe284d43d01"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.schmidtPure_lqu_eq_min_perm": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "**Rigorous `d × D` proof of Eq. (13) (generalizing the paper's numerically observed `3 × D` statement)**:\nFor EVERY `d × D` pure Schmidt state `|Ψ⟩ = ∑ √s_m |α_m⟩|β_m⟩` (`1 ≤ d ≤ D`) and EVERY real\nspectrum `λ : Fin d → ℝ`, the local quantum uncertainty `LQU(|Ψ⟩, λ)` is attained at a\npermutation `σ ∈ S_d` of the Schmidt basis (`|u_j⟩ = |α_{σ(j)}⟩`), giving:\n`LQU(|Ψ⟩, λ) = min_{σ ∈ S_d} ∑_{j<k} (λ_j - λ_k)² s_{σ(j)} s_{σ(k)}`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem schmidtPure_lqu_eq_min_perm : ∀ {d D : ℕ} (hd : d ≤ D) (s : Fin d → ℝ) (hs_nonneg : ∀ (m : Fin d), 0 ≤ s m) (hs_sum : ∑ m, s m = 1)\n  (α : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB (Fin d))\n  (β : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB (Fin D)) (lam : Fin d → ℝ),\n  have ρ := QatlibQuantumInformation.Papers.GQDLQUEquiv21.schmidtPureState hd s hs_nonneg hs_sum α β;\n  (∀ (σ : Equiv.Perm (Fin d)),\n      QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyU ρ (α.permute σ) lam =\n        ∑ j, ∑ k with j < k, (lam j - lam k) ^ 2 * s (σ j) * s (σ k)) ∧\n    (∃ σ,\n        ∀ (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB (Fin d)),\n          QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyU ρ (α.permute σ) lam ≤\n            QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyU ρ u lam) ∧\n      QatlibQuantumInformation.Papers.GQDLQUEquiv21.localQuantumUncertainty ρ lam =\n        Finset.univ.inf' ⋯ fun σ => ∑ j, ∑ k with j < k, (lam j - lam k) ^ 2 * s (σ j) * s (σ k)",
+    "statement_sha256": "20a5bc4ce7489c8c61798b0892baf508dcceeb8cd84d57126b50e2d694d8a509"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.schmidtPure_trace_opVjk": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "Eq. (11): For a pure Schmidt state `|Ψ⟩ = ∑ √s_m |α_m⟩|β_m⟩`,\n`Re Tr_B V_{jk} = (∑_m s_m |⟨α_m | u_j⟩|²) (∑_n s_n |⟨α_n | u_k⟩|²) = p_j p_k`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem schmidtPure_trace_opVjk : ∀ {d D : ℕ} (hd : d ≤ D) (s : Fin d → ℝ) (hs_nonneg : ∀ (m : Fin d), 0 ≤ s m) (hs_sum : ∑ m, s m = 1)\n  (α u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB (Fin d))\n  (β : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB (Fin D)) (j k : Fin d),\n  (QatlibQuantumInformation.Papers.GQDLQUEquiv21.opVjk\n          (QatlibQuantumInformation.Papers.GQDLQUEquiv21.schmidtPureState hd s hs_nonneg hs_sum α β) u j k).trace.re =\n    QatlibQuantumInformation.Papers.GQDLQUEquiv21.pureProb s α u j *\n      QatlibQuantumInformation.Papers.GQDLQUEquiv21.pureProb s α u k",
+    "statement_sha256": "8ccd412e2b04de961912b27c7d88f1e7837c5cd79b2d59500701a2ce2aad0dfc"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.skewInfo_eq_trace_sub": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "Exact trace expansion of Wigner–Yanase skew information:\n`I(ρ, A) = Re Tr(ρ A²) - Re Tr(√ρ A √ρ A)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem skewInfo_eq_trace_sub : ∀ {d : Type u_1} [inst : Fintype d] [inst_1 : DecidableEq d] (ρ : MState d) (A : Matrix d d ℂ),\n  QatlibQuantumInformation.Papers.GQDLQUEquiv21.skewInfo ρ A =\n    (ρ.m * (A * A)).trace.re - (↑(↑ρ).sqrt * A * ↑(↑ρ).sqrt * A).trace.re",
+    "statement_sha256": "5433661f6d3fd0f814cb5c314388d3107e2b9601c24eb25f7888be4f6b6c798a"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.skewInfo_localProj_eq_trace_opV": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "Eq. (3): `I_j = I(ρ, Π_j^A ⊗ I^B) = Re Tr_B V_j = ∑_{k ≠ j} Re Tr_B V_{jk}`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem skewInfo_localProj_eq_trace_opV : ∀ {dA : Type u_2} {dB : Type u_3} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB]\n  [inst_3 : DecidableEq dB] (ρ : MState (dA × dB)) (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA)\n  (j : dA),\n  QatlibQuantumInformation.Papers.GQDLQUEquiv21.skewInfo ρ\n      (QatlibQuantumInformation.Papers.GQDLQUEquiv21.localProj u j) =\n    (QatlibQuantumInformation.Papers.GQDLQUEquiv21.opV ρ u j).trace.re",
+    "statement_sha256": "3ce6201ea6c9ef809fbd6f1ef8657a6089250b032088c9e464c48832cf7860b2"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.skewInfo_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "Nonnegativity of Wigner–Yanase skew information `I(ρ, A) ≥ 0` for any Hermitian `A`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem skewInfo_nonneg : ∀ {d : Type u_1} [inst : Fintype d] [inst_1 : DecidableEq d] (ρ : MState d) {A : Matrix d d ℂ},\n  A.IsHermitian → 0 ≤ QatlibQuantumInformation.Papers.GQDLQUEquiv21.skewInfo ρ A",
+    "statement_sha256": "f9c85b0f1df2f47a0c36431fc2ec97e94631e627d7b51d5ff7e1b8f71120e78b"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.threeByD_fig2_min_regions": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "Section III (p. 4, Fig. 2(a) & Fig. 2(b)):\nFor `λ = (2, 4, 1)` (pairwise squared differences `4, 1, 9`), the minimizing permutation is uniquely\ndetermined by the strict ordering of `(s₀, s₁, s₂)`, giving `6` distinct regions on the simplex\n(Fig. 2(a)); for `λ = (4, 3, 2)` (pairwise squared differences `1, 4, 1`), exchanging the outer\nlabels leaves Eq. (13) invariant, collapsing to at most `3` distinct minima (Fig. 2(b)).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem threeByD_fig2_min_regions : ∀ {D : ℕ} (hD : 3 ≤ D) (s : Fin 3 → ℝ) (hs_nonneg : ∀ (m : Fin 3), 0 ≤ s m) (hs_sum : ∑ m, s m = 1)\n  (α : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB (Fin 3))\n  (β : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB (Fin D)),\n  have ρ := QatlibQuantumInformation.Papers.GQDLQUEquiv21.schmidtPureState hD s hs_nonneg hs_sum α β;\n  (0 < s 1 ∧ s 1 < s 2 ∧ s 2 < s 0 →\n      ∀ (σ : Equiv.Perm (Fin 3)),\n        σ ≠ 1 →\n          QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyU ρ α ![2, 4, 1] <\n            QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyU ρ (α.permute σ) ![2, 4, 1]) ∧\n    ∀ (σ : Equiv.Perm (Fin 3)),\n      QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyU ρ (α.permute (σ * Equiv.swap 0 2)) ![4, 3, 2] =\n        QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyU ρ (α.permute σ) ![4, 3, 2]",
+    "statement_sha256": "a87f610e6fa7643c2e2a8a0792ea5dabe27b9bd306f6847aca386224c2cbc65f"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.threeByD_lqu_not_proportional_gqd": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "**Section III Main Non-Equivalence Theorem (`3 × D`)**:\nFor EVERY `D ≥ 3` and EVERY non-degenerate real spectrum `(λ₀, λ₁, λ₂)` (pairwise distinct),\nthere is NO proportionality constant `c ∈ ℝ` such that `LQU(ρ, λ) = c · D_G(ρ)` for all\n`3 × D` pure states `ρ`. In fact, comparing `s = (1/2, 1/2, 0)` against `s = (1/3, 1/3, 1/3)`\ngives `LQU(|Ψ₂⟩)/D_G(|Ψ₂⟩) ≥ 2 · LQU(|Ψ₁⟩)/D_G(|Ψ₁⟩) > LQU(|Ψ₁⟩)/D_G(|Ψ₁⟩)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c007"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem threeByD_lqu_not_proportional_gqd : ∀ {D : ℕ},\n  3 ≤ D →\n    ∀ (lam : Fin 3 → ℝ),\n      Function.Injective lam →\n        ¬∃ c,\n            ∀ (ρ : MState (Fin 3 × Fin D)),\n              QatlibQuantumInformation.Papers.GQDLQUEquiv21.localQuantumUncertainty ρ lam =\n                c * QatlibQuantumInformation.Papers.GQDLQUEquiv21.geometricDiscord ρ",
+    "statement_sha256": "d6ad79c7e8914801d13baf66c8560b03ae28d01cca98cf6fef092cc0929e7194"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.threeByD_maxU_depends_on_schmidt": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "Section III (p. 4 left col, Fig. 1(d),(f)): For `3 × D` with `λ = (4, 3, 2)`,\nthe maximum of `U` depends on the Schmidt coefficients: it equals `1` at `s = (1, 0, 0)`\nbut is strictly smaller (`2/3`) at `s = (1/3, 1/3, 1/3)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c007"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem threeByD_maxU_depends_on_schmidt : ∀ {D : ℕ} (hD : 3 ≤ D),\n  have α := QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB.std (Fin 3);\n  have β := QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB.std (Fin D);\n  have lam := ![4, 3, 2];\n  let sProd := ![1, 0, 0];\n  let sMax := ![1 / 3, 1 / 3, 1 / 3];\n  (∃ u,\n      QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyU\n          (QatlibQuantumInformation.Papers.GQDLQUEquiv21.schmidtPureState hD sProd\n            QatlibQuantumInformation.Papers.GQDLQUEquiv21.threeByD_maxU_depends_on_schmidt._proof_1\n            QatlibQuantumInformation.Papers.GQDLQUEquiv21.threeByD_maxU_depends_on_schmidt._proof_2 α β)\n          u lam =\n        1) ∧\n    ∀ (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB (Fin 3)),\n      QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyU\n          (QatlibQuantumInformation.Papers.GQDLQUEquiv21.schmidtPureState hD sMax\n            QatlibQuantumInformation.Papers.GQDLQUEquiv21.threeByD_maxU_depends_on_schmidt._proof_3\n            QatlibQuantumInformation.Papers.GQDLQUEquiv21.threeByD_maxU_depends_on_schmidt._proof_4 α β)\n          u lam =\n        2 / 3",
+    "statement_sha256": "0b36464c1b0b232fcb1863d1698381024ad863d83d49cd831d5c5aaa977084ea"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.trace_localProj_sandwich": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "theorem trace_localProj_sandwich : ∀ {dA : Type u_2} {dB : Type u_3} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB]\n  [inst_3 : DecidableEq dB] (M : Matrix (dA × dB) (dA × dB) ℂ)\n  (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA) (j k : dA),\n  (M * QatlibQuantumInformation.Papers.GQDLQUEquiv21.localProj u j * M *\n        QatlibQuantumInformation.Papers.GQDLQUEquiv21.localProj u k).trace =\n    (QatlibQuantumInformation.Papers.GQDLQUEquiv21.blockMat M u k j *\n        QatlibQuantumInformation.Papers.GQDLQUEquiv21.blockMat M u j k).trace",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem trace_localProj_sandwich : ∀ {dA : Type u_2} {dB : Type u_3} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB]\n  [inst_3 : DecidableEq dB] (M : Matrix (dA × dB) (dA × dB) ℂ)\n  (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA) (j k : dA),\n  (M * QatlibQuantumInformation.Papers.GQDLQUEquiv21.localProj u j * M *\n        QatlibQuantumInformation.Papers.GQDLQUEquiv21.localProj u k).trace =\n    (QatlibQuantumInformation.Papers.GQDLQUEquiv21.blockMat M u k j *\n        QatlibQuantumInformation.Papers.GQDLQUEquiv21.blockMat M u j k).trace",
+    "statement_sha256": "212415347c123941aba6db0051968b928b3232c17bcaa7f089c29aed2cc04778"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.trace_mul_localProj": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "theorem trace_mul_localProj : ∀ {dA : Type u_2} {dB : Type u_3} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB]\n  [inst_3 : DecidableEq dB] (M : Matrix (dA × dB) (dA × dB) ℂ)\n  (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA) (j : dA),\n  (M * QatlibQuantumInformation.Papers.GQDLQUEquiv21.localProj u j).trace =\n    (QatlibQuantumInformation.Papers.GQDLQUEquiv21.blockMat M u j j).trace",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem trace_mul_localProj : ∀ {dA : Type u_2} {dB : Type u_3} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB]\n  [inst_3 : DecidableEq dB] (M : Matrix (dA × dB) (dA × dB) ℂ)\n  (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA) (j : dA),\n  (M * QatlibQuantumInformation.Papers.GQDLQUEquiv21.localProj u j).trace =\n    (QatlibQuantumInformation.Papers.GQDLQUEquiv21.blockMat M u j j).trace",
+    "statement_sha256": "254b5f52a45b55a040d5164c011c15727fdeef6c9115c0e4366fe39ebd614393"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.trace_opVjk_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "`Re Tr_B V_{jk} ≥ 0` and `Im Tr_B V_{jk} = 0` for all `j, k`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem trace_opVjk_nonneg : ∀ {dA : Type u_2} {dB : Type u_3} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB]\n  [inst_3 : DecidableEq dB] (ρ : MState (dA × dB)) (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA)\n  (j k : dA), 0 ≤ (QatlibQuantumInformation.Papers.GQDLQUEquiv21.opVjk ρ u j k).trace.re",
+    "statement_sha256": "674ccab93bd78214e0aa0bafb842924fc9e58863290d223cf82bad057ee65617"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.trace_opVjk_symm": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "Cyclic trace symmetry `Tr_B V_{jk} = Tr_B V_{kj}` (holds unconditionally even when `V_{jk} ≠ V_{kj}`!).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem trace_opVjk_symm : ∀ {dA : Type u_2} {dB : Type u_3} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB]\n  [inst_3 : DecidableEq dB] (ρ : MState (dA × dB)) (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB dA)\n  (j k : dA),\n  (QatlibQuantumInformation.Papers.GQDLQUEquiv21.opVjk ρ u j k).trace =\n    (QatlibQuantumInformation.Papers.GQDLQUEquiv21.opVjk ρ u k j).trace",
+    "statement_sha256": "2da9efab8820a5b1d132269816f06c383bc94aea766586390e2a2da53814104a"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.twoByD_lqu_eq_scale_gqd": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "Section II main theorem: for EVERY `2 × D` bipartite state `ρ` and real spectrum `λ`,\n`LQU(ρ, λ) = ((λ₀ - λ₁)² / 2) D_G(ρ)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem twoByD_lqu_eq_scale_gqd : ∀ {dB : Type u_3} [inst : Fintype dB] [inst_1 : DecidableEq dB] (ρ : MState (Fin 2 × dB)) (lam : Fin 2 → ℝ),\n  QatlibQuantumInformation.Papers.GQDLQUEquiv21.localQuantumUncertainty ρ lam =\n    (lam 0 - lam 1) ^ 2 / 2 * QatlibQuantumInformation.Papers.GQDLQUEquiv21.geometricDiscord ρ",
+    "statement_sha256": "7f311271a302541bd2a19d0fd09a773576be6362b345674636651a169b9fc7af"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.twoByD_lqu_of_diag_W": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/LossyNoonQFI.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.LossyNoonQFI",
+    "note": "When `W_{AB} = diag(w₀, w₁, w₂)` is diagonal, the Girolami–Tufarelli–Adesso LQU and Chang–Luo\ngeometric quantum discord satisfy `LQU(ρ, (1, -1)) = 2 D_G(ρ) = 1 - max(w₀, w₁, w₂)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c009"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem twoByD_lqu_of_diag_W : ∀ {dB : Type u_1} [inst : Fintype dB] [inst_1 : DecidableEq dB] (ρ : MState (Fin 2 × dB)) (w0 w1 w2 : ℝ),\n  QatlibQuantumInformation.Papers.GQDLQUEquiv21.lquMatrixW ρ = Matrix.diagonal ![w0, w1, w2] →\n    QatlibQuantumInformation.Papers.GQDLQUEquiv21.localQuantumUncertainty ρ ![1, -1] = 1 - max w0 (max w1 w2) ∧\n      QatlibQuantumInformation.Papers.GQDLQUEquiv21.geometricDiscord ρ = (1 - max w0 (max w1 w2)) / 2",
+    "statement_sha256": "28f8e4e7d877c1ea85608829278e0d620b63189cc1b9b95fb769cd8732a611a1"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.twoByD_lqu_pauli_eq_two_gqd": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "Exact normalization factor for the Girolami–Tufarelli–Adesso [19] Pauli spectrum `λ = (1, -1)`:\n`U(ρ, u, (1, -1)) = 2 Q(ρ, u)` and `LQU(ρ, (1, -1)) = 2 D_G(ρ)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem twoByD_lqu_pauli_eq_two_gqd : ∀ {dB : Type u_3} [inst : Fintype dB] [inst_1 : DecidableEq dB] (ρ : MState (Fin 2 × dB)),\n  QatlibQuantumInformation.Papers.GQDLQUEquiv21.localQuantumUncertainty ρ ![1, -1] =\n    2 * QatlibQuantumInformation.Papers.GQDLQUEquiv21.geometricDiscord ρ",
+    "statement_sha256": "3db7873f74cc5da57f3eb1e58cebdebefda7631831d662abf08f1978505b1f73"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.twoByD_pauli_skewInfo_eq": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/LossyNoonQFI.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.LossyNoonQFI",
+    "note": "For EVERY `2 × D` state `ρ` and EVERY unit vector `n⃗ ∈ S²`,\n`I(ρ, (n⃗ · σ⃗) ⊗ I) = 1 - ∑_{i,j} n_i (W_{AB})_{ij} n_j`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c009"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem twoByD_pauli_skewInfo_eq : ∀ {dB : Type u_1} [inst : Fintype dB] [inst_1 : DecidableEq dB] (ρ : MState (Fin 2 × dB)) {n : Fin 3 → ℝ},\n  n 0 ^ 2 + n 1 ^ 2 + n 2 ^ 2 = 1 →\n    QatlibQuantumInformation.Papers.GQDLQUEquiv21.skewInfo ρ\n        (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliDir n) 1) =\n      1 - ∑ i, ∑ j, n i * QatlibQuantumInformation.Papers.GQDLQUEquiv21.lquMatrixW ρ i j * n j",
+    "statement_sha256": "a2eb9a6a2e47cb57914ee5ca4ffbb63120811453cee10dc8cc2d44a05c3ea7dc"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.twoByD_trace_opV_eq": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "Repaired trace-level Eq. (8) for every `2 × D` state: `Tr_B V₀ = Tr_B V₁ = Tr_B V₀₁ = Tr_B V₁₀`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem twoByD_trace_opV_eq : ∀ {dB : Type u_3} [inst : Fintype dB] [inst_1 : DecidableEq dB] (ρ : MState (Fin 2 × dB))\n  (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB (Fin 2)),\n  (QatlibQuantumInformation.Papers.GQDLQUEquiv21.opV ρ u 0).trace =\n      (QatlibQuantumInformation.Papers.GQDLQUEquiv21.opVjk ρ u 0 1).trace ∧\n    (QatlibQuantumInformation.Papers.GQDLQUEquiv21.opV ρ u 1).trace =\n        (QatlibQuantumInformation.Papers.GQDLQUEquiv21.opVjk ρ u 0 1).trace ∧\n      (QatlibQuantumInformation.Papers.GQDLQUEquiv21.opVjk ρ u 1 0).trace =\n        (QatlibQuantumInformation.Papers.GQDLQUEquiv21.opVjk ρ u 0 1).trace",
+    "statement_sha256": "e6b1517e99769982c3319e960f7d0e44ba0be51930f7e25ab4c9c35b2726fa36"
+  },
+  "QatlibQuantumInformation.Papers.GQDLQUEquiv21.twoByD_uncertaintyU_eq_scale_Q": {
+    "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean",
+    "module": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+    "note": "Eq. (9): Exact proportionality of quantum uncertainties `Q` and `U` for EVERY `2 × D`\nbipartite quantum state `ρ`, EVERY local orthonormal basis `u`, and EVERY spectrum `λ`:\n`U = (λ₀ - λ₁)² Re Tr_B V₀₁ = ((λ₀ - λ₁)² / 2) Q`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "GQDLQUEquiv21"
+      }
+    ],
+    "statement": "theorem twoByD_uncertaintyU_eq_scale_Q : ∀ {dB : Type u_3} [inst : Fintype dB] [inst_1 : DecidableEq dB] (ρ : MState (Fin 2 × dB))\n  (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB (Fin 2)) (lam : Fin 2 → ℝ),\n  QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyQ ρ u =\n      2 * (QatlibQuantumInformation.Papers.GQDLQUEquiv21.opVjk ρ u 0 1).trace.re ∧\n    QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyU ρ u lam =\n        (lam 0 - lam 1) ^ 2 * (QatlibQuantumInformation.Papers.GQDLQUEquiv21.opVjk ρ u 0 1).trace.re ∧\n      QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyU ρ u lam =\n        (lam 0 - lam 1) ^ 2 / 2 * QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyQ ρ u",
+    "statement_sha256": "cbe088b5a477bffaeb32a2919f8ece5caac653f71257686e86b4323358a60150"
+  },
   "QatlibQuantumInformation.Papers.GenMandelTamm96.classicalFisherInfo_iid": {
     "file": "QatlibQuantumInformation/Papers/GenMandelTamm96/GeneralizedMandelstamTamm.lean",
     "module": "QatlibQuantumInformation.Papers.GenMandelTamm96.GeneralizedMandelstamTamm",

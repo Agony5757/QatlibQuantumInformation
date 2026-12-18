@@ -1,0 +1,1079 @@
+{
+  "id": "GQDLQUEquiv21",
+  "cite_key": "GQDLQUEquiv21",
+  "title": "Equivalence regimes for geometric quantum discord and local quantum uncertainty",
+  "authors": [
+    "Oscar Cordero",
+    "Arturo Villegas",
+    "Juan-Rafael Alvarez",
+    "Roberto de J. León-Montiel",
+    "M. H. M. Passos",
+    "Juan P. Torres"
+  ],
+  "year": "2021",
+  "arxiv_id": "2107.14265",
+  "doi": "10.1103/physreva.104.042401",
+  "venue": "Physical Review A 104, 042401 (2021)",
+  "summary": "Formalizes Cordero-Villegas-Alvarez-León-Montiel-Passos-Torres (Phys. Rev. A 104, 042401 (2021), arXiv:2107.14265v2) on Qatlib MState and negativity. Proves the Wigner-Yanase skew-information framework of the root-geometric quantum discord D_G and local quantum uncertainty LQU (Eqs. (1)-(7)), the exact 2 x D proportionality U = ((lambda_1 - lambda_2)^2/2) Q and LQU = ((lambda_1 - lambda_2)^2/2) D_G (Eq. (9)), pure-state formulas with max Q = 1 - 1/d (Eqs. (10)-(12), Fig. 1), a rigorous all-dimension proof of the permutation minimum of Eq. (13), the 3 x D non-proportionality for every pairwise distinct spectrum (Figs. 1-2), the lossy N00N state Eq. (16) with its spectral QFI F_Q = N^2 2|t|^{2N}/(1 + |t|^{2N}) (Eqs. (17)-(20)), the closed-form W_AB and the repaired relation F_Q^{loss} = LQU F_Q^{lossless} for N >= 2, and the exact negativity. Records four confirmed findings: e001 (the printed operator identities V_jk = V_kj and V_1 = V_2 = V_12 fail, only traces agree), e002 (Eqs. (22)-(23) print LQU = 2 D_G as D_G), e003 (the lambda_max formula fails for N = 1) and e004 ('always entangled' fails at t = 0).",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2107.14265v2",
+    "version": "v2",
+    "sha256": "f09597f427167c9e3a6a6784c120f9c89a879c7e340e932cd789ddf9fa117668"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "kind": "theorem",
+      "locator": "Sec. I-II, Eqs. (1)-(7), pp. 2-3",
+      "aspects": [
+        "math"
+      ],
+      "statement": "For a bipartite state rho on H_A (x) H_B of arbitrary finite dimensions and a local von Neumann measurement with one-dimensional projectors Pi_j^A = |u_j><u_j|: the Wigner-Yanase skew information is I(rho, M) = -(1/2) Tr[rho^{1/2}, M]^2 (Eq. (1)); for the outcome projector Pi_j^A (x) I^B the quantum uncertainty contribution is I_j = I(rho, Pi_j^A (x) I^B) = Tr_B V_j (Eq. (3)) with V_j = <u_j|rho|u_j> - <u_j|rho^{1/2}|u_j><u_j|rho^{1/2}|u_j> (Eq. (4)); the quantum uncertainty Q = sum_j I_j (Eq. (2)) satisfies Q = sum_j Tr_B V_j = 2 sum_{j<k} Tr_B V_{jk} (Eq. (5)) and, for the global observable M = sum_j lambda_j Pi_j^A (x) I^B, U = I(rho, M) = sum_{j<k} (lambda_j - lambda_k)^2 Tr_B V_{jk} (Eq. (7)), where V_{jk} = <u_j|rho^{1/2}|u_k><u_k|rho^{1/2}|u_j> (Eq. (6)); Eqs. (5) and (7) are valid for arbitrary dimensions of the Hilbert spaces and for any density matrix rho. The geometric quantum discord is the minimum of Q and the local quantum uncertainty the minimum of U over all von Neumann measurements."
+    },
+    {
+      "id": "c002",
+      "kind": "lemma",
+      "locator": "Sec. II, sentence below Eq. (6) and Eq. (8), p. 3",
+      "aspects": [
+        "math"
+      ],
+      "statement": "Operator-level identities on H_B: 'V_{jk} = V_{kj}' (below Eq. (6)); and for 2 x D systems the key observation Eq. (8): <u_1|rho|u_1> - <u_1|rho^{1/2}|u_1><u_1|rho^{1/2}|u_1> = <u_1|rho^{1/2}|u_2><u_2|rho^{1/2}|u_1> = <u_2|rho|u_2> - <u_2|rho^{1/2}|u_2><u_2|rho^{1/2}|u_2>, 'so that V_1 = V_2 = V_{12}'."
+    },
+    {
+      "id": "c003",
+      "kind": "theorem",
+      "locator": "Sec. II, Eq. (9), p. 3",
+      "aspects": [
+        "math"
+      ],
+      "statement": "For a Hilbert space of dimension 2 x D: U = (lambda_1 - lambda_2)^2 Tr_B V_{12} = ((lambda_1 - lambda_2)^2/2) Q for every 2 x D bipartite state rho, every local von Neumann basis {|u_j>} and every spectrum (lambda_1, lambda_2) (Eq. (9)); hence the quantum uncertainties Q and U are proportional and the geometric quantum discord (minimum of Q) and the local quantum uncertainty (minimum of U) are equivalent measures of discord for all 2 x D bipartite systems."
+    },
+    {
+      "id": "c004",
+      "kind": "theorem",
+      "locator": "Sec. III, Eqs. (10)-(11), p. 3, and p. 4 left column, Fig. 1(a)",
+      "aspects": [
+        "math"
+      ],
+      "statement": "For pure 2 x D states written in Schmidt form |Psi> = sum_m sqrt(s_m) |alpha_m>|beta_m> with sum_j s_j = 1 (Eq. (10)): Tr_B V_{jk} = (sum_m sqrt(s_m) <alpha_m|u_j>)(sum_n sqrt(s_n) <alpha_n|u_k>) (Eq. (11)); the von Neumann measurement minimizing the quantum uncertainty Q corresponds to |u_i> = |alpha_i>, so the geometric quantum discord for pure states is D_G = 2 sum_{j<k} s_j s_k = 1 - sum_i s_i^2 as reported in [17]; all possible values of Q obtained numerically lie between the minimum D_G = 2 s_1 (1 - s_1) and the maximum value 1 - 1/2 = 0.5 [17] (Fig. 1(a))."
+    },
+    {
+      "id": "c005",
+      "kind": "theorem",
+      "locator": "Sec. III, Eq. (12), p. 3, and Fig. 1(b), p. 4",
+      "aspects": [
+        "math"
+      ],
+      "statement": "For pure states the quantum uncertainty U is U = sum_{j<k} (lambda_j - lambda_k)^2 (sum_m sqrt(s_m) <alpha_m|u_j>)(sum_n sqrt(s_n) <alpha_n|u_k>) (Eq. (12)); Fig. 1(b) shows all possible values of U for a 2 x D quantum system with (lambda_1 - lambda_2)^2/2 = 1, and Figs. 1(a) and (b) show the same results, as expected from Eq. (9)."
+    },
+    {
+      "id": "c006",
+      "kind": "theorem",
+      "locator": "Sec. III, Eq. (13), p. 4, and Fig. 2, p. 5",
+      "aspects": [
+        "math"
+      ],
+      "statement": "For 3 x D pure states the numerical simulations show that the minimum of U is attained for von Neumann measurements whose three orthogonal projectors are permutations of the Schmidt basis, Pi_i^A = |alpha_{p(i)}><alpha_{p(i)}|, where p designates the permutation yielding the minimum value of U, so that LQU = sum_{j<k} (lambda_j - lambda_k)^2 s_{p(j)} s_{p(k)} (Eq. (13)); for the eigenvalues lambda = (2, 4, 1) up to six different minima of U are obtained over all Schmidt coefficients (Fig. 2(a)), while for lambda = (4, 3, 2) only three different values of the minimum of U occur (Fig. 2(b))."
+    },
+    {
+      "id": "c007",
+      "kind": "theorem",
+      "locator": "Sec. III, pp. 3-4, Figs. 1(c)-1(f)",
+      "aspects": [
+        "math"
+      ],
+      "statement": "In bipartite systems where the dimension of both subsystems is greater than 2 the LQU and GQD are not proportional to each other (demonstrated for pure 3 x D states, for simplicity): the maximum value of Q for pure states is independent of the Schmidt coefficients s_i, being 1/2 for 2 x D and 2/3 for 3 x D, whereas Figs. 1(d) and (f) show that the maximum value of U for 3 x D systems (lambda = (4, 3, 2)) may change for different values of the Schmidt coefficients, so it does not depend only on the dimensions of the subsystems, which is the case of the quantum uncertainty Q."
+    },
+    {
+      "id": "c008",
+      "kind": "theorem",
+      "locator": "Sec. IV.A, Eqs. (14)-(20), pp. 4-5",
+      "aspects": [
+        "math"
+      ],
+      "statement": "For the N00N state |Psi>_AB = (1/sqrt(2))(|N>_A|0>_B + exp(iN phi)|0>_A|N>_B) (Eq. (14)) with losses only in subsystem B, modelled by a beam splitter of reflection coefficient r and transmission coefficient t (Eq. (15)), the density matrix of subsystem AB is the 2 x (N + 1) state rho_AB of Eq. (16); its spectral decomposition rho_AB = sum_i lambda_i(phi)|lambda_i(phi)><lambda_i(phi)| has eigenvalues with no dependence on phi and two eigenvectors with non-zero phi-dependence, |lambda_1> = N(|N>|0> + t^N e^{iN phi}|0>|N>) with lambda_1 = (1 + |t|^{2N})/2 and |lambda_2> = N(-t*^N|N>|0> + e^{iN phi}|0>|N>) with lambda_2 = 0, with normalization constant N = (1 + |t|^{2N})^{-1/2} (Eqs. (17)-(18)); the quantum Fisher information reads F_Q = lambda_1 F_1 with F_1 = 4(<d_phi lambda_1|d_phi lambda_1> - |<lambda_1|d_phi lambda_1>|^2) (Eq. (19)), which yields F_Q = N^2 2|t|^{2N}/(1 + |t|^{2N}) (Eq. (20)) and the well-known result F_Q = N^2 for the ideal lossless case."
+    },
+    {
+      "id": "c009",
+      "kind": "lemma",
+      "locator": "Sec. IV.B, Eq. (21), p. 5",
+      "aspects": [
+        "math"
+      ],
+      "statement": "According to Ref. [19], for 2 x (N + 1) bipartite quantum systems the local quantum uncertainty equals 1 - lambda_max (printed as 'D_G = 1 - lambda_max'), where lambda_max is the greatest eigenvalue of the 3 x 3 symmetric matrix W_AB with (W_AB)_{ij} = Tr rho^{1/2} (sigma_i (x) 11) rho^{1/2} (sigma_j (x) 11), sigma_i being the three Pauli matrices (Eq. (21))."
+    },
+    {
+      "id": "c010",
+      "kind": "theorem",
+      "locator": "Sec. IV.B, lambda_max formula and Eqs. (22)-(23), pp. 5-6, Fig. 4(a)",
+      "aspects": [
+        "math"
+      ],
+      "statement": "For the quantum state rho_AB described by Eq. (16), with N any non-zero photon number, the greater eigenvalue of the matrix W_AB is lambda_max = (1 - |t|^{2N})/(1 + |t|^{2N}); therefore the corresponding geometric quantum discord is D_G = 2|t|^{2N}/(1 + |t|^{2N}) (Eq. (22)), and the quantum Fisher information with and without loss obeys F_Q^{loss} = D_G x F_Q^{lossless} (Eq. (23)): the geometric quantum discord (and so the local quantum uncertainty) quantifies the loss of quantum Fisher information due to losses (linear relationship for N = 10, Fig. 4(a))."
+    },
+    {
+      "id": "c011",
+      "kind": "theorem",
+      "locator": "Sec. IV.B, p. 6, and Fig. 4(b)",
+      "aspects": [
+        "math"
+      ],
+      "statement": "The quantum state given by Eq. (16) is always entangled; this can be demonstrated calculating the negativity, which is an entanglement monotone [28]. Fig. 4(b) shows the quantum Fisher information as a function of the negativity: quasi-linear for high degree of entanglement (negativity close to 1) and no longer linear for low values of negativity."
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB.complete",
+      "claims": [
+        "c001"
+      ],
+      "note": "Completeness axiom sum_a conj(alpha_m a) * alpha_n a = delta_{mn} of the local orthonormal basis stored in LocalONB."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB.instNonempty",
+      "claims": [
+        "c001"
+      ],
+      "note": "LocalONB dA is nonempty for every inhabited decidable-equality type (an orthonormal basis of local projectors always exists)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB.orthonormal",
+      "claims": [
+        "c001"
+      ],
+      "note": "Orthonormality axiom of the local basis vectors {|u_j>} on subsystem A."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.hermitianMat_sqrt_eq_of_sq",
+      "claims": [
+        "c001"
+      ],
+      "note": "Uniqueness of the positive semidefinite square root HermitianMat.sqrt, used to pin down rho^{1/2} in Eqs. (1), (4) and (6)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.skewInfo_eq_trace_sub",
+      "claims": [
+        "c001"
+      ],
+      "note": "I(rho, A) = Re Tr(rho A^2) - Re Tr(sqrt(rho) A sqrt(rho) A): exact trace expansion of the Wigner-Yanase skew information (Eq. (1))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.skewInfo_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Nonnegativity I(rho, A) >= 0 of the skew information for Hermitian A."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.onbProjector_isHermitian",
+      "claims": [
+        "c001"
+      ],
+      "note": "Hermiticity of the one-dimensional projectors Pi_j^A = |u_j><u_j| (Sec. I)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.onbProjector_mul",
+      "claims": [
+        "c001"
+      ],
+      "note": "Orthogonality Pi_j^A Pi_k^A = delta_{jk} Pi_j^A of the local von Neumann projectors."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.onbProjector_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "Resolution of the identity sum_j Pi_j^A = I^A on subsystem A."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.localProj_isHermitian",
+      "claims": [
+        "c001"
+      ],
+      "note": "Hermiticity of the local measurement operator Pi_j^A (x) I^B."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.localProj_mul",
+      "claims": [
+        "c001"
+      ],
+      "note": "Orthogonality of the local measurement operators Pi_j^A (x) I^B."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.localObs_eq_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "The global measurement observable M = sum_j lambda_j Pi_j^A (x) I^B of Eq. (1)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.localObs_isHermitian",
+      "claims": [
+        "c001"
+      ],
+      "note": "Hermiticity of M = sum_j lambda_j Pi_j^A (x) I^B for real eigenvalues lambda_j."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.localObs_sq",
+      "claims": [
+        "c001"
+      ],
+      "note": "M^2 = sum_j lambda_j^2 Pi_j^A (x) I^B, giving Tr(rho M^2) = sum_j lambda_j^2 Tr(rho Pi_j^A (x) I^B)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.blockMat_conjTranspose",
+      "claims": [
+        "c001"
+      ],
+      "note": "Adjoint relation between the H_B-blocks <u_j|A|u_k> and <u_k|A|u_j> of a Hermitian operator."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.blockMat_mul_eq_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "Block multiplication <u_j|AB|u_k> = sum_l <u_j|A|u_l><u_l|B|u_k> used for the resolution of the identity."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.trace_mul_localProj",
+      "claims": [
+        "c001"
+      ],
+      "note": "Trace identity Tr(M (Pi_j^A (x) I^B)) = Tr_B <u_j|M|u_j>."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.trace_localProj_sandwich",
+      "claims": [
+        "c001"
+      ],
+      "note": "Trace identity Tr(M (Pi_j^A (x) I^B) N (Pi_k^A (x) I^B)) = Tr_B(<u_j|M|u_k><u_k|N|u_j>) (Eqs. (3)-(4))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.opV_eq_sum_opVjk",
+      "claims": [
+        "c001"
+      ],
+      "note": "Resolution of the identity on A gives V_j = sum_{k != j} V_{jk} as operators on H_B (true operator-level form of Eq. (8)'s first equality)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.trace_opVjk_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Re Tr_B V_{jk} >= 0 and Im Tr_B V_{jk} = 0 for all j, k."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.skewInfo_localProj_eq_trace_opV",
+      "claims": [
+        "c001"
+      ],
+      "note": "Eq. (3): I_j = I(rho, Pi_j^A (x) I^B) = Re Tr_B V_j = sum_{k != j} Re Tr_B V_{jk}."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyQ_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Q(rho, u) >= 0 for every local basis."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyU_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "U(rho, u, lambda) >= 0 for every local basis and real spectrum."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyQ_eq_sum_offdiag",
+      "claims": [
+        "c001"
+      ],
+      "note": "Eq. (5) in full generality: Q = sum_j Re Tr_B V_j = sum_{j != k} Re Tr_B V_{jk} for arbitrary finite dA x dB."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyU_eq_half_double_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "Eq. (7) in full generality: U = (1/2) sum_{j,k} (lambda_j - lambda_k)^2 Re Tr_B V_{jk} for arbitrary finite dA x dB."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyQ_eq_sum_pairs",
+      "claims": [
+        "c001"
+      ],
+      "note": "Ordered-pair form of Eq. (5) on Fin n x dB: Q = 2 sum_{j<k} Re Tr_B V_{jk}."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyU_eq_sum_pairs",
+      "claims": [
+        "c001"
+      ],
+      "note": "Ordered-pair form of Eq. (7) on Fin n x dB: U = sum_{j<k} (lambda_j - lambda_k)^2 Re Tr_B V_{jk}."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.trace_opVjk_symm",
+      "claims": [
+        "c002"
+      ],
+      "note": "Trace-level repair of 'V_{jk} = V_{kj}': Tr_B V_{jk} = Tr_B V_{kj} holds for every state although V_{kj} = V_{jk}^dagger != V_{jk} in general."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.twoByD_trace_opV_eq",
+      "claims": [
+        "c002"
+      ],
+      "note": "Trace-level repair of Eq. (8) for every 2 x D state: Tr_B V_0 = Tr_B V_1 = Tr_B V_01 = Tr_B V_10."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.erratum_eq6_eq8_operator_ne",
+      "claims": [
+        "c002"
+      ],
+      "note": "Confirmed counterexample e001: on the full-rank 2 x 2 state rho = R^2, V_01 = (1/18)|0><0| != (1/18)|1><1| = V_10 = V_1 although all four traces equal 1/18."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.twoByD_uncertaintyU_eq_scale_Q",
+      "claims": [
+        "c003"
+      ],
+      "note": "Eq. (9): Q = 2 Re Tr_B V_01 and U = (lambda_0 - lambda_1)^2 Re Tr_B V_01 = ((lambda_0 - lambda_1)^2/2) Q for every 2 x D state, basis and spectrum."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.twoByD_lqu_eq_scale_gqd",
+      "claims": [
+        "c003"
+      ],
+      "note": "LQU(rho, lambda) = ((lambda_0 - lambda_1)^2/2) D_G(rho) for every 2 x D state, minimizing over all local von Neumann bases."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.twoByD_lqu_pauli_eq_two_gqd",
+      "claims": [
+        "c003"
+      ],
+      "note": "Girolami-Tufarelli-Adesso Pauli spectrum (1, -1): LQU = 2 D_G, the exact normalization later dropped in Sec. IV.B (e002)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.schmidtKet_norm_sq",
+      "claims": [
+        "c004"
+      ],
+      "note": "Normalization of the Schmidt ket sum_m sqrt(s_m)|alpha_m>|beta_m> for nonnegative Schmidt coefficients summing to one (Eq. (10))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.schmidtPureState_sqrt_eq_self",
+      "claims": [
+        "c004"
+      ],
+      "note": "A pure Schmidt state satisfies rho^{1/2} = rho."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.pureProb_nonneg",
+      "claims": [
+        "c004"
+      ],
+      "note": "p_j = sum_m s_m |<alpha_m|u_j>|^2 is nonnegative."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.pureProb_sum",
+      "claims": [
+        "c004"
+      ],
+      "note": "sum_j p_j = 1 for every local basis u."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.overlap_doublyStochastic",
+      "claims": [
+        "c004"
+      ],
+      "note": "The overlap matrix M_{mj} = |<alpha_m|u_j>|^2 is doubly stochastic with nonnegative entries."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.schmidtPure_trace_opVjk",
+      "claims": [
+        "c004"
+      ],
+      "note": "Eq. (11): Re Tr_B V_{jk} = p_j p_k with p_j = sum_m sqrt(s_m)<alpha_m|u_j> squared-moduli."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.schmidtPure_Q_formula",
+      "claims": [
+        "c004"
+      ],
+      "note": "Q(rho, u) = 1 - sum_j p_j^2 = 2 sum_{j<k} p_j p_k for every pure Schmidt state and local basis."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.schmidtPure_gqd_and_maxQ",
+      "claims": [
+        "c004"
+      ],
+      "note": "For every d x D pure state (1 <= d <= D): 1 - sum_m s_m^2 <= Q(rho, u) <= 1 - 1/d for all u, with the minimum attained at the Schmidt basis (D_G = 1 - sum s_m^2 = 2 sum_{j<k} s_j s_k) and the maximum at the discrete Fourier basis; this proves the paper's 2 x D and 3 x D maxima 1/2 and 2/3 and generalizes them to all d."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.schmidtPure_U_formula",
+      "claims": [
+        "c005"
+      ],
+      "note": "Eq. (12): U = sum_{j<k} (lambda_j - lambda_k)^2 p_j p_k = sum_j lambda_j^2 p_j - (sum_j lambda_j p_j)^2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.schmidtPure_lqu_eq_min_perm",
+      "claims": [
+        "c006"
+      ],
+      "note": "Eq. (13) for all d x D pure states: U at a permuted Schmidt basis equals sum_{j<k} (lambda_j - lambda_k)^2 s_{sigma(j)} s_{sigma(k)}, some permutation attains the minimum over all local bases, and LQU = min_{sigma in S_d} of that sum (rigorous generalization of the paper's numerics)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.threeByD_fig2_min_regions",
+      "claims": [
+        "c006"
+      ],
+      "note": "Fig. 2 made rigorous for 3 x D: for lambda = (2, 4, 1) and 0 < s_1 < s_2 < s_0 the identity permutation beats the other five strictly; for lambda = (4, 3, 2) the value is invariant under swapping slots 0 and 2 (three distinct values)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.threeByD_lqu_not_proportional_gqd",
+      "claims": [
+        "c007"
+      ],
+      "note": "For every D >= 3 and every pairwise distinct spectrum there is no c with LQU(rho, lambda) = c D_G(rho) for all 3 x D states (witnesses s = (1/2, 1/2, 0) and (1/3, 1/3, 1/3))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.threeByD_maxU_depends_on_schmidt",
+      "claims": [
+        "c007"
+      ],
+      "note": "For lambda = (4, 3, 2) the maximum of U over local bases is 1 at s = (1, 0, 0) but 2/3 at s = (1/3, 1/3, 1/3), whereas max Q = 2/3 in both cases (Figs. 1(d), 1(f))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.noonBinomWeight_nonneg",
+      "claims": [
+        "c008"
+      ],
+      "note": "The binomial weights c_n = (1/2) C(N, n)|t|^{2n}|r|^{2(N-n)} are nonnegative."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.noonBinomWeight_sum_lt",
+      "claims": [
+        "c008"
+      ],
+      "note": "sum_{n<N} c_n = (1 - |t|^{2N})/2, the trace of the diagonal part of Eq. (16)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.partialTraceC_noonTripartite_eq",
+      "claims": [
+        "c008"
+      ],
+      "note": "Tracing out subsystem C in the tripartite state of Eq. (15) gives exactly rho_AB of Eq. (16)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.lossyNoonSqrtMat_sq",
+      "claims": [
+        "c008"
+      ],
+      "note": "Exact spectral decomposition rho_AB = lambda_1 |lambda_1><lambda_1| + sum_{n<N} c_n |0,n><0,n| with lambda_1 = (1 + |t|^{2N})/2 (Eqs. (17)-(18)), all phi-independent."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.lossyNoonState_sqrt_eq",
+      "claims": [
+        "c008"
+      ],
+      "note": "Exact positive semidefinite square root of the lossy N00N state rho_AB."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.lossyNoon_qfi_eq",
+      "claims": [
+        "c008"
+      ],
+      "note": "Eigenvector equations of Eqs. (17)-(18), vanishing of the phi-derivative on all |0,n> (n < N) so that F_Q = lambda_1 F_1, F_1 = 4N^2|t|^{2N}/(1 + |t|^{2N})^2 (Eq. (19)) and F_Q = N^2 2|t|^{2N}/(1 + |t|^{2N}) (Eq. (20)) for all N >= 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliMat_isHermitian",
+      "claims": [
+        "c009"
+      ],
+      "note": "Hermiticity of the three Pauli matrices sigma_i."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliMat_sq",
+      "claims": [
+        "c009"
+      ],
+      "note": "sigma_i^2 = I, giving Tr(rho (n.sigma)^2) = 1 for unit n."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliMat_anticomm",
+      "claims": [
+        "c009"
+      ],
+      "note": "Anticommutation sigma_i sigma_j + sigma_j sigma_i = 0 for i != j."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliDir_isHermitian",
+      "claims": [
+        "c009"
+      ],
+      "note": "Hermiticity of n.sigma for real n."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliDir_sq_of_unit",
+      "claims": [
+        "c009"
+      ],
+      "note": "(n.sigma)^2 = I for unit vectors n, so that I(rho, n.sigma (x) 11) = 1 - n^T W_AB n."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.lquMatrixW_isSymm",
+      "claims": [
+        "c009"
+      ],
+      "note": "W_AB is a symmetric real 3 x 3 matrix (Eq. (21))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.twoByD_pauli_skewInfo_eq",
+      "claims": [
+        "c009"
+      ],
+      "note": "For every 2 x D state and unit n: I(rho, n.sigma (x) 11) = 1 - n^T W_AB n with (W_AB)_{ij} = Re Tr(sqrt(rho)(sigma_i (x) I)sqrt(rho)(sigma_j (x) I))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.localONB_fin2_eq_pauliDir",
+      "claims": [
+        "c009"
+      ],
+      "note": "Every local two-outcome von Neumann measurement on a qubit is Pi_0 - Pi_1 = n.sigma for some unit n."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliDir_eq_localONB_fin2",
+      "claims": [
+        "c009"
+      ],
+      "note": "Every unit n.sigma arises from an explicit local two-outcome von Neumann measurement."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.twoByD_lqu_of_diag_W",
+      "claims": [
+        "c009"
+      ],
+      "note": "When W_AB = diag(w_0, w_1, w_2): LQU(rho, (1, -1)) = 1 - max(w_0, w_1, w_2) and D_G = (1 - max(w_0, w_1, w_2))/2 (diagonal case of Eq. (21))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.lossyNoon_lquMatrixW_eq",
+      "claims": [
+        "c010"
+      ],
+      "note": "Exact closed form of W_AB for all N >= 1: diag(|r|^N/sqrt(1 + |t|^{2N}), |r|^N/sqrt(1 + |t|^{2N}), (1 - |t|^{2N})/(1 + |t|^{2N}))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.lossyNoon_ge_two_lqu_gqd_qfi",
+      "claims": [
+        "c010"
+      ],
+      "note": "For every N >= 2: W_xx = W_yy <= W_zz, so lambda_max = (1 - |t|^{2N})/(1 + |t|^{2N}), LQU = 2 D_G = 2|t|^{2N}/(1 + |t|^{2N}), D_G = |t|^{2N}/(1 + |t|^{2N}) and F_Q^{loss} = LQU F_Q^{lossless} = 2 D_G F_Q^{lossless}."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.lossyNoon_one_lqu_gqd",
+      "claims": [],
+      "note": "Supplemental s001: corrected N = 1 regime, lambda_max = sqrt((1 - |t|^2)/(1 + |t|^2)) >= W_zz and LQU = 2 D_G = 1 - sqrt((1 - |t|^2)/(1 + |t|^2)).",
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.erratum_eq22_eq23_normalization_factor_two",
+      "claims": [
+        "c010"
+      ],
+      "note": "Confirmed counterexample e002: at |t| = 1 the printed Eq. (22) gives 1 while D_G = 1/2, and F_Q^{loss} = N^2 != D_G F_Q^{lossless}."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.erratum_eq22_eq23_N1_counterexample",
+      "claims": [
+        "c010"
+      ],
+      "note": "Confirmed counterexample e003: N = 1, |t|^2 = 3/5 gives W_AB = diag(1/2, 1/2, 1/4), lambda_max = 1/2 != 1/4 and LQU = 1/2 != 3/4."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.lossyNoon_negativity_eq",
+      "claims": [
+        "c011"
+      ],
+      "note": "Exact negativity N(rho_AB) = (sqrt(|r|^{4N} + 4|t|^{2N}) - |r|^{2N})/4 on Qatlib's canonical negativity, strictly positive iff |t| > 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.erratum_eq16_zero_transmission_separable",
+      "claims": [
+        "c011"
+      ],
+      "note": "Confirmed boundary e004: at t = 0 the state of Eq. (16) is the product ((1/2)I_2) (x) |0><0| with zero negativity, D_G and LQU."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "Corrected N = 1 regime for the lossy N00N state (dual-rail single-photon N00N state): W_AB = diag(w, w, (1 - |t|^2)/(1 + |t|^2)) with w = sqrt((1 - |t|^2)/(1 + |t|^2)), so lambda_max(W_AB) = w >= W_zz with strict inequality for every 0 < |t| < 1, LQU(rho_AB, (1, -1)) = 2 D_G(rho_AB) = 1 - sqrt((1 - |t|^2)/(1 + |t|^2)) and D_G(rho_AB) = (1 - sqrt((1 - |t|^2)/(1 + |t|^2)))/2; in particular F_Q^{loss}/F_Q^{lossless} = 2|t|^2/(1 + |t|^2) differs from LQU, so Eqs. (22)-(23) fail for N = 1.",
+      "aspects": [
+        "math"
+      ],
+      "basis": {
+        "locator": "Sec. IV.B, Eqs. (22)-(23), p. 6 (the N = 1 case excluded by e003)",
+        "note": "Repair of the N = 1 case of Eqs. (22)-(23); the paper asserts the formulas for every non-zero photon number."
+      },
+      "scope": "repair"
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c002"
+      ],
+      "classification": "counterexample",
+      "summary": "The operator-level identities printed in Sec. II are false as stated: 'V_{jk} = V_{kj}' (below Eq. (6)) and the second equality of Eq. (8), 'V_1 = V_2 = V_{12}'. As operators on H_B one has V_{kj} = V_{jk}^dagger, which differs from V_{jk} for non-Hermitian V_{jk}, and V_2 = V_{21}. On the explicit full-rank 2 x 2 density matrix rho = R^2 with R = (1/sqrt(18))(2I + |00><11| + |11><00|), in the computational basis on A: V_01 = (1/18)|0><0| != (1/18)|1><1| = V_10 = V_1. Only the traces agree, Tr_B V_0 = Tr_B V_1 = Tr_B V_01 = Tr_B V_10 = 1/18, and the first operator equality V_1 = V_12 of Eq. (8) holds (resolution of the identity on A). Since Eqs. (5), (7) and (9) only use traces, the main 2 x D equivalence is unaffected.",
+      "source": {
+        "locator": "Sec. II, sentence below Eq. (6) and Eq. (8), p. 3",
+        "evidence_urls": [
+          "https://arxiv.org/abs/2107.14265v2"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Verified in the fixed edition arXiv:2107.14265v2 p. 3 ('and Vjk = Vkj.', 'so that V1 = V2 = V12') through two independent text extractions of the PDF and recomputed by hand; formally refuted in Lean by erratum_eq6_eq8_operator_ne on the explicit full-rank state counterexampleStateEq8."
+      },
+      "repair": {
+        "status": "unrepaired"
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.erratum_eq6_eq8_operator_ne",
+          "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/EquivalenceAndPureNonEquiv.lean"
+        }
+      ]
+    },
+    {
+      "id": "e002",
+      "claims": [
+        "c010"
+      ],
+      "classification": "counterexample",
+      "summary": "Sec. IV.B silently equates the geometric quantum discord with 1 - lambda_max(W_AB) ('the LQU of 2 x (N + 1) bipartite quantum systems is D_G = 1 - lambda_max', p. 5) and therefore prints D_G = 2|t|^{2N}/(1 + |t|^{2N}) (Eq. (22)) and F_Q^{loss} = D_G x F_Q^{lossless} (Eq. (23)). By the paper's own Sec. I-III definition D_G = min Q and by Eq. (9) with the Pauli spectrum (1, -1), 1 - lambda_max(W_AB) is the local quantum uncertainty LQU = 2 D_G, so Eq. (22) overstates the geometric quantum discord by a factor of 2: on the lossless N00N state (|t| = 1, any N >= 1) the printed value is 1, whereas the true GQD of this maximally entangled 2 x D pure state is D_G = 1/2 (consistent with the paper's own maximum 0.5 in Fig. 1(a)), and F_Q^{loss} = 2 D_G F_Q^{lossless} != D_G F_Q^{lossless}. The corrected relation F_Q^{loss} = LQU x F_Q^{lossless} = 2 D_G x F_Q^{lossless} holds for all N >= 2.",
+      "source": {
+        "locator": "Sec. IV.B, sentence before Eq. (21), p. 5, and Eqs. (22)-(23), p. 6",
+        "evidence_urls": [
+          "https://arxiv.org/abs/2107.14265v2"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Verified in the fixed edition arXiv:2107.14265v2 pp. 5-6 ('is DG = 1 - λmax', Eq. (22) 'DG = 2|t|2N/(1 + |t|2N)', Eq. (23)) through two independent text extractions of the PDF and recomputed by hand from Eqs. (5), (7) and (9); formally witnessed in Lean by erratum_eq22_eq23_normalization_factor_two at |t| = 1."
+      },
+      "repair": {
+        "status": "unrepaired"
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.erratum_eq22_eq23_normalization_factor_two",
+          "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/LossyNoonQFI.lean"
+        }
+      ]
+    },
+    {
+      "id": "e003",
+      "claims": [
+        "c010"
+      ],
+      "classification": "counterexample",
+      "summary": "The formula lambda_max(W_AB) = (1 - |t|^{2N})/(1 + |t|^{2N}) (p. 6) is asserted for every non-zero photon number N but is false for N = 1: there W_AB = diag(|r|/sqrt(1 + |t|^2), |r|/sqrt(1 + |t|^2), (1 - |t|^2)/(1 + |t|^2)) and W_xx = W_yy = sqrt((1 - |t|^2)/(1 + |t|^2)) > W_zz for every 0 < |t| < 1. At N = 1 with |t|^2 = 3/5, |r|^2 = 2/5: W_AB = diag(1/2, 1/2, 1/4), so lambda_max = 1/2 != 1/4 and LQU = 1/2 != 3/4 = printed Eq. (22) (true D_G = 1/4), while F_Q^{loss}/F_Q^{lossless} = 3/4 != 1/2 = LQU F_Q^{lossless}/F_Q^{lossless}; Eqs. (22)-(23) therefore fail for N = 1 even after correcting the normalization of e002. The formulas hold for all N >= 2 (s001 delivers the corrected N = 1 regime).",
+      "source": {
+        "locator": "Sec. IV.B, lambda_max formula and Eqs. (22)-(23), p. 6",
+        "evidence_urls": [
+          "https://arxiv.org/abs/2107.14265v2"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Verified in the fixed edition arXiv:2107.14265v2 p. 6 ('λmax = (1−|t|2N)/(1+|t|2N)') through two independent text extractions of the PDF; the N = 1 matrix W_AB was recomputed by hand from Eq. (16) and the closed form is proved in Lean (lossyNoon_lquMatrixW_eq), with the explicit witness |t|^2 = 3/5 formalized in erratum_eq22_eq23_N1_counterexample."
+      },
+      "repair": {
+        "status": "unrepaired"
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.erratum_eq22_eq23_N1_counterexample",
+          "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/LossyNoonQFI.lean"
+        }
+      ]
+    },
+    {
+      "id": "e004",
+      "claims": [
+        "c011"
+      ],
+      "classification": "boundary",
+      "summary": "Page 6 states 'The quantum state given by Eq. (16) is always entangled.' At total loss (t = 0, r = 1) Eq. (16) collapses to the classical product state ((1/2) I_2) (x) |0><0|, a mixture of |N>|0> and |0>|0>, whose negativity, geometric quantum discord and local quantum uncertainty all vanish. Entanglement holds exactly for 0 < |t| <= 1: the exact negativity N(rho_AB) = (sqrt(|r|^{4N} + 4|t|^{2N}) - |r|^{2N})/4 is strictly positive iff |t| > 0.",
+      "source": {
+        "locator": "Sec. IV.B, p. 6, first paragraph of the right column",
+        "evidence_urls": [
+          "https://arxiv.org/abs/2107.14265v2"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Verified in the fixed edition arXiv:2107.14265v2 p. 6 ('The quantum state given by Eq. (16) is always entangled') through two independent text extractions of the PDF; the t = 0 instance of Eq. (16) is a product state by inspection and is formalized in erratum_eq16_zero_transmission_separable together with the exact negativity formula."
+      },
+      "repair": {
+        "status": "unrepaired"
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.erratum_eq16_zero_transmission_separable",
+          "file": "QatlibQuantumInformation/Papers/GQDLQUEquiv21/LossyNoonQFI.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "B",
+      "target": "Formalization of Cordero, Villegas, Alvarez, León-Montiel, Passos and Torres (Phys. Rev. A 104, 042401 (2021), arXiv:2107.14265v2) on Qatlib MState and negativity: the skew-information framework of the Hellinger geometric quantum discord D_G and the local quantum uncertainty LQU (c001), the operator identities behind the 2 x D reduction (c002), the exact 2 x D proportionality U = ((lambda_1 - lambda_2)^2/2) Q and LQU = ((lambda_1 - lambda_2)^2/2) D_G (c003), pure-state formulas and the range of Q with max Q = 1 - 1/d (c004, c005), the permutation minimum of Eq. (13) proved in all dimensions (c006), the 3 x D non-proportionality for every pairwise distinct spectrum (c007), the lossy N00N state with its exact spectral QFI (c008), the matrix W_AB and the LQU formula (c009), the lambda_max formula and the QFI-discord relation (c010), and the negativity certification of entanglement (c011), together with formal refutations of four confirmed findings (e001-e004) and the corrected N = 1 regime (s001).",
+      "boundary": "Nine claims are core results. c001, c003, c004, c005, c006, c007 and c008 are proved unconditionally in full, with the pure-state maximum and the permutation minimum of Eq. (13) proved for all d x D dimensions (generalizing the paper's 2 x D, 3 x D statements and numerics). c010 is substantial: the closed-form W_AB is proved for all N >= 1 and, for every N >= 2, the lambda_max formula and the QFI-discord relation hold, but Eqs. (22)-(23) as printed are off by a factor of 2 (confirmed counterexample e002: the printed discord is LQU = 2 D_G) and the lambda_max formula fails for N = 1 (confirmed counterexample e003); the corrected N = 1 regime is delivered as s001. c011 is substantial: entanglement holds exactly for 0 < |t| <= 1 with an exact negativity formula, while 'always entangled' fails at t = 0 (confirmed boundary e004). The two auxiliary claims are restricted: the operator-level identities below Eq. (6) and in Eq. (8) are false (confirmed counterexample e001) and only their trace-level repairs are proved (c002); the reduction LQU = 1 - lambda_max(W_AB) is proved only for diagonal W_AB (c009). Figs. 1-2 and 4 are numerical plots in the paper; their exact statements are proved where the text states them and the remaining plot descriptions are not formalized.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB.complete",
+          "coverage": "partial_support",
+          "note": "Completeness axiom of the local basis."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB.instNonempty",
+          "coverage": "partial_support",
+          "note": "Existence of local bases so that the minima over measurements are well defined."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB.orthonormal",
+          "coverage": "partial_support",
+          "note": "Orthonormality axiom of the local basis {|u_j>}."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.blockMat_conjTranspose",
+          "coverage": "partial_support",
+          "note": "Adjoint relation of H_B-blocks of a Hermitian operator."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.blockMat_mul_eq_sum",
+          "coverage": "partial_support",
+          "note": "Block multiplication rule."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.hermitianMat_sqrt_eq_of_sq",
+          "coverage": "partial_support",
+          "note": "Uniqueness of the PSD square root identifying rho^{1/2}."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.localONB_fin2_eq_pauliDir",
+          "coverage": "partial_support",
+          "note": "Every local two-outcome measurement on a qubit is n.sigma for a unit n."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.localObs_eq_sum",
+          "coverage": "partial_support",
+          "note": "M = sum_j lambda_j Pi_j^A (x) I^B."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.localObs_isHermitian",
+          "coverage": "partial_support",
+          "note": "Hermiticity of M."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.localObs_sq",
+          "coverage": "partial_support",
+          "note": "M^2 = sum_j lambda_j^2 Pi_j^A (x) I^B."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.localProj_isHermitian",
+          "coverage": "partial_support",
+          "note": "Hermiticity of Pi_j^A (x) I^B."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.localProj_mul",
+          "coverage": "partial_support",
+          "note": "Orthogonality of the local measurement operators."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.lossyNoonSqrtMat_sq",
+          "coverage": "full",
+          "note": "Spectral decomposition rho_AB = lambda_1|lambda_1><lambda_1| + sum_{n<N} c_n|0,n><0,n| with c_n = (1/2)C(N,n)|t|^{2n}|r|^{2(N-n)}, all phi-independent."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.lossyNoonState_sqrt_eq",
+          "coverage": "partial_support",
+          "note": "Exact PSD square root of rho_AB."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.lossyNoon_ge_two_lqu_gqd_qfi",
+          "coverage": "partial_support",
+          "note": "Repaired relation for every N >= 2: W_xx = W_yy <= W_zz, lambda_max = (1 - |t|^{2N})/(1 + |t|^{2N}), LQU = 2 D_G = 2|t|^{2N}/(1 + |t|^{2N}), D_G = |t|^{2N}/(1 + |t|^{2N}) and F_Q^{loss} = LQU F_Q^{lossless} = 2 D_G F_Q^{lossless} (Fig. 4(a) linearity)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.lossyNoon_lquMatrixW_eq",
+          "coverage": "partial_support",
+          "note": "Exact W_AB = diag(|r|^N/sqrt(1 + |t|^{2N}), |r|^N/sqrt(1 + |t|^{2N}), (1 - |t|^{2N})/(1 + |t|^{2N})) for all N >= 1, the computation behind the lambda_max claim."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.lossyNoon_negativity_eq",
+          "coverage": "partial_support",
+          "note": "Exact negativity on Qatlib's canonical negativity with N > 0 iff |t| > 0: entanglement for every 0 < |t| <= 1, with the closed form not given in the paper."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.lossyNoon_qfi_eq",
+          "coverage": "full",
+          "note": "Eqs. (17)-(20) for all N >= 1: |lambda_1>, |lambda_2> are eigenvectors with eigenvalues (1 + |t|^{2N})/2 and 0, the phi-derivative of |lambda_1> vanishes on every |0,n> (n < N) so that F_Q = lambda_1 F_1, F_1 = 4N^2|t|^{2N}/(1 + |t|^{2N})^2 and F_Q = N^2 2|t|^{2N}/(1 + |t|^{2N}), equal to N^2 at |t| = 1."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.lquMatrixW_isSymm",
+          "coverage": "partial_support",
+          "note": "W_AB is symmetric."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.noonBinomWeight_nonneg",
+          "coverage": "partial_support",
+          "note": "c_n >= 0."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.noonBinomWeight_sum_lt",
+          "coverage": "partial_support",
+          "note": "sum_{n<N} c_n = (1 - |t|^{2N})/2."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.onbProjector_isHermitian",
+          "coverage": "partial_support",
+          "note": "Pi_j^A = |u_j><u_j| is Hermitian."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.onbProjector_mul",
+          "coverage": "partial_support",
+          "note": "Pi_j^A Pi_k^A = delta_{jk} Pi_j^A."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.onbProjector_sum",
+          "coverage": "partial_support",
+          "note": "sum_j Pi_j^A = I^A."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.opV_eq_sum_opVjk",
+          "coverage": "full",
+          "note": "V_j = sum_{k != j} V_{jk} (resolution of the identity on A), the operator identity behind Eq. (5)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.overlap_doublyStochastic",
+          "coverage": "partial_support",
+          "note": "The overlap matrix |<alpha_m|u_j>|^2 is doubly stochastic."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.partialTraceC_noonTripartite_eq",
+          "coverage": "full",
+          "note": "Partial trace over C of the beam-splitter output of Eq. (15) gives exactly rho_AB of Eq. (16)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliDir_eq_localONB_fin2",
+          "coverage": "partial_support",
+          "note": "Every unit n.sigma is realized by a local two-outcome measurement."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliDir_isHermitian",
+          "coverage": "partial_support",
+          "note": "n.sigma is Hermitian."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliDir_sq_of_unit",
+          "coverage": "partial_support",
+          "note": "(n.sigma)^2 = I for unit n."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliMat_anticomm",
+          "coverage": "partial_support",
+          "note": "Anticommutation of distinct Pauli matrices."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliMat_isHermitian",
+          "coverage": "partial_support",
+          "note": "Hermiticity of sigma_i."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.pauliMat_sq",
+          "coverage": "partial_support",
+          "note": "sigma_i^2 = I."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.pureProb_nonneg",
+          "coverage": "partial_support",
+          "note": "p_j >= 0."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.pureProb_sum",
+          "coverage": "partial_support",
+          "note": "sum_j p_j = 1."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyQ_eq_sum_offdiag",
+          "coverage": "full",
+          "note": "Eq. (5): Q = sum_j Re Tr_B V_j = 2 sum_{j<k} Re Tr_B V_jk for arbitrary finite dimensions and any state."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyQ_eq_sum_pairs",
+          "coverage": "full",
+          "note": "Ordered-pair form Q = 2 sum_{j<k} Re Tr_B V_jk on Fin n x dB."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyQ_nonneg",
+          "coverage": "partial_support",
+          "note": "Q >= 0."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyU_eq_half_double_sum",
+          "coverage": "full",
+          "note": "Eq. (7): U = (1/2) sum_{j,k} (lambda_j - lambda_k)^2 Re Tr_B V_jk = sum_{j<k} (lambda_j - lambda_k)^2 Re Tr_B V_jk for arbitrary finite dimensions and any state."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyU_eq_sum_pairs",
+          "coverage": "full",
+          "note": "Ordered-pair form U = sum_{j<k} (lambda_j - lambda_k)^2 Re Tr_B V_jk on Fin n x dB."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyU_nonneg",
+          "coverage": "partial_support",
+          "note": "U >= 0."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.schmidtKet_norm_sq",
+          "coverage": "partial_support",
+          "note": "Normalization of the Schmidt ket (Eq. (10))."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.schmidtPureState_sqrt_eq_self",
+          "coverage": "partial_support",
+          "note": "rho^{1/2} = rho for pure Schmidt states."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.schmidtPure_Q_formula",
+          "coverage": "full",
+          "note": "Q(rho, u) = 1 - sum_j p_j^2 = 2 sum_{j<k} p_j p_k."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.schmidtPure_U_formula",
+          "coverage": "full",
+          "note": "Eq. (12): U = sum_{j<k} (lambda_j - lambda_k)^2 p_j p_k = sum_j lambda_j^2 p_j - (sum_j lambda_j p_j)^2 for every d x D pure Schmidt state; Fig. 1(b) coinciding with Fig. 1(a) is Eq. (9) at (lambda_1 - lambda_2)^2/2 = 1 (c003)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.schmidtPure_gqd_and_maxQ",
+          "coverage": "generalization",
+          "note": "For every d x D pure state: 1 - sum_m s_m^2 <= Q(rho, u) <= 1 - 1/d for all local bases, attained at the Schmidt basis (D_G = 1 - sum s_m^2 = 2 sum_{j<k} s_j s_k) and at the discrete Fourier basis (max Q = 1 - 1/d independent of the Schmidt coefficients); covers the paper's 2 x D minimum 2 s_1 (1 - s_1) and maximum 1/2 and generalizes them to all d."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.schmidtPure_lqu_eq_min_perm",
+          "coverage": "generalization",
+          "note": "Eq. (13) for all d x D pure states: U at a permuted Schmidt basis equals sum_{j<k} (lambda_j - lambda_k)^2 s_{sigma(j)} s_{sigma(k)}, a permutation attains the minimum over all local bases, and LQU = min_{sigma in S_d} of that sum; replaces the paper's numerics for 3 x D by a proof in every dimension."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.schmidtPure_trace_opVjk",
+          "coverage": "full",
+          "note": "Eq. (11): Re Tr_B V_{jk} = p_j p_k with p_j = |sum_m sqrt(s_m)<alpha_m|u_j>|^2 for every d x D pure Schmidt state."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.skewInfo_eq_trace_sub",
+          "coverage": "full",
+          "note": "I(rho, A) = Re Tr(rho A^2) - Re Tr(sqrt(rho) A sqrt(rho) A) (Eq. (1))."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.skewInfo_localProj_eq_trace_opV",
+          "coverage": "full",
+          "note": "Eq. (3): I_j = Re Tr_B V_j with V_j of Eq. (4)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.skewInfo_nonneg",
+          "coverage": "partial_support",
+          "note": "I(rho, A) >= 0 for Hermitian A."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.threeByD_fig2_min_regions",
+          "coverage": "full",
+          "note": "Fig. 2 for 3 x D: for lambda = (2, 4, 1) the identity permutation is the strict minimum among the six on the region 0 < s_1 < s_2 < s_0; for lambda = (4, 3, 2) the minimum is invariant under swapping slots 0 and 2, collapsing six permutations to three values."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.threeByD_lqu_not_proportional_gqd",
+          "coverage": "full",
+          "note": "For every D >= 3 and every pairwise distinct spectrum lambda (the LQU definition requires distinct eigenvalues) there is no constant c with LQU(rho, lambda) = c D_G(rho) for all 3 x D states, witnessed by s = (1/2, 1/2, 0) against s = (1/3, 1/3, 1/3)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.threeByD_maxU_depends_on_schmidt",
+          "coverage": "full",
+          "note": "For lambda = (4, 3, 2) the maximum of U over local bases is 1 at s = (1, 0, 0) but 2/3 at s = (1/3, 1/3, 1/3), while max Q = 2/3 for every s (Figs. 1(d), 1(f))."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.trace_localProj_sandwich",
+          "coverage": "partial_support",
+          "note": "Tr(M (Pi_j^A (x) I^B) N (Pi_k^A (x) I^B)) = Tr_B(<u_j|M|u_k><u_k|N|u_j>)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.trace_mul_localProj",
+          "coverage": "partial_support",
+          "note": "Tr(M (Pi_j^A (x) I^B)) = Tr_B <u_j|M|u_j>."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.trace_opVjk_nonneg",
+          "coverage": "partial_support",
+          "note": "Re Tr_B V_jk >= 0 and Im Tr_B V_jk = 0."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.trace_opVjk_symm",
+          "coverage": "restricted",
+          "note": "Trace-level form of 'V_{jk} = V_{kj}': Tr_B V_{jk} = Tr_B V_{kj} for every state and basis."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.twoByD_lqu_eq_scale_gqd",
+          "coverage": "full",
+          "note": "LQU(rho, lambda) = ((lambda_0 - lambda_1)^2/2) D_G(rho) for every 2 x D state (infimum over all local von Neumann bases)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.twoByD_lqu_of_diag_W",
+          "coverage": "restricted",
+          "note": "Diagonal W_AB = diag(w_0, w_1, w_2): LQU(rho, (1, -1)) = 1 - max(w_0, w_1, w_2) and D_G = (1 - max(w_0, w_1, w_2))/2."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.twoByD_lqu_pauli_eq_two_gqd",
+          "coverage": "full",
+          "note": "Pauli spectrum (1, -1): LQU = 2 D_G."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.twoByD_pauli_skewInfo_eq",
+          "coverage": "full",
+          "note": "I(rho, n.sigma (x) 11) = 1 - n^T W_AB n for every 2 x D state and unit n, with (W_AB)_{ij} = Re Tr(sqrt(rho)(sigma_i (x) I)sqrt(rho)(sigma_j (x) I)) as in Eq. (21)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.twoByD_trace_opV_eq",
+          "coverage": "restricted",
+          "note": "Trace-level form of Eq. (8) for every 2 x D state: Tr_B V_0 = Tr_B V_1 = Tr_B V_01 = Tr_B V_10."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GQDLQUEquiv21.twoByD_uncertaintyU_eq_scale_Q",
+          "coverage": "full",
+          "note": "Eq. (9): Q = 2 Re Tr_B V_01, U = (lambda_0 - lambda_1)^2 Re Tr_B V_01 = ((lambda_0 - lambda_1)^2/2) Q for every 2 x D state, local basis and real spectrum."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper establishes finite-dimensional exact formulas for quantum discords, quantum uncertainties and the quantum Fisher information of N00N states; no asymptotic scaling limit or large-N asymptotic statement is made."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper does not construct quantum circuits, gate decompositions or compilation protocols; the beam splitter of Fig. 3 is a physical loss model, not a circuit."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "No sample, query, gate or communication resource complexity bound is stated; the photon number N is a physical parameter of the N00N state rather than a resource count of a protocol."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "a4a991531ab6765927a1548ca33a090dbb7d746e"
+  }
+}

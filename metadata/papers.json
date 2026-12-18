@@ -437,6 +437,29 @@
     "title": "Entropic Uncertainty Relations in a Class of Generalized Probabilistic Theories",
     "year": "2020"
   },
+  "GQDLQUEquiv21": {
+    "arxiv_id": "2107.14265",
+    "authors": [
+      "Oscar Cordero",
+      "Arturo Villegas",
+      "Juan-Rafael Alvarez",
+      "Roberto de J. León-Montiel",
+      "M. H. M. Passos",
+      "Juan P. Torres"
+    ],
+    "cited_by": [],
+    "claims": 11,
+    "doi": "10.1103/physreva.104.042401",
+    "file": "metadata/papers/GQDLQUEquiv21.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv",
+      "QatlibQuantumInformation.Papers.GQDLQUEquiv21.LossyNoonQFI"
+    ],
+    "supplemental_results": 1,
+    "theorems": 69,
+    "title": "Equivalence regimes for geometric quantum discord and local quantum uncertainty",
+    "year": "2021"
+  },
   "GenMandelTamm96": {
     "arxiv_id": "quant-ph/9507004",
     "authors": [

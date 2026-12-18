@@ -1351,6 +1351,22 @@
           "rating_source": "paper_record"
         }
       ]
+    },
+    {
+      "id": "arxiv:2107.14265",
+      "aliases": [
+        "doi:10.1103/physreva.104.042401"
+      ],
+      "source_version": "2107.14265v2",
+      "source_sha256": "f09597f427167c9e3a6a6784c120f9c89a879c7e340e932cd789ddf9fa117668",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/GQDLQUEquiv21.json",
+          "lean_commit": "a4a991531ab6765927a1548ca33a090dbb7d746e",
+          "rating_source": "paper_record"
+        }
+      ]
     }
   ]
 }
