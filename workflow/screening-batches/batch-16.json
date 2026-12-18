@@ -1,0 +1,103 @@
+{
+  "batch": 16,
+  "field": "D09",
+  "field_name": "量子失谐及超越纠缠的关联",
+  "ordinal_range": [
+    17,
+    24
+  ],
+  "short_term_plan_issue": 37,
+  "screened_at_main": "dc857e52e668673bc1b0418b7a569ddb00ec51a7",
+  "entries": [
+    {
+      "field_ordinal": 17,
+      "arxiv_id": "1403.2959",
+      "source_version": "1403.2959v5",
+      "qatlas_id": "qa_01m0qv36yx879sfteqd3ymfhwa",
+      "doi": "10.1140/epjd/e2014-50203-7",
+      "title": "Geometric Discord Of the Jaynes-Cummings Model: Pure Dephasing Regime",
+      "source_pdf_sha256": "882805fc86ca4ec4582f3c055fae49d24fa2cd4d241f06194863f7154499c70e",
+      "decision": "screened_out",
+      "reason": "物理模型数值动力学论文（Hamedani Raja-Mohammadi-Akhtarshenas，EPJD 2014）：在无穷维 Jaynes-Cummings 原子-光场纯去相位模型（数值截断至 30 维 Fock 空间）中套用已有 2⊗N 几何失谐公式 [11] 绘制相干态/数态的动力学曲线（Figs. 1-7），无新原创数学定理或普适界。"
+    },
+    {
+      "field_ordinal": 18,
+      "arxiv_id": "2407.21730",
+      "source_version": "2407.21730v1",
+      "qatlas_id": "qa_01m0qvggp5jbnngvm4e14a1f5q",
+      "title": "Linking quantum discord with Bayesian game theory",
+      "source_pdf_sha256": "687ae0830d43712c269b5d9d8c9dc439e2ea9ed1fc3e657999256bee94168a7a",
+      "decision": "screened_out",
+      "reason": "已有判据改写与数值算例论文（Adam Lowe 2024）：将已有非线性失谐见证量 W = Q_ab Q_a'b' - Q_ab' Q_a'b [37] 代数改写为 CHSH 贝叶斯博弈期望收益，并在 Werner 态与一个两比特可分态上用 Mathematica 数值优化绘图（Figs. 1-2），无新原创数学定理或独立界。"
+    },
+    {
+      "field_ordinal": 19,
+      "arxiv_id": "2403.09342",
+      "source_version": "2403.09342v4",
+      "qatlas_id": "qa_01m0qvfwyw9s285ptga82x57ep",
+      "doi": "10.1103/physreva.110.032410",
+      "title": "Geometric quantum discord of an arbitrary two-qudit state: the exact value and general upper bounds",
+      "source_pdf_sha256": "0976034206190fc306072613ce680982dae986c717ecc2783fde3e4f806a49e3",
+      "decision": "admitted",
+      "paper_id": "TwoQuditGD24",
+      "reason": "Phys. Rev. A 110, 032410 (2024) 原创理论论文（Loubenets-Hanotel）：基于一般 Bloch 向量表示（Proposition 1）与正交投影结构（Lemma 1, Propositions 2-4），证明任意 d₁×d₂ 两 qudit 态几何量子失谐的精确解析公式（Theorem 1，严格证明 Luo-Fu 2012 下界对所有两 qudit 态精确取等）、纯态闭式（Corollary 1）及一般 Hilbert 空间上下界（Theorems 2-3）。"
+    },
+    {
+      "field_ordinal": 20,
+      "arxiv_id": "1103.0625",
+      "source_version": "1103.0625v2",
+      "qatlas_id": "qa_01m0qv0vmbyh7ws7df65hgerpf",
+      "title": "Quantum Entanglement and Quantum Discord of Two-Mode Gaussian States in a Thermal Environment",
+      "source_pdf_sha256": "553d5a87d27c5fcbf8863117107260614116adeef5f8679d7bb11898c0735ea9",
+      "decision": "screened_out",
+      "reason": "连续变量物理模型数值动力学论文（Aurelian Isar 2011）：双模谐振子热浴开放系统套用已有协方差矩阵解析解 [39] 与已有高斯失谐/对数负性公式 [11, 12] 绘制数值演化曲线，无新原创数学定理。"
+    },
+    {
+      "field_ordinal": 21,
+      "arxiv_id": "2004.11668",
+      "source_version": "2004.11668v1",
+      "qatlas_id": "qa_01m0qv9cb4n71ha1vh30q8qzr8",
+      "doi": "10.1007/s10773-019-04333-y",
+      "title": "Quantum discord of certain two-qubit states",
+      "source_pdf_sha256": "c947c62fd78296d0a0d9ad45cd288ab8db8689b1a0a908368baed05b6223a9fb",
+      "decision": "admitted",
+      "paper_id": "NonXStateQD20",
+      "reason": "Int. J. Theor. Phys. 59 (2020) 理论论文（Zhou-Hu-Jing）：提出一类四参数非 X 两比特态的解析量子失谐方案（Lemma 2.2 与 Theorems 2.1, 2.3, 2.4）并研究相位阻尼信道下的动力学行为；须严格核查各定理极值点及参数边界条件。"
+    },
+    {
+      "field_ordinal": 22,
+      "arxiv_id": "0911.2848",
+      "source_version": "0911.2848v2",
+      "qatlas_id": "qa_01m0qv02p285ev9m5csdnt4jsv",
+      "doi": "10.1038/ncomms1005",
+      "title": "Experimental investigation of classical and quantum correlations under decoherence",
+      "source_pdf_sha256": "1ac6d4b3a5a0672bebcdd124e0dfe02bd44467799c7194ec1d29b319680785c4",
+      "decision": "screened_out",
+      "reason": "实验论文（Xu-Xu-Li-Zhang-Zou-Guo，Nature Commun. 1, 7 (2010)）：全光学双光子双折射石英片退相干实验观测经典与量子关联的突变及退相干免疫性，引用已有 Bell 对角失谐公式，无新原创数学定理。"
+    },
+    {
+      "field_ordinal": 23,
+      "arxiv_id": "1102.0181",
+      "source_version": "1102.0181v2",
+      "qatlas_id": "qa_01m0qv0tj006nqhcptt39n59y6",
+      "doi": "10.1103/physreva.84.042313",
+      "title": "Quantum discord of two-qubit X-states",
+      "source_pdf_sha256": "f3fd798c365c371961b312c6df7801cda2f5ad0ccd2385a75270366ae3994484",
+      "decision": "admitted",
+      "paper_id": "XStateDiscord11",
+      "reason": "Phys. Rev. A 84, 042313 (2011) 经典原创理论论文（Chen-Zhang-Yu-Yi-Oh）：证明一般两比特 X 态使 Ali-Rau-Alber 投影测量算法精确成立的充分条件（主定理），构造 ARA 算法失效的显式 X 态族，并给出广义 POVM 失谐严格小于投影测量（von Neumann）失谐的经典分离反例。"
+    },
+    {
+      "field_ordinal": 24,
+      "arxiv_id": "2210.00096",
+      "source_version": "2210.00096v1",
+      "qatlas_id": "qa_01m0qvdda7a4s9g3hejcwgbbwq",
+      "doi": "10.1007/s10773-020-04663-2",
+      "title": "Quantum Discord and Logarithmic Negativity in the Generalized n-qubit Werner State",
+      "source_pdf_sha256": "b358a8a76a2706c4f8c812703c13a9989a57480fe7daee3cde0921ebfdc0398c",
+      "decision": "admitted",
+      "paper_id": "NWernerQD22",
+      "reason": "Int. J. Theor. Phys. (2022) 理论论文（Ramkarthik-Tiwari-Barkataki）：对一般 n 比特广义 GHZ-Werner 态在 1:(n-1) 划分下给出测量无关的精确量子失谐解析公式（Eq. 35），证明热力学极限饱和至单位斜率直线 lim_{n→∞} D_n(p) = p（Lemma 1）及凸性（Appendix A），并推导精确对数负性解析式（Sec. 4）及其大 n 饱和极限。"
+    }
+  ]
+}
