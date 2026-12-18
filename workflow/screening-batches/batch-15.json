@@ -1,0 +1,102 @@
+{
+  "batch": 15,
+  "field": "D09",
+  "field_name": "量子失谐及超越纠缠的关联",
+  "ordinal_range": [
+    9,
+    16
+  ],
+  "short_term_plan_issue": 36,
+  "screened_at_main": "e78ef10ec662085472620229068336936e7b5900",
+  "entries": [
+    {
+      "field_ordinal": 9,
+      "arxiv_id": "2303.13234",
+      "source_version": "2303.13234v1",
+      "qatlas_id": "qa_01m0qve58gpf37mngenghs3rfe",
+      "doi": "10.1142/s0219749923500065",
+      "title": "Global quantum discord and von Neumann entropy in multipartite two-level atomic systems",
+      "source_pdf_sha256": "2f9a3d0f6cdf2bd6ea91272cd231a8bf5ca9beee13b5aae37a4d8ad112a40982",
+      "decision": "screened_out",
+      "reason": "物理模型数值模拟论文（Ibrahim-Usman-Khan 2023）：研究 N=2..5 二能级原子在 Tavis-Cummings 模型与单模 Fock 场及 Milburn 内禀退相干下的全局量子失谐（GQD）与冯诺依曼熵数值演化（Figs. 1–10 及二次拟合系数）；GQD 公式引自 Campbell 等 [53]、演化解引自 Milburn [52]，全文无新原创数学定理或可证界。"
+    },
+    {
+      "field_ordinal": 10,
+      "arxiv_id": "0911.1096",
+      "source_version": "0911.1096v4",
+      "qatlas_id": "qa_01m0qv02j2eex407b9westjxey",
+      "doi": "10.1103/physreva.81.052107",
+      "title": "Non-Markovian Dynamics of Quantum Discord",
+      "source_pdf_sha256": "229a58350c66747ec3fc4c590c9d161c614dcf8db6ba9aa18ab825353a3c7fc3",
+      "decision": "admitted",
+      "paper_id": "NonMarkQD10",
+      "reason": "Phys. Rev. A 81, 052107 (2010) 理论论文（Fanchini-Werlang-Brasil-Arruda-Caldeira）：在 Sec. II.A（式 2–8）对对称两比特 X 态（ρ₂₂ = ρ₃₃ = b，实相干项 w, z）提出量子失谐解析公式 D(ρ) = min{D₁, D₂}（基于条件熵 F(θ, φ) 的两族临界角 θ = nπ/2 与 θ = mπ/4, φ = nπ/2），并在 Sec. III 分析阻尼 Jaynes-Cummings 非马尔可夫独立/公共环境下的失谐离散零点与 concurrence 猝死对比；需严格审查式 (6)–(8) 的全局最优性与潜在内点反例。"
+    },
+    {
+      "field_ordinal": 11,
+      "arxiv_id": "1505.05741",
+      "source_version": "1505.05741v2",
+      "qatlas_id": "qa_01m0qv4588nh6tnqkkkefe4wzv",
+      "doi": "10.1209/0295-5075/112/10002",
+      "title": "The relation between the quantum discord and quantum teleportation: the physical interpretation of the transition point between different quantum discord decay regimes",
+      "source_pdf_sha256": "0ed4953c0c15009b93526ef6863283624e082180eb0086731b17cae9f074a751",
+      "decision": "admitted",
+      "paper_id": "TeleportQD15",
+      "reason": "EPL 112, 10002 (2015) 理论论文（Roszak-Cywiński）：对一般 Bell 对角态推导量子隐形传态输出态 ρ_t（式 8）、态依赖保真度 F²(ψ)（式 9）、平均保真度 F_av²（式 10）与极值保真度 F_min² = 1/2 + min(Δ, σ_Φ)、F_max² = 1/2 + max(Δ, σ_Φ)，证明最难/最易传态的极值态切换面与量子失谐经典/量子退相干转折面 |Δ| = |σ_Ψ| + |σ_Φ|（式 7）精确重合，并刻画最近经典态（式 11）与 Sec. IV 广义振幅阻尼+高斯纯去相位下的精确转折时刻 t_c = Γ/(2γ²)、纠缠阈值 Γ/γ < √(2 ln 3) 与导数跃变（并审计第 4 页 Δ_c 排版缺陷）。"
+    },
+    {
+      "field_ordinal": 12,
+      "arxiv_id": "2401.07405",
+      "source_version": "2401.07405v2",
+      "qatlas_id": "qa_01m0qvfn5t8f2zxn95m84c2cys",
+      "title": "Effective detection of quantum discord by using Convolutional Neural Networks",
+      "source_pdf_sha256": "1ecd2ab6e9ac4e4f0c372d2545b291bbf83b2bce8f45fc35e7d5e61d42cec94a",
+      "decision": "screened_out",
+      "reason": "机器学习数值实验论文（Taghadomi-Mani-Fahim-Bakouei-Salami 2024）：在 1,055,400 个随机两比特密度矩阵上训练 CNN/BCNN 检测量子失谐并报告 85%/99% 经验准确率（Tables I–II, Figs. 3, 5）；卷积核即期望值的说明（式 9–12）引自已有工作 [37, 42]，无新原创数学定理或可证理论界。"
+    },
+    {
+      "field_ordinal": 13,
+      "arxiv_id": "2104.11378",
+      "source_version": "2104.11378v2",
+      "qatlas_id": "qa_01m0qvatzdv1ef7hsxbv9szytx",
+      "doi": "10.1103/physreva.104.012428",
+      "title": "Quantum Discord for multiqubit Systems",
+      "source_pdf_sha256": "972dc64df99c4b0943d0074ccc893873e6af34ad7a36d7907b2386f9d4f2f0b0",
+      "decision": "admitted",
+      "paper_id": "MultiQubitQD21",
+      "reason": "Phys. Rev. A 104, 012428 (2021) 理论论文（Li-Zhu-Liang-Ye-Fei）：对一般 N 量子比特关联态族 ρ = 2^(-N)(I + Σ c_j σ_j^⊗N)（式 2）证明 Theorem 1（式 19–21），将条件测量多体量子失谐精确归为三类周期闭式（N = 2v+1、4v−2、4v），并在 Sec. III 证明相位翻转信道下奇数体不存在失谐冻结（单调递减，式 27–28）而偶数体存在有限时间冻结平台（式 29 及 c₂ = c₁ c₃ 族）；可直接复用本仓 MultiGD21 的 N 比特泡利算符基础设施。"
+    },
+    {
+      "field_ordinal": 14,
+      "arxiv_id": "1209.3683",
+      "source_version": "1209.3683v1",
+      "qatlas_id": "qa_01m0qv2045canrf55nayrhyfvv",
+      "title": "Quantum Discord Dynamics for Two-Level Atom Initially in Thermal Equilibrium Interacting with n-Photon State",
+      "source_pdf_sha256": "287fec564c123e1d50898ae1a511ef3c14fbb59e37376bdb93c63696ba9b98c1",
+      "decision": "screened_out",
+      "reason": "物理模型数值动力学论文（Prakash-Mishra 2012）：在 Jaynes-Cummings 模型下对热平衡初态二能级原子与 n 光子 Fock 腔场的量子失谐做 Matlab 数值最小化与拍频现象观察（Figs. 1–3），作者自述难以与解析式对应，全文无原创数学定理或普适理论命题。"
+    },
+    {
+      "field_ordinal": 15,
+      "arxiv_id": "2209.03969",
+      "source_version": "2209.03969v2",
+      "qatlas_id": "qa_01m0qvd63ks5cc5fa6zfmxktze",
+      "doi": "10.1103/physrevlett.130.221801",
+      "title": "Quantum discord and steering in top quarks at the LHC",
+      "source_pdf_sha256": "210423a8346ac16d44b632c048abf9f2b1ad78deb4b3e207ee045faa8fe1a928",
+      "decision": "screened_out",
+      "reason": "高能物理唯象与实验方案论文（Afik-Muñoz de Nova，Phys. Rev. Lett. 130, 221801 (2023)）：将已有两比特量子失谐 [66, 67]、T 态可导向性判据 [74] 与 NAQC [76] 应用于领头阶 QCD 顶夸克对 tt̄ 产生相空间与 LHC/Tevatron 唯象分析（Figs. 2–3），提出 CP 破缺实验观测量建议，无新原创数学定理。"
+    },
+    {
+      "field_ordinal": 16,
+      "arxiv_id": "0911.1845",
+      "source_version": "0911.1845v1",
+      "qatlas_id": "qa_01m0qv022jh2qax2vh4jbqh0az",
+      "doi": "10.1103/physreva.81.014101",
+      "title": "Non-Markovian effect on the quantum discord",
+      "source_pdf_sha256": "0a00b6fa06017b12737077064c375653b40bb8a59219c2ad42485c84791177be",
+      "decision": "screened_out",
+      "reason": "数值动力学研究论文（Wang-Xu-Chen-Feng，Phys. Rev. A 81, 014101 (2010)）：套用已有独立 Lorentzian 非马尔可夫腔场单比特解析解 [20, 27, 29]，对 Bell-like 与 EWL 初态直接数值优化计算量子失谐并与 concurrence 对比绘出 Figs. 1–5（正文明确说明用数值计算式 (4)），无新解析失谐公式或原创数学定理。"
+    }
+  ]
+}
