@@ -1,0 +1,133 @@
+{
+  "id": "MultiGD21",
+  "cite_key": "MultiGD21",
+  "title": "Geometric Discord for Multi-qubit Systems",
+  "authors": ["Chen-Lu Zhu", "Bin Hu", "Bo Li", "Zhi-Xi Wang", "Shao-Ming Fei"],
+  "year": "2021",
+  "arxiv_id": "2104.12344",
+  "summary": "Checks the geometric-discord formula and phase-noise dynamics for the N-qubit Pauli-correlation family. Confirms a boundary omission in the sudden-change regime: when max(|c1|,|c2|)=|c3|, the stated threshold is t0=0 and the c1=c3=1, c2=0 example has no positive internal crossover. Proves the repaired strict-inequality threshold and its exact squared phase parameter. The general measurement optimization and Kraus-channel derivation remain open.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2104.12344v5",
+    "version": "v5",
+    "sha256": "11e7ce37fb92deee349daf90785f88f2a5bbeef5d66e3ce6ce5ebe22d41aad8c"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. II, Eqs. (1), (3)–(17), Theorem 1, pp. 2–7",
+      "statement": "For rho=2^-N(I+sum_j c_j sigma_j^{tensor N}) with N>=2 and real c_j, define multipartite geometric discord by minimizing squared Hilbert-Schmidt distance over states obtained by ordered local von Neumann measurements on the first N-1 qubits, with later measurements conditioned on earlier outcomes. With c=max{|c1|,|c2|,|c3|}, the paper derives the measurement bounds and proves D_G^(N)(rho)=2^-N(c1^2+c2^2+c3^2-c^2), including the explicit N=2,3,4 cases.",
+      "aspects": ["math"]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. III, Eqs. (18)–(20), pp. 7–8",
+      "statement": "A phase-flip channel on the first qubit, with gamma=exp(-t/tau), transforms the N-qubit Pauli-correlation family by multiplying c1 and c2 by gamma and leaving c3 unchanged. Consequently D_G^(N)(epsilon(rho))=2^-N[gamma^2(c1^2+c2^2)+c3^2-max{(gamma c1)^2,(gamma c2)^2,c3^2}] for N=2,3,4.",
+      "aspects": ["math"]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. III, sudden-change discussion below Eq. (18) and Fig. 2, pp. 7–8",
+      "statement": "If |c3|>=max{|c1|,|c2|}, the evolved geometric discord is gamma^2 2^-N(c1^2+c2^2) and decays monotonically. If max{|c1|,|c2|}>=|c3| and |c3|!=0, the paper asserts a sudden change at t0=-(tau/2)log(|c3|/max{|c1|,|c2|}); for two, three, and four qubits with the same coefficients, these changes occur at the same time.",
+      "aspects": ["math", "asymptotic"]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiGD21.displayedEvolvedDiscord_of_third_dominant",
+      "claims": ["c003"],
+      "note": "Proves only the dominant-third branch of the displayed evolved formula; the full dynamics Claim, including its universal switching assertion, remains open."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiGD21.erratum_sudden_change_equality_time",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "At c1=c3=1 and c2=0, the source's stated threshold evaluates to zero."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiGD21.erratum_sudden_change_equality_formula",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "The same equality-boundary example has displayed discord gamma^2/2^N throughout 0<=gamma<=1, hence no positive internal crossover."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiGD21.suddenChangeTime_pos_of_strict",
+      "claims": [],
+      "supplemental": "s002",
+      "note": "The repaired strict-inequality hypothesis implies a positive switching time."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.MultiGD21.phaseParameter_sq_at_suddenChangeTime",
+      "claims": [],
+      "supplemental": "s002",
+      "note": "At the strict threshold, the squared phase parameter equals |c3|/max(|c1|,|c2|)."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "For c1=c3=1 and c2=0, the source threshold is zero and the displayed evolved discord is gamma^2/2^N for every 0<=gamma<=1. Thus the equality case has no positive internal switching time.",
+      "aspects": ["math", "asymptotic"]
+    },
+    {
+      "id": "s002",
+      "statement": "If tau>0, |c3|>0, and |c3|<max(|c1|,|c2|), then the stated t0 is strictly positive and exp(-t0/tau)^2=|c3|/max(|c1|,|c2|). This supplies the positive-time switching condition omitted at the equality boundary.",
+      "aspects": ["math"]
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": ["c003"],
+      "classification": "boundary",
+      "summary": "The sudden-change regime uses max(|c1|,|c2|)>=|c3|, but equality gives t0=0 rather than a positive internal transition. At c1=c3=1 and c2=0, the third correlation dominates throughout and the displayed discord is gamma^2/2^N.",
+      "source": {
+        "locator": "Sec. III, the regime max{|c1|,|c2|}>=|c3| and |c3|!=0 with t0=-(tau/2)log(|c3|/max{|c1|,|c2|}), pp. 7–8",
+        "evidence_urls": ["https://arxiv.org/abs/2104.12344v5"]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Substitution makes the logarithm's argument one and t0 zero. Lean proves this threshold and, for every 0<=gamma<=1 and every N, the exact formula gamma^2/2^N at c1=c3=1, c2=0. The strict-inequality repair is proved independently."
+      },
+      "repair": {"status": "unrepaired"},
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MultiGD21.erratum_sudden_change_equality_time",
+          "file": "QatlibQuantumInformation/Papers/MultiGD21/SuddenChangeBoundary.lean"
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.MultiGD21.erratum_sudden_change_equality_formula",
+          "file": "QatlibQuantumInformation/Papers/MultiGD21/SuddenChangeBoundary.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "D",
+      "target": "The general multipartite geometric-discord formula, its phase-flip evolution, and the exact sudden-change regimes and threshold.",
+      "boundary": "No original mathematical Claim has full positive coverage. The dominant-third formula is proved, and e001 confirms the equality-boundary omission in c003. The general sequential-measurement optimization, the Kraus-channel derivation, and the complete corrected switching classification remain open.",
+      "covered_by": []
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Monotonic decay and finite-time switching behavior as gamma=exp(-t/tau) decreases.",
+      "boundary": "The equality case of the universal sudden-change assertion is refuted as a positive internal transition. The strict repaired threshold is proved, but no complete original asymptotic Claim has full positive coverage.",
+      "covered_by": []
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper studies correlation measures and a physical noise channel, not circuit construction or compilation correctness."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "No gate, sample, query, or fault-tolerance resource bound is stated."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "f41f403576e3f99fe9c67dd3d0c923749a1351e2",
+    "note": "Reviewed against arXiv:2104.12344v5 with all three original Claims in scope. Only the dominant-third branch receives partial original support. Independent erratum e001 and the strict positive-time repair are compiled; c001, c002, and the full c003 remain open."
+  }
+}

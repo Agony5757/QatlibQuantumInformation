@@ -866,6 +866,26 @@
     "title": "From Low-Distortion Norm Embeddings to Explicit Uncertainty Relations and Efficient Information Locking",
     "year": "2013"
   },
+  "MultiGD21": {
+    "arxiv_id": "2104.12344",
+    "authors": [
+      "Chen-Lu Zhu",
+      "Bin Hu",
+      "Bo Li",
+      "Zhi-Xi Wang",
+      "Shao-Ming Fei"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "file": "metadata/papers/MultiGD21.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.MultiGD21.SuddenChangeBoundary"
+    ],
+    "supplemental_results": 2,
+    "theorems": 5,
+    "title": "Geometric Discord for Multi-qubit Systems",
+    "year": "2021"
+  },
   "MultiMeasEUR15": {
     "arxiv_id": "1410.5177",
     "authors": [

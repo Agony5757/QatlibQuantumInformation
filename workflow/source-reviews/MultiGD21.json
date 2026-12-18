@@ -1,0 +1,75 @@
+{
+  "paper_id": "MultiGD21",
+  "source_sha256": "11e7ce37fb92deee349daf90785f88f2a5bbeef5d66e3ce6ce5ebe22d41aad8c",
+  "library_commit": "f41f403576e3f99fe9c67dd3d0c923749a1351e2",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "General N-qubit geometric-discord formula and measurement optimization": ["c001"],
+      "Single-qubit phase-flip action and evolved discord formulas": ["c002"],
+      "Monotonic regimes and common sudden-change threshold": ["c003"]
+    },
+    "checks": {
+      "c001": {
+        "test": "Check the N=2 Bell-diagonal normalization, zero-correlation endpoint, Eq. (13) upper bound and its axis-aligned equality witnesses; the full sequential-measurement theorem remains open.",
+        "errata": []
+      },
+      "c002": {
+        "test": "At gamma=1 the channel is the identity; as gamma tends to zero c1 and c2 vanish while c3 is fixed. The Kraus-action derivation remains open.",
+        "errata": []
+      },
+      "c003": {
+        "test": "At max(|c1|,|c2|)=|c3|!=0 the stated t0 is zero. For c1=c3=1 and c2=0, c3 dominates throughout 0<=gamma<=1 and the displayed discord is gamma^2/2^N, so there is no positive internal crossover. Lean confirms this boundary and proves that strict inequality gives a positive threshold with squared phase parameter |c3|/max(|c1|,|c2|).",
+        "errata": ["e001"]
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "General formula, channel evolution, and exact switching dynamics.",
+      "boundary": "The dominant-third branch has compiled support. The general measurement optimization, channel derivation, and full corrected switching classification remain open; e001 is independently confirmed.",
+      "claims": {
+        "c001": {"core": true, "extent": "open", "evidence": {}},
+        "c002": {"core": true, "extent": "open", "evidence": {}},
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.MultiGD21.displayedEvolvedDiscord_of_third_dominant": {
+              "coverage": "partial_support",
+              "note": "Proves the dominant-third branch of the displayed formula only. The universal switching regime has a confirmed equality-boundary defect e001."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Monotonic decay and finite-time switching behavior.",
+      "boundary": "The positive-threshold boundary defect e001 and the strict repair are compiled; the original universal switching Claim remains open.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.MultiGD21.suddenChangeTime_pos_of_strict": {
+              "coverage": "partial_support",
+              "note": "Proves positivity only under the repaired strict inequality; this does not cover the source's equality case."
+            },
+            "QatlibQuantumInformation.Papers.MultiGD21.phaseParameter_sq_at_suddenChangeTime": {
+              "coverage": "partial_support",
+              "note": "Proves the exact squared phase parameter at the repaired strict threshold."
+            }
+          }
+        }
+      }
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "No circuit construction or compilation result is stated."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No gate, sample, query, or fault-tolerance resource bound is stated."
+    }
+  }
+}
