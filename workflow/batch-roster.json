@@ -1721,6 +1721,28 @@
       "year": "2021",
       "locators": "Sec. II, Eqs. (1), (3)–(17), Theorem 1; Sec. III, Eqs. (18)–(20) and sudden-change discussion, pp. 2–8",
       "target": "核对 N 量子比特 Pauli 关联态族的几何失谐通式、顺序条件 von Neumann 测量优化、单比特相位翻转信道演化与突变时刻。独立交付边界勘误 e001：max(|c1|,|c2|)=|c3| 时 t0=0，且 c1=c3=1、c2=0 在 0≤γ≤1 内无正内部切换；证明严格不等号下 t0>0 与 γ(t0)²=|c3|/max(|c1|,|c2|)。通式、Kraus 推导与完整修正分类保持开放。"
+    },
+    {
+      "field": "D09",
+      "field_ordinal": 6,
+      "batch": 14,
+      "field_name": "量子失谐及超越纠缠的关联",
+      "paper_id": "SuperDiscord23",
+      "arxiv_id": "2312.13664",
+      "source_version": "2312.13664v2",
+      "source_url": "https://arxiv.org/pdf/2312.13664v2",
+      "qatlas_id": "qa_01m0qvffwwdwjcz47yvh558fxv",
+      "doi": null,
+      "source_pdf_sha256": "7ba1d20dcc631a2460970a0a8df2d194559774ac8c4f91c8a12da1d11648b44c",
+      "title": "On super quantum discord for high-dimensional bipartite state",
+      "authors": [
+        "Jianming Zhou",
+        "Xiaoli Hu",
+        "Naihuan Jing"
+      ],
+      "year": "2023",
+      "locators": "Sec. 1, Eqs. (1.1)–(1.6); Sec. 2, Eqs. (2.1)–(2.26), Theorems 2.1–2.2; Sec. 3, Eqs. (3.1)–(3.11), Theorem 3.1",
+      "target": "核对高维特例弱测量、两类超量子失谐上界、纯态/经典态关系及相位阻尼动力学。独立交付 e001：单个弱测量系数平方在 x=1 时不为 1，并证两系数平方和为 1；e002：Werner 差 T(0,γ) 恒为 0，反驳 c=0 端点严格递增。γ=0 系数变号不足以反驳失谐不变，不登记错误。主要优化与信道定理保持开放。"
     }
   ]
 }

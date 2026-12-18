@@ -37626,6 +37626,66 @@
     "statement": "theorem variance_parallelogram_eq : ∀ {H : Type u_1} [inst : NormedAddCommGroup H] [inst_1 : InnerProductSpace ℂ H] (A B : H →L[ℂ] H) (φ : H),\n  QatlibQuantumInformation.Concepts.ObservableVariance.variance A φ +\n      QatlibQuantumInformation.Concepts.ObservableVariance.variance B φ =\n    1 / 2 *\n      (QatlibQuantumInformation.Concepts.ObservableVariance.variance (A + B) φ +\n        QatlibQuantumInformation.Concepts.ObservableVariance.variance (A - B) φ)",
     "statement_sha256": "ceb1eb3ef4cc7f271c813645e1e9d1ff22e32a66512f34d6eed3e67273948324"
   },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.erratum_weakCoefficient_square_ne_one": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/AlgebraicCounterexamples.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.AlgebraicCounterexamples",
+    "note": "At `x = 1`, the first squared weak-measurement coefficient is strictly below\none, contradicting condition (1.2)(i) read as `P_i(x)^2 = I`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SuperDiscord23",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem erratum_weakCoefficient_square_ne_one : QatlibQuantumInformation.Papers.SuperDiscord23.weakCoefficient (-1) 1 ^ 2 ≠ 1",
+    "statement_sha256": "87c9eb67392cf92f66e592dca3dc0e29ea6b1041a75d1bef3e75a343f8ab3909"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.erratum_wernerDifference_not_strictMono": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/AlgebraicCounterexamples.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.AlgebraicCounterexamples",
+    "note": "The source's strict-monotonicity assertion in `γ` is false at `c = 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SuperDiscord23",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem erratum_wernerDifference_not_strictMono : ¬StrictMono (QatlibQuantumInformation.Papers.SuperDiscord23.wernerDifference 0)",
+    "statement_sha256": "ee57bad18e09a2c784cc15cbf8365fd833d7ed21a8dd0b242245f7947abfff53"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.erratum_wernerDifference_zero": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/AlgebraicCounterexamples.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.AlgebraicCounterexamples",
+    "note": "At the Werner parameter endpoint `c = 0`, Eq. (3.9) is constant in `γ`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SuperDiscord23",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem erratum_wernerDifference_zero : ∀ (γ : ℝ), QatlibQuantumInformation.Papers.SuperDiscord23.wernerDifference 0 γ = 0",
+    "statement_sha256": "819a0f0b57f0da5922ae6348292c46c83ae2852244039f8310423dcc655eed77"
+  },
+  "QatlibQuantumInformation.Papers.SuperDiscord23.weakCoefficient_completeness_repair": {
+    "file": "QatlibQuantumInformation/Papers/SuperDiscord23/AlgebraicCounterexamples.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperDiscord23.AlgebraicCounterexamples",
+    "note": "The valid completeness relation for the two weak-measurement coefficients.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SuperDiscord23",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem weakCoefficient_completeness_repair : ∀ (x : ℝ),\n  QatlibQuantumInformation.Papers.SuperDiscord23.weakCoefficient (-1) x ^ 2 +\n      QatlibQuantumInformation.Papers.SuperDiscord23.weakCoefficient 1 x ^ 2 =\n    1",
+    "statement_sha256": "5408f3b681a72d341afb79d0be2813f700c6e59a182e685108287933463fe6a6"
+  },
   "QatlibQuantumInformation.Papers.ThermoFlowUR24.appendixB_sum_variance_bounds": {
     "file": "QatlibQuantumInformation/Papers/ThermoFlowUR24/EnergyFlowUR.lean",
     "module": "QatlibQuantumInformation.Papers.ThermoFlowUR24.EnergyFlowUR",

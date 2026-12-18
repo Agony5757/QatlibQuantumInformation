@@ -1,6 +1,6 @@
 {
-  "base_metadata_commit": "04aef8fdeecbbb430e0784d5d8f4bbaebc4d34df",
-  "candidate_library_commit": "f41f403576e3f99fe9c67dd3d0c923749a1351e2",
+  "base_metadata_commit": "6e99a543bf9539bc93e59353167b82d000c56d3a",
+  "candidate_library_commit": "eb9d3b7322d5776833ddff7553ff632df52c5ac6",
   "retained_papers": {
     "AccelMultiEUR20": "25b7f3846f0a2423a4646997ac1c50814bb5d38025159eeb0cd8f0cb8e5dac4b",
     "AllButOneEUR11": "b6f9da3b32eeae8fb54b1d1b44531fcee7bda08f69b2d02980c7d5835aa59e81",
@@ -40,6 +40,7 @@
     "MargSurgJM20": "2a9216b5d60bc108fde98901b97a80f79064478ad298c73caad812e1f570873b",
     "MetricSkewUR23": "2789f78255b7298a402798166fde741246058a10311c66b50b510b04eab7c952",
     "MetricUR13": "2ccdd54c3b97e79ca83e4e5cbcefb0355094ce3f6fd372c0c0092bc787b0a319",
+    "MultiGD21": "2c0ae9e386bdc1e531a86a8852d98171fd05b3d4d1e4eab726d52887ca6d2861",
     "MultiMeasEUR15": "1f1369671ace5cea417087de0f83adc06c4483d4ce688996e77a559f04479caa",
     "MultiQMAEUR23": "b31a98ac4a75cee821849eb0e6ecc9dbc61a528a2e857599dea02397a56baf12",
     "NetIncompat25": "a40c82cb1ec368098721c9cdcc30b36b0581b2ca904e513bde39276479fb6963",

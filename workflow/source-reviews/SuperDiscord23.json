@@ -1,0 +1,79 @@
+{
+  "paper_id": "SuperDiscord23",
+  "source_sha256": "7ba1d20dcc631a2460970a0a8df2d194559774ac8c4f91c8a12da1d11648b44c",
+  "library_commit": "eb9d3b7322d5776833ddff7553ff632df52c5ac6",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "Special high-dimensional weak measurement and su(d) conjugation": ["c001"],
+      "First correlation family and Theorem 2.1": ["c002"],
+      "General 3x3 correlation matrix and Theorem 2.2": ["c003"],
+      "Three-term spectrum, explicit bounds, and limits": ["c004"],
+      "Pure/classical relations and the D lower bound": ["c005"],
+      "Phase-damping channel and Theorem 3.1": ["c006"],
+      "Werner dynamics and increase/decrease examples": ["c007"]
+    },
+    "checks": {
+      "c001": {
+        "test": "At x=1 the square of the first coefficient is (1-tanh 1)/2, not 1. Lean confirms this counterexample and proves the repaired completeness identity: the sum of the two squared coefficients equals one.",
+        "errata": ["e001"]
+      },
+      "c002": {
+        "test": "Check theta at x=0, axis-aligned saturation, and the entropy normalization in Eq. (2.8); the full measurement optimization remains open.",
+        "errata": []
+      },
+      "c003": {
+        "test": "Check the three axis-aligned choices and the direction of both inequalities in Theorem 2.2; full coverage remains open.",
+        "errata": []
+      },
+      "c004": {
+        "test": "Check c=0, the d=2 normalization, and the large-d prefactor; the spectrum and asymptotic claims remain open.",
+        "errata": []
+      },
+      "c005": {
+        "test": "The pure-state Schmidt identities and classical-classical limit require separate general proofs; numerical percentages are excluded as sampling observations.",
+        "errata": []
+      },
+      "c006": {
+        "test": "Equation (3.3) is invariant at gamma=1, while gamma=0 negates c2 and c3. This coefficient change alone does not refute invariance of super discord because a local unitary can preserve the measure; no erratum is registered without a discord-level counterexample. The channel derivation remains open.",
+        "errata": []
+      },
+      "c007": {
+        "test": "At c=0 every logarithm argument in Eq. (3.9) is one, so T(0,gamma)=0 for all gamma. Lean proves this and that the endpoint is not StrictMono, contradicting strict increase on the full interval c in [0,1].",
+        "errata": ["e002"]
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "All analytic weak-measurement, super-discord, channel, and dynamics results.",
+      "boundary": "No original mathematical Claim has full positive coverage. Independent errata e001/e002 are compiled; the weak-completeness repair does not discharge the full measurement or dynamics Claims.",
+      "claims": {
+        "c001": {"core": true, "extent": "open", "evidence": {}},
+        "c002": {"core": true, "extent": "open", "evidence": {}},
+        "c003": {"core": true, "extent": "open", "evidence": {}},
+        "c004": {"core": true, "extent": "open", "evidence": {}},
+        "c005": {"core": true, "extent": "open", "evidence": {}},
+        "c006": {"core": true, "extent": "open", "evidence": {}},
+        "c007": {"core": true, "extent": "open", "evidence": {}}
+      }
+    },
+    "asymptotic": {
+      "target": "Strong-measurement and large-dimension limits.",
+      "boundary": "All original asymptotic Claims remain open.",
+      "claims": {
+        "c002": {"core": true, "extent": "open", "evidence": {}},
+        "c003": {"core": true, "extent": "open", "evidence": {}},
+        "c004": {"core": true, "extent": "open", "evidence": {}}
+      }
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "No circuit construction or compilation result is stated."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No gate, sample, query, or fault-tolerance resource bound is stated; numerical sampling percentages are observational."
+    }
+  }
+}

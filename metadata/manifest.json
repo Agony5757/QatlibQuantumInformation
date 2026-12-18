@@ -18,13 +18,14 @@
     "e13a3db670715ffdec1e78d1df7e33d0f1d875af",
     "ec2ec36350444e3267b71ad4cb85a0a70b1ae925",
     "efa96109f84277d2eb751717b7c2557f7f323a24",
+    "f41f403576e3f99fe9c67dd3d0c923749a1351e2",
     "f7f877706cc39ea48ec2ffb0fecb350834a3a22c",
     "fd187efb6d1ecbe387286b6d3af28b1590716dc5",
     "fe2a9afe364321cd60dc9a0da697eacce996881f"
   ],
   "libraries": [
     {
-      "commit": "f41f403576e3f99fe9c67dd3d0c923749a1351e2",
+      "commit": "eb9d3b7322d5776833ddff7553ff632df52c5ac6",
       "lean_toolchain": "leanprover/lean4:v4.35.0",
       "namespace": "QatlibQuantumInformation",
       "repository": "quantum-atlas-ai/QatlibQuantumInformation"
@@ -37,5 +38,5 @@
     }
   ],
   "schema_version": 4,
-  "transition_sha256": "97b99617faaeccaf38d6684329bb738fdcbb342b5dd5ae5d1ccb8b49e7e77d04"
+  "transition_sha256": "3efdf6440d7fbf9448c92298a599b23484098e9b3c078724603d9e194a6dc23e"
 }

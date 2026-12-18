@@ -1426,6 +1426,24 @@
     "title": "Closer look at some sum uncertainty relations and related relations: Their weak points",
     "year": "2026"
   },
+  "SuperDiscord23": {
+    "arxiv_id": "2312.13664",
+    "authors": [
+      "Jianming Zhou",
+      "Xiaoli Hu",
+      "Naihuan Jing"
+    ],
+    "cited_by": [],
+    "claims": 7,
+    "file": "metadata/papers/SuperDiscord23.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.SuperDiscord23.AlgebraicCounterexamples"
+    ],
+    "supplemental_results": 2,
+    "theorems": 4,
+    "title": "On super quantum discord for high-dimensional bipartite state",
+    "year": "2023"
+  },
   "ThermoFlowUR24": {
     "arxiv_id": "2406.11974",
     "authors": [

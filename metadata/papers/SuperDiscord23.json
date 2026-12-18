@@ -1,0 +1,177 @@
+{
+  "id": "SuperDiscord23",
+  "cite_key": "SuperDiscord23",
+  "title": "On super quantum discord for high-dimensional bipartite state",
+  "authors": ["Jianming Zhou", "Xiaoli Hu", "Naihuan Jing"],
+  "year": "2023",
+  "arxiv_id": "2312.13664",
+  "summary": "Checks special high-dimensional weak measurements, super-discord bounds, and phase-damping dynamics. Confirms two algebraic defects: the weak-measurement condition Pi(x)^2=I fails at x=1, while the sum of the two squared coefficients is one; and the Werner difference T(c,gamma) is constant at c=0, contradicting strict monotonicity at that endpoint. The main measurement optimizations and channel theorems remain open.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2312.13664v2",
+    "version": "v2",
+    "sha256": "7ba1d20dcc631a2460970a0a8df2d194559774ac8c4f91c8a12da1d11648b44c"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Sec. 1, Eqs. (1.1)–(1.2); Sec. 2, Eqs. (2.2)–(2.5), pp. 2–4",
+      "statement": "The paper embeds a two-outcome weak measurement into d dimensions using orthogonal projectors and su(d) generators. It asserts Pi(x)^2=I, commutativity, the strong-limit exchange of Pi, the conjugation formulas (2.5), and the special rotated weak-measurement family (2.3).",
+      "aspects": ["math"]
+    },
+    {
+      "id": "c002",
+      "locator": "Sec. 2, Eqs. (2.6)–(2.10), Theorem 2.1, pp. 5–6",
+      "statement": "For rho=d^-2(I tensor I+sum_i c_i sigma_i tensor sigma_i), the special measurement gives the displayed conditional states and spectra, theta<=c tanh x with c=max{|c1|,|c2|,|c3|}, and the optimized classical correlation 2d^-2 H(c tanh x). Consequently SD(rho)<=I(rho)-2d^-2 H(c tanh x), with the stated monotonicity and strong-measurement limit.",
+      "aspects": ["math", "asymptotic"]
+    },
+    {
+      "id": "c003",
+      "locator": "Sec. 2, Eqs. (2.11)–(2.15), Theorem 2.2, pp. 6–7",
+      "statement": "For rho=d^-2(I tensor I+sum_{j,k=1}^3 t_{jk} sigma_j tensor sigma_k), the paper derives the conditional ensemble and proves max theta_bar>=t_bar tanh x by axis-aligned measurements, yielding SD(rho)<=I(rho)-Jtilde(rho)<=I(rho)-2d^-2 H(t_bar tanh x) and the corresponding strong-measurement comparison.",
+      "aspects": ["math", "asymptotic"]
+    },
+    {
+      "id": "c004",
+      "locator": "Sec. 2, Eqs. (2.16)–(2.22), Example 1 and Fig. 2 discussion, pp. 7–9",
+      "statement": "For the three-term state with maximally mixed marginals, the paper computes its spectrum and mutual information, derives the special super-discord bound and the equal-coefficient formula SD(c,x), states the d=2 equality, and concludes that the upper bound and super discord vanish as d tends to infinity.",
+      "aspects": ["math", "asymptotic"]
+    },
+    {
+      "id": "c005",
+      "locator": "Sec. 2, Eqs. (2.23)–(2.26) and the monotonicity discussion below Fig. 4, pp. 9–11",
+      "statement": "For arbitrary two-qudit pure states the paper identifies I=2E, J=E, and SD=E using Schmidt decomposition; for classical-classical states it identifies J=I and SD=0. It also derives D(c1,c2,c3,x) as a lower bound for J-SD, asserts strict monotonicity in x>0 and independence of its monotonic behavior from d, and discusses when J<=SD.",
+      "aspects": ["math"]
+    },
+    {
+      "id": "c006",
+      "locator": "Sec. 3, Eqs. (3.1)–(3.7), Theorem 3.1 and the following discussion, pp. 11–13",
+      "statement": "The phase-damping Kraus channel transforms the first correlation family by leaving c1 fixed and multiplying c2,c3 by 2gamma-1. Theorem 3.1 applies the preceding bound with c_bar=max{|c1|,|(2gamma-1)c2|,|(2gamma-1)c3|}, gives the three-term spectrum and bound, and asserts that super quantum discord remains unchanged when gamma=0.",
+      "aspects": ["math"]
+    },
+    {
+      "id": "c007",
+      "locator": "Sec. 3, Eqs. (3.8)–(3.11), Examples 2–3, pp. 13–14",
+      "statement": "For the equal-negative-coefficient Werner example, the paper derives the phase-damped bound, the difference T(c,gamma), its nonnegative derivative in gamma, strict increase and minimum T(c,0)=0, hence SD(rho)>=SD(epsilon(rho)); it identifies the same expression for ordinary discord and gives another numerical state where super discord increases under the channel.",
+      "aspects": ["math"]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperDiscord23.weakCoefficient_completeness_repair",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Proves the corrected completeness relation for the two weak-measurement coefficients."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperDiscord23.erratum_weakCoefficient_square_ne_one",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "At x=1 the first squared coefficient is not one, refuting the displayed individual-square condition."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperDiscord23.erratum_wernerDifference_zero",
+      "claims": [],
+      "supplemental": "s002",
+      "note": "Eq. (3.9) simplifies to zero for every gamma when c=0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperDiscord23.erratum_wernerDifference_not_strictMono",
+      "claims": [],
+      "supplemental": "s002",
+      "note": "The c=0 endpoint is not strictly monotone in gamma."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "For every real x, the two squared weak-measurement coefficients sum to one, whereas the first squared coefficient at x=1 is (1-tanh 1)/2, not one. This supplies the completeness repair and a counterexample to the displayed individual-square condition.",
+      "aspects": ["math"]
+    },
+    {
+      "id": "s002",
+      "statement": "The displayed Werner difference T(c,gamma) is identically zero at c=0 and hence is not strictly monotone in gamma at that endpoint.",
+      "aspects": ["math"]
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": ["c001"],
+      "classification": "typo",
+      "summary": "Condition (1.2)(i) displays Pi(x)^2=I for the individual weak-measurement operators. At x=1 the first squared coefficient is (1-tanh 1)/2, not 1. The valid completeness relation is the sum of the two squared coefficients.",
+      "source": {
+        "locator": "Sec. 1, Eqs. (1.1)–(1.2)(i), pp. 2–3",
+        "evidence_urls": ["https://arxiv.org/abs/2312.13664v2"]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Lean evaluates the squared coefficient using 0<tanh 1<1 and proves it differs from one. A separate general identity proves that the two squared coefficients sum to one, matching measurement completeness."
+      },
+      "repair": {"status": "unrepaired"},
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SuperDiscord23.erratum_weakCoefficient_square_ne_one",
+          "file": "QatlibQuantumInformation/Papers/SuperDiscord23/AlgebraicCounterexamples.lean"
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SuperDiscord23.weakCoefficient_completeness_repair",
+          "file": "QatlibQuantumInformation/Papers/SuperDiscord23/AlgebraicCounterexamples.lean"
+        }
+      ]
+    },
+    {
+      "id": "e002",
+      "claims": ["c007"],
+      "classification": "boundary",
+      "summary": "The assertion that T(c,gamma) is strictly increasing in gamma cannot include c=0: Eq. (3.9) is identically zero there. The endpoint must be excluded or strict increase replaced by non-strict monotonicity.",
+      "source": {
+        "locator": "Sec. 3, the sentence after Eq. (3.10) asserting strict increase and then taking c in [0,1], p. 13",
+        "evidence_urls": ["https://arxiv.org/abs/2312.13664v2"]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Substitution of c=0 makes every logarithm argument one. Lean proves T(0,gamma)=0 for every gamma and explicitly proves that T(0,.) is not StrictMono."
+      },
+      "repair": {"status": "unrepaired"},
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SuperDiscord23.erratum_wernerDifference_zero",
+          "file": "QatlibQuantumInformation/Papers/SuperDiscord23/AlgebraicCounterexamples.lean"
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SuperDiscord23.erratum_wernerDifference_not_strictMono",
+          "file": "QatlibQuantumInformation/Papers/SuperDiscord23/AlgebraicCounterexamples.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "D",
+      "target": "The weak-measurement construction, all analytic super-discord bounds, phase-damping formulas, and dynamical comparisons.",
+      "boundary": "No original mathematical Claim has full positive coverage. Independent errata e001/e002 confirm the individual weak-square defect and the c=0 strict-monotonicity defect. The general measurement bounds, pure/classical relations, channel derivation, and corrected dynamics remain open.",
+      "covered_by": []
+    },
+    "asymptotic": {
+      "rank": "D",
+      "target": "Strong-measurement limits, monotonic dependence on measurement strength, and the large-dimension limit.",
+      "boundary": "No complete original asymptotic Claim has been proved.",
+      "covered_by": []
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper studies measurements and physical noise channels, not circuit construction or compilation correctness."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "No gate, sample, query, or fault-tolerance resource bound is stated; the reported sampling percentages are numerical observations."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "eb9d3b7322d5776833ddff7553ff632df52c5ac6",
+    "note": "Reviewed against arXiv:2312.13664v2 with all seven analytic Claims in scope. Independent errata e001/e002 and the weak-completeness repair are compiled. No original Claim is marked covered; numerical plots and sampling percentages remain observational."
+  }
+}
