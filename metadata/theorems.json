@@ -37686,6 +37686,374 @@
     "statement": "theorem weakCoefficient_completeness_repair : ∀ (x : ℝ),\n  QatlibQuantumInformation.Papers.SuperDiscord23.weakCoefficient (-1) x ^ 2 +\n      QatlibQuantumInformation.Papers.SuperDiscord23.weakCoefficient 1 x ^ 2 =\n    1",
     "statement_sha256": "5408f3b681a72d341afb79d0be2813f700c6e59a182e685108287933463fe6a6"
   },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.Assemblage.hmarginal": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "theorem hmarginal : ∀ {dB : Type u_1} [inst : Fintype dB] [inst_1 : DecidableEq dB]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.Assemblage dB) (x : Fin 2),\n  ∑ a, ↑(self.op x a) = ∑ a, ↑(self.op 0 a)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem hmarginal : ∀ {dB : Type u_1} [inst : Fintype dB] [inst_1 : DecidableEq dB]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.Assemblage dB) (x : Fin 2),\n  ∑ a, ↑(self.op x a) = ∑ a, ↑(self.op 0 a)",
+    "statement_sha256": "a3e68a6cfb5102d978d8df5b9d033298a42d28666ca76219a288e022cbef163f"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.Assemblage.hnonneg": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "theorem hnonneg : ∀ {dB : Type u_1} [inst : Fintype dB] [inst_1 : DecidableEq dB]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.Assemblage dB) (x a : Fin 2), (↑(self.op x a)).PosSemidef",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem hnonneg : ∀ {dB : Type u_1} [inst : Fintype dB] [inst_1 : DecidableEq dB]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.Assemblage dB) (x a : Fin 2), (↑(self.op x a)).PosSemidef",
+    "statement_sha256": "0525bb0dea43a4aa2a0fa661b2c45338a8389588f839829ceb1662e45019c85e"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.Assemblage.htrace": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "theorem htrace : ∀ {dB : Type u_1} [inst : Fintype dB] [inst_1 : DecidableEq dB]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.Assemblage dB), (∑ a, ↑(self.op 0 a)).trace = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem htrace : ∀ {dB : Type u_1} [inst : Fintype dB] [inst_1 : DecidableEq dB]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.Assemblage dB), (∑ a, ↑(self.op 0 a)).trace = 1",
+    "statement_sha256": "bc184b693e7d9f99c5dbe62fa5a43530e252ed6089e77d73dc71c85b01194089"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.AssemblageLHSModel.hmodel": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "theorem hmodel : ∀ {dB : Type u_1} [inst : Fintype dB] [inst_1 : DecidableEq dB]\n  {σ : QatlibQuantumInformation.Papers.SuperUnsteer23.Assemblage dB} {dEll : Type u_2} [inst_2 : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.AssemblageLHSModel σ dEll) (x a : Fin 2),\n  ↑(σ.op x a) = ∑ ell, ↑(self.prob ell * self.respA ell x a) • (self.state ell).m",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem hmodel : ∀ {dB : Type u_1} [inst : Fintype dB] [inst_1 : DecidableEq dB]\n  {σ : QatlibQuantumInformation.Papers.SuperUnsteer23.Assemblage dB} {dEll : Type u_2} [inst_2 : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.AssemblageLHSModel σ dEll) (x a : Fin 2),\n  ↑(σ.op x a) = ∑ ell, ↑(self.prob ell * self.respA ell x a) • (self.state ell).m",
+    "statement_sha256": "d5c2a6678ee7fc886dddf64945e195b8ee5711616b09d3bf1716ae4344097fb3"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.AssemblageLHSModel.hprob_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "theorem hprob_nonneg : ∀ {dB : Type u_1} [inst : Fintype dB] [inst_1 : DecidableEq dB]\n  {σ : QatlibQuantumInformation.Papers.SuperUnsteer23.Assemblage dB} {dEll : Type u_2} [inst_2 : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.AssemblageLHSModel σ dEll) (ell : dEll), 0 ≤ self.prob ell",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem hprob_nonneg : ∀ {dB : Type u_1} [inst : Fintype dB] [inst_1 : DecidableEq dB]\n  {σ : QatlibQuantumInformation.Papers.SuperUnsteer23.Assemblage dB} {dEll : Type u_2} [inst_2 : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.AssemblageLHSModel σ dEll) (ell : dEll), 0 ≤ self.prob ell",
+    "statement_sha256": "d3094a67f42b7929230f6128feac21be31c0e54c7f0842a87374f23fd9ffd3aa"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.AssemblageLHSModel.hprob_sum": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "theorem hprob_sum : ∀ {dB : Type u_1} [inst : Fintype dB] [inst_1 : DecidableEq dB]\n  {σ : QatlibQuantumInformation.Papers.SuperUnsteer23.Assemblage dB} {dEll : Type u_2} [inst_2 : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.AssemblageLHSModel σ dEll), ∑ ell, self.prob ell = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem hprob_sum : ∀ {dB : Type u_1} [inst : Fintype dB] [inst_1 : DecidableEq dB]\n  {σ : QatlibQuantumInformation.Papers.SuperUnsteer23.Assemblage dB} {dEll : Type u_2} [inst_2 : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.AssemblageLHSModel σ dEll), ∑ ell, self.prob ell = 1",
+    "statement_sha256": "db1cdb419f02355e1a5acae1add5b06361690f8bcef9d58a13ba29b131035b9f"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.AssemblageLHSModel.hrespA_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "theorem hrespA_nonneg : ∀ {dB : Type u_1} [inst : Fintype dB] [inst_1 : DecidableEq dB]\n  {σ : QatlibQuantumInformation.Papers.SuperUnsteer23.Assemblage dB} {dEll : Type u_2} [inst_2 : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.AssemblageLHSModel σ dEll) (ell : dEll) (x a : Fin 2),\n  0 ≤ self.respA ell x a",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem hrespA_nonneg : ∀ {dB : Type u_1} [inst : Fintype dB] [inst_1 : DecidableEq dB]\n  {σ : QatlibQuantumInformation.Papers.SuperUnsteer23.Assemblage dB} {dEll : Type u_2} [inst_2 : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.AssemblageLHSModel σ dEll) (ell : dEll) (x a : Fin 2),\n  0 ≤ self.respA ell x a",
+    "statement_sha256": "caeaed99e179104146cfad99bc099cbc6a8f4365a39f243189926298a3b05f76"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.AssemblageLHSModel.hrespA_sum": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "theorem hrespA_sum : ∀ {dB : Type u_1} [inst : Fintype dB] [inst_1 : DecidableEq dB]\n  {σ : QatlibQuantumInformation.Papers.SuperUnsteer23.Assemblage dB} {dEll : Type u_2} [inst_2 : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.AssemblageLHSModel σ dEll) (ell : dEll) (x : Fin 2),\n  ∑ a, self.respA ell x a = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem hrespA_sum : ∀ {dB : Type u_1} [inst : Fintype dB] [inst_1 : DecidableEq dB]\n  {σ : QatlibQuantumInformation.Papers.SuperUnsteer23.Assemblage dB} {dEll : Type u_2} [inst_2 : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.AssemblageLHSModel σ dEll) (ell : dEll) (x : Fin 2),\n  ∑ a, self.respA ell x a = 1",
+    "statement_sha256": "21d5d0f00f7b7a62c58db70ae673786246077b38058e3a6a57cd69ecb9e07162"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM.hnonneg": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "theorem hnonneg : ∀ {d : Type u_1} [inst : Fintype d] [inst_1 : DecidableEq d]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM d) (y b : Fin 2), (↑(self.effect y b)).PosSemidef",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem hnonneg : ∀ {d : Type u_1} [inst : Fintype d] [inst_1 : DecidableEq d]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM d) (y b : Fin 2), (↑(self.effect y b)).PosSemidef",
+    "statement_sha256": "9f042cef788688f1eae07cd2c2ec1a71150f988efb5fc442e1b056035d10eb79"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM.hsum": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "theorem hsum : ∀ {d : Type u_1} [inst : Fintype d] [inst_1 : DecidableEq d]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM d) (y : Fin 2), ∑ b, ↑(self.effect y b) = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem hsum : ∀ {d : Type u_1} [inst : Fintype d] [inst_1 : DecidableEq d]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM d) (y : Fin 2), ∑ b, ↑(self.effect y b) = 1",
+    "statement_sha256": "66f5369424f69a1a48a8b1e62325956ec419636b932e6e9a3bb4af4b6e04fdbf"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM.prob_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "Born probability `Tr(M_{b|y} ρ)` of a POVM effect on a mixed state is nonnegative.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem prob_nonneg : ∀ {d : Type u_1} [inst : Fintype d] [inst_1 : DecidableEq d]\n  (M : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM d) (ρ : MState d) (y b : Fin 2),\n  0 ≤ (↑(M.effect y b) * ρ.m).trace.re",
+    "statement_sha256": "576ecdd4258cd3c5a90bce8f0bcd00f4f207dae61f50be820b81a2b9f8bb282f"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM.prob_sum": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "Born probabilities of a POVM sum to one for every input `y`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem prob_sum : ∀ {d : Type u_1} [inst : Fintype d] [inst_1 : DecidableEq d]\n  (M : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM d) (ρ : MState d) (y : Fin 2),\n  ∑ b, (↑(M.effect y b) * ρ.m).trace.re = 1",
+    "statement_sha256": "a59423ad7cdea46a46c98ff1c44e3cb1c8f3550adcde962b685870a96761b9ce"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryProjectiveMeas.hidem": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "theorem hidem : ∀ {d : Type u_1} [inst : Fintype d] [inst_1 : DecidableEq d]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryProjectiveMeas d) (y b : Fin 2),\n  ↑(self.effect y b) * ↑(self.effect y b) = ↑(self.effect y b)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem hidem : ∀ {d : Type u_1} [inst : Fintype d] [inst_1 : DecidableEq d]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryProjectiveMeas d) (y b : Fin 2),\n  ↑(self.effect y b) * ↑(self.effect y b) = ↑(self.effect y b)",
+    "statement_sha256": "03428ed1066e980abb6a5fe6c5c97ac54d98170f9e88d616fe09b627029d5949"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.LHSLHVBoxModel.hmodel": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "theorem hmodel : ∀ {dA : Type u_1} [inst : Fintype dA] [inst_1 : DecidableEq dA] {P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box}\n  {MA : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM dA} {dEll : Type u_2} [inst_2 : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.LHSLHVBoxModel P MA dEll) (x y a b : Fin 2),\n  ∑ ell, ↑(self.prob ell) * (↑(MA.effect x a) * (self.state ell).m).trace * ↑(self.respB ell y b) = ↑(P x y a b)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem hmodel : ∀ {dA : Type u_1} [inst : Fintype dA] [inst_1 : DecidableEq dA] {P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box}\n  {MA : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM dA} {dEll : Type u_2} [inst_2 : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.LHSLHVBoxModel P MA dEll) (x y a b : Fin 2),\n  ∑ ell, ↑(self.prob ell) * (↑(MA.effect x a) * (self.state ell).m).trace * ↑(self.respB ell y b) = ↑(P x y a b)",
+    "statement_sha256": "b75b0592274539f87af0df2289afe8229d3bcc3e613939e4f010288cdf35a135"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.LHSLHVBoxModel.hprob_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "theorem hprob_nonneg : ∀ {dA : Type u_1} [inst : Fintype dA] [inst_1 : DecidableEq dA] {P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box}\n  {MA : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM dA} {dEll : Type u_2} [inst_2 : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.LHSLHVBoxModel P MA dEll) (ell : dEll), 0 ≤ self.prob ell",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem hprob_nonneg : ∀ {dA : Type u_1} [inst : Fintype dA] [inst_1 : DecidableEq dA] {P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box}\n  {MA : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM dA} {dEll : Type u_2} [inst_2 : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.LHSLHVBoxModel P MA dEll) (ell : dEll), 0 ≤ self.prob ell",
+    "statement_sha256": "d1acffb6b1772ae76016042d6492469687cf5be07e85a981f68ca79512756d4d"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.LHSLHVBoxModel.hprob_sum": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "theorem hprob_sum : ∀ {dA : Type u_1} [inst : Fintype dA] [inst_1 : DecidableEq dA] {P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box}\n  {MA : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM dA} {dEll : Type u_2} [inst_2 : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.LHSLHVBoxModel P MA dEll), ∑ ell, self.prob ell = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem hprob_sum : ∀ {dA : Type u_1} [inst : Fintype dA] [inst_1 : DecidableEq dA] {P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box}\n  {MA : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM dA} {dEll : Type u_2} [inst_2 : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.LHSLHVBoxModel P MA dEll), ∑ ell, self.prob ell = 1",
+    "statement_sha256": "1ae53f5ff35d2180c40e687bbd81725fd8f7e1fefcaade41930c1754518627b5"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.LHSLHVBoxModel.hrespB_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "theorem hrespB_nonneg : ∀ {dA : Type u_1} [inst : Fintype dA] [inst_1 : DecidableEq dA] {P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box}\n  {MA : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM dA} {dEll : Type u_2} [inst_2 : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.LHSLHVBoxModel P MA dEll) (ell : dEll) (y b : Fin 2),\n  0 ≤ self.respB ell y b",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem hrespB_nonneg : ∀ {dA : Type u_1} [inst : Fintype dA] [inst_1 : DecidableEq dA] {P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box}\n  {MA : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM dA} {dEll : Type u_2} [inst_2 : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.LHSLHVBoxModel P MA dEll) (ell : dEll) (y b : Fin 2),\n  0 ≤ self.respB ell y b",
+    "statement_sha256": "810ac072ff664b9bfb10e4809ddf05590e65f2e533bf0cf2834b516e4a8af65a"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.LHSLHVBoxModel.hrespB_sum": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "theorem hrespB_sum : ∀ {dA : Type u_1} [inst : Fintype dA] [inst_1 : DecidableEq dA] {P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box}\n  {MA : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM dA} {dEll : Type u_2} [inst_2 : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.LHSLHVBoxModel P MA dEll) (ell : dEll) (y : Fin 2),\n  ∑ b, self.respB ell y b = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem hrespB_sum : ∀ {dA : Type u_1} [inst : Fintype dA] [inst_1 : DecidableEq dA] {P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box}\n  {MA : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM dA} {dEll : Type u_2} [inst_2 : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.LHSLHVBoxModel P MA dEll) (ell : dEll) (y : Fin 2),\n  ∑ b, self.respB ell y b = 1",
+    "statement_sha256": "a4c461329bccf728bc26c592762a3f155f07ba1baeab4e9042804ab0f06d445c"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVLSHBoxModel.hmodel": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "theorem hmodel : ∀ {dB : Type u_1} [inst : Fintype dB] [inst_1 : DecidableEq dB] {P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box}\n  {MB : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM dB} {dEll : Type u_2} [inst_2 : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.LHVLSHBoxModel P MB dEll) (x y a b : Fin 2),\n  ∑ ell, ↑(self.prob ell * self.respA ell x a) * (↑(MB.effect y b) * (self.state ell).m).trace = ↑(P x y a b)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem hmodel : ∀ {dB : Type u_1} [inst : Fintype dB] [inst_1 : DecidableEq dB] {P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box}\n  {MB : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM dB} {dEll : Type u_2} [inst_2 : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.LHVLSHBoxModel P MB dEll) (x y a b : Fin 2),\n  ∑ ell, ↑(self.prob ell * self.respA ell x a) * (↑(MB.effect y b) * (self.state ell).m).trace = ↑(P x y a b)",
+    "statement_sha256": "aeed068b440fd673d1e45e024c789953695e2d8d62091e2cb61754cc131758c2"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVLSHBoxModel.hprob_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "theorem hprob_nonneg : ∀ {dB : Type u_1} [inst : Fintype dB] [inst_1 : DecidableEq dB] {P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box}\n  {MB : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM dB} {dEll : Type u_2} [inst_2 : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.LHVLSHBoxModel P MB dEll) (ell : dEll), 0 ≤ self.prob ell",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem hprob_nonneg : ∀ {dB : Type u_1} [inst : Fintype dB] [inst_1 : DecidableEq dB] {P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box}\n  {MB : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM dB} {dEll : Type u_2} [inst_2 : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.LHVLSHBoxModel P MB dEll) (ell : dEll), 0 ≤ self.prob ell",
+    "statement_sha256": "e5160f4906fcfb8784c33e40ef10c900f097b6394664d4179cdf797729e1a4ea"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVLSHBoxModel.hprob_sum": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "theorem hprob_sum : ∀ {dB : Type u_1} [inst : Fintype dB] [inst_1 : DecidableEq dB] {P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box}\n  {MB : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM dB} {dEll : Type u_2} [inst_2 : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.LHVLSHBoxModel P MB dEll), ∑ ell, self.prob ell = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem hprob_sum : ∀ {dB : Type u_1} [inst : Fintype dB] [inst_1 : DecidableEq dB] {P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box}\n  {MB : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM dB} {dEll : Type u_2} [inst_2 : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.LHVLSHBoxModel P MB dEll), ∑ ell, self.prob ell = 1",
+    "statement_sha256": "8bc17974bb86614642bdcf5e7d57c5fd842918e10c37d5db9f15f6e646219eaa"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVLSHBoxModel.hrespA_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "theorem hrespA_nonneg : ∀ {dB : Type u_1} [inst : Fintype dB] [inst_1 : DecidableEq dB] {P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box}\n  {MB : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM dB} {dEll : Type u_2} [inst_2 : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.LHVLSHBoxModel P MB dEll) (ell : dEll) (x a : Fin 2),\n  0 ≤ self.respA ell x a",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem hrespA_nonneg : ∀ {dB : Type u_1} [inst : Fintype dB] [inst_1 : DecidableEq dB] {P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box}\n  {MB : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM dB} {dEll : Type u_2} [inst_2 : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.LHVLSHBoxModel P MB dEll) (ell : dEll) (x a : Fin 2),\n  0 ≤ self.respA ell x a",
+    "statement_sha256": "707ba3aadbf0701b3c82e3a730467a9c244291333764cf7949b2b8aafdea15a4"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVLSHBoxModel.hrespA_sum": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "theorem hrespA_sum : ∀ {dB : Type u_1} [inst : Fintype dB] [inst_1 : DecidableEq dB] {P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box}\n  {MB : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM dB} {dEll : Type u_2} [inst_2 : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.LHVLSHBoxModel P MB dEll) (ell : dEll) (x : Fin 2),\n  ∑ a, self.respA ell x a = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem hrespA_sum : ∀ {dB : Type u_1} [inst : Fintype dB] [inst_1 : DecidableEq dB] {P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box}\n  {MB : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM dB} {dEll : Type u_2} [inst_2 : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.LHVLSHBoxModel P MB dEll) (ell : dEll) (x : Fin 2),\n  ∑ a, self.respA ell x a = 1",
+    "statement_sha256": "4ab2ff235bbe6948fe67f7f0a26907af63e1831f9cef8832ba3845b9d65d0a8a"
+  },
   "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVLSHModel.hmodel": {
     "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/QuantumModel.lean",
     "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.QuantumModel",
@@ -37766,6 +38134,134 @@
     "statement": "theorem hrespA : ∀ {dB : Type u_1} [inst : Fintype dB] [inst_1 : DecidableEq dB] {P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box}\n  {dEll : Type u_2} [inst_2 : Fintype dEll] (self : QatlibQuantumInformation.Papers.SuperUnsteer23.LHVLSHModel P dEll)\n  (ell : dEll) (x : Fin 2), 0 ≤ self.respA ell x 0 ∧ self.respA ell x 0 + self.respA ell x 1 = 1",
     "statement_sha256": "151a4d621f0a22a1a6ef52da20c8426a60d60288bf47479cd902e322aada2159"
   },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVModel.hmodel": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "theorem hmodel : ∀ {P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box} {dEll : Type u_1} [inst : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.LHVModel P dEll) (x y a b : Fin 2),\n  ∑ ell, self.prob ell * self.respA ell x a * self.respB ell y b = P x y a b",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem hmodel : ∀ {P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box} {dEll : Type u_1} [inst : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.LHVModel P dEll) (x y a b : Fin 2),\n  ∑ ell, self.prob ell * self.respA ell x a * self.respB ell y b = P x y a b",
+    "statement_sha256": "5fee65e7ab885c8b57c11e927f6cc3a2489c9b4ffbd597eeb11053eb825a48b6"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVModel.hprob_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "theorem hprob_nonneg : ∀ {P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box} {dEll : Type u_1} [inst : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.LHVModel P dEll) (ell : dEll), 0 ≤ self.prob ell",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem hprob_nonneg : ∀ {P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box} {dEll : Type u_1} [inst : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.LHVModel P dEll) (ell : dEll), 0 ≤ self.prob ell",
+    "statement_sha256": "4c16b159e8d4d9ac43a67cfeda78492990b69d3d69071b5898a3e1dfce8615c6"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVModel.hprob_sum": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "theorem hprob_sum : ∀ {P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box} {dEll : Type u_1} [inst : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.LHVModel P dEll), ∑ ell, self.prob ell = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem hprob_sum : ∀ {P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box} {dEll : Type u_1} [inst : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.LHVModel P dEll), ∑ ell, self.prob ell = 1",
+    "statement_sha256": "6c00bb3d1a944225a13e32560e64f956234901c93e0dbf54e80fb8227f9c3f7c"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVModel.hrespA_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "theorem hrespA_nonneg : ∀ {P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box} {dEll : Type u_1} [inst : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.LHVModel P dEll) (ell : dEll) (x a : Fin 2),\n  0 ≤ self.respA ell x a",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem hrespA_nonneg : ∀ {P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box} {dEll : Type u_1} [inst : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.LHVModel P dEll) (ell : dEll) (x a : Fin 2),\n  0 ≤ self.respA ell x a",
+    "statement_sha256": "22740b8eb4226c3662c300cd5c7d87a7012fdd170bbe9be6990ec8811f4476ec"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVModel.hrespA_sum": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "theorem hrespA_sum : ∀ {P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box} {dEll : Type u_1} [inst : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.LHVModel P dEll) (ell : dEll) (x : Fin 2),\n  ∑ a, self.respA ell x a = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem hrespA_sum : ∀ {P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box} {dEll : Type u_1} [inst : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.LHVModel P dEll) (ell : dEll) (x : Fin 2),\n  ∑ a, self.respA ell x a = 1",
+    "statement_sha256": "961b233fdc2b79609ed3026bc70d1f83fdfd7cd2b8bd0420c59d9b263df66c74"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVModel.hrespB_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "theorem hrespB_nonneg : ∀ {P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box} {dEll : Type u_1} [inst : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.LHVModel P dEll) (ell : dEll) (y b : Fin 2),\n  0 ≤ self.respB ell y b",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem hrespB_nonneg : ∀ {P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box} {dEll : Type u_1} [inst : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.LHVModel P dEll) (ell : dEll) (y b : Fin 2),\n  0 ≤ self.respB ell y b",
+    "statement_sha256": "70f83f9a42a692f9ebb204cdf63aea9c547c211c4c33cdce7094635884d3d860"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVModel.hrespB_sum": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "theorem hrespB_sum : ∀ {P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box} {dEll : Type u_1} [inst : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.LHVModel P dEll) (ell : dEll) (y : Fin 2),\n  ∑ b, self.respB ell y b = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem hrespB_sum : ∀ {P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box} {dEll : Type u_1} [inst : Fintype dEll]\n  (self : QatlibQuantumInformation.Papers.SuperUnsteer23.LHVModel P dEll) (ell : dEll) (y : Fin 2),\n  ∑ b, self.respB ell y b = 1",
+    "statement_sha256": "35d6adc9a40cbb9d0c9bb0164089f86d9f653574e9e51cb2958b915e83c15cb5"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.QubitMUBPair.hmub": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/ArbitraryMUBModels.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.ArbitraryMUBModels",
+    "note": "theorem hmub : ∀ (self : QatlibQuantumInformation.Papers.SuperUnsteer23.QubitMUBPair) (i j : Fin 2),\n  ‖((↑(self.U 0)).conjTranspose * ↑(self.U 1)) i j‖ ^ 2 = 1 / 2",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem hmub : ∀ (self : QatlibQuantumInformation.Papers.SuperUnsteer23.QubitMUBPair) (i j : Fin 2),\n  ‖((↑(self.U 0)).conjTranspose * ↑(self.U 1)) i j‖ ^ 2 = 1 / 2",
+    "statement_sha256": "88e5b65688fd7c97a685db2e41bb5943e666c3c1bddc1e8cbb1541299aaeb401"
+  },
   "QatlibQuantumInformation.Papers.SuperUnsteer23.alice14_normalized": {
     "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/Eq14Counterexample.lean",
     "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.Eq14Counterexample",
@@ -37811,6 +38307,150 @@
     ],
     "statement": "theorem box23_quantum_realization : ∀ (x y a b : Fin 2),\n  (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (QatlibQuantumInformation.Papers.SuperUnsteer23.projA x a)\n          (QatlibQuantumInformation.Papers.SuperUnsteer23.projB y b) *\n        QatlibQuantumInformation.Papers.SuperUnsteer23.qcState11.m).trace =\n    ↑(QatlibQuantumInformation.Papers.SuperUnsteer23.box23 x y a b)",
     "statement_sha256": "0807fe98726ab21d9384d6c969a2866ed168b5e816bf6c2018e4e1ed50f2912a"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.boxLHVLSH_to_assemblageLHS": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "Observation 1 (converse/completeness direction): any box-level LHV-LHS model\nwith hidden-variable type `dEll` constructs an assemblage with an LHS model of\nthe same hidden-variable type `dEll` that reproduces `P` under `MB`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem boxLHVLSH_to_assemblageLHS : ∀ {dB : Type u_1} [inst : Fintype dB] [inst_1 : DecidableEq dB] {P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box}\n  {MB : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM dB} {dEll : Type u_2} [inst_2 : Fintype dEll]\n  (m : QatlibQuantumInformation.Papers.SuperUnsteer23.LHVLSHBoxModel P MB dEll),\n  ∃ σ,\n    Nonempty (QatlibQuantumInformation.Papers.SuperUnsteer23.AssemblageLHSModel σ dEll) ∧\n      QatlibQuantumInformation.Papers.SuperUnsteer23.boxOfAssemblage σ MB = P",
+    "statement_sha256": "a99f1193ac3a51ac0337469c5d339f44a8ae86abb6645afa8428e7fcb8d13e20"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.boxOfAssemblage_eq_trace": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "The complex Born trace `Tr(M_{b|y} σ_{a|x})` equals the coerced real box entry.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem boxOfAssemblage_eq_trace : ∀ {dB : Type u_1} [inst : Fintype dB] [inst_1 : DecidableEq dB]\n  (σ : QatlibQuantumInformation.Papers.SuperUnsteer23.Assemblage dB)\n  (MB : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM dB) (x y a b : Fin 2),\n  (↑(MB.effect y b) * ↑(σ.op x a)).trace =\n    ↑(QatlibQuantumInformation.Papers.SuperUnsteer23.boxOfAssemblage σ MB x y a b)",
+    "statement_sha256": "38a8cf1763dc40b6c3412317e691d06d486ac20c6f4b801ce0009a071dc7301a"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.boxOfAssemblage_quantumAssemblage": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "Measuring a quantum assemblage reproduces the bipartite Born rule\n`Tr((M_{a|x} ⊗ N_{b|y}) ρ)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem boxOfAssemblage_quantumAssemblage : ∀ {dA : Type u_1} {dB : Type u_2} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB]\n  [inst_3 : DecidableEq dB] (ρ : MState (dA × dB)) (MA : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM dA)\n  (MB : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM dB) (x y a b : Fin 2),\n  ↑(QatlibQuantumInformation.Papers.SuperUnsteer23.boxOfAssemblage\n        (QatlibQuantumInformation.Papers.SuperUnsteer23.quantumAssemblage ρ MA) MB x y a b) =\n    (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) ↑(MA.effect x a) ↑(MB.effect y b) * ρ.m).trace",
+    "statement_sha256": "e6c4552692b357548041236c992a3b5486c881a89d787dfae84c96887c257556"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.canonicalAliceMUB_effect_eq_projA": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/ArbitraryMUBModels.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.ArbitraryMUBModels",
+    "note": "`canonicalAliceMUB` produces the exact matrices `projA` of `QuantumModel`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem canonicalAliceMUB_effect_eq_projA : ∀ (x a : Fin 2),\n  ↑(QatlibQuantumInformation.Papers.SuperUnsteer23.canonicalAliceMUB.toPOVM.effect x a) =\n    QatlibQuantumInformation.Papers.SuperUnsteer23.projA x a",
+    "statement_sha256": "0a94d1b5123565dd38064a22a246696de4907cce117ff082f6e7edd02bfc6921"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.canonicalBobMUB_effect_eq_projB": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/ArbitraryMUBModels.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.ArbitraryMUBModels",
+    "note": "`canonicalBobMUB` produces the exact matrices `projB` of `QuantumModel`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem canonicalBobMUB_effect_eq_projB : ∀ (y b : Fin 2),\n  ↑(QatlibQuantumInformation.Papers.SuperUnsteer23.canonicalBobMUB.toPOVM.effect y b) =\n    QatlibQuantumInformation.Papers.SuperUnsteer23.projB y b",
+    "statement_sha256": "b0d34cc2aa634e865413d578bd85124a88e58aacb68283bd435ed3fe8e7a408a"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.colProjectorMat_herm": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/ArbitraryMUBModels.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.ArbitraryMUBModels",
+    "note": "Column rank-one projectors are Hermitian.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem colProjectorMat_herm : ∀ (U : ↥𝐔[Fin 2]) (b : Fin 2), (QatlibQuantumInformation.Papers.SuperUnsteer23.colProjectorMat U b).IsHermitian",
+    "statement_sha256": "795e10d864f0c07716f4935b0f84a243ce3e9c4c110749b15c04e50295b69d9f"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.colProjectorMat_posSemidef": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/ArbitraryMUBModels.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.ArbitraryMUBModels",
+    "note": "Column rank-one projectors are positive semidefinite.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem colProjectorMat_posSemidef : ∀ (U : ↥𝐔[Fin 2]) (b : Fin 2), (QatlibQuantumInformation.Papers.SuperUnsteer23.colProjectorMat U b).PosSemidef",
+    "statement_sha256": "7d7002d413b5aa7e78b1d8701be3afd753971e3e543ab3a37d259dbfcb11deea"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.colProjectorMat_sq": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/ArbitraryMUBModels.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.ArbitraryMUBModels",
+    "note": "Column rank-one projectors are idempotent.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem colProjectorMat_sq : ∀ (U : ↥𝐔[Fin 2]) (b : Fin 2),\n  QatlibQuantumInformation.Papers.SuperUnsteer23.colProjectorMat U b *\n      QatlibQuantumInformation.Papers.SuperUnsteer23.colProjectorMat U b =\n    QatlibQuantumInformation.Papers.SuperUnsteer23.colProjectorMat U b",
+    "statement_sha256": "e251851701be343e38408e9d0fcd946214fffbad5b80d334392212529205f849"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.colProjectorMat_sum": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/ArbitraryMUBModels.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.ArbitraryMUBModels",
+    "note": "Column rank-one projectors of a unitary matrix sum to the identity.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem colProjectorMat_sum : ∀ (U : ↥𝐔[Fin 2]), ∑ b, QatlibQuantumInformation.Papers.SuperUnsteer23.colProjectorMat U b = 1",
+    "statement_sha256": "16c6b5f5aa462cfea993bae518b1bdb044e20359cecac5564db7b1a28e94ffac"
   },
   "QatlibQuantumInformation.Papers.SuperUnsteer23.correctedAlice2_normalized": {
     "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/CorrectedLocalModel.lean",
@@ -37860,6 +38500,52 @@
     "statement": "theorem correctedLHV2_reproduces : QatlibQuantumInformation.Papers.SuperUnsteer23.correctedLHV2 = QatlibQuantumInformation.Papers.SuperUnsteer23.box23",
     "statement_sha256": "a6136c23850fa8605ec74f6c05442bd2c7bf9a7d49cd8d5e71d7bcf9937625f3"
   },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.definition2_wjd_iff": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "Definition 2 (p. 2): for Bob's fixed POVM `MB`, a bipartite box detects WJD\nsteerability if and only if it admits no finite-dimensional LHV-LHS model.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem definition2_wjd_iff : ∀ {dB : Type u_1} [inst : Fintype dB] [inst_1 : DecidableEq dB] (P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box)\n  (MB : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM dB),\n  (∀ (σ : QatlibQuantumInformation.Papers.SuperUnsteer23.Assemblage dB),\n      QatlibQuantumInformation.Papers.SuperUnsteer23.boxOfAssemblage σ MB = P →\n        QatlibQuantumInformation.Papers.SuperUnsteer23.WJDAssemblageSteerable σ) ↔\n    QatlibQuantumInformation.Papers.SuperUnsteer23.BoxDetectsWJDSteering P MB",
+    "statement_sha256": "33c72734af61dcf135d59e0cd4443ca42cf4c40c9b1b23ba03fd26a5cfd02949"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.erratum_appendixB_shared_deterministic_strategy": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/Lemma1Refutation.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.Lemma1Refutation",
+    "note": "Exact pinpointing of the Appendix B fallacy: Alice's two non-deterministic\nresponses in `lhvLshModel2_arbitrary_mub` are `(P_D^{00} + P_D^{10})/2` and\n`(P_D^{00} + P_D^{11})/2`, sharing `P_D^{00}` across two distinct Bob hidden\nstates (`|↑₀⟩` and `|↓₀⟩`). Appendix B's case analysis only merges disjoint\nsubsets of distinct deterministic strategies.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SuperUnsteer23",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem erratum_appendixB_shared_deterministic_strategy : ∀ (x a : Fin 2),\n  QatlibQuantumInformation.Papers.SuperUnsteer23.correctedAlice2 0 x a =\n      (QatlibQuantumInformation.Papers.SuperUnsteer23.respDet 0 0 x a +\n          QatlibQuantumInformation.Papers.SuperUnsteer23.respDet 1 0 x a) /\n        2 ∧\n    QatlibQuantumInformation.Papers.SuperUnsteer23.correctedAlice2 1 x a =\n      (QatlibQuantumInformation.Papers.SuperUnsteer23.respDet 0 0 x a +\n          QatlibQuantumInformation.Papers.SuperUnsteer23.respDet 1 1 x a) /\n        2",
+    "statement_sha256": "40c18fc9abb3d96ff4dc2e5d3c46a69cde1dd94baf2c5c0e9430288ab435d497"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.erratum_eq13_printed_psi0_fails_zy": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/ArbitraryMUBModels.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.ArbitraryMUBModels",
+    "note": "Erratum to Eq. (13) on arbitrary MUBs: for the valid `(σ_z, σ_y)` MUB pair,\nthe printed fixed-phase state `|ψ'₀⟩ = (|↑₀⟩ + i|↓₀⟩)/√2` coincides with `|↑₁⟩`\nand therefore yields `P(0|1, ρ₀) = 1 ≠ 1/2`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SuperUnsteer23",
+        "supplemental": "s004"
+      }
+    ],
+    "statement": "theorem erratum_eq13_printed_psi0_fails_zy : (↑(QatlibQuantumInformation.Papers.SuperUnsteer23.zyMUBPair.toPOVM.effect 1 0) *\n        (MState.pure\n            (QatlibQuantumInformation.Papers.SuperUnsteer23.printedPsi0Ket\n              QatlibQuantumInformation.Papers.SuperUnsteer23.zyMUBPair)).m).trace =\n    1 ∧\n  (↑(QatlibQuantumInformation.Papers.SuperUnsteer23.zyMUBPair.toPOVM.effect 1 0) *\n        (MState.pure\n            (QatlibQuantumInformation.Papers.SuperUnsteer23.printedPsi0Ket\n              QatlibQuantumInformation.Papers.SuperUnsteer23.zyMUBPair)).m).trace ≠\n    1 / 2",
+    "statement_sha256": "6a51e82952d9600f2c49ce9f02bfb143ccf8778b9b336a43bf5af7e28d573b0f"
+  },
   "QatlibQuantumInformation.Papers.SuperUnsteer23.erratum_eq14_P01_mismatch": {
     "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/Eq14Counterexample.lean",
     "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.Eq14Counterexample",
@@ -37874,6 +38560,66 @@
     ],
     "statement": "theorem erratum_eq14_P01_mismatch : QatlibQuantumInformation.Papers.SuperUnsteer23.printed14 0 0 0 1 = 0 ∧\n  QatlibQuantumInformation.Papers.SuperUnsteer23.box23 0 0 0 1 = 1 / 4",
     "statement_sha256": "1bf311ab82b399caa02a59575089ff30350e47c3f13cd696f845382f78ec0ef6"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.erratum_lemma1_false_arbitrary_mub": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/Lemma1Refutation.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.Lemma1Refutation",
+    "note": "**Counterexample to Lemma 1 and Theorem 1 (Alice-to-Bob)**: under Definition 4,\nbox (23) is NOT super-unsteerable from Alice to Bob for any qubit MUB pair `MB`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SuperUnsteer23",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem erratum_lemma1_false_arbitrary_mub : ∀ (MB : QatlibQuantumInformation.Papers.SuperUnsteer23.QubitMUBPair),\n  ¬QatlibQuantumInformation.Papers.SuperUnsteer23.SuperUnsteerableFromA\n      QatlibQuantumInformation.Papers.SuperUnsteer23.box23 MB.toPOVM 2",
+    "statement_sha256": "f10d9d65469f00385b030b1c141652df1562cba6d37592b1ece8669a7a4e3f51"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.erratum_lemma1_false_canonical": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/Lemma1Refutation.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.Lemma1Refutation",
+    "note": "Direct specialization: `lhvLshModel2_canonical` reproduces all 16 entries of\nbox (23) with hidden-variable dimension 2 using `projH`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SuperUnsteer23",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem erratum_lemma1_false_canonical : ∀ (x y a b : Fin 2),\n  ∑ ell,\n      ↑(QatlibQuantumInformation.Papers.SuperUnsteer23.lhvLshModel2_canonical.prob ell) *\n          ↑(QatlibQuantumInformation.Papers.SuperUnsteer23.lhvLshModel2_canonical.respA ell x a) *\n        (↑(QatlibQuantumInformation.Papers.SuperUnsteer23.lhvLshModel2_canonical.proj y b) *\n            (QatlibQuantumInformation.Papers.SuperUnsteer23.lhvLshModel2_canonical.state ell).m).trace =\n    ↑(QatlibQuantumInformation.Papers.SuperUnsteer23.box23 x y a b)",
+    "statement_sha256": "68b7758e02231bd425e33ea6494d8e88bcfe096e7d36df18eee7a184c4b75a3e"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.erratum_qcState11_never_superUnsteerable": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/Lemma1Refutation.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.Lemma1Refutation",
+    "note": "Consequently, NO pair of measurements `(MA, MB)` on the Eq. (11) state can\never produce a super-unsteerable correlation box under Definition 4 (`d_A = 2`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SuperUnsteer23",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem erratum_qcState11_never_superUnsteerable : ∀ (MA MB : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM (Fin 2)),\n  ¬QatlibQuantumInformation.Papers.SuperUnsteer23.SuperUnsteerableFromA\n      (QatlibQuantumInformation.Papers.SuperUnsteer23.boxOfAssemblage\n        (QatlibQuantumInformation.Papers.SuperUnsteer23.quantumAssemblage\n          QatlibQuantumInformation.Papers.SuperUnsteer23.qcState11 MA)\n        MB)\n      MB 2",
+    "statement_sha256": "b40dfe0a3795a18663193c757bfe1a03d889e22ad16aa69e297a94482c45c972"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.erratum_qcState11_not_oneSidedSDISteerable": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/Lemma1Refutation.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.Lemma1Refutation",
+    "note": "Stronger refutation of Definition 5 / Observation 1 on Eq. (11): for **every**\nAlice POVM `MA`, the assemblage produced from the quantum-classical state\n`qcState11` admits a `d_λ = 2` LHS model and is therefore NEVER one-sided\nsemi-device-independently steerable (`d_A = 2`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SuperUnsteer23",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem erratum_qcState11_not_oneSidedSDISteerable : ∀ (MA : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM (Fin 2)),\n  ¬QatlibQuantumInformation.Papers.SuperUnsteer23.OneSidedSDISteerable\n      (QatlibQuantumInformation.Papers.SuperUnsteer23.quantumAssemblage\n        QatlibQuantumInformation.Papers.SuperUnsteer23.qcState11 MA)\n      2",
+    "statement_sha256": "e46d3aaece22ee92204410582996e02893f4312b3f539bf66339a4aad760a757"
   },
   "QatlibQuantumInformation.Papers.SuperUnsteer23.lhvLshModel3_reproduces": {
     "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/QuantumModel.lean",
@@ -37890,6 +38636,212 @@
     ],
     "statement": "theorem lhvLshModel3_reproduces : ∀ (x y a b : Fin 2),\n  ∑ ell,\n      ↑(QatlibQuantumInformation.Papers.SuperUnsteer23.lhvLshModel3.prob ell) *\n          ↑(QatlibQuantumInformation.Papers.SuperUnsteer23.lhvLshModel3.respA ell x a) *\n        (↑(QatlibQuantumInformation.Papers.SuperUnsteer23.lhvLshModel3.proj y b) *\n            (QatlibQuantumInformation.Papers.SuperUnsteer23.lhvLshModel3.state ell).m).trace =\n    ↑(QatlibQuantumInformation.Papers.SuperUnsteer23.box23 x y a b)",
     "statement_sha256": "7faf13a7dccca12ca26547b05c4b6509fb07a500b0584a00006d1d3cfdf86396"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.mstate_trace_eq_one": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "Every mixed state has complex matrix trace equal to one.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem mstate_trace_eq_one : ∀ {d : Type u_1} [inst : Fintype d] [inst_1 : DecidableEq d] (ρ : MState d), ρ.m.trace = 1",
+    "statement_sha256": "7835e7376bafb5486f3aa7adbbf13535233985afe62e89a32a65b13556325056"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.mub_prob_one_in_zero": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/ArbitraryMUBModels.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.ArbitraryMUBModels",
+    "note": "Measuring a basis state of basis `1` in basis `0` gives uniform `1/2` outcomes.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem mub_prob_one_in_zero : ∀ (M : QatlibQuantumInformation.Papers.SuperUnsteer23.QubitMUBPair) (b b' : Fin 2),\n  (↑(M.toPOVM.effect 0 b') * (QatlibQuantumInformation.Papers.SuperUnsteer23.mubBasisState M 1 b).m).trace = 1 / 2",
+    "statement_sha256": "c8869472cbae7adb81ac2d8947747836c65519c9cad61adfbaa904f7783dfef8"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.mub_prob_same": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/ArbitraryMUBModels.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.ArbitraryMUBModels",
+    "note": "Measuring a basis state in its own basis gives deterministic outcomes.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem mub_prob_same : ∀ (M : QatlibQuantumInformation.Papers.SuperUnsteer23.QubitMUBPair) (y b b' : Fin 2),\n  (↑(M.toPOVM.effect y b') * (QatlibQuantumInformation.Papers.SuperUnsteer23.mubBasisState M y b).m).trace =\n    if b' = b then 1 else 0",
+    "statement_sha256": "5a02e474003a66e7cb640e4d2bfdc54a3e86ed701659880d88b08384fd930f1a"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.mub_prob_uniform": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/ArbitraryMUBModels.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.ArbitraryMUBModels",
+    "note": "Measuring the maximally mixed qubit state in any MUB gives uniform `1/2` outcomes.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SuperUnsteer23",
+        "supplemental": "s004"
+      }
+    ],
+    "statement": "theorem mub_prob_uniform : ∀ (M : QatlibQuantumInformation.Papers.SuperUnsteer23.QubitMUBPair) (y b : Fin 2),\n  (↑(M.toPOVM.effect y b) * MState.uniform.m).trace = 1 / 2",
+    "statement_sha256": "c0ae22230f4a5dc996615f9399a7943b5bc66c36b74209d4f21fe7e2e9d18aef"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.mub_prob_uniformPure": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/ArbitraryMUBModels.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.ArbitraryMUBModels",
+    "note": "The phase-adapted pure state `mubUniformPureState M` gives probability `1/2`\nfor every outcome of both MUB measurements.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SuperUnsteer23",
+        "supplemental": "s004"
+      }
+    ],
+    "statement": "theorem mub_prob_uniformPure : ∀ (M : QatlibQuantumInformation.Papers.SuperUnsteer23.QubitMUBPair) (y b : Fin 2),\n  (↑(M.toPOVM.effect y b) * (QatlibQuantumInformation.Papers.SuperUnsteer23.mubUniformPureState M).m).trace = 1 / 2",
+    "statement_sha256": "98a7e8236a9ff6489720824cdf682dd785b43f5b5b15a52846e3da5bb914dee9"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.mub_prob_zero_in_one": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/ArbitraryMUBModels.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.ArbitraryMUBModels",
+    "note": "Measuring a basis state of basis `0` in basis `1` gives uniform `1/2` outcomes.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem mub_prob_zero_in_one : ∀ (M : QatlibQuantumInformation.Papers.SuperUnsteer23.QubitMUBPair) (b b' : Fin 2),\n  (↑(M.toPOVM.effect 1 b') * (QatlibQuantumInformation.Papers.SuperUnsteer23.mubBasisState M 0 b).m).trace = 1 / 2",
+    "statement_sha256": "63601d84b9ef33ebe1a4fbe13ed27740be82914dc51553dcee6f0504f1336d83"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.not_superUnsteerableFromB_box23": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/ArbitraryMUBModels.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.ArbitraryMUBModels",
+    "note": "Box (23) is not super-unsteerable from Bob to Alice for any pair of mutually\nunbiased projective measurements on Alice's side (valid second clause of Theorem 1).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem not_superUnsteerableFromB_box23 : ∀ (MA : QatlibQuantumInformation.Papers.SuperUnsteer23.QubitMUBPair),\n  ¬QatlibQuantumInformation.Papers.SuperUnsteer23.SuperUnsteerableFromB\n      QatlibQuantumInformation.Papers.SuperUnsteer23.box23 MA.toPOVM 2",
+    "statement_sha256": "157002867a55b10af8e001a01d8b9548eb110772abe57684c0dda76c073fcd85"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.not_superlocal_box23": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/ArbitraryMUBModels.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.ArbitraryMUBModels",
+    "note": "Box (23) is not superlocal under Definition 3 (`d_A = d_B = 2`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem not_superlocal_box23 : ¬QatlibQuantumInformation.Papers.SuperUnsteer23.Superlocal QatlibQuantumInformation.Papers.SuperUnsteer23.box23 2 2",
+    "statement_sha256": "d31abbe4d1018b9da2c4240e582a8a00190d89d3a49b1a212ec91c12f414aaae"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.not_superlocal_of_not_superUnsteerableFromA": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "Remark after Theorem 1 (p. 4): when `dA ≤ dB`, a box that is not\nsuper-unsteerable from Alice to Bob is not superlocal.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem not_superlocal_of_not_superUnsteerableFromA : ∀ {dB : Type u_1} [inst : Fintype dB] [inst_1 : DecidableEq dB] {P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box}\n  {MB : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM dB} {dA dBdim : ℕ},\n  dA ≤ dBdim →\n    ¬QatlibQuantumInformation.Papers.SuperUnsteer23.SuperUnsteerableFromA P MB dA →\n      ¬QatlibQuantumInformation.Papers.SuperUnsteer23.Superlocal P dA dBdim",
+    "statement_sha256": "abca6e369f633b44c8213f29ea60c0e6e7759c78f07814369ceae0c457c5fb79"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.not_superlocal_of_not_superUnsteerableFromB": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "Symmetric remark after Theorem 1 (p. 4): when `dB ≤ dA`, a box that is not\nsuper-unsteerable from Bob to Alice is not superlocal.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem not_superlocal_of_not_superUnsteerableFromB : ∀ {dA : Type u_1} [inst : Fintype dA] [inst_1 : DecidableEq dA] {P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box}\n  {MA : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM dA} {dAdim dB : ℕ},\n  dB ≤ dAdim →\n    ¬QatlibQuantumInformation.Papers.SuperUnsteer23.SuperUnsteerableFromB P MA dB →\n      ¬QatlibQuantumInformation.Papers.SuperUnsteer23.Superlocal P dAdim dB",
+    "statement_sha256": "8ecc1c977a7ec5fa61c16946378572641d4c0b0864a0e67d67dd5c098906eb2e"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.observation1_iff": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "Observation 1 (pp. 5--6): for Bob's fixed POVM `MB`, a bipartite box detects\none-sided semi-device-independent steerability if and only if it admits no\nLHV-LHS decomposition with hidden-variable dimension `d_λ ≤ d_A`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem observation1_iff : ∀ {dB : Type u_1} [inst : Fintype dB] [inst_1 : DecidableEq dB] (P : QatlibQuantumInformation.Papers.SuperUnsteer23.Box)\n  (MB : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM dB) (dA : ℕ),\n  QatlibQuantumInformation.Papers.SuperUnsteer23.BoxDetectsOneSidedSDISteering P MB dA ↔\n    QatlibQuantumInformation.Papers.SuperUnsteer23.SuperUnsteerableFromA P MB dA",
+    "statement_sha256": "8b0394aca5ec6dae458d30054498d8e67127cba17ef085f85b38ca16d212179b"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.partialTraceLeftMul_isHermitian": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "Partial trace over `A` of `(M ⊗ I) ρ` is Hermitian when `M` is Hermitian.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem partialTraceLeftMul_isHermitian : ∀ {dA : Type u_1} {dB : Type u_2} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB]\n  [inst_3 : DecidableEq dB] (M : HermitianMat dA ℂ) (ρ : MState (dA × dB)),\n  (QatlibQuantumInformation.Papers.SuperUnsteer23.partialTraceLeftMul (↑M) ρ.m).IsHermitian",
+    "statement_sha256": "31537395880b4b3d34819d50204e84b551653fa66916a644e3f9aa45efcd4e4b"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.partialTraceLeftMul_posSemidef": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "Partial trace over `A` of `(M ⊗ I) ρ` is positive semidefinite when `M` is PSD.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem partialTraceLeftMul_posSemidef : ∀ {dA : Type u_1} {dB : Type u_2} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB]\n  [inst_3 : DecidableEq dB] (M : HermitianMat dA ℂ),\n  (↑M).PosSemidef →\n    ∀ (ρ : MState (dA × dB)), (QatlibQuantumInformation.Papers.SuperUnsteer23.partialTraceLeftMul (↑M) ρ.m).PosSemidef",
+    "statement_sha256": "b79d1b45734d11f8ea27916f86ee1ce6b41101240c1e2769781aad6508e00619"
   },
   "QatlibQuantumInformation.Papers.SuperUnsteer23.probB_bloch": {
     "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/QuantumModel.lean",
@@ -37971,6 +38923,51 @@
     "statement": "theorem projB_sum : ∀ (y : Fin 2), ∑ b, QatlibQuantumInformation.Papers.SuperUnsteer23.projB y b = 1",
     "statement_sha256": "1496d7227ff7c09f759d391ff59bf9ce05cc673cc6116b929d9cd04f6f1569ed"
   },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.qcState11_eq_two_term_separable": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/Lemma1Refutation.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.Lemma1Refutation",
+    "note": "Eq. (11) decomposes as the two-term separable mixture\n`ρ = (1/2) |0⟩⟨0| ⊗ |0⟩⟨0| + (1/2) |+⟩⟨+| ⊗ |1⟩⟨1|`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SuperUnsteer23",
+        "supplemental": "s002"
+      }
+    ],
+    "statement": "theorem qcState11_eq_two_term_separable : QatlibQuantumInformation.Papers.SuperUnsteer23.qcState11.m =\n  (1 / 2) •\n      Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (MState.pure QatlibQuantumInformation.Papers.SuperUnsteer23.ketZero).m\n        (MState.pure QatlibQuantumInformation.Papers.SuperUnsteer23.ketZero).m +\n    (1 / 2) •\n      Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (MState.pure QatlibQuantumInformation.Papers.SuperUnsteer23.ketPlus).m\n        (MState.pure QatlibQuantumInformation.Papers.SuperUnsteer23.ketOne).m",
+    "statement_sha256": "1aac2c2ee9105219ebc52d2ef37a8735813d6e8cac562a4350775d20920d5809"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.repaired_lemma1_deterministic_alice_no_dim2": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/Lemma1Refutation.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.Lemma1Refutation",
+    "note": "**Repaired restricted Lemma 1**: if Alice's response probabilities are\nrestricted to deterministic strategies `P_D^{αβ}(a|x)`, then box (23) admits NO\n`d_λ = 2` LHV-LHV model (and hence no `d_λ = 2` LHV-LHS model for any Bob\nmeasurement `MB`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SuperUnsteer23",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem repaired_lemma1_deterministic_alice_no_dim2 : ∀\n  (m :\n    QatlibQuantumInformation.Papers.SuperUnsteer23.LHVModel QatlibQuantumInformation.Papers.SuperUnsteer23.box23\n      (Fin 2)),\n  (∀ (ell : Fin 2), ∃ α β, m.respA ell = QatlibQuantumInformation.Papers.SuperUnsteer23.respDet α β) → False",
+    "statement_sha256": "aeb2fa30271843d8d9751f28288a894a55057e7745cf26e644938bf264240f86"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.repaired_lemma1_deterministic_alice_no_dim2_lhvlsh": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/Lemma1Refutation.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.Lemma1Refutation",
+    "note": "Corollary: no `d_λ = 2` LHV-LHS model of box (23) exists if Alice's\nresponses are restricted to deterministic strategies.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SuperUnsteer23",
+        "supplemental": "s003"
+      }
+    ],
+    "statement": "theorem repaired_lemma1_deterministic_alice_no_dim2_lhvlsh : ∀ {dB : Type u_1} [inst : Fintype dB] [inst_1 : DecidableEq dB]\n  (MB : QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM dB)\n  (m :\n    QatlibQuantumInformation.Papers.SuperUnsteer23.LHVLSHBoxModel QatlibQuantumInformation.Papers.SuperUnsteer23.box23\n      MB (Fin 2)),\n  (∀ (ell : Fin 2), ∃ α β, m.respA ell = QatlibQuantumInformation.Papers.SuperUnsteer23.respDet α β) → False",
+    "statement_sha256": "7569eb0e972af75df03554a447e20f55179bf490b8845b288fb11a2fd0ba5158"
+  },
   "QatlibQuantumInformation.Papers.SuperUnsteer23.rho11Mat_herm": {
     "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/QuantumModel.lean",
     "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.QuantumModel",
@@ -38018,6 +39015,86 @@
     ],
     "statement": "theorem rho11Mat_trace : QatlibQuantumInformation.Papers.SuperUnsteer23.rho11Mat.trace = 1",
     "statement_sha256": "c0f7fe57c45866d936317acdf1299d7083dda577f2546eb52a0c2cc3d2d220cd"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.trace_colProjectorMat_pure": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/ArbitraryMUBModels.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.ArbitraryMUBModels",
+    "note": "Born probability of a column projector on any pure qubit state `|ψ⟩`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem trace_colProjectorMat_pure : ∀ (U : ↥𝐔[Fin 2]) (b : Fin 2) (ψ : Ket (Fin 2)),\n  (QatlibQuantumInformation.Papers.SuperUnsteer23.colProjectorMat U b * (MState.pure ψ).m).trace =\n    ↑(‖(↑U).conjTranspose.mulVec ψ.vec b‖ ^ 2)",
+    "statement_sha256": "5098c93e8e486a348a1db5d7b23ddf624139b1b07121a9f07535bc4f7f43b74b"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.trace_hermitian_mul_eq_re": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "Born trace of two Hermitian matrices is real.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem trace_hermitian_mul_eq_re : ∀ {d : Type u_1} [inst : Fintype d] [DecidableEq d] (A B : HermitianMat d ℂ), (↑A * ↑B).trace = ↑(↑A * ↑B).trace.re",
+    "statement_sha256": "038d83dd6ae830287cd9cbfdebb969e44145c261633278991eb447017b15f836"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.trace_hermitian_mul_state_eq_re": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/SteeringDefinitions.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions",
+    "note": "Born trace of a positive semidefinite Hermitian matrix with a mixed state is real.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem trace_hermitian_mul_state_eq_re : ∀ {d : Type u_1} [inst : Fintype d] [inst_1 : DecidableEq d] (A : HermitianMat d ℂ) (ρ : MState d),\n  (↑A * ρ.m).trace = ↑(↑A * ρ.m).trace.re",
+    "statement_sha256": "fbeca6fca84e84e581e9c533922c70cee58a5c86849d3cf2de32468218cec885"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.unitary_col_norm_sq": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/ArbitraryMUBModels.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.ArbitraryMUBModels",
+    "note": "Each column of a `2 × 2` unitary matrix has unit Euclidean norm.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem unitary_col_norm_sq : ∀ (U : ↥𝐔[Fin 2]) (b : Fin 2), ∑ i, ‖↑U i b‖ ^ 2 = 1",
+    "statement_sha256": "d51527fe02b0410077bae96b0541868e8253923a4503d2625ec102213c504259"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.unitary_mulVec_norm_sq": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/ArbitraryMUBModels.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.ArbitraryMUBModels",
+    "note": "Multiplying a vector by a `2 × 2` unitary preserves its squared norm.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem unitary_mulVec_norm_sq : ∀ (U : ↥𝐔[Fin 2]) (w : Fin 2 → ℂ), ∑ i, ‖(↑U).mulVec w i‖ ^ 2 = ∑ j, ‖w j‖ ^ 2",
+    "statement_sha256": "5b641e0db2308e452288379adece5b60617adc17f8f5e46fc40a83c6a67c126c"
   },
   "QatlibQuantumInformation.Papers.ThermoFlowUR24.appendixB_sum_variance_bounds": {
     "file": "QatlibQuantumInformation/Papers/ThermoFlowUR24/EnergyFlowUR.lean",

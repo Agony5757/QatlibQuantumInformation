@@ -1456,12 +1456,15 @@
     "doi": "10.1103/PhysRevA.108.042211",
     "file": "metadata/papers/SuperUnsteer23.json",
     "modules": [
+      "QatlibQuantumInformation.Papers.SuperUnsteer23.ArbitraryMUBModels",
       "QatlibQuantumInformation.Papers.SuperUnsteer23.CorrectedLocalModel",
       "QatlibQuantumInformation.Papers.SuperUnsteer23.Eq14Counterexample",
-      "QatlibQuantumInformation.Papers.SuperUnsteer23.QuantumModel"
+      "QatlibQuantumInformation.Papers.SuperUnsteer23.Lemma1Refutation",
+      "QatlibQuantumInformation.Papers.SuperUnsteer23.QuantumModel",
+      "QatlibQuantumInformation.Papers.SuperUnsteer23.SteeringDefinitions"
     ],
-    "supplemental_results": 1,
-    "theorems": 21,
+    "supplemental_results": 4,
+    "theorems": 89,
     "title": "Asymmetric One-Sided Semi-Device-Independent Steerability of Quantum Discordant States",
     "year": "2023"
   },

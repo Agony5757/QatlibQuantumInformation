@@ -1,14 +1,14 @@
 {
   "paper_id": "SuperUnsteer23",
   "source_sha256": "3ba22f3c5b869f98c2f9c21bccd2465d1263358690ee91c65303c513521fc149",
-  "library_commit": "572fab71c1e0b4aa896f2821f0061b475be52290",
+  "library_commit": "f7d376a9cacecf243f787487b8c441979245f5fd",
   "scope": "c004",
   "paper_rank": "D",
   "claims": {
     "c001": {
-      "rank": "D",
+      "rank": "A",
       "aspects": {
-        "math": "D"
+        "math": "A"
       },
       "errata": []
     },
@@ -18,7 +18,9 @@
         "math": "B",
         "resource": "B"
       },
-      "errata": []
+      "errata": [
+        "e003"
+      ]
     },
     "c003": {
       "rank": "D",
@@ -26,7 +28,9 @@
         "math": "D",
         "resource": "D"
       },
-      "errata": []
+      "errata": [
+        "e002"
+      ]
     },
     "c004": {
       "rank": "C",
@@ -35,22 +39,21 @@
         "resource": "C"
       },
       "errata": [
-        "e001"
+        "e001",
+        "e002"
       ]
     },
     "c005": {
-      "rank": "D",
+      "rank": "A",
       "aspects": {
-        "math": "D",
-        "resource": "D"
+        "math": "A",
+        "resource": "A"
       },
       "errata": []
     }
   },
   "open_claims": [
-    "c001",
-    "c003",
-    "c005"
+    "c003"
   ],
   "verified_scope": [
     "c004"

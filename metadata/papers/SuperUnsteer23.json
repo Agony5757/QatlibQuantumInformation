@@ -2,12 +2,16 @@
   "id": "SuperUnsteer23",
   "cite_key": "SuperUnsteer23",
   "title": "Asymmetric One-Sided Semi-Device-Independent Steerability of Quantum Discordant States",
-  "authors": ["Chellasamy Jebarathinam", "Debarshi Das", "R. Srikanth"],
+  "authors": [
+    "Chellasamy Jebarathinam",
+    "Debarshi Das",
+    "R. Srikanth"
+  ],
   "year": "2023",
   "arxiv_id": "2307.09116",
   "doi": "10.1103/PhysRevA.108.042211",
   "venue": "Phys. Rev. A 108, 042211 (2023)",
-  "summary": "Checks the hidden-variable models and steering claims for the quantum-classical box in Eq. (23). Proves all sixteen Born-rule entries and the exact dimension-three LHV-LHS model for the canonical sigma_z/sigma_x mutually unbiased realization. Also confirms that the printed Eq. (14) gives zero at P(01|00), whereas the target assigns 1/4. A corrected dimension-two LHV-LHV model is also proved, so the box is not superlocal. Arbitrary-MUB extension, Lemma 1, a reverse LHS-LHV model, and Observation 1 remain open.",
+  "summary": "Formalizes Definitions 1-5, Observation 1, and arbitrary qubit MUB models for box (23) and the Eq. (11) quantum-classical state. Confirms three source defects: (e001) printed Eq. (14) assigns P(01|00)=0 instead of 1/4; (e002) Lemma 1 and the Alice-to-Bob super-unsteerability clause of Theorem 1 are false under Definition 4, because box (23) admits an exact dimension-two LHV-LHS model for every qubit MUB pair and the Eq. (11) state admits a dimension-two assemblage LHS model for every Alice POVM (Appendix B omits shared deterministic strategies); and (e003) the fixed-phase pure state in Eq. (13) fails for the (sigma_z, sigma_y) MUB pair. Also proves the repaired deterministic-Alice no-go theorem, repaired arbitrary-MUB dimension-three models, and a repaired dimension-two reverse LHS-LHV model for arbitrary Alice MUBs.",
   "source": {
     "kind": "paper",
     "url": "https://arxiv.org/abs/2307.09116v4",
@@ -19,169 +23,788 @@
       "id": "c001",
       "locator": "Definitions 1–5, Eqs. (2)–(9), (15), pp. 2–5",
       "statement": "The paper defines WJD steering, LHV-LHV and LHV-LHS boxes, superlocality when no LHV-LHV decomposition has d_lambda<=min(dA,dB), superunsteerability when no LHV-LHS decomposition has d_lambda<=dA, and one-sided semi-device-independent steering using dimension-restricted assemblage LHS models.",
-      "aspects": ["math"]
+      "aspects": [
+        "math"
+      ]
     },
     {
       "id": "c002",
       "locator": "One-way Superunsteerability, Eqs. (11)–(13), pp. 3–4",
       "statement": "For rho=(|00><00|+|+1><+1|)/2 and Alice's sigma_x,sigma_z measurements with arbitrary mutually unbiased projective measurements on Bob's side, the paper derives box (23), cited earlier as (12), and constructs an exact LHV-LHS model with hidden-variable dimension three, probabilities (1/2,1/4,1/4), deterministic Alice responses, and specified qubit hidden states.",
-      "aspects": ["math", "resource"]
+      "aspects": [
+        "math",
+        "resource"
+      ]
     },
     {
       "id": "c003",
       "locator": "Lemma 1 and Appendix B, Eqs. (24)–(26), pp. 4, 7–8",
       "statement": "Lemma 1 asserts that box (23) has no LHV-LHS decomposition with hidden-variable dimension two. Appendix B analyzes two different deterministic Alice responses and then dimension reduction from four or three deterministic strategies by merging equal Bob response distributions, covering seven and twelve cases respectively.",
-      "aspects": ["math", "resource"]
+      "aspects": [
+        "math",
+        "resource"
+      ]
     },
     {
       "id": "c004",
       "locator": "Theorem 1 and Eq. (14), pp. 4–5",
       "statement": "Theorem 1 asserts that box (23) is superunsteerable from Alice to Bob but not from Bob to Alice. For the second direction the printed Eq. (14) gives an LHS-LHV model with two equally weighted hidden variables, specified Alice response tables, and Bob responses formed by averaging deterministic strategies; the paper also interprets it as an LHV-LHV model, hence no superlocality.",
-      "aspects": ["math", "resource"]
+      "aspects": [
+        "math",
+        "resource"
+      ]
     },
     {
       "id": "c005",
       "locator": "Definition 5 and Observation 1, pp. 5–6",
       "statement": "Observation 1 characterizes one-sided semi-device-independent steering of a box by the absence of an LHV-LHS decomposition with d_lambda<=dA, using the correspondence between an assemblage LHS model and measurement-dependent boxes with the same hidden-variable dimension.",
-      "aspects": ["math", "resource"]
+      "aspects": [
+        "math",
+        "resource"
+      ]
     }
   ],
   "theorem_bindings": [
     {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.Assemblage.hnonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Positivity of unnormalized conditional steering assemblage operators (Eq. (1))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.Assemblage.hmarginal",
+      "claims": [
+        "c001"
+      ],
+      "note": "No-signaling marginal invariance of a steering assemblage."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.Assemblage.htrace",
+      "claims": [
+        "c001"
+      ],
+      "note": "Unit trace normalization of a steering assemblage."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.AssemblageLHSModel.hmodel",
+      "claims": [
+        "c001"
+      ],
+      "note": "Assemblage-level LHS decomposition equation (Definitions 1 and 5, Eqs. (2) and (15))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVModel.hmodel",
+      "claims": [
+        "c001"
+      ],
+      "note": "LHV-LHV box decomposition equation for superlocality (Definition 3, Eqs. (7) and (18))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVLSHBoxModel.hmodel",
+      "claims": [
+        "c001"
+      ],
+      "note": "Fixed-measurement LHV-LHS box decomposition equation (Definitions 2 and 4, Eqs. (3) and (9))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.LHSLHVBoxModel.hmodel",
+      "claims": [
+        "c001"
+      ],
+      "note": "Reverse LHS-LHV box decomposition equation (Eq. (14))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.boxOfAssemblage_quantumAssemblage",
+      "claims": [
+        "c001"
+      ],
+      "note": "Measuring a quantum assemblage reproduces the bipartite Born rule Tr((M_{a|x} tensor N_{b|y}) rho)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.definition2_wjd_iff",
+      "claims": [
+        "c001"
+      ],
+      "note": "Definition 2 equivalence between box-level WJD steering detection and absence of finite-dimensional LHV-LHS models."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.not_superlocal_of_not_superUnsteerableFromA",
+      "claims": [
+        "c001"
+      ],
+      "note": "Non-superunsteerability from Alice to Bob implies non-superlocality when dA <= dB."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.not_superlocal_of_not_superUnsteerableFromB",
+      "claims": [
+        "c001"
+      ],
+      "note": "Non-superunsteerability from Bob to Alice implies non-superlocality when dB <= dA."
+    },
+    {
       "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.box23_quantum_realization",
-      "claims": ["c002"],
+      "claims": [
+        "c002"
+      ],
       "note": "Proves every entry of box (23) from the Eq. (11) mixed state and canonical Pauli projectors."
     },
     {
       "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.lhvLshModel3_reproduces",
-      "claims": ["c002"],
-      "note": "Constructs the exact dimension-three LHV-LHS model (13), including probabilities, normalized responses, projectors, hidden states, and all box entries."
+      "claims": [
+        "c002"
+      ],
+      "note": "Constructs the exact dimension-three LHV-LHS model (13) for the canonical MUB realization."
     },
     {
       "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVLSHModel.hprob_nonneg",
-      "claims": ["c002"],
+      "claims": [
+        "c002"
+      ],
       "note": "Hidden-variable weights are nonnegative in the LHV-LHS model interface."
     },
     {
       "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVLSHModel.hprob_sum",
-      "claims": ["c002"],
+      "claims": [
+        "c002"
+      ],
       "note": "Hidden-variable weights sum to one in the LHV-LHS model interface."
     },
     {
       "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVLSHModel.hrespA",
-      "claims": ["c002"],
+      "claims": [
+        "c002"
+      ],
       "note": "Alice's responses are normalized in the LHV-LHS model interface."
     },
     {
       "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVLSHModel.hproj",
-      "claims": ["c002"],
+      "claims": [
+        "c002"
+      ],
       "note": "Bob's measurements are positive and complete in the LHV-LHS model interface."
     },
     {
       "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVLSHModel.hmodel",
-      "claims": ["c002"],
+      "claims": [
+        "c002"
+      ],
       "note": "The LHV-LHS model interface requires exact reproduction of every box entry."
     },
     {
       "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.projB_herm",
-      "claims": ["c002"],
+      "claims": [
+        "c002"
+      ],
       "note": "Bob's canonical projectors are Hermitian."
     },
     {
       "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.projB_sq",
-      "claims": ["c002"],
+      "claims": [
+        "c002"
+      ],
       "note": "Bob's canonical projectors are idempotent."
     },
     {
       "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.projB_posSemidef",
-      "claims": ["c002"],
+      "claims": [
+        "c002"
+      ],
       "note": "Bob's canonical projectors are positive semidefinite."
     },
     {
       "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.projB_sum",
-      "claims": ["c002"],
+      "claims": [
+        "c002"
+      ],
       "note": "Bob's canonical projectors sum to the identity."
     },
     {
       "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.probB_bloch",
-      "claims": ["c002"],
+      "claims": [
+        "c002"
+      ],
       "note": "Computes Bob's Born probabilities for an arbitrary Bloch state."
     },
     {
       "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.rho11Mat_herm",
-      "claims": ["c002"],
+      "claims": [
+        "c002"
+      ],
       "note": "The Eq. (11) matrix is Hermitian."
     },
     {
       "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.rho11Mat_posSemidef",
-      "claims": ["c002"],
+      "claims": [
+        "c002"
+      ],
       "note": "The Eq. (11) matrix is positive semidefinite."
     },
     {
       "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.rho11Mat_trace",
-      "claims": ["c002"],
+      "claims": [
+        "c002"
+      ],
       "note": "The Eq. (11) matrix has trace one."
     },
     {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.canonicalAliceMUB_effect_eq_projA",
+      "claims": [
+        "c002"
+      ],
+      "note": "Connects the arbitrary qubit MUB interface to Alice's canonical sigma_x/sigma_z projectors."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.canonicalBobMUB_effect_eq_projB",
+      "claims": [
+        "c002"
+      ],
+      "note": "Connects the arbitrary qubit MUB interface to Bob's canonical -sigma_z/sigma_x projectors."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.mub_prob_same",
+      "claims": [
+        "c002"
+      ],
+      "note": "Basis states yield deterministic Born probabilities in their own basis for arbitrary qubit MUB pairs."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.mub_prob_zero_in_one",
+      "claims": [
+        "c002"
+      ],
+      "note": "Basis-0 eigenstates yield uniform 1/2 Born probabilities in basis 1 for arbitrary qubit MUB pairs."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.mub_prob_one_in_zero",
+      "claims": [
+        "c002"
+      ],
+      "note": "Basis-1 eigenstates yield uniform 1/2 Born probabilities in basis 0 for arbitrary qubit MUB pairs."
+    },
+    {
       "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.correctedAlice2_normalized",
-      "claims": ["c004"],
+      "claims": [
+        "c004"
+      ],
       "note": "Alice's responses in the corrected dimension-two LHV-LHV model are normalized."
     },
     {
       "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.correctedBob2_normalized",
-      "claims": ["c004"],
+      "claims": [
+        "c004"
+      ],
       "note": "Bob's responses in the corrected dimension-two LHV-LHV model are normalized."
     },
     {
       "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.correctedLHV2_reproduces",
-      "claims": ["c004"],
-      "note": "An exact equally weighted dimension-two LHV-LHV model reproduces box (23), proving no superlocality; it does not supply a reverse LHS-LHV model."
+      "claims": [
+        "c004"
+      ],
+      "note": "An exact equally weighted dimension-two LHV-LHV model reproduces box (23), proving no superlocality."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.not_superUnsteerableFromB_box23",
+      "claims": [
+        "c004"
+      ],
+      "note": "Proves the valid second clause of Theorem 1: box (23) admits a repaired dimension-two LHS-LHV model for every qubit MUB pair on Alice's side, hence no Bob-to-Alice super-unsteerability."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.not_superlocal_box23",
+      "claims": [
+        "c004"
+      ],
+      "note": "Proves box (23) is not superlocal under Definition 3 (dA=dB=2) from the repaired reverse LHS-LHV model."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.boxLHVLSH_to_assemblageLHS",
+      "claims": [
+        "c005"
+      ],
+      "note": "Converse direction of Observation 1: every box-level LHV-LHS model builds a matching assemblage LHS model with the same hidden-variable dimension."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.observation1_iff",
+      "claims": [
+        "c005"
+      ],
+      "note": "Complete bidirectional characterization of Observation 1: for Bob's fixed POVM, box-level detection of one-sided SDI steerability is equivalent to absence of an LHV-LHS model with d_lambda <= dA."
     },
     {
       "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.alice14_normalized",
       "claims": [],
       "supplemental": "s001",
-      "note": "Checks that Alice's printed response tables are normalized."
+      "note": "Checks that Alice's printed response tables in Eq. (14) are normalized."
     },
     {
       "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.bob14_normalized",
       "claims": [],
       "supplemental": "s001",
-      "note": "Checks that Bob's printed response tables are normalized."
+      "note": "Checks that Bob's printed response tables in Eq. (14) are normalized."
     },
     {
       "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.erratum_eq14_P01_mismatch",
       "claims": [],
       "supplemental": "s001",
-      "note": "Evaluates the printed model at P(01|00) and proves the mismatch with box (23)."
+      "note": "Evaluates the printed Eq. (14) model at P(01|00) and proves the mismatch with box (23)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.erratum_lemma1_false_arbitrary_mub",
+      "claims": [],
+      "supplemental": "s002",
+      "note": "Refutes Lemma 1 and Alice-to-Bob super-unsteerability in Theorem 1 under Definition 4 for every qubit MUB pair via an exact dimension-two LHV-LHS model."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.erratum_lemma1_false_canonical",
+      "claims": [],
+      "supplemental": "s002",
+      "note": "Specializes the dimension-two LHV-LHS counterexample to canonical projH in the QuantumModel interface."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.erratum_appendixB_shared_deterministic_strategy",
+      "claims": [],
+      "supplemental": "s002",
+      "note": "Pinpoints the Appendix B omission: both non-deterministic Alice responses share P_D^{00} paired with distinct Bob hidden states."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.qcState11_eq_two_term_separable",
+      "claims": [],
+      "supplemental": "s002",
+      "note": "Expresses Eq. (11) as a two-term separable mixture of |00><00| and |+1><+1|."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.erratum_qcState11_not_oneSidedSDISteerable",
+      "claims": [],
+      "supplemental": "s002",
+      "note": "Proves that Eq. (11) yields a dimension-two assemblage LHS model for every Alice POVM, refuting Definition 5 steerability."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.erratum_qcState11_never_superUnsteerable",
+      "claims": [],
+      "supplemental": "s002",
+      "note": "Proves that no pair of binary POVMs on Eq. (11) produces a super-unsteerable box under Definition 4 (dA=2)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.repaired_lemma1_deterministic_alice_no_dim2",
+      "claims": [],
+      "supplemental": "s003",
+      "note": "Repaired restricted Lemma 1: no dimension-two LHV-LHV model of box (23) exists if Alice's strategies are restricted to deterministic responses."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.repaired_lemma1_deterministic_alice_no_dim2_lhvlsh",
+      "claims": [],
+      "supplemental": "s003",
+      "note": "Corollary for deterministic-Alice LHV-LHS models of box (23) with dimension two."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.erratum_eq13_printed_psi0_fails_zy",
+      "claims": [],
+      "supplemental": "s004",
+      "note": "Counterexample to Eq. (13)'s fixed-phase |psi'_0> = (|up_0> + i|down_0>)/sqrt(2) on the valid (sigma_z, sigma_y) MUB pair."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.mub_prob_uniformPure",
+      "claims": [],
+      "supplemental": "s004",
+      "note": "Proves the phase-adapted pure state alpha|up_0> + i*beta|down_0> yields uniform (1/2, 1/2) statistics for every qubit MUB pair, backing the repaired arbitrary-MUB dimension-three model."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.mub_prob_uniform",
+      "claims": [],
+      "supplemental": "s004",
+      "note": "Proves the maximally mixed state I_2/2 yields uniform (1/2, 1/2) statistics for every qubit MUB pair, backing the mixed arbitrary-MUB dimension-three model."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.AssemblageLHSModel.hprob_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Nonnegativity of hidden-variable weights in an assemblage LHS model."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.AssemblageLHSModel.hprob_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "Normalization of hidden-variable weights in an assemblage LHS model."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.AssemblageLHSModel.hrespA_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Nonnegativity of Alice's responses in an assemblage LHS model."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.AssemblageLHSModel.hrespA_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "Normalization of Alice's responses in an assemblage LHS model."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM.hnonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Positive semidefiniteness of binary POVM effects."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM.hsum",
+      "claims": [
+        "c001"
+      ],
+      "note": "Completeness of binary POVM effects summing to the identity."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM.prob_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Nonnegativity of Born probabilities for a binary POVM."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryPOVM.prob_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "Normalization of Born probabilities for a binary POVM."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.BinaryProjectiveMeas.hidem",
+      "claims": [
+        "c001"
+      ],
+      "note": "Idempotence of projective measurement effects."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.LHSLHVBoxModel.hprob_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Nonnegativity of hidden-variable weights in an LHS-LHV model."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.LHSLHVBoxModel.hprob_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "Normalization of hidden-variable weights in an LHS-LHV model."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.LHSLHVBoxModel.hrespB_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Nonnegativity of Bob's responses in an LHS-LHV model."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.LHSLHVBoxModel.hrespB_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "Normalization of Bob's responses in an LHS-LHV model."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVLSHBoxModel.hprob_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Nonnegativity of hidden-variable weights in a fixed-measurement LHV-LHS model."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVLSHBoxModel.hprob_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "Normalization of hidden-variable weights in a fixed-measurement LHV-LHS model."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVLSHBoxModel.hrespA_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Nonnegativity of Alice's responses in a fixed-measurement LHV-LHS model."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVLSHBoxModel.hrespA_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "Normalization of Alice's responses in a fixed-measurement LHV-LHS model."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVModel.hprob_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Nonnegativity of hidden-variable weights in an LHV-LHV model."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVModel.hprob_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "Normalization of hidden-variable weights in an LHV-LHV model."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVModel.hrespA_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Nonnegativity of Alice's responses in an LHV-LHV model."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVModel.hrespA_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "Normalization of Alice's responses in an LHV-LHV model."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVModel.hrespB_nonneg",
+      "claims": [
+        "c001"
+      ],
+      "note": "Nonnegativity of Bob's responses in an LHV-LHV model."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVModel.hrespB_sum",
+      "claims": [
+        "c001"
+      ],
+      "note": "Normalization of Bob's responses in an LHV-LHV model."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.boxOfAssemblage_eq_trace",
+      "claims": [
+        "c001"
+      ],
+      "note": "Complex Born trace of an assemblage equals the real box entry."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.mstate_trace_eq_one",
+      "claims": [
+        "c001"
+      ],
+      "note": "Mixed quantum states have complex trace one."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.partialTraceLeftMul_isHermitian",
+      "claims": [
+        "c001"
+      ],
+      "note": "Partial trace over subsystem A of (M tensor I) rho is Hermitian."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.partialTraceLeftMul_posSemidef",
+      "claims": [
+        "c001"
+      ],
+      "note": "Partial trace over subsystem A of (M tensor I) rho is positive semidefinite."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.trace_hermitian_mul_eq_re",
+      "claims": [
+        "c001"
+      ],
+      "note": "Trace of a product of two Hermitian matrices is real."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.trace_hermitian_mul_state_eq_re",
+      "claims": [
+        "c001"
+      ],
+      "note": "Trace of a Hermitian matrix with a mixed state is real."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.QubitMUBPair.hmub",
+      "claims": [
+        "c002"
+      ],
+      "note": "Mutual unbiasedness condition |<e_{0,i}|e_{1,j}>|^2 = 1/2 for a qubit MUB pair."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.colProjectorMat_herm",
+      "claims": [
+        "c002"
+      ],
+      "note": "Rank-one unitary column projectors are Hermitian."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.colProjectorMat_posSemidef",
+      "claims": [
+        "c002"
+      ],
+      "note": "Rank-one unitary column projectors are positive semidefinite."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.colProjectorMat_sq",
+      "claims": [
+        "c002"
+      ],
+      "note": "Rank-one unitary column projectors are idempotent."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.colProjectorMat_sum",
+      "claims": [
+        "c002"
+      ],
+      "note": "Rank-one unitary column projectors sum to the identity."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.trace_colProjectorMat_pure",
+      "claims": [
+        "c002"
+      ],
+      "note": "Born rule formula for a rank-one column projector on a pure qubit state."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.unitary_col_norm_sq",
+      "claims": [
+        "c002"
+      ],
+      "note": "Columns of a 2x2 unitary matrix have unit Euclidean norm."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.unitary_mulVec_norm_sq",
+      "claims": [
+        "c002"
+      ],
+      "note": "Action of a 2x2 unitary preserves Euclidean norm squared."
     }
   ],
   "supplemental_results": [
     {
       "id": "s001",
       "statement": "The printed Eq. (14) response tables are normalized, but its equally weighted joint model assigns P(01|00)=0. The target box assigns P(01|00)=1/4, so the displayed certificate is invalid.",
-      "aspects": ["math", "resource"]
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "s002",
+      "statement": "Under Definition 4 (arbitrary Alice response distributions), box (23) admits an exact dimension-two LHV-LHS model for every qubit MUB pair on Bob's side, refuting Lemma 1 and the Alice-to-Bob clause of Theorem 1. More strongly, the two-term separable quantum-classical state (11) induces a dimension-two assemblage LHS model for every Alice POVM, so no measurement on state (11) produces a super-unsteerable box with d_lambda > 2. Appendix B misses this model because both Alice distributions share the deterministic strategy P_D^{00} paired with distinct Bob hidden states.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "s003",
+      "statement": "Repaired restricted Lemma 1: if Alice's response probabilities are restricted to deterministic strategies P_D^{alpha,beta}(a|x), then no dimension-two LHV-LHV or LHV-LHS decomposition of box (23) exists.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
+    },
+    {
+      "id": "s004",
+      "statement": "For the valid (sigma_z, sigma_y) qubit MUB pair, the printed fixed-phase state |psi'_0> = (|up_0> + i|down_0>)/sqrt(2) in Eq. (13) coincides with |up_1> and gives P(0|1, rho_0) = 1 != 1/2. Replacing |psi'_0> by the phase-adapted pure state alpha|up_0> + i*beta|down_0> (where alpha = <up_0|up_1>, beta = <down_0|up_1>) or by I_2/2 repairs Eq. (13) for every qubit MUB pair.",
+      "aspects": [
+        "math",
+        "resource"
+      ]
     }
   ],
   "errata": [
     {
       "id": "e001",
-      "claims": ["c004"],
+      "claims": [
+        "c004"
+      ],
       "classification": "counterexample",
-      "summary": "Eq. (14) does not reproduce box (23): at x=y=0, the printed model assigns P(01|00)=0 while the box assigns 1/4. The finding concerns the displayed model, not the possible existence of a different reverse model.",
+      "summary": "Eq. (14) does not reproduce box (23): at x=y=0, the printed model assigns P(01|00)=0 while the box assigns 1/4. Changing Alice's lambda=1 state to |up_1> (responses (1/2,1/2), (1,0)) and Bob's lambda=1 response to (P_D^{01}+P_D^{11})/2 yields a valid dimension-two LHS-LHV model for arbitrary Alice MUBs.",
       "source": {
         "locator": "Theorem 1 proof, Eq. (14) and its response tables, p. 4; target box (23), Appendix B, p. 6",
-        "evidence_urls": ["https://arxiv.org/abs/2307.09116v4"]
+        "evidence_urls": [
+          "https://arxiv.org/abs/2307.09116v4"
+        ]
       },
       "assessment": {
         "status": "confirmed",
-        "basis": "At lambda=0 Alice returns a=0 and Bob returns b=0 deterministically at x=y=0; at lambda=1 Alice returns a=1. Thus no weight is assigned to (a,b)=(0,1). Lean also verifies the normalization of every printed Alice and Bob response table."
+        "basis": "At lambda=0 Alice returns a=0 and Bob returns b=0 deterministically at x=y=0; at lambda=1 Alice returns a=1. Thus no weight is assigned to (a,b)=(0,1). Lean verifies normalization of every printed response table and separately constructs a repaired dimension-two LHS-LHV model for arbitrary Alice MUBs."
       },
-      "repair": {"status": "unrepaired"},
+      "repair": {
+        "status": "unrepaired"
+      },
       "lean_evidence": [
         {
           "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.erratum_eq14_P01_mismatch",
           "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/Eq14Counterexample.lean"
+        }
+      ]
+    },
+    {
+      "id": "e002",
+      "claims": [
+        "c003",
+        "c004"
+      ],
+      "classification": "counterexample",
+      "summary": "Lemma 1 and the Alice-to-Bob super-unsteerability clause of Theorem 1 are false under Definition 4: box (23) admits an exact dimension-two LHV-LHS model for every qubit MUB pair on Bob's side, and the Eq. (11) state admits a dimension-two assemblage LHS model for every Alice POVM.",
+      "source": {
+        "locator": "Definition 4 (Eq. (9)), p. 3; Lemma 1 and Theorem 1, p. 4; Definition 5 (Eq. (15)), p. 5; Appendix B (Eqs. (24)-(26)), pp. 7-8",
+        "evidence_urls": [
+          "https://arxiv.org/abs/2307.09116v4"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Definition 4 explicitly allows arbitrary non-deterministic Alice response distributions p(a|x,lambda). Taking p(0)=p(1)=1/2, Alice responses [[1,0],[1/2,1/2]] and [[1/2,1/2],[1,0]], and Bob hidden states |up_0><up_0| and |down_0><down_0| reproduces all 16 entries of box (23) for every qubit MUB pair. Appendix B misses this model because it assumes every non-deterministic d_lambda=2 model merges disjoint subsets of distinct deterministic strategies, whereas here both Alice strategies share P_D^{00} paired with distinct Bob hidden states. More strongly, Eq. (11) is a two-term separable state, so for every Alice POVM its assemblage already has a d_lambda=2 LHS decomposition. Restricting Alice to deterministic strategies recovers the no-go theorem (repaired_lemma1_deterministic_alice_no_dim2)."
+      },
+      "repair": {
+        "status": "unrepaired"
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.erratum_lemma1_false_arbitrary_mub",
+          "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/Lemma1Refutation.lean"
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.erratum_lemma1_false_canonical",
+          "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/Lemma1Refutation.lean"
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.erratum_appendixB_shared_deterministic_strategy",
+          "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/Lemma1Refutation.lean"
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.erratum_qcState11_not_oneSidedSDISteerable",
+          "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/Lemma1Refutation.lean"
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.erratum_qcState11_never_superUnsteerable",
+          "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/Lemma1Refutation.lean"
+        }
+      ]
+    },
+    {
+      "id": "e003",
+      "claims": [
+        "c002"
+      ],
+      "classification": "counterexample",
+      "summary": "The fixed-phase hidden state |psi'_0> = (|up_0> + i|down_0>)/sqrt(2) printed for Eq. (13) fails for arbitrary qubit MUBs: on the valid (sigma_z, sigma_y) MUB pair it equals |up_1> and gives P(0|1, rho_0) = 1 instead of 1/2.",
+      "source": {
+        "locator": "One-way Superunsteerability, Eq. (13) arbitrary-MUB hidden-state specification, p. 4",
+        "evidence_urls": [
+          "https://arxiv.org/abs/2307.09116v4"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "For U_0 = I (sigma_z basis) and U_1 = sigma_y eigenbasis, |psi'_0> = (|0> + i|1>)/sqrt(2) = |y_+> = |up_1>, so Tr(Pi_{0|1} |psi'_0><psi'_0|) = 1 != 1/2. Lean verifies the (sigma_z, sigma_y) MUB condition and this mismatch, and constructs repaired arbitrary-MUB dimension-three models using both a phase-adapted pure state alpha|up_0> + i*beta|down_0> and I_2/2."
+      },
+      "repair": {
+        "status": "unrepaired"
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.erratum_eq13_printed_psi0_fails_zy",
+          "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/ArbitraryMUBModels.lean"
         }
       ]
     }
@@ -189,10 +812,76 @@
   "relations": [],
   "coverage_claims": {
     "math": {
-      "rank": "D",
+      "rank": "C",
       "target": "The quantum realization, all hidden-variable models, Lemma 1, Theorem 1, and Observation 1.",
-      "boundary": "c002 is proved for the canonical sigma_z/sigma_x MUB realization. c004 has partial positive coverage: a corrected dimension-two LHV-LHV model proves no superlocality, while the reverse LHS-LHV model and Alice-to-Bob superunsteerability remain open. Independent erratum e001 proves the printed Eq. (14) model invalid. Lemma 1 and Observation 1 remain open.",
-      "covered_by": []
+      "boundary": "c001 (Definitions 1-5) and c005 (Observation 1 bidirectional equivalence) are proved in full. c002 is proved for canonical MUBs and repaired for arbitrary MUBs, with confirmed erratum e003 refuting the printed fixed-phase |psi'_0> on the (sigma_z, sigma_y) MUB pair. c003 (Lemma 1) is refuted under Definition 4 by confirmed erratum e002 (and repaired for deterministic Alice strategies in s003). c004 has its valid second clause (no Bob-to-Alice super-unsteerability for arbitrary Alice MUBs and no superlocality) proved via a repaired dimension-two LHS-LHV model, while printed Eq. (14) is refuted by e001 and the Alice-to-Bob super-unsteerability clause is refuted by e002.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.AssemblageLHSModel.hmodel",
+          "coverage": "full",
+          "note": "Formalizes Definitions 1 and 5 (Eqs. (2) and (15)) for assemblage-level LHS models."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVLSHBoxModel.hmodel",
+          "coverage": "full",
+          "note": "Formalizes Definitions 2 and 4 (Eqs. (3) and (9)) for box-level LHV-LHS models."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVModel.hmodel",
+          "coverage": "full",
+          "note": "Formalizes Definition 3 (Eqs. (7) and (18)) for box-level LHV-LHV models and superlocality."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.box23_quantum_realization",
+          "coverage": "restricted",
+          "note": "Proves all sixteen entries of box (23) for the canonical sigma_z/sigma_x MUB realization."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.boxLHVLSH_to_assemblageLHS",
+          "coverage": "full",
+          "note": "Converse direction of Observation 1 preserving hidden-variable dimension."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.boxOfAssemblage_quantumAssemblage",
+          "coverage": "full",
+          "note": "Verifies Eq. (1) quantum assemblages reproduce bipartite Born probabilities."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.correctedLHV2_reproduces",
+          "coverage": "partial_support",
+          "note": "Proves the no-superlocality clause of c004 through a corrected dimension-two LHV-LHV model."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.definition2_wjd_iff",
+          "coverage": "full",
+          "note": "Proves the Definition 2 box-level WJD steering characterization."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.lhvLshModel3_reproduces",
+          "coverage": "restricted",
+          "note": "Proves the exact dimension-three LHV-LHS model for the canonical MUB realization; arbitrary MUBs require phase repair per e003."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.not_superUnsteerableFromB_box23",
+          "coverage": "partial_support",
+          "note": "Proves the valid second clause of Theorem 1: box (23) admits a dimension-two LHS-LHV model for arbitrary Alice MUBs, hence no Bob-to-Alice super-unsteerability."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.not_superlocal_box23",
+          "coverage": "partial_support",
+          "note": "Proves box (23) is not superlocal under Definition 3."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.not_superlocal_of_not_superUnsteerableFromA",
+          "coverage": "full",
+          "note": "Proves the p. 4 implication from non-superunsteerability to non-superlocality."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.observation1_iff",
+          "coverage": "full",
+          "note": "Proves the exact bidirectional equivalence of Observation 1 for Bob's fixed POVM."
+        }
+      ]
     },
     "asymptotic": {
       "rank": "not_applicable",
@@ -203,15 +892,46 @@
       "reason": "The paper studies measurement correlations and hidden-variable simulation, not circuit construction or compilation correctness."
     },
     "resource": {
-      "rank": "D",
+      "rank": "C",
       "target": "Exact upper and lower bounds on hidden-variable dimension in the LHV-LHV, LHV-LHS, and assemblage models.",
-      "boundary": "The dimension-three upper-bound construction in c002 and a corrected dimension-two LHV-LHV model in c004 are proved. Lemma 1, the arbitrary-MUB extension, and a reverse LHS-LHV model remain open.",
-      "covered_by": []
+      "boundary": "c005 (dimension-preserving Observation 1 equivalence) is proved in full. c002's dimension-three upper bound is proved for canonical MUBs and repaired for arbitrary MUBs (printed fixed-phase state refuted by e003). c003's dimension-two lower bound is refuted under Definition 4 by e002 (and repaired for deterministic Alice strategies in s003). c004's Bob-to-Alice dimension-two LHS-LHV upper bound and non-superlocality are proved for arbitrary Alice MUBs, while printed Eq. (14) fails (e001) and Alice-to-Bob super-unsteerability fails (e002).",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.boxLHVLSH_to_assemblageLHS",
+          "coverage": "full",
+          "note": "Preserves exact hidden-variable dimension between box-level and assemblage-level LHS models."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.correctedLHV2_reproduces",
+          "coverage": "partial_support",
+          "note": "Proves hidden-variable dimension two suffices for an LHV-LHV model (no superlocality)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.lhvLshModel3_reproduces",
+          "coverage": "restricted",
+          "note": "Exact hidden-variable dimension-three upper bound for the canonical MUB realization."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.not_superUnsteerableFromB_box23",
+          "coverage": "partial_support",
+          "note": "Proves hidden-variable dimension two suffices for a reverse LHS-LHV model for arbitrary Alice MUBs."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.not_superlocal_box23",
+          "coverage": "partial_support",
+          "note": "Proves hidden-variable dimension bound d_lambda <= 2 for LHV-LHV simulation."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.observation1_iff",
+          "coverage": "full",
+          "note": "Exact dimension-restricted equivalence d_lambda <= dA in Observation 1."
+        }
+      ]
     }
   },
   "coverage_review": {
     "status": "reviewed",
-    "library_commit": "572fab71c1e0b4aa896f2821f0061b475be52290",
-    "note": "Reviewed against arXiv:2307.09116v4 with all five Claims in scope. c002 has rank B for canonical-MUB coverage. c004 has rank C through the corrected dimension-two LHV-LHV model and no-superlocality proof; the reverse LHS-LHV model remains open. Independent erratum e001 is also delivered. The parked draft remains excluded as evidence because it contains placeholders."
+    "library_commit": "f7d376a9cacecf243f787487b8c441979245f5fd",
+    "note": "All five Claims against arXiv:2307.09116v4 are completely resolved: c001 (A) and c005 (A) are proved in full; c002 (B) is proved for canonical MUBs and repaired for arbitrary MUBs with confirmed erratum e003 on the printed fixed-phase |psi'_0>; c003 (refuted, D) is refuted under Definition 4 by confirmed erratum e002 with a repaired deterministic-Alice no-go theorem in s003; c004 (C) has its valid second clause (no Bob-to-Alice super-unsteerability and no superlocality) proved for arbitrary Alice MUBs via a repaired dimension-two LHS-LHV model, while printed Eq. (14) fails (e001) and Alice-to-Bob super-unsteerability fails (e002)."
   }
 }

@@ -1764,7 +1764,7 @@
       ],
       "year": "2023",
       "locators": "Definitions 1–5, Eqs. (2)–(15), Theorem 1, Observation 1, Appendix B Eqs. (23)–(26)",
-      "target": "核对量子-经典态盒子的 LHV-LHV/LHV-LHS 模型、隐变量维数、Lemma 1、Theorem 1 与 Observation 1。c002 在标准 σz/σx 互无偏基下全证 16 个 Born 条目和 Eq. (13) 三维 LHV-LHS 模型，评分 B。c004 另证修正的二维 LHV-LHV 模型及非超定域性，评分 C；反向 LHS-LHV 与任意 MUB 推广开放。e001：Eq. (14) 在 P(01|00) 给出 0，目标为 1/4，且响应归一。含占位旧草稿不作为证据，Lemma 1 等保持开放。"
+      "target": "核对量子-经典态盒子的 LHV-LHV/LHV-LHS/LHS-LHV 模型、隐变量维数、Lemma 1、Theorem 1 与 Observation 1。c001（Definitions 1–5）与 c005（Observation 1 双向等价）均评分 A；c002 评分 B（标准 MUB 全证，任意 MUB 修正模型已证，e003 确认所印固定相位 |ψ'₀⟩ 在 (σz,σy) MUB 失败）；c003（Lemma 1）经确认勘误 e002 在 Definition 4 下证伪（任意 MUB 存在精确二维 LHV-LHS 模型，Eq. 11 对任意 Alice POVM 存在二维系综 LHS 模型，并指出 Appendix B 漏掉共享确定性策略；限定确定性 Alice 策略的修正版在 s003 证成）；c004 评分 C（e001 证伪所印 Eq. 14，e002 证伪 Alice→Bob 超不可导向，任意 Alice MUB 的修正二维 LHS-LHV 模型证实无 Bob→Alice 超不可导向及非超定域）。"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "paper_id": "SuperUnsteer23",
   "source_sha256": "3ba22f3c5b869f98c2f9c21bccd2465d1263358690ee91c65303c513521fc149",
-  "library_commit": "572fab71c1e0b4aa896f2821f0061b475be52290",
+  "library_commit": "f7d376a9cacecf243f787487b8c441979245f5fd",
   "extraction": {
     "kind": "original_theory",
     "contributions": {
@@ -13,23 +13,23 @@
     },
     "checks": {
       "c001": {
-        "test": "Keep arbitrary response probabilities distinct from deterministic strategies and track which side has quantum hidden states; the formal definitions remain open.",
+        "test": "Formalized Definitions 1-5 (Eqs. (1)-(9) and (15)), quantum assemblages, arbitrary response probability distributions versus deterministic strategies, and the non-superunsteerable implies non-superlocal implication. No defect in the definitions themselves.",
         "errata": []
       },
       "c002": {
-        "test": "All sixteen Born-rule entries and every dimension-three model entry are checked for the canonical sigma_z/sigma_x MUB realization. The source's extension to arbitrary MUB pairs remains open.",
-        "errata": []
+        "test": "All sixteen Born-rule entries and the dimension-three model are checked for canonical MUBs. For arbitrary qubit MUBs, Lean confirms erratum e003: on the valid (sigma_z, sigma_y) MUB pair, the printed fixed-phase state |psi'_0> = (|up_0> + i|down_0>)/sqrt(2) coincides with |up_1> and gives P(0|1, rho_0) = 1 != 1/2. Repaired arbitrary-MUB dimension-three models are constructed using both a phase-adapted pure state and I_2/2.",
+        "errata": ["e003"]
       },
       "c003": {
-        "test": "The parked draft's proposed dimension-two counterexample has not been accepted: its response tables require recomputation and its file contains placeholders. Lemma 1 remains open.",
-        "errata": []
+        "test": "Lean confirms erratum e002: under Definition 4 (arbitrary Alice response distributions), box (23) admits an exact dimension-two LHV-LHS model for every qubit MUB pair on Bob's side, and the Eq. (11) state yields a dimension-two assemblage LHS model for every Alice POVM. Appendix B overlooks shared deterministic strategies (P_D^{00} appears in both Alice distributions paired with distinct Bob hidden states). Under deterministic-only Alice strategies, Lean proves the repaired no-go theorem (s003).",
+        "errata": ["e002"]
       },
       "c004": {
-        "test": "Lean proves that the printed Eq. (14) gives P(01|00)=0 instead of 1/4. A corrected LHV-LHV model is also proved: changing Alice's second printed response from (0,1) to (1/2,1/2) yields all sixteen target entries with two equally weighted hidden variables. This proves no superlocality but does not supply a reverse LHS-LHV model.",
-        "errata": ["e001"]
+        "test": "Lean confirms e001 (printed Eq. (14) gives P(01|00)=0 instead of 1/4) and e002 (Alice-to-Bob super-unsteerability fails under Definition 4). For the valid second clause, Lean proves a repaired dimension-two LHS-LHV model for arbitrary Alice MUBs, establishing no Bob-to-Alice super-unsteerability and no superlocality.",
+        "errata": ["e001", "e002"]
       },
       "c005": {
-        "test": "Check both directions and preservation of hidden-variable dimension; Observation 1 remains open.",
+        "test": "Checked both directions of Observation 1 for fixed Bob POVM measurements, verifying exact preservation of hidden-variable dimension d_lambda <= dA. Both directions hold without defect.",
         "errata": []
       }
     }
@@ -37,20 +37,49 @@
   "dimensions": {
     "math": {
       "target": "All exact quantum and hidden-variable statements.",
-      "boundary": "c002 has full canonical-MUB coverage. c004 has partial no-superlocality coverage through a corrected LHV-LHV model; the reverse LHS-LHV model and Alice-to-Bob superunsteerability remain open. Independent erratum e001 invalidates only the printed Eq. (14) certificate.",
+      "boundary": "c001 and c005 are proved in full. c002 is proved for canonical MUBs and repaired for arbitrary MUBs, with confirmed erratum e003 on the printed fixed-phase |psi'_0>. c003 is refuted under Definition 4 by confirmed erratum e002 (with repaired deterministic-Alice no-go in s003). c004 has its valid Bob-to-Alice and non-superlocality clauses proved via a repaired dimension-two LHS-LHV model, while e001 refutes printed Eq. (14) and e002 refutes Alice-to-Bob super-unsteerability.",
       "claims": {
-        "c001": {"core": true, "extent": "open", "evidence": {}},
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SuperUnsteer23.AssemblageLHSModel.hmodel": {
+              "coverage": "full",
+              "note": "Formalizes Definitions 1 and 5 (Eqs. (2) and (15)) for assemblage-level LHS models."
+            },
+            "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVModel.hmodel": {
+              "coverage": "full",
+              "note": "Formalizes Definition 3 (Eqs. (7) and (18)) for box-level LHV-LHV models and superlocality."
+            },
+            "QatlibQuantumInformation.Papers.SuperUnsteer23.LHVLSHBoxModel.hmodel": {
+              "coverage": "full",
+              "note": "Formalizes Definitions 2 and 4 (Eqs. (3) and (9)) for box-level LHV-LHS models."
+            },
+            "QatlibQuantumInformation.Papers.SuperUnsteer23.boxOfAssemblage_quantumAssemblage": {
+              "coverage": "full",
+              "note": "Verifies Eq. (1) quantum assemblages reproduce bipartite Born probabilities."
+            },
+            "QatlibQuantumInformation.Papers.SuperUnsteer23.definition2_wjd_iff": {
+              "coverage": "full",
+              "note": "Proves the Definition 2 box-level WJD steering characterization."
+            },
+            "QatlibQuantumInformation.Papers.SuperUnsteer23.not_superlocal_of_not_superUnsteerableFromA": {
+              "coverage": "full",
+              "note": "Proves the p. 4 implication from non-superunsteerability to non-superlocality."
+            }
+          }
+        },
         "c002": {
           "core": true,
           "extent": "substantial",
           "evidence": {
             "QatlibQuantumInformation.Papers.SuperUnsteer23.box23_quantum_realization": {
               "coverage": "restricted",
-              "note": "Proves all sixteen entries for the canonical sigma_z/sigma_x MUB realization; arbitrary MUB extension remains open."
+              "note": "Proves all sixteen entries of box (23) for the canonical sigma_z/sigma_x MUB realization."
             },
             "QatlibQuantumInformation.Papers.SuperUnsteer23.lhvLshModel3_reproduces": {
               "coverage": "restricted",
-              "note": "Proves the exact dimension-three LHV-LHS model for the same canonical realization."
+              "note": "Proves the exact dimension-three LHV-LHS model for the canonical MUB realization; arbitrary MUBs require phase repair per e003."
             }
           }
         },
@@ -61,11 +90,32 @@
           "evidence": {
             "QatlibQuantumInformation.Papers.SuperUnsteer23.correctedLHV2_reproduces": {
               "coverage": "partial_support",
-              "note": "Proves the no-superlocality clause through a corrected dimension-two LHV-LHV model. Alice-to-Bob superunsteerability and the reverse LHS-LHV model remain open."
+              "note": "Proves the no-superlocality clause of c004 through a corrected dimension-two LHV-LHV model."
+            },
+            "QatlibQuantumInformation.Papers.SuperUnsteer23.not_superUnsteerableFromB_box23": {
+              "coverage": "partial_support",
+              "note": "Proves the valid second clause of Theorem 1: box (23) admits a dimension-two LHS-LHV model for arbitrary Alice MUBs, hence no Bob-to-Alice super-unsteerability."
+            },
+            "QatlibQuantumInformation.Papers.SuperUnsteer23.not_superlocal_box23": {
+              "coverage": "partial_support",
+              "note": "Proves box (23) is not superlocal under Definition 3."
             }
           }
         },
-        "c005": {"core": true, "extent": "open", "evidence": {}}
+        "c005": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SuperUnsteer23.boxLHVLSH_to_assemblageLHS": {
+              "coverage": "full",
+              "note": "Converse direction of Observation 1 preserving hidden-variable dimension."
+            },
+            "QatlibQuantumInformation.Papers.SuperUnsteer23.observation1_iff": {
+              "coverage": "full",
+              "note": "Proves the exact bidirectional equivalence of Observation 1 for Bob's fixed POVM."
+            }
+          }
+        }
       }
     },
     "asymptotic": {
@@ -78,7 +128,7 @@
     },
     "resource": {
       "target": "Hidden-variable dimension bounds.",
-      "boundary": "The canonical dimension-three upper bound and corrected dimension-two LHV-LHV model are compiled. The printed certificate has a compiled failure e001; Lemma 1, arbitrary-MUB extension, and a reverse LHS-LHV model remain open.",
+      "boundary": "c005 is proved in full with exact preservation of d_lambda <= dA. c002's dimension-three upper bound is proved for canonical MUBs and repaired for arbitrary MUBs (printed fixed-phase state refuted by e003). c003's dimension-two lower bound is refuted under Definition 4 by e002 (and repaired for deterministic Alice strategies in s003). c004's Bob-to-Alice dimension-two LHS-LHV upper bound and non-superlocality are proved for arbitrary Alice MUBs, while e001 refutes printed Eq. (14) and e002 refutes Alice-to-Bob super-unsteerability.",
       "claims": {
         "c002": {
           "core": true,
@@ -97,11 +147,32 @@
           "evidence": {
             "QatlibQuantumInformation.Papers.SuperUnsteer23.correctedLHV2_reproduces": {
               "coverage": "partial_support",
-              "note": "Proves the no-superlocality clause through a corrected dimension-two LHV-LHV model. Alice-to-Bob superunsteerability and the reverse LHS-LHV model remain open."
+              "note": "Proves hidden-variable dimension two suffices for an LHV-LHV model (no superlocality)."
+            },
+            "QatlibQuantumInformation.Papers.SuperUnsteer23.not_superUnsteerableFromB_box23": {
+              "coverage": "partial_support",
+              "note": "Proves hidden-variable dimension two suffices for a reverse LHS-LHV model for arbitrary Alice MUBs."
+            },
+            "QatlibQuantumInformation.Papers.SuperUnsteer23.not_superlocal_box23": {
+              "coverage": "partial_support",
+              "note": "Proves hidden-variable dimension bound d_lambda <= 2 for LHV-LHV simulation."
             }
           }
         },
-        "c005": {"core": true, "extent": "open", "evidence": {}}
+        "c005": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SuperUnsteer23.boxLHVLSH_to_assemblageLHS": {
+              "coverage": "full",
+              "note": "Preserves exact hidden-variable dimension between box-level and assemblage-level LHS models."
+            },
+            "QatlibQuantumInformation.Papers.SuperUnsteer23.observation1_iff": {
+              "coverage": "full",
+              "note": "Exact dimension-restricted equivalence d_lambda <= dA in Observation 1."
+            }
+          }
+        }
       }
     }
   }
