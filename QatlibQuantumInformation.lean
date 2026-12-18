@@ -148,6 +148,7 @@ public import QatlibQuantumInformation.Papers.StrongerUR25.WeakPoint
 public import QatlibQuantumInformation.Papers.SumURMUS26.MinimumUncertaintyStates
 public import QatlibQuantumInformation.Papers.SumUncertWeak26.SumAndReverseUR
 public import QatlibQuantumInformation.Papers.SuperDiscord23.AlgebraicCounterexamples
+public import QatlibQuantumInformation.Papers.SuperUnsteer23.CorrectedLocalModel
 public import QatlibQuantumInformation.Papers.SuperUnsteer23.Eq14Counterexample
 public import QatlibQuantumInformation.Papers.SuperUnsteer23.QuantumModel
 public import QatlibQuantumInformation.Papers.ThermoFlowUR24.EnergyFlowUR
