@@ -1,0 +1,68 @@
+{
+  "paper_id": "SuperUnsteer23",
+  "source_sha256": "3ba22f3c5b869f98c2f9c21bccd2465d1263358690ee91c65303c513521fc149",
+  "library_commit": "fc2c08d4dd4ca1b307ad9a4bfe458682ea0a3ebc",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "Dimension-restricted LHV/LHS definitions": ["c001"],
+      "Quantum-classical box and dimension-three LHV-LHS model": ["c002"],
+      "Lemma 1 and Appendix B exclusion": ["c003"],
+      "Theorem 1 and the printed dimension-two reverse model": ["c004"],
+      "Observation 1 assemblage-box correspondence": ["c005"]
+    },
+    "checks": {
+      "c001": {
+        "test": "Keep arbitrary response probabilities distinct from deterministic strategies and track which side has quantum hidden states; the formal definitions remain open.",
+        "errata": []
+      },
+      "c002": {
+        "test": "Check all sixteen entries and Born-rule normalization of the dimension-three model; the quantum realization remains open.",
+        "errata": []
+      },
+      "c003": {
+        "test": "The parked draft's proposed dimension-two counterexample has not been accepted: its response tables require recomputation and its file contains placeholders. Lemma 1 remains open.",
+        "errata": []
+      },
+      "c004": {
+        "test": "For Eq. (14) at x=y=0, Alice's lambda=0 response is a=0 and lambda=1 is a=1, while Bob's lambda=0 response is deterministically b=0. Lean verifies all response normalizations and proves P(01|00)=0, whereas box (23) has P(01|00)=1/4. The printed model does not reproduce the box.",
+        "errata": ["e001"]
+      },
+      "c005": {
+        "test": "Check both directions and preservation of hidden-variable dimension; Observation 1 remains open.",
+        "errata": []
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "All exact quantum and hidden-variable statements.",
+      "boundary": "No original mathematical Claim has full positive coverage. Independent erratum e001 invalidates only the printed Eq. (14) certificate; Lemma 1 and any corrected reverse model remain open.",
+      "claims": {
+        "c001": {"core": true, "extent": "open", "evidence": {}},
+        "c002": {"core": true, "extent": "open", "evidence": {}},
+        "c003": {"core": true, "extent": "open", "evidence": {}},
+        "c004": {"core": true, "extent": "open", "evidence": {}},
+        "c005": {"core": true, "extent": "open", "evidence": {}}
+      }
+    },
+    "asymptotic": {
+      "claims": {},
+      "reason": "No asymptotic theorem is stated."
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "No circuit construction or compilation result is stated."
+    },
+    "resource": {
+      "target": "Hidden-variable dimension bounds.",
+      "boundary": "The printed dimension-two certificate in Eq. (14) has a compiled reproduction failure e001. All original dimension bounds and the possible corrected model remain open.",
+      "claims": {
+        "c002": {"core": true, "extent": "open", "evidence": {}},
+        "c003": {"core": true, "extent": "open", "evidence": {}},
+        "c004": {"core": true, "extent": "open", "evidence": {}},
+        "c005": {"core": true, "extent": "open", "evidence": {}}
+      }
+    }
+  }
+}

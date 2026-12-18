@@ -1,0 +1,127 @@
+{
+  "id": "SuperUnsteer23",
+  "cite_key": "SuperUnsteer23",
+  "title": "Asymmetric One-Sided Semi-Device-Independent Steerability of Quantum Discordant States",
+  "authors": ["Chellasamy Jebarathinam", "Debarshi Das", "R. Srikanth"],
+  "year": "2023",
+  "arxiv_id": "2307.09116",
+  "doi": "10.1103/PhysRevA.108.042211",
+  "venue": "Phys. Rev. A 108, 042211 (2023)",
+  "summary": "Checks the hidden-variable models and steering claims for the quantum-classical box in Eq. (23). Confirms that the printed LHS-LHV model in Eq. (14) gives zero at P(01|00), whereas the target box assigns 1/4; both parties' printed response tables are normalized. This invalidates the displayed certificate without deciding whether a corrected reverse model exists. Lemma 1, the d=3 model, and Observation 1 remain open.",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/2307.09116v4",
+    "version": "v4",
+    "sha256": "3ba22f3c5b869f98c2f9c21bccd2465d1263358690ee91c65303c513521fc149"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "Definitions 1–5, Eqs. (2)–(9), (15), pp. 2–5",
+      "statement": "The paper defines WJD steering, LHV-LHV and LHV-LHS boxes, superlocality when no LHV-LHV decomposition has d_lambda<=min(dA,dB), superunsteerability when no LHV-LHS decomposition has d_lambda<=dA, and one-sided semi-device-independent steering using dimension-restricted assemblage LHS models.",
+      "aspects": ["math"]
+    },
+    {
+      "id": "c002",
+      "locator": "One-way Superunsteerability, Eqs. (11)–(13), pp. 3–4",
+      "statement": "For rho=(|00><00|+|+1><+1|)/2 and Alice's sigma_x,sigma_z measurements with arbitrary mutually unbiased projective measurements on Bob's side, the paper derives box (23), cited earlier as (12), and constructs an exact LHV-LHS model with hidden-variable dimension three, probabilities (1/2,1/4,1/4), deterministic Alice responses, and specified qubit hidden states.",
+      "aspects": ["math", "resource"]
+    },
+    {
+      "id": "c003",
+      "locator": "Lemma 1 and Appendix B, Eqs. (24)–(26), pp. 4, 7–8",
+      "statement": "Lemma 1 asserts that box (23) has no LHV-LHS decomposition with hidden-variable dimension two. Appendix B analyzes two different deterministic Alice responses and then dimension reduction from four or three deterministic strategies by merging equal Bob response distributions, covering seven and twelve cases respectively.",
+      "aspects": ["math", "resource"]
+    },
+    {
+      "id": "c004",
+      "locator": "Theorem 1 and Eq. (14), pp. 4–5",
+      "statement": "Theorem 1 asserts that box (23) is superunsteerable from Alice to Bob but not from Bob to Alice. For the second direction the printed Eq. (14) gives an LHS-LHV model with two equally weighted hidden variables, specified Alice response tables, and Bob responses formed by averaging deterministic strategies; the paper also interprets it as an LHV-LHV model, hence no superlocality.",
+      "aspects": ["math", "resource"]
+    },
+    {
+      "id": "c005",
+      "locator": "Definition 5 and Observation 1, pp. 5–6",
+      "statement": "Observation 1 characterizes one-sided semi-device-independent steering of a box by the absence of an LHV-LHS decomposition with d_lambda<=dA, using the correspondence between an assemblage LHS model and measurement-dependent boxes with the same hidden-variable dimension.",
+      "aspects": ["math", "resource"]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.alice14_normalized",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Checks that Alice's printed response tables are normalized."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.bob14_normalized",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Checks that Bob's printed response tables are normalized."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.erratum_eq14_P01_mismatch",
+      "claims": [],
+      "supplemental": "s001",
+      "note": "Evaluates the printed model at P(01|00) and proves the mismatch with box (23)."
+    }
+  ],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "statement": "The printed Eq. (14) response tables are normalized, but its equally weighted joint model assigns P(01|00)=0. The target box assigns P(01|00)=1/4, so the displayed certificate is invalid.",
+      "aspects": ["math", "resource"]
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": ["c004"],
+      "classification": "counterexample",
+      "summary": "Eq. (14) does not reproduce box (23): at x=y=0, the printed model assigns P(01|00)=0 while the box assigns 1/4. The finding concerns the displayed model, not the possible existence of a different reverse model.",
+      "source": {
+        "locator": "Theorem 1 proof, Eq. (14) and its response tables, p. 4; target box (23), Appendix B, p. 6",
+        "evidence_urls": ["https://arxiv.org/abs/2307.09116v4"]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "At lambda=0 Alice returns a=0 and Bob returns b=0 deterministically at x=y=0; at lambda=1 Alice returns a=1. Thus no weight is assigned to (a,b)=(0,1). Lean also verifies the normalization of every printed Alice and Bob response table."
+      },
+      "repair": {"status": "unrepaired"},
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.erratum_eq14_P01_mismatch",
+          "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/Eq14Counterexample.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "D",
+      "target": "The quantum realization, all hidden-variable models, Lemma 1, Theorem 1, and Observation 1.",
+      "boundary": "No original mathematical Claim has full positive coverage. Independent erratum e001 proves the printed Eq. (14) model invalid. The quantum realization, d=3 model, Lemma 1, any corrected reverse model, and Observation 1 remain open.",
+      "covered_by": []
+    },
+    "asymptotic": {
+      "rank": "not_applicable",
+      "reason": "The paper proves exact finite-dimensional hidden-variable statements without asymptotic scaling claims."
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper studies measurement correlations and hidden-variable simulation, not circuit construction or compilation correctness."
+    },
+    "resource": {
+      "rank": "D",
+      "target": "Exact upper and lower bounds on hidden-variable dimension in the LHV-LHV, LHV-LHS, and assemblage models.",
+      "boundary": "The printed dimension-two certificate in Eq. (14) is proved invalid. No complete hidden-variable resource Claim has been proved; in particular, this finding does not decide the existence of a corrected dimension-two model.",
+      "covered_by": []
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "fc2c08d4dd4ca1b307ad9a4bfe458682ea0a3ebc",
+    "note": "Reviewed against arXiv:2307.09116v4 with all five Claims in scope. Only independent erratum e001 is delivered. The parked draft remains excluded as evidence because it contains placeholders; all original Claims, including the existence of a corrected reverse model, remain open."
+  }
+}

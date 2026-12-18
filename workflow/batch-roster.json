@@ -1743,6 +1743,28 @@
       "year": "2023",
       "locators": "Sec. 1, Eqs. (1.1)–(1.6); Sec. 2, Eqs. (2.1)–(2.26), Theorems 2.1–2.2; Sec. 3, Eqs. (3.1)–(3.11), Theorem 3.1",
       "target": "核对高维特例弱测量、两类超量子失谐上界、纯态/经典态关系及相位阻尼动力学。独立交付 e001：单个弱测量系数平方在 x=1 时不为 1，并证两系数平方和为 1；e002：Werner 差 T(0,γ) 恒为 0，反驳 c=0 端点严格递增。γ=0 系数变号不足以反驳失谐不变，不登记错误。主要优化与信道定理保持开放。"
+    },
+    {
+      "field": "D09",
+      "field_ordinal": 7,
+      "batch": 14,
+      "field_name": "量子失谐及超越纠缠的关联",
+      "paper_id": "SuperUnsteer23",
+      "arxiv_id": "2307.09116",
+      "source_version": "2307.09116v4",
+      "source_url": "https://arxiv.org/pdf/2307.09116v4",
+      "qatlas_id": "qa_01m0qvep08pj9ert5fm3c2f10r",
+      "doi": "10.1103/physreva.108.042211",
+      "source_pdf_sha256": "3ba22f3c5b869f98c2f9c21bccd2465d1263358690ee91c65303c513521fc149",
+      "title": "Asymmetric One-Sided Semi-Device-Independent Steerability of Quantum Discordant States",
+      "authors": [
+        "Chellasamy Jebarathinam",
+        "Debarshi Das",
+        "R. Srikanth"
+      ],
+      "year": "2023",
+      "locators": "Definitions 1–5, Eqs. (2)–(15), Theorem 1, Observation 1, Appendix B Eqs. (23)–(26)",
+      "target": "核对量子-经典态盒子的 LHV-LHV/LHV-LHS 模型、隐变量维数、Lemma 1、Theorem 1 与 Observation 1。独立交付 e001：Eq. (14) 在 P(01|00) 给出 0，目标盒子为 1/4，且两侧打印响应均归一；该反例只否定所印证书，不决定修正模型是否存在。含占位的旧草稿不作为证据，Lemma 1 等保持开放。"
     }
   ]
 }

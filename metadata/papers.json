@@ -1444,6 +1444,25 @@
     "title": "On super quantum discord for high-dimensional bipartite state",
     "year": "2023"
   },
+  "SuperUnsteer23": {
+    "arxiv_id": "2307.09116",
+    "authors": [
+      "Chellasamy Jebarathinam",
+      "Debarshi Das",
+      "R. Srikanth"
+    ],
+    "cited_by": [],
+    "claims": 5,
+    "doi": "10.1103/PhysRevA.108.042211",
+    "file": "metadata/papers/SuperUnsteer23.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.SuperUnsteer23.Eq14Counterexample"
+    ],
+    "supplemental_results": 1,
+    "theorems": 3,
+    "title": "Asymmetric One-Sided Semi-Device-Independent Steerability of Quantum Discordant States",
+    "year": "2023"
+  },
   "ThermoFlowUR24": {
     "arxiv_id": "2406.11974",
     "authors": [

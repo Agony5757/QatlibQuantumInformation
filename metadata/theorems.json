@@ -37686,6 +37686,51 @@
     "statement": "theorem weakCoefficient_completeness_repair : ∀ (x : ℝ),\n  QatlibQuantumInformation.Papers.SuperDiscord23.weakCoefficient (-1) x ^ 2 +\n      QatlibQuantumInformation.Papers.SuperDiscord23.weakCoefficient 1 x ^ 2 =\n    1",
     "statement_sha256": "5408f3b681a72d341afb79d0be2813f700c6e59a182e685108287933463fe6a6"
   },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.alice14_normalized": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/Eq14Counterexample.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.Eq14Counterexample",
+    "note": "Alice's printed response tables are normalized probability distributions.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SuperUnsteer23",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem alice14_normalized : ∀ (ell x : Fin 2),\n  0 ≤ QatlibQuantumInformation.Papers.SuperUnsteer23.alice14 ell x 0 ∧\n    QatlibQuantumInformation.Papers.SuperUnsteer23.alice14 ell x 0 +\n        QatlibQuantumInformation.Papers.SuperUnsteer23.alice14 ell x 1 =\n      1",
+    "statement_sha256": "0f1c6e2593a6b5e80338482df2ee7830ed04683db9de6d5d4ddd302c7e88a585"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.bob14_normalized": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/Eq14Counterexample.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.Eq14Counterexample",
+    "note": "Bob's printed response tables are normalized probability distributions.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SuperUnsteer23",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem bob14_normalized : ∀ (ell y : Fin 2),\n  0 ≤ QatlibQuantumInformation.Papers.SuperUnsteer23.bob14 ell y 0 ∧\n    QatlibQuantumInformation.Papers.SuperUnsteer23.bob14 ell y 0 +\n        QatlibQuantumInformation.Papers.SuperUnsteer23.bob14 ell y 1 =\n      1",
+    "statement_sha256": "2e9b791afadea6986dd43112ea3bc7186eac17274db81141fa7fe8d65b12537a"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.erratum_eq14_P01_mismatch": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/Eq14Counterexample.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.Eq14Counterexample",
+    "note": "The printed Eq. (14) assigns zero to `P(01|00)`, whereas box (23) assigns\n`1/4`; hence the displayed model does not reproduce its target.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "SuperUnsteer23",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem erratum_eq14_P01_mismatch : QatlibQuantumInformation.Papers.SuperUnsteer23.printed14 0 0 0 1 = 0 ∧\n  QatlibQuantumInformation.Papers.SuperUnsteer23.box23 0 0 0 1 = 1 / 4",
+    "statement_sha256": "1bf311ab82b399caa02a59575089ff30350e47c3f13cd696f845382f78ec0ef6"
+  },
   "QatlibQuantumInformation.Papers.ThermoFlowUR24.appendixB_sum_variance_bounds": {
     "file": "QatlibQuantumInformation/Papers/ThermoFlowUR24/EnergyFlowUR.lean",
     "module": "QatlibQuantumInformation.Papers.ThermoFlowUR24.EnergyFlowUR",

@@ -1223,6 +1223,22 @@
           "rating_source": "paper_record"
         }
       ]
+    },
+    {
+      "id": "arxiv:2307.09116",
+      "aliases": [
+        "doi:10.1103/physreva.108.042211"
+      ],
+      "source_version": "2307.09116v4",
+      "source_sha256": "3ba22f3c5b869f98c2f9c21bccd2465d1263358690ee91c65303c513521fc149",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/SuperUnsteer23.json",
+          "lean_commit": "fc2c08d4dd4ca1b307ad9a4bfe458682ea0a3ebc",
+          "rating_source": "paper_record"
+        }
+      ]
     }
   ]
 }
