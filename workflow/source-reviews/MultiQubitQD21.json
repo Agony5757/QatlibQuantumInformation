@@ -1,0 +1,181 @@
+{
+  "paper_id": "MultiQubitQD21",
+  "source_sha256": "972dc64df99c4b0943d0074ccc893873e6af34ad7a36d7907b2386f9d4f2f0b0",
+  "library_commit": "50b1302905eb5fc118d7e377fc316e8b0e133e40",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "Theorem 1: exact N-qubit Pauli-correlation multipartite quantum discord in three mod-4 periodic categories": [
+        "c001"
+      ],
+      "Local N-qubit phase-flip channel action and evolved discord formulas (Eqs. (27)-(29))": [
+        "c002"
+      ],
+      "Odd-N monotonic decay, non-freezing claim, and 3-qubit Fig. 2 benchmark": [
+        "c003"
+      ],
+      "Even-N frozen quantum discord, sudden transition at p0 ~ 0.11086, and finite-time non-vanishing": [
+        "c004"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "Constructed authentic Eq. (1) Radhakrishnan-Lauriere-Byrnes multipartite quantum discord on Qatlib's MState and S_vn over all adaptive sequential projective measurements, proved exact pair-block unitary diagonalization, positivity criteria, and base-2 von Neumann entropy for all N = 2v+1, 4v-2, 4v, proved intermediate conditional entropies = 1 (Eq. (23)), proved final conditional entropy minimization = 1 - (1/2) paperH c achieved by axisMeas (Eq. (24)), and proved Theorem 1 (Eqs. (19)-(21)) plus N = 2, 3, 4, 5, 6 periodicity corollaries.",
+        "errata": []
+      },
+      "c002": {
+        "test": "Constructed the local N-qubit phase-flip channel from p. 6's Kraus operators Gamma_0 = sqrt(1 - p/2) I and Gamma_1 = sqrt(p/2) sigma_3, proved Kraus completeness and positivity preservation for p in [0, 2], proved exact action (c1,c2,c3) -> ((1-p)^N c1, (1-p)^N c2, c3) for all N >= 1 (Eqs. (27), (29)), and deduced Eq. (28) for all odd N = 2v + 1 >= 3.",
+        "errata": []
+      },
+      "c003": {
+        "test": "Visually verified pp. 6-8 of arXiv:2104.11378v2 and confirmed two defects: e001 (the 3-qubit Fig. 2 state (4/5, 2/5, 1/2) has c1^2+c2^2+c3^2 = 21/20 > 1, so pauliCorrOp 3 ![4/5,2/5,1/2] is not positive semidefinite and only enters state space for (1-p)^6 <= 15/16) and e002 (unconditional D'(p) < 0 fails on valid single-axis states (0,0,1/2) and (1/2,0,0) where D = 0 and D'(p) = 0, omits the crossover corner at p_*, and leaves p. 7's core derivative inequality unproved). Proved the missing core inequality (core_odd_deriv_ineq) and separately delivered the repaired odd-N strict-decay and non-freezing dichotomy for all odd N = 2v + 1 >= 3 (s002).",
+        "errata": [
+          "e001",
+          "e002"
+        ]
+      },
+      "c004": {
+        "test": "Proved positivity of even-N frozen-discord initial states (N = 4v + 4 with c2 = c1 c3 and N = 4v + 2 with c2 = -c1 c3), proved exact logarithmic factorization, proved constant positive frozen discord (1/2) paperH c3 on [0, p0] with p0 = 1 - (|c3|/|c1|)^{1/N}, strict decay to 0 on [p0, 1], and strict positivity for all finite t >= 0 under p(t) = 1 - exp(-gamma t); certified 0.11085 < p0 < 0.11087 for the N = 4 Fig. 2 benchmark (4/5, 2/5, 1/2).",
+        "errata": []
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "Theorem 1 multipartite quantum discord for all N >= 2, local N-qubit phase-flip dynamics, odd-N non-freezing, and even-N frozen discord.",
+      "boundary": "Claims c001 (Theorem 1 in all three mod-4 categories for all N >= 2 over all adaptive sequential projective measurements, plus N = 2..6 corollaries), c002 (local N-qubit phase-flip Kraus completeness, action, and Eq. (28)), and c004 (even-N frozen discord for all N = 4v and N = 4v - 2 plus certified N = 4 Fig. 2 benchmark p0 in (0.11085, 0.11087)) are proved in full. Claim c003 has two confirmed errata: e001 (the 3-qubit Fig. 2 initial state (4/5, 2/5, 1/2) is not positive semidefinite) and e002 (unconditional D'(p) < 0 fails on single-axis states where D = 0 and D'(p) = 0, and p. 7 omits the proof of its core inequality). The missing core inequality proof and the repaired odd-N strict-decay / non-freezing dichotomy are proved separately in s002.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.MultiQubitQD21.theorem1_odd": {
+              "coverage": "full",
+              "note": "Full proof of Theorem 1(1) (Eq. (19)) for all odd N = 2v + 1 >= 3."
+            },
+            "QatlibQuantumInformation.Papers.MultiQubitQD21.theorem1_mod4_eq2": {
+              "coverage": "full",
+              "note": "Full proof of Theorem 1(2) (Eq. (20)) for all N = 4v + 2."
+            },
+            "QatlibQuantumInformation.Papers.MultiQubitQD21.theorem1_mod4_eq0": {
+              "coverage": "full",
+              "note": "Full proof of Theorem 1(3) (Eq. (21)) for all N = 4v + 4."
+            },
+            "QatlibQuantumInformation.Papers.MultiQubitQD21.discord_three_five_odd_periodic": {
+              "coverage": "full",
+              "note": "Explicit N = 3 (Eq. (13)), N = 5 (Eq. (25)), and general odd N = 2v + 1 periodicity equality."
+            },
+            "QatlibQuantumInformation.Papers.MultiQubitQD21.discord_two_six_mod4_eq2_periodic": {
+              "coverage": "full",
+              "note": "Explicit N = 2 (Luo), N = 6 (Eq. (26)), and general N = 4v + 2 periodicity equality."
+            },
+            "QatlibQuantumInformation.Papers.MultiQubitQD21.discord_four_mod4_eq0_periodic": {
+              "coverage": "full",
+              "note": "Explicit N = 4 (Eq. (18)) and general N = 4v + 4 periodicity equality."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.MultiQubitQD21.localPhaseFlipChannel_kraus_complete": {
+              "coverage": "full",
+              "note": "Kraus completeness of the N-qubit local phase-flip channel for p in [0, 2]."
+            },
+            "QatlibQuantumInformation.Papers.MultiQubitQD21.localPhaseFlipChannel_pauliCorrOp": {
+              "coverage": "full",
+              "note": "Exact local phase-flip action (c1, c2, c3) -> ((1 - p)^N c1, (1 - p)^N c2, c3) generalizing Eqs. (27) and (29)."
+            },
+            "QatlibQuantumInformation.Papers.MultiQubitQD21.odd_phaseFlip_discord_eq": {
+              "coverage": "full",
+              "note": "Exact evolved odd-N quantum discord Eq. (28) for N = 3 and all odd N = 2v + 1 >= 3."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.MultiQubitQD21.strictMonoOn_logRatio_div": {
+              "coverage": "partial_support",
+              "note": "Strict monotonicity of log((1+u)/(1-u))/u on (0,1) underlying p. 7's derivative inequality."
+            },
+            "QatlibQuantumInformation.Papers.MultiQubitQD21.core_odd_deriv_ineq": {
+              "coverage": "partial_support",
+              "note": "Supplies the missing proof of p. 7's core derivative inequality; full odd-N non-freezing requires ruling out single-axis states and invalid Fig. 2 initial states (errata e001/e002, repaired in s002)."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.MultiQubitQD21.even_mod4_eq0_factored_discord": {
+              "coverage": "full",
+              "note": "Exact factored discord for N = 4v + 4 with c2 = c1 c3 under local phase-flip noise."
+            },
+            "QatlibQuantumInformation.Papers.MultiQubitQD21.even_mod4_eq2_factored_discord": {
+              "coverage": "full",
+              "note": "Exact factored discord for N = 4v + 2 with c2 = -c1 c3 under local phase-flip noise."
+            },
+            "QatlibQuantumInformation.Papers.MultiQubitQD21.even_mod4_eq0_frozen_discord": {
+              "coverage": "full",
+              "note": "Full frozen-discord plateau and post-transition decay for all N = 4v + 4 with c2 = c1 c3."
+            },
+            "QatlibQuantumInformation.Papers.MultiQubitQD21.even_mod4_eq2_frozen_discord": {
+              "coverage": "full",
+              "note": "Full frozen-discord plateau and post-transition decay for all N = 4v + 2 with c2 = -c1 c3."
+            },
+            "QatlibQuantumInformation.Papers.MultiQubitQD21.four_qubit_fig2_frozen_transition": {
+              "coverage": "full",
+              "note": "Certified N = 4 Fig. 2 benchmark: p0 = 1 - (5/8)^(1/4) in (0.11085, 0.11087) and finite-time non-vanishing."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Odd-N monotonic decay without freezing, even-N frozen-discord plateau and post-transition decay, and finite-time non-vanishing under p(t) = 1 - exp(-gamma t).",
+      "boundary": "Claim c004 (even-N frozen plateau on [0, p0], strict decay on [p0, 1], certified N = 4 transition p0 in (0.11085, 0.11087), and strict positivity for all finite t >= 0 under p(t) = 1 - exp(-gamma t)) is proved in full. Claim c003 has confirmed errata e001 (invalid 3-qubit Fig. 2 initial state) and e002 (unconditional D'(p) < 0 fails on single-axis states where D = 0); the repaired odd-N strict-decay and non-freezing dichotomy is delivered separately in s002.",
+      "claims": {
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.MultiQubitQD21.core_odd_deriv_ineq": {
+              "coverage": "partial_support",
+              "note": "Proves the missing p. 7 derivative inequality used for odd-N strict decay on interior smooth segments."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.MultiQubitQD21.even_mod4_eq0_frozen_discord": {
+              "coverage": "full",
+              "note": "Proves exact frozen plateau on [0, p0], strict decay on [p0, 1], and strict positivity for all p < 1 for all N = 4v + 4."
+            },
+            "QatlibQuantumInformation.Papers.MultiQubitQD21.even_mod4_eq2_frozen_discord": {
+              "coverage": "full",
+              "note": "Proves exact frozen plateau on [0, p0] and post-transition branch on [p0, 1] for all N = 4v + 2."
+            },
+            "QatlibQuantumInformation.Papers.MultiQubitQD21.four_qubit_fig2_frozen_transition": {
+              "coverage": "full",
+              "note": "Certifies 0.11085 < p0 < 0.11087 and strict positivity for all finite t >= 0 under p(t) = 1 - exp(-gamma t)."
+            }
+          }
+        }
+      }
+    },
+    "circuit": {
+      "claims": {},
+      "reason": "The paper analyzes multipartite quantum discord and local phase-flip decoherence dynamics rather than circuit synthesis or compilation."
+    },
+    "resource": {
+      "claims": {},
+      "reason": "No gate, sample, query, or fault-tolerance resource bound is stated."
+    }
+  }
+}

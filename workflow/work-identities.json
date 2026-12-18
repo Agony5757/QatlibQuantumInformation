@@ -1239,6 +1239,22 @@
           "rating_source": "paper_record"
         }
       ]
+    },
+    {
+      "id": "arxiv:2104.11378",
+      "aliases": [
+        "doi:10.1103/physreva.104.012428"
+      ],
+      "source_version": "2104.11378v2",
+      "source_sha256": "972dc64df99c4b0943d0074ccc893873e6af34ad7a36d7907b2386f9d4f2f0b0",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/MultiQubitQD21.json",
+          "lean_commit": "50b1302905eb5fc118d7e377fc316e8b0e133e40",
+          "rating_source": "paper_record"
+        }
+      ]
     }
   ]
 }

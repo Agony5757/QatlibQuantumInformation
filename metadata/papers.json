@@ -926,6 +926,28 @@
     "title": "Entropic uncertainty relations with quantum memory in a multipartite scenario",
     "year": "2023"
   },
+  "MultiQubitQD21": {
+    "arxiv_id": "2104.11378",
+    "authors": [
+      "Bo Li",
+      "Chen-Lu Zhu",
+      "Xiao-Bin Liang",
+      "Biao-Liang Ye",
+      "Shao-Ming Fei"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "doi": "10.1103/PhysRevA.104.012428",
+    "file": "metadata/papers/MultiQubitQD21.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.MultiQubitQD21.MultipartiteQuantumDiscord",
+      "QatlibQuantumInformation.Papers.MultiQubitQD21.PhaseFlipDynamics"
+    ],
+    "supplemental_results": 2,
+    "theorems": 88,
+    "title": "Quantum Discord for Multi-qubit Systems",
+    "year": "2021"
+  },
   "NetIncompat25": {
     "arxiv_id": "2508.10670",
     "authors": [

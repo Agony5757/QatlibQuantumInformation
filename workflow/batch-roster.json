@@ -1765,6 +1765,30 @@
       "year": "2023",
       "locators": "Definitions 1–5, Eqs. (2)–(15), Theorem 1, Observation 1, Appendix B Eqs. (23)–(26)",
       "target": "核对量子-经典态盒子的 LHV-LHV/LHV-LHS/LHS-LHV 模型、隐变量维数、Lemma 1、Theorem 1 与 Observation 1。c001（Definitions 1–5）与 c005（Observation 1 双向等价）均评分 A；c002 评分 B（标准 MUB 全证，任意 MUB 修正模型已证，e003 确认所印固定相位 |ψ'₀⟩ 在 (σz,σy) MUB 失败）；c003（Lemma 1）经确认勘误 e002 在 Definition 4 下证伪（任意 MUB 存在精确二维 LHV-LHS 模型，Eq. 11 对任意 Alice POVM 存在二维系综 LHS 模型，并指出 Appendix B 漏掉共享确定性策略；限定确定性 Alice 策略的修正版在 s003 证成）；c004 评分 C（e001 证伪所印 Eq. 14，e002 证伪 Alice→Bob 超不可导向，任意 Alice MUB 的修正二维 LHS-LHV 模型证实无 Bob→Alice 超不可导向及非超定域）。"
+    },
+    {
+      "field": "D09",
+      "field_ordinal": 13,
+      "batch": 15,
+      "field_name": "量子失谐及超越纠缠的关联",
+      "paper_id": "MultiQubitQD21",
+      "arxiv_id": "2104.11378",
+      "source_version": "2104.11378v2",
+      "source_url": "https://arxiv.org/pdf/2104.11378v2",
+      "qatlas_id": "qa_01m0qvatzdv1ef7hsxbv9szytx",
+      "doi": "10.1103/physreva.104.012428",
+      "source_pdf_sha256": "972dc64df99c4b0943d0074ccc893873e6af34ad7a36d7907b2386f9d4f2f0b0",
+      "title": "Quantum Discord for Multi-qubit Systems",
+      "authors": [
+        "Bo Li",
+        "Chen-Lu Zhu",
+        "Xiao-Bin Liang",
+        "Biao-Liang Ye",
+        "Shao-Ming Fei"
+      ],
+      "year": "2021",
+      "locators": "Sec. I–II, Eqs. (1)–(26), Theorem 1, Proof 1; Sec. III, Eqs. (27)–(29), Fig. 2",
+      "target": "在 Qatlib 真实 MState 与 S_vn 上完整形式化 Eq. (1) 条件测量多体量子失谐、Theorem 1 三类模 4 周期公式 (c001，评 A)、N 比特局域相位翻转通道及 Eq. (28) (c002，评 A)、偶比特冻结量子失谐与 N=4 Fig. 2 转折点认证 (c004，评 A)；并对 c003 独立证实两条勘误 e001（三比特 Fig. 2 初始态 (4/5,2/5,1/2) 违反半正定，c1^2+c2^2+c3^2=21/20>1）与 e002（无条件 D'(p)<0 在单轴态上恒零失效且第 7 页核心不等式缺证），另行给出缺失不等式及修复版奇比特严格递减与无冻结二分定理 (s002)。"
     }
   ]
 }
