@@ -47783,6 +47783,1493 @@
     "statement": "theorem vecNormSq_nonneg : ∀ {d : Type u_1} [inst : Fintype d] (v : d → ℂ), 0 ≤ QatlibQuantumInformation.Papers.TrivialEUR23.vecNormSq v",
     "statement_sha256": "d982f0992b99d3ca8aefc9ea5b42522836c2a32047deda827c146e70edf6a673"
   },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis.basis_complete": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem basis_complete : ∀ {d : ℕ},\n  2 ≤ d →\n    ∀ (B : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d) (X : Matrix (Fin d) (Fin d) ℂ),\n      X = (X.trace / ↑d) • 1 + ∑ j, ((X * B.op j).trace / 2) • B.op j",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem basis_complete : ∀ {d : ℕ},\n  2 ≤ d →\n    ∀ (B : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d) (X : Matrix (Fin d) (Fin d) ℂ),\n      X = (X.trace / ↑d) • 1 + ∑ j, ((X * B.op j).trace / 2) • B.op j",
+    "statement_sha256": "67a23459e31870ffdb7f652621d90bdb1219db7a233ce1eb0f8d17ccfb6b8cfb"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis.isHermitian": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem isHermitian : ∀ {d : ℕ} (self : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d) (j : Fin (d ^ 2 - 1)),\n  (self.op j).IsHermitian",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem isHermitian : ∀ {d : ℕ} (self : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d) (j : Fin (d ^ 2 - 1)),\n  (self.op j).IsHermitian",
+    "statement_sha256": "bf0e0605346dda8a6a58fcde73fddd90d589d6560877eef982a7e43b0b0d1af4"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis.ortho": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem ortho : ∀ {d : ℕ} (self : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d) (i j : Fin (d ^ 2 - 1)),\n  (self.op i * self.op j).trace = if i = j then 2 else 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem ortho : ∀ {d : ℕ} (self : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d) (i j : Fin (d ^ 2 - 1)),\n  (self.op i * self.op j).trace = if i = j then 2 else 0",
+    "statement_sha256": "992c4a9d70f328af25d6a8553e60919fa7ca60a8180b93246db7ef9acbdedd40"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis.trace_zero": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem trace_zero : ∀ {d : ℕ} (self : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d) (j : Fin (d ^ 2 - 1)),\n  (self.op j).trace = 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem trace_zero : ∀ {d : ℕ} (self : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d) (j : Fin (d ^ 2 - 1)),\n  (self.op j).trace = 0",
+    "statement_sha256": "70d1dee25a0f81049d2d67422f4773db1a0671d9a817d35becb81fe1a14253de"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec1_eq_trace_kron": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem blochVec1_eq_trace_kron : ∀ {d₁ d₂ : ℕ} (B₁ : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d₁) (ρ : MState (Fin d₁ × Fin d₂))\n  (i : Fin (d₁ ^ 2 - 1)),\n  QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec1 B₁ ρ i =\n    √(↑d₁ / (2 * (↑d₁ - 1))) * (ρ.m * Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (B₁.op i) 1).trace.re",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem blochVec1_eq_trace_kron : ∀ {d₁ d₂ : ℕ} (B₁ : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d₁) (ρ : MState (Fin d₁ × Fin d₂))\n  (i : Fin (d₁ ^ 2 - 1)),\n  QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec1 B₁ ρ i =\n    √(↑d₁ / (2 * (↑d₁ - 1))) * (ρ.m * Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (B₁.op i) 1).trace.re",
+    "statement_sha256": "ea2e1a2f5d73b86c4ccf7953ee09e86291c505be8bd0d9654ec72bb46257273a"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec2_eq_trace_kron": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem blochVec2_eq_trace_kron : ∀ {d₁ d₂ : ℕ} (B₂ : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d₂) (ρ : MState (Fin d₁ × Fin d₂))\n  (j : Fin (d₂ ^ 2 - 1)),\n  QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec2 B₂ ρ j =\n    √(↑d₂ / (2 * (↑d₂ - 1))) * (ρ.m * Matrix.kroneckerMap (fun x1 x2 => x1 * x2) 1 (B₂.op j)).trace.re",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem blochVec2_eq_trace_kron : ∀ {d₁ d₂ : ℕ} (B₂ : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d₂) (ρ : MState (Fin d₁ × Fin d₂))\n  (j : Fin (d₂ ^ 2 - 1)),\n  QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec2 B₂ ρ j =\n    √(↑d₂ / (2 * (↑d₂ - 1))) * (ρ.m * Matrix.kroneckerMap (fun x1 x2 => x1 * x2) 1 (B₂.op j)).trace.re",
+    "statement_sha256": "5f4b6bdf319c5754b58c7c91eb9f09ce69eb004d77215f36860a0f853931aa93"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec_dot_ge": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "Bloch inner-product lower bound (Eq. (10)):\n`r(ρ) · r(ρ') ≥ -1 / (d - 1)`, with equality iff `Tr(ρ ρ') = 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem blochVec_dot_ge : ∀ {d : ℕ},\n  2 ≤ d →\n    ∀ (B : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d) (ρ ρ' : MState (Fin d)),\n      -(1 / (↑d - 1)) ≤\n          ∑ j,\n            QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec B ρ j *\n              QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec B ρ' j ∧\n        (∑ j,\n              QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec B ρ j *\n                QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec B ρ' j =\n            -(1 / (↑d - 1)) ↔\n          (ρ.m * ρ'.m).trace.re = 0)",
+    "statement_sha256": "80a4eaa67bb818f193acb1f3dd48831629043ca1d7f338050062a3bdd0dd69ef"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec_normSq_eq": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "Purity and Bloch-vector norm identity (Eq. (6)):\n`‖r‖² = (d / (d - 1)) (Tr(ρ²) - 1/d) ≤ 1`, with equality iff `Tr(ρ²) = 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem blochVec_normSq_eq : ∀ {d : ℕ},\n  2 ≤ d →\n    ∀ (B : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d) (ρ : MState (Fin d)),\n      ∑ j, QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec B ρ j ^ 2 =\n          ↑d / (↑d - 1) * ((ρ.m * ρ.m).trace.re - 1 / ↑d) ∧\n        ∑ j, QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec B ρ j ^ 2 ≤ 1",
+    "statement_sha256": "efd1f34f26878fbd27490fe5a81d34f1bd724856e6f62bf67f1b1d278657ea0c"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.bloch_expansion": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "Generalized Bloch expansion (Eq. (3)): `ρ = I/d + √((d-1)/(2d)) ∑_j r_j Υ_j`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem bloch_expansion : ∀ {d : ℕ},\n  2 ≤ d →\n    ∀ (B : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d) (ρ : MState (Fin d)),\n      ρ.m =\n        ↑(1 / ↑d) • 1 +\n          ∑ j, ↑(√((↑d - 1) / (2 * ↑d)) * QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec B ρ j) • B.op j",
+    "statement_sha256": "17870193e9823d12c1a375e2bcb6cce72ee689139c15bbc31db30499786221b5"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.condBlock_eq_unitary_conj": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem condBlock_eq_unitary_conj : ∀ {d₁ d₂ : ℕ} (ρ : MState (Fin d₁ × Fin d₂)) (U : ↥𝐔[Fin d₂]) (k l : Fin d₂) (i₁ i₂ : Fin d₁),\n  QatlibQuantumInformation.Papers.TwoQuditGD24.condBlock ρ U k l i₁ i₂ =\n    (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) 1 (↑U).conjTranspose * ρ.m *\n        Matrix.kroneckerMap (fun x1 x2 => x1 * x2) 1 ↑U)\n      (i₁, k) (i₂, l)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem condBlock_eq_unitary_conj : ∀ {d₁ d₂ : ℕ} (ρ : MState (Fin d₁ × Fin d₂)) (U : ↥𝐔[Fin d₂]) (k l : Fin d₂) (i₁ i₂ : Fin d₁),\n  QatlibQuantumInformation.Papers.TwoQuditGD24.condBlock ρ U k l i₁ i₂ =\n    (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) 1 (↑U).conjTranspose * ρ.m *\n        Matrix.kroneckerMap (fun x1 x2 => x1 * x2) 1 ↑U)\n      (i₁, k) (i₂, l)",
+    "statement_sha256": "08eff2507207b79d998cc5f2a891f7c138a27d0816ee6975ce7affb1da991224"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.corollary1_negativity_bound_and_maxEntangled": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/PureBoundsAndCounterexamples.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.PureBoundsAndCounterexamples",
+    "note": "**Corollary 1 full statement (Sec. 3, Eqs. (59)–(60), pp. 12–14)**:\n1. For EVERY pure state `ρ_ψ` on `H_{d₁} ⊗ H_{d₂}` (`d₁, d₂ ≥ 2`),\n   `geomDiscord ρ_ψ = (1/2) C² ≤ 2 N(ρ_ψ)²` directly on Qatlib's `negativity`;\n2. Equality `geomDiscord ρ_ψ = 2 N(ρ_ψ)²` holds for every pure state with `d₂ = 2` (in particular\n   every pure two-qubit state);\n3. For the maximally entangled pure state `|ψ_max⟩` on `H_d ⊗ H_d`,\n   `geomDiscord (maxEntangledState d hd) = (d - 1)/d` (Eq. (60)).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem corollary1_negativity_bound_and_maxEntangled : (∀ {d₁ d₂ : ℕ} [NeZero d₁] (ψ : Fin d₁ × Fin d₂ → ℂ) (hψ : ∑ p, ‖ψ p‖ ^ 2 = 1),\n    have ρ := QatlibQuantumInformation.Papers.TwoQuditGD24.pureState ψ hψ;\n    QatlibQuantumInformation.Papers.TwoQuditGD24.geomDiscord ρ =\n        1 / 2 * QatlibQuantumInformation.Papers.TwoQuditGD24.pureConcurrenceSq ρ ∧\n      QatlibQuantumInformation.Papers.TwoQuditGD24.geomDiscord ρ ≤\n        2 * Qatlib.Concepts.Entanglement.Separability.negativity ρ.m ⋯ ^ 2) ∧\n  (∀ {d₁ : ℕ} [NeZero d₁] (ψ : Fin d₁ × Fin 2 → ℂ) (hψ : ∑ p, ‖ψ p‖ ^ 2 = 1),\n      have ρ := QatlibQuantumInformation.Papers.TwoQuditGD24.pureState ψ hψ;\n      QatlibQuantumInformation.Papers.TwoQuditGD24.geomDiscord ρ =\n        2 * Qatlib.Concepts.Entanglement.Separability.negativity ρ.m ⋯ ^ 2) ∧\n    ∀ (d : ℕ) (hd : 2 ≤ d),\n      have this := ⋯;\n      QatlibQuantumInformation.Papers.TwoQuditGD24.geomDiscord\n          (QatlibQuantumInformation.Papers.TwoQuditGD24.maxEntangledState d hd) =\n        (↑d - 1) / ↑d",
+    "statement_sha256": "a97c89d1dd6d70d5108cfb9890ff8de0dc53a0e3dc8d86e0a82bda3df62a10d3"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.corollary1_pure_exact_discord": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/PureBoundsAndCounterexamples.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.PureBoundsAndCounterexamples",
+    "note": "**Independent direct proof of Corollary 1 equality (Sec. 3, Eq. (59), pp. 12–14)**:\nFor EVERY pure state `ρ_ψ = |ψ⟩⟨ψ|` on `H_{d₁} ⊗ H_{d₂}` (`d₁ ≥ 1, d₂ ≥ 1`), bypassing the\nfalse Theorem 1 Eq. (46):\n`geomDiscord ρ_ψ = 1 - Tr(ρ₂²) = (1/2) C²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem corollary1_pure_exact_discord : ∀ {d₁ d₂ : ℕ} [NeZero d₁] (ψ : Fin d₁ × Fin d₂ → ℂ) (hψ : ∑ p, ‖ψ p‖ ^ 2 = 1),\n  have ρ := QatlibQuantumInformation.Papers.TwoQuditGD24.pureState ψ hψ;\n  QatlibQuantumInformation.Papers.TwoQuditGD24.geomDiscord ρ = 1 - (ρ.traceLeft.m * ρ.traceLeft.m).trace.re ∧\n    QatlibQuantumInformation.Papers.TwoQuditGD24.geomDiscord ρ =\n      1 / 2 * QatlibQuantumInformation.Papers.TwoQuditGD24.pureConcurrenceSq ρ",
+    "statement_sha256": "6780763f71208f8005882699f651e8bf4c34dda9598a4b4b926aa9dca7ec7f9e"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.diagBlock_isHermitian": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem diagBlock_isHermitian : ∀ {d₁ d₂ : ℕ} (ρ : MState (Fin d₁ × Fin d₂)) (U : ↥𝐔[Fin d₂]) (k : Fin d₂),\n  (QatlibQuantumInformation.Papers.TwoQuditGD24.diagBlock ρ U k).IsHermitian",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem diagBlock_isHermitian : ∀ {d₁ d₂ : ℕ} (ρ : MState (Fin d₁ × Fin d₂)) (U : ↥𝐔[Fin d₂]) (k : Fin d₂),\n  (QatlibQuantumInformation.Papers.TwoQuditGD24.diagBlock ρ U k).IsHermitian",
+    "statement_sha256": "c0458c3e5de373b38d7494f5c1fb6a4b166919a7f26268f9ec347b9ba6c8d0df"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.diagBlock_posSemidef": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem diagBlock_posSemidef : ∀ {d₁ d₂ : ℕ} (ρ : MState (Fin d₁ × Fin d₂)) (U : ↥𝐔[Fin d₂]) (k : Fin d₂),\n  (QatlibQuantumInformation.Papers.TwoQuditGD24.diagBlock ρ U k).PosSemidef",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem diagBlock_posSemidef : ∀ {d₁ d₂ : ℕ} (ρ : MState (Fin d₁ × Fin d₂)) (U : ↥𝐔[Fin d₂]) (k : Fin d₂),\n  (QatlibQuantumInformation.Papers.TwoQuditGD24.diagBlock ρ U k).PosSemidef",
+    "statement_sha256": "d4f8829240c66161b68f113e43af3f82b625197d5856c73275e734b8cde684c7"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.diagBlock_trace": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem diagBlock_trace : ∀ {d₁ d₂ : ℕ} (ρ : MState (Fin d₁ × Fin d₂)) (U : ↥𝐔[Fin d₂]) (k : Fin d₂),\n  (QatlibQuantumInformation.Papers.TwoQuditGD24.diagBlock ρ U k).trace =\n    ∑ j₁,\n      ∑ j₂,\n        star (QatlibQuantumInformation.Papers.TwoQuditGD24.unitaryCol U k j₁) * ρ.traceLeft.m j₁ j₂ *\n          QatlibQuantumInformation.Papers.TwoQuditGD24.unitaryCol U k j₂",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem diagBlock_trace : ∀ {d₁ d₂ : ℕ} (ρ : MState (Fin d₁ × Fin d₂)) (U : ↥𝐔[Fin d₂]) (k : Fin d₂),\n  (QatlibQuantumInformation.Papers.TwoQuditGD24.diagBlock ρ U k).trace =\n    ∑ j₁,\n      ∑ j₂,\n        star (QatlibQuantumInformation.Papers.TwoQuditGD24.unitaryCol U k j₁) * ρ.traceLeft.m j₁ j₂ *\n          QatlibQuantumInformation.Papers.TwoQuditGD24.unitaryCol U k j₂",
+    "statement_sha256": "b07882be9de40d428063107c88eb8575c1bee6d7bf37c4ac9f35951601420f4f"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.diagBlock_trace_im_zero": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem diagBlock_trace_im_zero : ∀ {d₁ d₂ : ℕ} (ρ : MState (Fin d₁ × Fin d₂)) (U : ↥𝐔[Fin d₂]) (k : Fin d₂),\n  (QatlibQuantumInformation.Papers.TwoQuditGD24.diagBlock ρ U k).trace.im = 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem diagBlock_trace_im_zero : ∀ {d₁ d₂ : ℕ} (ρ : MState (Fin d₁ × Fin d₂)) (U : ↥𝐔[Fin d₂]) (k : Fin d₂),\n  (QatlibQuantumInformation.Papers.TwoQuditGD24.diagBlock ρ U k).trace.im = 0",
+    "statement_sha256": "9c1d0167e2503ce3b59a38e1f6cadaa928663e8015628c82177d3263a7255b69"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.diagBlock_trace_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem diagBlock_trace_nonneg : ∀ {d₁ d₂ : ℕ} (ρ : MState (Fin d₁ × Fin d₂)) (U : ↥𝐔[Fin d₂]) (k : Fin d₂),\n  0 ≤ (QatlibQuantumInformation.Papers.TwoQuditGD24.diagBlock ρ U k).trace.re",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem diagBlock_trace_nonneg : ∀ {d₁ d₂ : ℕ} (ρ : MState (Fin d₁ × Fin d₂)) (U : ↥𝐔[Fin d₂]) (k : Fin d₂),\n  0 ≤ (QatlibQuantumInformation.Papers.TwoQuditGD24.diagBlock ρ U k).trace.re",
+    "statement_sha256": "e2954a0c71ed03f452f3af3c4a4c275e67f3f052b92e3f40c59ded007d742eff"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.erratum_e001_theorem1_mixed_counterexample": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/PureBoundsAndCounterexamples.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.PureBoundsAndCounterexamples",
+    "note": "**Confirmed Erratum `e001` (Part B — Mixed 2-qutrit counterexample to Theorem 1 Eq. (46))**:\nOn the mixed state `ρ_mix = (1/9) I₉ + (1/18)(λ₁ ⊗ λ₁ + λ₂ ⊗ λ₂)` (`r₁ = r₂ = 0`),\n`G(ρ_mix) = diag(1/81, 1/81, 0, 0, 0, 0, 0, 0)` has rank 2, so Theorem 1 Eq. (46) predicts\n`∑_{n=2}^7 η_n = 0` (falsely classifying `ρ_mix` as zero-discord!), whereas the TRUE geometric\ndiscord is `geomDiscord qutritMixedCounterexample = 1/81 > 0`!",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem erratum_e001_theorem1_mixed_counterexample : ∀ (σ : Fin 8 ≃ Fin 8),\n  (Antitone fun i => ⋯.eigenvalues (σ i)) →\n    QatlibQuantumInformation.Papers.TwoQuditGD24.gMat QatlibQuantumInformation.Papers.TwoQuditGD24.gellMannBasis\n          QatlibQuantumInformation.Papers.TwoQuditGD24.gellMannBasis\n          QatlibQuantumInformation.Papers.TwoQuditGD24.qutritMixedCounterexample =\n        Matrix.diagonal ![1 / 81, 1 / 81, 0, 0, 0, 0, 0, 0] ∧\n      QatlibQuantumInformation.Papers.TwoQuditGD24.geomDiscord\n            QatlibQuantumInformation.Papers.TwoQuditGD24.qutritMixedCounterexample =\n          1 / 81 ∧\n        (∑ i, if 2 ≤ ↑i then ⋯.eigenvalues (σ i) else 0) = 0 ∧\n          (∑ i, if 2 ≤ ↑i then ⋯.eigenvalues (σ i) else 0) <\n            QatlibQuantumInformation.Papers.TwoQuditGD24.geomDiscord\n              QatlibQuantumInformation.Papers.TwoQuditGD24.qutritMixedCounterexample",
+    "statement_sha256": "85b673576fdbc13de180ee56a1e7ddb71222f649a71398ea5f23dd6d31203d9e"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.erratum_e001_theorem1_pure_counterexample": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/PureBoundsAndCounterexamples.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.PureBoundsAndCounterexamples",
+    "note": "**Confirmed Erratum `e001` (Part A — Pure 2-qutrit counterexample to Theorem 1 Eq. (46))**:\nOn the pure state `|ψ⟩ = (1/√2)(|00⟩ + |11⟩) ∈ ℂ³ ⊗ ℂ³`, TRUE geometric discord is\n`geomDiscord qutritBellState = 1/2` (also given by Corollary 1!), whereas Theorem 1 Eq. (46)\npredicts `∑_{n=2}^7 η_n = 1/4 + 1/12 = 1/3 < 1/2` (strictly false!).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem erratum_e001_theorem1_pure_counterexample : ∀ (σ : Fin 8 ≃ Fin 8),\n  (Antitone fun i => ⋯.eigenvalues (σ i)) →\n    QatlibQuantumInformation.Papers.TwoQuditGD24.geomDiscord\n          QatlibQuantumInformation.Papers.TwoQuditGD24.qutritBellState =\n        1 / 2 ∧\n      (∑ i, if 2 ≤ ↑i then ⋯.eigenvalues (σ i) else 0) = 1 / 3 ∧\n        (∑ i, if 2 ≤ ↑i then ⋯.eigenvalues (σ i) else 0) <\n          QatlibQuantumInformation.Papers.TwoQuditGD24.geomDiscord\n            QatlibQuantumInformation.Papers.TwoQuditGD24.qutritBellState",
+    "statement_sha256": "b39734f9c56582cc9e866fc71724823dfab187f30183e56f8ffca9a339ebadad"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.erratum_e002_prop4_refuted": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/PureBoundsAndCounterexamples.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.PureBoundsAndCounterexamples",
+    "note": "**Confirmed Erratum `e002` (Appendix A, Proposition 4 Eq. (A4), p. 20)**:\nFor `d = 3`, the PSD symmetric operator `A = diag(1, 1, 0, 0, 0, 0, 0, 0)` on `ℝ⁸` has\ntop two eigenvalues `ζ₁ = ζ₂ = 1` (sum `ζ₁ + ζ₂ = 2`), whereas the true maximum over\nall orthonormal-basis simplex projections `Π_{Ω(U)}` (`U ∈ U(3)`) is\n`⨆ U ∈ U(3), Tr(A Π_{Ω(U)}) = 1 < 2`, refuting Proposition 4 Eq. (A4).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c008"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem erratum_e002_prop4_refuted : ∀ (σ : Fin 8 ≃ Fin 8) (hA_herm : (Matrix.diagonal ![1, 1, 0, 0, 0, 0, 0, 0]).IsHermitian),\n  (Antitone fun i => hA_herm.eigenvalues (σ i)) →\n    have A := Matrix.diagonal ![1, 1, 0, 0, 0, 0, 0, 0];\n    A.PosSemidef ∧\n      ⨆ U,\n            (A *\n                QatlibQuantumInformation.Papers.TwoQuditGD24.blochSimplexProj\n                  QatlibQuantumInformation.Papers.TwoQuditGD24.gellMannBasis U).trace =\n          1 ∧\n        hA_herm.eigenvalues (σ 0) + hA_herm.eigenvalues (σ 1) = 2 ∧\n          ⨆ U,\n              (A *\n                  QatlibQuantumInformation.Papers.TwoQuditGD24.blochSimplexProj\n                    QatlibQuantumInformation.Papers.TwoQuditGD24.gellMannBasis U).trace ≠\n            hA_herm.eigenvalues (σ 0) + hA_herm.eigenvalues (σ 1)",
+    "statement_sha256": "cff5a72e0e6fc26d80a063db3557090972411dbe2aacac1ca9846b9f6693a337"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.erratum_e003_theorem3_upper_and_J2_refuted": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/PureBoundsAndCounterexamples.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.PureBoundsAndCounterexamples",
+    "note": "**Confirmed Erratum `e003` (Sec. 4, Theorem 3 Eq. (76) second upper bound & Eqs. (80), (82) `J₂`,\npp. 16–17)**:\nOn `qutritBellState`, TRUE `geomDiscord = 1/2`, whereas BOTH Theorem 3 Eq. (76)'s second upper\nbound `(1/4) Tr(Tᵀ T) + (2/9) ‖r₂‖² - (1/4)(λ₁ + λ₂)` AND Eq. (82)'s `J₂ = 8/9 - (2/9) ‖r₁‖² - (1/4)(λ₁ + λ₂)`\nevaluate to `1/3 < 1/2`! Similarly on `qutritMixedCounterexample`, TRUE `geomDiscord = 1/81 > 0`\nwhereas Theorem 3 Eq. (76)'s second upper bound evaluates to `0 < 1/81`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem erratum_e003_theorem3_upper_and_J2_refuted : ∀ (σ₁ : Fin 8 ≃ Fin 8)\n  (hTT₁ :\n    ((QatlibQuantumInformation.Papers.TwoQuditGD24.corrMat QatlibQuantumInformation.Papers.TwoQuditGD24.gellMannBasis\n            QatlibQuantumInformation.Papers.TwoQuditGD24.gellMannBasis\n            QatlibQuantumInformation.Papers.TwoQuditGD24.qutritBellState).transpose *\n        QatlibQuantumInformation.Papers.TwoQuditGD24.corrMat QatlibQuantumInformation.Papers.TwoQuditGD24.gellMannBasis\n          QatlibQuantumInformation.Papers.TwoQuditGD24.gellMannBasis\n          QatlibQuantumInformation.Papers.TwoQuditGD24.qutritBellState).IsHermitian),\n  (Antitone fun i => hTT₁.eigenvalues (σ₁ i)) →\n    have T₁ :=\n      QatlibQuantumInformation.Papers.TwoQuditGD24.corrMat QatlibQuantumInformation.Papers.TwoQuditGD24.gellMannBasis\n        QatlibQuantumInformation.Papers.TwoQuditGD24.gellMannBasis\n        QatlibQuantumInformation.Papers.TwoQuditGD24.qutritBellState;\n    have ub2_bell :=\n      1 / 4 * (T₁.transpose * T₁).trace +\n          2 / 9 *\n            ∑ j,\n              QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec2\n                  QatlibQuantumInformation.Papers.TwoQuditGD24.gellMannBasis\n                  QatlibQuantumInformation.Papers.TwoQuditGD24.qutritBellState j ^\n                2 -\n        1 / 4 * (hTT₁.eigenvalues (σ₁ 0) + hTT₁.eigenvalues (σ₁ 1));\n    have J2_bell :=\n      8 / 9 -\n          2 / 9 *\n            ∑ i,\n              QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec1\n                  QatlibQuantumInformation.Papers.TwoQuditGD24.gellMannBasis\n                  QatlibQuantumInformation.Papers.TwoQuditGD24.qutritBellState i ^\n                2 -\n        1 / 4 * (hTT₁.eigenvalues (σ₁ 0) + hTT₁.eigenvalues (σ₁ 1));\n    ub2_bell = 1 / 3 ∧\n      J2_bell = 1 / 3 ∧\n        ub2_bell <\n            QatlibQuantumInformation.Papers.TwoQuditGD24.geomDiscord\n              QatlibQuantumInformation.Papers.TwoQuditGD24.qutritBellState ∧\n          J2_bell <\n            QatlibQuantumInformation.Papers.TwoQuditGD24.geomDiscord\n              QatlibQuantumInformation.Papers.TwoQuditGD24.qutritBellState",
+    "statement_sha256": "784553b67eedcbdab214b8d7220e2a8113f828e23db3023f7ea9f380d5b48329"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.erratum_e004_proof_gaps": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/PureBoundsAndCounterexamples.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.PureBoundsAndCounterexamples",
+    "note": "**Confirmed Erratum `e004` (Proof gaps in Corollary 1 Eq. (66) & Theorem 2 Eq. (75), pp. 14–15)**:\n1. **Corollary 1 Eq. (66) proof gap (p. 14)**: claims `∑_{n=d}^{d²-1} η_n = 2 ∑_{k < m} μ_k μ_m`\n   by asserting the off-diagonal eigenvalues `{μ_k μ_m}` of `G(ρ_ψ)` are always the `d(d-1)` smallest.\n   On `qutritBellState` (`μ = (1/2, 1/2, 0)`), `2 ∑_{k < m} μ_k μ_m = 1/2`, whereas\n   `∑_{n=2}^7 η_n = 1/3 ≠ 1/2` (the Cartan eigenvalue `1/12 < 1/4 = μ₁ μ₂`).\n2. **Theorem 2 Eq. (75) proof gap (p. 15)**: substitutes pure-state Eq. (20) (`Tr(ρ₁²) = Tr(ρ₂²)`)\n   into the proof for arbitrary **mixed** states. On the mixed product state `(I₂/2) ⊗ |0⟩⟨0|`,\n   `Tr(ρ₁²) = 1/2 ≠ 1 = Tr(ρ₂²)`!",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004",
+          "c005"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem erratum_e004_proof_gaps : ∀ (σ : Fin 8 ≃ Fin 8),\n  (Antitone fun i => ⋯.eigenvalues (σ i)) →\n    (∑ i, if 2 ≤ ↑i then ⋯.eigenvalues (σ i) else 0) ≠\n        1 -\n          (QatlibQuantumInformation.Papers.TwoQuditGD24.qutritBellState.traceLeft.m *\n                QatlibQuantumInformation.Papers.TwoQuditGD24.qutritBellState.traceLeft.m).trace.re ∧\n      ∃ ρ,\n        (ρ.traceRight.m * ρ.traceRight.m).trace.re = 1 / 2 ∧\n          (ρ.traceLeft.m * ρ.traceLeft.m).trace.re = 1 ∧\n            (ρ.traceRight.m * ρ.traceRight.m).trace.re ≠ (ρ.traceLeft.m * ρ.traceLeft.m).trace.re",
+    "statement_sha256": "27fa7dc17a435a73204c6467dc2f10beb99c7e6df27cae8ae937d9489813d56f"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.exists_antitone_perm": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "Helper: every function `f : Fin n → ℝ` admits a permutation `σ : Fin n ≃ Fin n`\nsorting `f ∘ σ` in nonincreasing order (`Antitone (f ∘ σ)`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003",
+          "c006",
+          "c008"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem exists_antitone_perm : ∀ {n : ℕ} (f : Fin n → ℝ), ∃ σ, Antitone fun i => f (σ i)",
+    "statement_sha256": "26a3ca80a84be7e8088387773d21a915ac81f4f79c06593f3f2688bf3e6f23d3"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.gMat_isHermitian": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem gMat_isHermitian : ∀ {d₁ d₂ : ℕ} (B₁ : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d₁)\n  (B₂ : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d₂) (ρ : MState (Fin d₁ × Fin d₂)),\n  (QatlibQuantumInformation.Papers.TwoQuditGD24.gMat B₁ B₂ ρ).IsHermitian",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem gMat_isHermitian : ∀ {d₁ d₂ : ℕ} (B₁ : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d₁)\n  (B₂ : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d₂) (ρ : MState (Fin d₁ × Fin d₂)),\n  (QatlibQuantumInformation.Papers.TwoQuditGD24.gMat B₁ B₂ ρ).IsHermitian",
+    "statement_sha256": "c9f1b6e979e5117137fab04113867511f24a87ccfe961a0e51baff3593ad355f"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.gMat_posSemidef": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem gMat_posSemidef : ∀ {d₁ d₂ : ℕ},\n  2 ≤ d₁ →\n    2 ≤ d₂ →\n      ∀ (B₁ : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d₁)\n        (B₂ : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d₂) (ρ : MState (Fin d₁ × Fin d₂)),\n        (QatlibQuantumInformation.Papers.TwoQuditGD24.gMat B₁ B₂ ρ).PosSemidef",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem gMat_posSemidef : ∀ {d₁ d₂ : ℕ},\n  2 ≤ d₁ →\n    2 ≤ d₂ →\n      ∀ (B₁ : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d₁)\n        (B₂ : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d₂) (ρ : MState (Fin d₁ × Fin d₂)),\n        (QatlibQuantumInformation.Papers.TwoQuditGD24.gMat B₁ B₂ ρ).PosSemidef",
+    "statement_sha256": "8fbc41c39aecc67f427e497d61be6b28367d267662139650550016da807cc8e5"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.gMat_trace": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem gMat_trace : ∀ {d₁ d₂ : ℕ} (B₁ : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d₁)\n  (B₂ : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d₂) (ρ : MState (Fin d₁ × Fin d₂)),\n  (QatlibQuantumInformation.Papers.TwoQuditGD24.gMat B₁ B₂ ρ).trace =\n    (↑d₂ - 1) / (↑d₁ * ↑d₂) * ∑ j, QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec2 B₂ ρ j ^ 2 +\n      1 / 4 *\n        ((QatlibQuantumInformation.Papers.TwoQuditGD24.corrMat B₁ B₂ ρ).transpose *\n            QatlibQuantumInformation.Papers.TwoQuditGD24.corrMat B₁ B₂ ρ).trace",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem gMat_trace : ∀ {d₁ d₂ : ℕ} (B₁ : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d₁)\n  (B₂ : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d₂) (ρ : MState (Fin d₁ × Fin d₂)),\n  (QatlibQuantumInformation.Papers.TwoQuditGD24.gMat B₁ B₂ ρ).trace =\n    (↑d₂ - 1) / (↑d₁ * ↑d₂) * ∑ j, QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec2 B₂ ρ j ^ 2 +\n      1 / 4 *\n        ((QatlibQuantumInformation.Papers.TwoQuditGD24.corrMat B₁ B₂ ρ).transpose *\n            QatlibQuantumInformation.Papers.TwoQuditGD24.corrMat B₁ B₂ ρ).trace",
+    "statement_sha256": "d5da3782396a6ab0eba9c4ef4d821867007fb4b2afb54058a6542262366defee"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.gellMann_op_one": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/PureBoundsAndCounterexamples.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.PureBoundsAndCounterexamples",
+    "note": "theorem gellMann_op_one : QatlibQuantumInformation.Papers.TwoQuditGD24.gellMannBasis.op 1 = ![![0, -Complex.I, 0], ![Complex.I, 0, 0], ![0, 0, 0]]",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c003",
+          "c008"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem gellMann_op_one : QatlibQuantumInformation.Papers.TwoQuditGD24.gellMannBasis.op 1 = ![![0, -Complex.I, 0], ![Complex.I, 0, 0], ![0, 0, 0]]",
+    "statement_sha256": "ed9473fac4e95730d9431c200ab2cdf831f9a7045019f27c2b4488f0150e7226"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.gellMann_op_zero": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/PureBoundsAndCounterexamples.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.PureBoundsAndCounterexamples",
+    "note": "theorem gellMann_op_zero : QatlibQuantumInformation.Papers.TwoQuditGD24.gellMannBasis.op 0 = ![![0, 1, 0], ![1, 0, 0], ![0, 0, 0]]",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c003",
+          "c008"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem gellMann_op_zero : QatlibQuantumInformation.Papers.TwoQuditGD24.gellMannBasis.op 0 = ![![0, 1, 0], ![1, 0, 0], ![0, 0, 0]]",
+    "statement_sha256": "6ea76a8d7ce27ec60f11dd189c9bf59d0b69a0bc6cb64719d982430de5268e27"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.gellMann_proj_00_add_11_le_one": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/PureBoundsAndCounterexamples.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.PureBoundsAndCounterexamples",
+    "note": "Key universal qutrit upper bound on `(Π_U)_{00} + (Π_U)_{11}`:\nFor EVERY unitary `U ∈ U(3)`, `(Π_{Ω(U)})_{00} + (Π_{Ω(U)})_{11} = 2 ∑_k |U_{0k}|² |U_{1k}|² ≤ 1`,\nwith equality achieved at `U₀ = (1/√2)[[1, 1, 0], [1, -1, 0], [0, 0, √2]]`!",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003",
+          "c008"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem gellMann_proj_00_add_11_le_one : ∀ (U : ↥𝐔[Fin 3]),\n  QatlibQuantumInformation.Papers.TwoQuditGD24.blochSimplexProj\n        QatlibQuantumInformation.Papers.TwoQuditGD24.gellMannBasis U 0 0 +\n      QatlibQuantumInformation.Papers.TwoQuditGD24.blochSimplexProj\n        QatlibQuantumInformation.Papers.TwoQuditGD24.gellMannBasis U 1 1 ≤\n    1",
+    "statement_sha256": "ccee98b4134f3b34cb92f2837e92d3f1311c304b3e7d5ce221dc53a056a1d23e"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.gellMann_proj_00_add_11_witness": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/PureBoundsAndCounterexamples.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.PureBoundsAndCounterexamples",
+    "note": "theorem gellMann_proj_00_add_11_witness : QatlibQuantumInformation.Papers.TwoQuditGD24.blochSimplexProj QatlibQuantumInformation.Papers.TwoQuditGD24.gellMannBasis\n      QatlibQuantumInformation.Papers.TwoQuditGD24.qutritWitnessUnitary 0 0 +\n    QatlibQuantumInformation.Papers.TwoQuditGD24.blochSimplexProj\n      QatlibQuantumInformation.Papers.TwoQuditGD24.gellMannBasis\n      QatlibQuantumInformation.Papers.TwoQuditGD24.qutritWitnessUnitary 1 1 =\n  1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c003",
+          "c008"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem gellMann_proj_00_add_11_witness : QatlibQuantumInformation.Papers.TwoQuditGD24.blochSimplexProj QatlibQuantumInformation.Papers.TwoQuditGD24.gellMannBasis\n      QatlibQuantumInformation.Papers.TwoQuditGD24.qutritWitnessUnitary 0 0 +\n    QatlibQuantumInformation.Papers.TwoQuditGD24.blochSimplexProj\n      QatlibQuantumInformation.Papers.TwoQuditGD24.gellMannBasis\n      QatlibQuantumInformation.Papers.TwoQuditGD24.qutritWitnessUnitary 1 1 =\n  1",
+    "statement_sha256": "8bd159e8d4bb86e6f577ccbe7f76c8238b3f5ceb4e62da4467d56f9ece8982f6"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.geomDiscord_eq_inf_projMeasure": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "Exact reduction of geometric quantum discord (Eq. (1)) to minimization over local\northonormal bases `U ∈ U(d₂)`:\n`geomDiscord ρ = ⨅ U ∈ U(d₂), ‖ρ - Π_U(ρ)‖₂²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem geomDiscord_eq_inf_projMeasure : ∀ {d₁ d₂ : ℕ} [NeZero d₁] (ρ : MState (Fin d₁ × Fin d₂)),\n  QatlibQuantumInformation.Papers.TwoQuditGD24.geomDiscord ρ =\n    ⨅ U,\n      QatlibQuantumInformation.Papers.TwoQuditGD24.hsNormSq\n        (ρ.m - QatlibQuantumInformation.Papers.TwoQuditGD24.projMeasureMat ρ U)",
+    "statement_sha256": "c7c737056864c894909a6b50c266126f83eb577ceb10581c09d815d87dfdf581"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.geomDiscord_eq_zero_of_isQC": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem geomDiscord_eq_zero_of_isQC : ∀ {d₁ d₂ : ℕ} [NeZero d₁] (ρ : MState (Fin d₁ × Fin d₂)),\n  QatlibQuantumInformation.Papers.TwoQuditGD24.IsQuantumClassical ρ →\n    QatlibQuantumInformation.Papers.TwoQuditGD24.geomDiscord ρ = 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem geomDiscord_eq_zero_of_isQC : ∀ {d₁ d₂ : ℕ} [NeZero d₁] (ρ : MState (Fin d₁ × Fin d₂)),\n  QatlibQuantumInformation.Papers.TwoQuditGD24.IsQuantumClassical ρ →\n    QatlibQuantumInformation.Papers.TwoQuditGD24.geomDiscord ρ = 0",
+    "statement_sha256": "a50f01633739888308fbb58afe8e2f77edbb209f50ac8fe82195ae4f211fed2d"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.geomDiscord_le_projMeasure": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem geomDiscord_le_projMeasure : ∀ {d₁ d₂ : ℕ} [NeZero d₁] (ρ : MState (Fin d₁ × Fin d₂)) (U : ↥𝐔[Fin d₂]),\n  QatlibQuantumInformation.Papers.TwoQuditGD24.geomDiscord ρ ≤\n    QatlibQuantumInformation.Papers.TwoQuditGD24.hsNormSq\n      (ρ.m - QatlibQuantumInformation.Papers.TwoQuditGD24.projMeasureMat ρ U)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem geomDiscord_le_projMeasure : ∀ {d₁ d₂ : ℕ} [NeZero d₁] (ρ : MState (Fin d₁ × Fin d₂)) (U : ↥𝐔[Fin d₂]),\n  QatlibQuantumInformation.Papers.TwoQuditGD24.geomDiscord ρ ≤\n    QatlibQuantumInformation.Papers.TwoQuditGD24.hsNormSq\n      (ρ.m - QatlibQuantumInformation.Papers.TwoQuditGD24.projMeasureMat ρ U)",
+    "statement_sha256": "ef6460c840000e349f12d3d0cb03143f42e33573618426d0cd79e3992b346f05"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.geomDiscord_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem geomDiscord_nonneg : ∀ {d₁ d₂ : ℕ} [NeZero d₁] (ρ : MState (Fin d₁ × Fin d₂)), 0 ≤ QatlibQuantumInformation.Papers.TwoQuditGD24.geomDiscord ρ",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem geomDiscord_nonneg : ∀ {d₁ d₂ : ℕ} [NeZero d₁] (ρ : MState (Fin d₁ × Fin d₂)), 0 ≤ QatlibQuantumInformation.Papers.TwoQuditGD24.geomDiscord ρ",
+    "statement_sha256": "b32881a24a8793047c0643e1e61a662187906573f577ba1c3876dd1c42abf143"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.hsNormSq_eq_trace_re": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem hsNormSq_eq_trace_re : ∀ {ι : Type u_1} [inst : Fintype ι] (A : Matrix ι ι ℂ),\n  QatlibQuantumInformation.Papers.TwoQuditGD24.hsNormSq A = (A.conjTranspose * A).trace.re",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem hsNormSq_eq_trace_re : ∀ {ι : Type u_1} [inst : Fintype ι] (A : Matrix ι ι ℂ),\n  QatlibQuantumInformation.Papers.TwoQuditGD24.hsNormSq A = (A.conjTranspose * A).trace.re",
+    "statement_sha256": "7f30a92222d6d94a0c80cedcff0d3e289675eb1d3cc5b6762c3ef5916baa7e9f"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.hsNormSq_eq_trace_sq_of_hermitian": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem hsNormSq_eq_trace_sq_of_hermitian : ∀ {ι : Type u_1} [inst : Fintype ι] (A : Matrix ι ι ℂ),\n  A.IsHermitian → QatlibQuantumInformation.Papers.TwoQuditGD24.hsNormSq A = (A * A).trace.re",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem hsNormSq_eq_trace_sq_of_hermitian : ∀ {ι : Type u_1} [inst : Fintype ι] (A : Matrix ι ι ℂ),\n  A.IsHermitian → QatlibQuantumInformation.Papers.TwoQuditGD24.hsNormSq A = (A * A).trace.re",
+    "statement_sha256": "c8f13d237bf1b7d9814f435439927bcdf74ef8e604013000ca34a8f1407e0dac"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.hsNormSq_eq_zero_iff": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem hsNormSq_eq_zero_iff : ∀ {ι : Type u_1} [inst : Fintype ι] (A : Matrix ι ι ℂ),\n  QatlibQuantumInformation.Papers.TwoQuditGD24.hsNormSq A = 0 ↔ A = 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem hsNormSq_eq_zero_iff : ∀ {ι : Type u_1} [inst : Fintype ι] (A : Matrix ι ι ℂ),\n  QatlibQuantumInformation.Papers.TwoQuditGD24.hsNormSq A = 0 ↔ A = 0",
+    "statement_sha256": "881bf8d3fded7a6b64862518e96069768cffca5786f9767fe516b8d8a3ed5435"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.hsNormSq_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem hsNormSq_nonneg : ∀ {ι : Type u_1} [inst : Fintype ι] (A : Matrix ι ι ℂ), 0 ≤ QatlibQuantumInformation.Papers.TwoQuditGD24.hsNormSq A",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem hsNormSq_nonneg : ∀ {ι : Type u_1} [inst : Fintype ι] (A : Matrix ι ι ℂ), 0 ≤ QatlibQuantumInformation.Papers.TwoQuditGD24.hsNormSq A",
+    "statement_sha256": "ca42353fd46422fcd43235c00b809f6e519a496e4474a503512e797be25897be"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.hsNormSq_projMeasure_eq_offDiag": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "Exact block formula for the post-measurement Hilbert–Schmidt distance:\n`‖ρ - Π_U(ρ)‖₂² = ∑_{k ≠ l} ‖condBlock ρ U k l‖₂² = Tr(ρ²) - ∑_k ‖diagBlock ρ U k‖₂²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem hsNormSq_projMeasure_eq_offDiag : ∀ {d₁ d₂ : ℕ} (ρ : MState (Fin d₁ × Fin d₂)) (U : ↥𝐔[Fin d₂]),\n  (QatlibQuantumInformation.Papers.TwoQuditGD24.hsNormSq\n        (ρ.m - QatlibQuantumInformation.Papers.TwoQuditGD24.projMeasureMat ρ U) =\n      ∑ k,\n        ∑ l,\n          if k = l then 0\n          else\n            QatlibQuantumInformation.Papers.TwoQuditGD24.hsNormSq\n              (QatlibQuantumInformation.Papers.TwoQuditGD24.condBlock ρ U k l)) ∧\n    QatlibQuantumInformation.Papers.TwoQuditGD24.hsNormSq\n        (ρ.m - QatlibQuantumInformation.Papers.TwoQuditGD24.projMeasureMat ρ U) =\n      QatlibQuantumInformation.Papers.TwoQuditGD24.hsNormSq ρ.m -\n        ∑ k,\n          QatlibQuantumInformation.Papers.TwoQuditGD24.hsNormSq\n            (QatlibQuantumInformation.Papers.TwoQuditGD24.diagBlock ρ U k)",
+    "statement_sha256": "c5044711966ed01c666646a0262e872dc5d63238034f84cec9725f17ce178203"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.hsNormSq_sub_qc_pythagorean": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "Exact Pythagorean formula for the Hilbert–Schmidt distance from `ρ` to any\nquantum-classical state `χ = ∑_k B_k ⊗ |u_k⟩⟨u_k|` in basis `U ∈ U(d₂)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem hsNormSq_sub_qc_pythagorean : ∀ {d₁ d₂ : ℕ} (ρ : MState (Fin d₁ × Fin d₂)) (U : ↥𝐔[Fin d₂]) (B : Fin d₂ → Matrix (Fin d₁) (Fin d₁) ℂ),\n  QatlibQuantumInformation.Papers.TwoQuditGD24.hsNormSq\n      (ρ.m -\n        ∑ k,\n          Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (B k)\n            (QatlibQuantumInformation.Papers.TwoQuditGD24.vecProj\n              (QatlibQuantumInformation.Papers.TwoQuditGD24.unitaryCol U k))) =\n    QatlibQuantumInformation.Papers.TwoQuditGD24.hsNormSq\n        (ρ.m - QatlibQuantumInformation.Papers.TwoQuditGD24.projMeasureMat ρ U) +\n      ∑ k,\n        QatlibQuantumInformation.Papers.TwoQuditGD24.hsNormSq\n          (QatlibQuantumInformation.Papers.TwoQuditGD24.diagBlock ρ U k - B k)",
+    "statement_sha256": "87c60b7d9aa9610b49cdf68f7b34cc46aab64d8a841a93a595d505a8305979cd"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.hsNormSq_unitary_conj": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem hsNormSq_unitary_conj : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (U : ↥𝐔[ι]) (A : Matrix ι ι ℂ),\n  QatlibQuantumInformation.Papers.TwoQuditGD24.hsNormSq ((↑U).conjTranspose * A * ↑U) =\n    QatlibQuantumInformation.Papers.TwoQuditGD24.hsNormSq A",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem hsNormSq_unitary_conj : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (U : ↥𝐔[ι]) (A : Matrix ι ι ℂ),\n  QatlibQuantumInformation.Papers.TwoQuditGD24.hsNormSq ((↑U).conjTranspose * A * ↑U) =\n    QatlibQuantumInformation.Papers.TwoQuditGD24.hsNormSq A",
+    "statement_sha256": "62802bf2c3857597993f269d201b97d415f33ab77989de25e913389e31b8fdad"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.isHermitian_conj_eigenvectorUnitary": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem isHermitian_conj_eigenvectorUnitary : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] {𝕜 : Type u_2} [inst_2 : RCLike 𝕜] {A : Matrix ι ι 𝕜}\n  (hA : A.IsHermitian),\n  (↑hA.eigenvectorUnitary).conjTranspose * A * ↑hA.eigenvectorUnitary = Matrix.diagonal fun i => ↑(hA.eigenvalues i)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem isHermitian_conj_eigenvectorUnitary : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] {𝕜 : Type u_2} [inst_2 : RCLike 𝕜] {A : Matrix ι ι 𝕜}\n  (hA : A.IsHermitian),\n  (↑hA.eigenvectorUnitary).conjTranspose * A * ↑hA.eigenvectorUnitary = Matrix.diagonal fun i => ↑(hA.eigenvalues i)",
+    "statement_sha256": "95f4cb5df5816778c2eb836a37b3e8745b67b01186d69d50f74f4f3322e1d42b"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.isHermitian_spectral_mul": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem isHermitian_spectral_mul : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] {𝕜 : Type u_2} [inst_2 : RCLike 𝕜] {A : Matrix ι ι 𝕜}\n  (hA : A.IsHermitian),\n  A = (↑hA.eigenvectorUnitary * Matrix.diagonal fun i => ↑(hA.eigenvalues i)) * (↑hA.eigenvectorUnitary).conjTranspose",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem isHermitian_spectral_mul : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] {𝕜 : Type u_2} [inst_2 : RCLike 𝕜] {A : Matrix ι ι 𝕜}\n  (hA : A.IsHermitian),\n  A = (↑hA.eigenvectorUnitary * Matrix.diagonal fun i => ↑(hA.eigenvalues i)) * (↑hA.eigenvectorUnitary).conjTranspose",
+    "statement_sha256": "1642ef71833f1ffabbec3be6b9ac4a15e343c5eca57d58fad452810a14032e5d"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.kronecker_sum_right": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem kronecker_sum_right : ∀ {α : Type u_1} {β : Type u_2} {κ : Type u_3} (A : Matrix α α ℂ) (s : Finset κ) (f : κ → Matrix β β ℂ),\n  Matrix.kroneckerMap (fun x1 x2 => x1 * x2) A (∑ k ∈ s, f k) =\n    ∑ k ∈ s, Matrix.kroneckerMap (fun x1 x2 => x1 * x2) A (f k)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem kronecker_sum_right : ∀ {α : Type u_1} {β : Type u_2} {κ : Type u_3} (A : Matrix α α ℂ) (s : Finset κ) (f : κ → Matrix β β ℂ),\n  Matrix.kroneckerMap (fun x1 x2 => x1 * x2) A (∑ k ∈ s, f k) =\n    ∑ k ∈ s, Matrix.kroneckerMap (fun x1 x2 => x1 * x2) A (f k)",
+    "statement_sha256": "6aff6d77d942c8e25281495ad70ab56878f9f42a34a40c37412a5529217c011d"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.lemma1_blochSimplexProj_isProj": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "**Lemma 1 (Sec. 3 & Appendix A, Eqs. (A1)–(A2))**:\nFor every `d ≥ 2`, basis `B : TracelessHermBasis d`, and unitary `U ∈ U(d)`, `Π_{Ω(U)}` is\nsymmetric, idempotent (`Π² = Π`), positive semidefinite, satisfies `Π y_m = y_m` for every\nbasis Bloch vector `y_m`, and has trace `Tr(Π) = d - 1` (hence rank `d - 1`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem lemma1_blochSimplexProj_isProj : ∀ {d : ℕ},\n  2 ≤ d →\n    ∀ (B : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d) (U : ↥𝐔[Fin d]),\n      (QatlibQuantumInformation.Papers.TwoQuditGD24.blochSimplexProj B U).IsHermitian ∧\n        QatlibQuantumInformation.Papers.TwoQuditGD24.blochSimplexProj B U *\n              QatlibQuantumInformation.Papers.TwoQuditGD24.blochSimplexProj B U =\n            QatlibQuantumInformation.Papers.TwoQuditGD24.blochSimplexProj B U ∧\n          (QatlibQuantumInformation.Papers.TwoQuditGD24.blochSimplexProj B U).PosSemidef ∧\n            (QatlibQuantumInformation.Papers.TwoQuditGD24.blochSimplexProj B U).trace = ↑d - 1 ∧\n              ∀ (m : Fin d),\n                (QatlibQuantumInformation.Papers.TwoQuditGD24.blochSimplexProj B U).mulVec\n                    (QatlibQuantumInformation.Papers.TwoQuditGD24.basisBlochVec B U m) =\n                  QatlibQuantumInformation.Papers.TwoQuditGD24.basisBlochVec B U m",
+    "statement_sha256": "dd95227830c80b7a1b502e30380bdb78904dd67027d218294a637e2414ac5d79"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.maxEntangledVec_norm": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/PureBoundsAndCounterexamples.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.PureBoundsAndCounterexamples",
+    "note": "theorem maxEntangledVec_norm : ∀ {d : ℕ}, 2 ≤ d → ∑ p, ‖QatlibQuantumInformation.Papers.TwoQuditGD24.maxEntangledVec d p‖ ^ 2 = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem maxEntangledVec_norm : ∀ {d : ℕ}, 2 ≤ d → ∑ p, ‖QatlibQuantumInformation.Papers.TwoQuditGD24.maxEntangledVec d p‖ ^ 2 = 1",
+    "statement_sha256": "1e9ff9bc50b89b7d1289448a5c1516340bab1b7cc4cd159037e2fb98bfd054ac"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.mstate_m_isHermitian": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem mstate_m_isHermitian : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (ρ : MState ι), ρ.m.IsHermitian",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem mstate_m_isHermitian : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (ρ : MState ι), ρ.m.IsHermitian",
+    "statement_sha256": "fb49ffd7641cb8d16e180ed35e438036eaff095791673ee8fe02b1e7d7789d1b"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.mstate_m_trace": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem mstate_m_trace : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (ρ : MState ι), ρ.m.trace = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem mstate_m_trace : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (ρ : MState ι), ρ.m.trace = 1",
+    "statement_sha256": "4f9ef6a10a52de85ed751aa3de008e18c7976f870c95160ab1852c276fad37e3"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.mstate_purity_eq_sum_sq_eigs": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem mstate_purity_eq_sum_sq_eigs : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (ρ : MState ι),\n  (ρ.m * ρ.m).trace.re = ∑ i, ⋯.eigenvalues i ^ 2",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem mstate_purity_eq_sum_sq_eigs : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (ρ : MState ι),\n  (ρ.m * ρ.m).trace.re = ∑ i, ⋯.eigenvalues i ^ 2",
+    "statement_sha256": "4fc73c774906091c396545501af733fd20eb764a63fc55f666a48ce0713c26ae"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.mstate_purity_le_one": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem mstate_purity_le_one : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (ρ : MState ι), (ρ.m * ρ.m).trace.re ≤ 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem mstate_purity_le_one : ∀ {ι : Type u_1} [inst : Fintype ι] [inst_1 : DecidableEq ι] (ρ : MState ι), (ρ.m * ρ.m).trace.re ≤ 1",
+    "statement_sha256": "c6dacf6020e4e7f8c4377a7c0333e3176100c3f3fe44e293769d9b6bba9033e0"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.projMeasureMat_isHermitian": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem projMeasureMat_isHermitian : ∀ {d₁ d₂ : ℕ} (ρ : MState (Fin d₁ × Fin d₂)) (U : ↥𝐔[Fin d₂]),\n  (QatlibQuantumInformation.Papers.TwoQuditGD24.projMeasureMat ρ U).IsHermitian",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem projMeasureMat_isHermitian : ∀ {d₁ d₂ : ℕ} (ρ : MState (Fin d₁ × Fin d₂)) (U : ↥𝐔[Fin d₂]),\n  (QatlibQuantumInformation.Papers.TwoQuditGD24.projMeasureMat ρ U).IsHermitian",
+    "statement_sha256": "4111a280217b915d3a7561be98d7774f59f3d7b4180f6ec3f31b6b0e6070f6a3"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.projMeasureMat_posSemidef": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem projMeasureMat_posSemidef : ∀ {d₁ d₂ : ℕ} (ρ : MState (Fin d₁ × Fin d₂)) (U : ↥𝐔[Fin d₂]),\n  (QatlibQuantumInformation.Papers.TwoQuditGD24.projMeasureMat ρ U).PosSemidef",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem projMeasureMat_posSemidef : ∀ {d₁ d₂ : ℕ} (ρ : MState (Fin d₁ × Fin d₂)) (U : ↥𝐔[Fin d₂]),\n  (QatlibQuantumInformation.Papers.TwoQuditGD24.projMeasureMat ρ U).PosSemidef",
+    "statement_sha256": "060e0a23a44fc50c025a38d807716d4b56293929567316a49dd2874691727104"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.projMeasureMat_trace": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem projMeasureMat_trace : ∀ {d₁ d₂ : ℕ} (ρ : MState (Fin d₁ × Fin d₂)) (U : ↥𝐔[Fin d₂]),\n  (QatlibQuantumInformation.Papers.TwoQuditGD24.projMeasureMat ρ U).trace = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem projMeasureMat_trace : ∀ {d₁ d₂ : ℕ} (ρ : MState (Fin d₁ × Fin d₂)) (U : ↥𝐔[Fin d₂]),\n  (QatlibQuantumInformation.Papers.TwoQuditGD24.projMeasureMat ρ U).trace = 1",
+    "statement_sha256": "81b4e2d46bd30af46921ec7cd912d812831afe6d7a98b4218bdf340d6d185b52"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.projMeasureState_isQuantumClassical": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem projMeasureState_isQuantumClassical : ∀ {d₁ d₂ : ℕ} [NeZero d₁] (ρ : MState (Fin d₁ × Fin d₂)) (U : ↥𝐔[Fin d₂]),\n  QatlibQuantumInformation.Papers.TwoQuditGD24.IsQuantumClassical\n    (QatlibQuantumInformation.Papers.TwoQuditGD24.projMeasureState ρ U)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem projMeasureState_isQuantumClassical : ∀ {d₁ d₂ : ℕ} [NeZero d₁] (ρ : MState (Fin d₁ × Fin d₂)) (U : ↥𝐔[Fin d₂]),\n  QatlibQuantumInformation.Papers.TwoQuditGD24.IsQuantumClassical\n    (QatlibQuantumInformation.Papers.TwoQuditGD24.projMeasureState ρ U)",
+    "statement_sha256": "cbde2465a8d7f4c63a08810534d75efed23ee56b4b1407a5c9bb012d1cdf4e20"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.projMeasure_dist_eq_gMat": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "Exact Hilbert–Schmidt distance for a single measurement basis `U ∈ U(d₂)`:\n`‖ρ - Π_U(ρ)‖₂² = Tr(G(ρ)) - Tr(G(ρ) Π_{Ω(U)})`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem projMeasure_dist_eq_gMat : ∀ {d₁ d₂ : ℕ},\n  2 ≤ d₁ →\n    2 ≤ d₂ →\n      ∀ (B₁ : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d₁)\n        (B₂ : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d₂) (ρ : MState (Fin d₁ × Fin d₂))\n        (U : ↥𝐔[Fin d₂]),\n        QatlibQuantumInformation.Papers.TwoQuditGD24.hsNormSq\n            (ρ.m - QatlibQuantumInformation.Papers.TwoQuditGD24.projMeasureMat ρ U) =\n          (QatlibQuantumInformation.Papers.TwoQuditGD24.gMat B₁ B₂ ρ).trace -\n            (QatlibQuantumInformation.Papers.TwoQuditGD24.gMat B₁ B₂ ρ *\n                QatlibQuantumInformation.Papers.TwoQuditGD24.blochSimplexProj B₂ U).trace",
+    "statement_sha256": "1fbd1853a59a88a62efe7c005605a9d250cc9c20e41a4c1d1b033b0d421f7648"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.proposition1_basis_simplex": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "**Proposition 1 (Sec. 2, Eqs. (11)–(13) & Sec. 3, Eqs. (37)–(38))**:\nFor every orthonormal basis `U ∈ U(d)` (`d ≥ 2`), the Bloch vectors `y_k = basisBlochVec B U k`\nform a regular `(d - 1)`-simplex in `ℝ^{d² - 1}`:\n`∑_k y_k = 0`, `‖y_k‖² = 1`, `y_{k₁} · y_{k₂} = -1/(d - 1)` for `k₁ ≠ k₂`, and\n`y_k · Υ_d = √(2 d / (d - 1)) (|u_k⟩⟨u_k| - I_d / d)` (so `‖(y_k · Υ_d)^{(-)}‖₀ = √(2/(d(d - 1)))`).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem proposition1_basis_simplex : ∀ {d : ℕ},\n  2 ≤ d →\n    ∀ (B : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d) (U : ↥𝐔[Fin d]),\n      (∀ (j : Fin (d ^ 2 - 1)), ∑ k, QatlibQuantumInformation.Papers.TwoQuditGD24.basisBlochVec B U k j = 0) ∧\n        (∀ (k : Fin d), ∑ j, QatlibQuantumInformation.Papers.TwoQuditGD24.basisBlochVec B U k j ^ 2 = 1) ∧\n          (∀ (k₁ k₂ : Fin d),\n              k₁ ≠ k₂ →\n                ∑ j,\n                    QatlibQuantumInformation.Papers.TwoQuditGD24.basisBlochVec B U k₁ j *\n                      QatlibQuantumInformation.Papers.TwoQuditGD24.basisBlochVec B U k₂ j =\n                  -(1 / (↑d - 1))) ∧\n            ∀ (k : Fin d),\n              ∑ j, ↑(QatlibQuantumInformation.Papers.TwoQuditGD24.basisBlochVec B U k j) • B.op j =\n                ↑√(2 * ↑d / (↑d - 1)) •\n                  (QatlibQuantumInformation.Papers.TwoQuditGD24.vecProj\n                      (QatlibQuantumInformation.Papers.TwoQuditGD24.unitaryCol U k) -\n                    ↑(1 / ↑d) • 1)",
+    "statement_sha256": "a22eead85107ec7cbc60f7fe791dac9f139e6ae1bd3cee01a38e3cfe651cec12"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.proposition2_exact_variational": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "**Proposition 2 (Sec. 3, Eq. (43))**:\nFor every two-qudit state `ρ` on `H_{d₁} ⊗ H_{d₂}` (`d₁, d₂ ≥ 2`) and any operator bases\n`B₁, B₂`,\n`D_g(ρ) = Tr(G(ρ)) - ⨆ U ∈ U(d₂), Tr(G(ρ) Π_{Ω(U)})`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem proposition2_exact_variational : ∀ {d₁ d₂ : ℕ},\n  2 ≤ d₁ →\n    2 ≤ d₂ →\n      ∀ (B₁ : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d₁)\n        (B₂ : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d₂) (ρ : MState (Fin d₁ × Fin d₂)),\n        QatlibQuantumInformation.Papers.TwoQuditGD24.geomDiscord ρ =\n          (QatlibQuantumInformation.Papers.TwoQuditGD24.gMat B₁ B₂ ρ).trace -\n            ⨆ U,\n              (QatlibQuantumInformation.Papers.TwoQuditGD24.gMat B₁ B₂ ρ *\n                  QatlibQuantumInformation.Papers.TwoQuditGD24.blochSimplexProj B₂ U).trace",
+    "statement_sha256": "0d2da4fbec19138ec9b732175b76a7903e0517529b10dd1116e4dea2855d83b3"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.proposition3_separable_bound": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/PureBoundsAndCounterexamples.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.PureBoundsAndCounterexamples",
+    "note": "**Proposition 3 (Sec. 4, Eqs. (26)–(27), (83)–(85), p. 17)** directly on Qatlib's canonical\n`Qatlib.Foundations.PPTMatrix.OperatorCones.IsSeparable`:\nFor EVERY separable state `ρ` on `H_d ⊗ H_d` (`d ≥ 2`),\n`(1/4) Tr(T_ρᵀ T_ρ) ≤ ((d - 1)/d)²` and hence `geomDiscord ρ ≤ ((d - 1)/d)²`\n(in particular `geomDiscord ρ ≤ 1/4` for every separable two-qubit state!).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c007"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem proposition3_separable_bound : ∀ {d : ℕ} (hd : 2 ≤ d) (B₁ B₂ : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d)\n  (ρ : MState (Fin d × Fin d)),\n  Qatlib.Foundations.PPTMatrix.OperatorCones.IsSeparable ρ.m →\n    have this := ⋯;\n    1 / 4 *\n          ((QatlibQuantumInformation.Papers.TwoQuditGD24.corrMat B₁ B₂ ρ).transpose *\n              QatlibQuantumInformation.Papers.TwoQuditGD24.corrMat B₁ B₂ ρ).trace ≤\n        ((↑d - 1) / ↑d) ^ 2 ∧\n      QatlibQuantumInformation.Papers.TwoQuditGD24.geomDiscord ρ ≤ ((↑d - 1) / ↑d) ^ 2",
+    "statement_sha256": "d60ab51f51de18d7a9b15c44da1998a1753fe0751c66b8862c60ae7488b7011f"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.psd_sqrt_unique": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/PureBoundsAndCounterexamples.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.PureBoundsAndCounterexamples",
+    "note": "Uniqueness of PSD matrix square root: if `A, B ≥ 0` and `A² = B²`, then `A = B`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem psd_sqrt_unique : ∀ {ι : Type u_1} [inst : Fintype ι] [DecidableEq ι] {A B : Matrix ι ι ℂ},\n  A.PosSemidef → B.PosSemidef → A * A = B * B → A = B",
+    "statement_sha256": "9e6f0a7d0a8316429bc78cdd3c6b22ad35dcfdc7be425e78e468691e85d0e0f9"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.pureState_negativity_eq": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/PureBoundsAndCounterexamples.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.PureBoundsAndCounterexamples",
+    "note": "Exact negativity of a pure two-qudit state on Qatlib's canonical\n`Qatlib.Concepts.Entanglement.Separability.negativity` (p. 13 footnote 3):\n`N(ρ_ψ) = ((∑_k √μ_k)² - 1) / 2` where `μ_k` are the eigenvalues of `ρ₂ = Tr₁(ρ_ψ)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem pureState_negativity_eq : ∀ {d₁ d₂ : ℕ} (ψ : Fin d₁ × Fin d₂ → ℂ) (hψ : ∑ p, ‖ψ p‖ ^ 2 = 1),\n  have ρ := QatlibQuantumInformation.Papers.TwoQuditGD24.pureState ψ hψ;\n  Qatlib.Concepts.Entanglement.Separability.negativity ρ.m ⋯ = ((∑ k, √(⋯.eigenvalues k)) ^ 2 - 1) / 2",
+    "statement_sha256": "559d2623a8aa7f5397c326e72af970d60c3ca70eec8c5174b5e48389a94b34b8"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.pureState_reduced_purity_eq": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/PureBoundsAndCounterexamples.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.PureBoundsAndCounterexamples",
+    "note": "**Eq. (20) (p. 5)**: For every pure two-qudit state `ρ_ψ = |ψ⟩⟨ψ|` on `H_{d₁} ⊗ H_{d₂}`,\nthe reduced states have equal purity `Tr(ρ₁²) = Tr(ρ₂²)`, and hence\n`1/d₁ + ((d₁ - 1)/d₁) ‖r₁‖² = 1/d₂ + ((d₂ - 1)/d₂) ‖r₂‖²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001",
+          "c004"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem pureState_reduced_purity_eq : ∀ {d₁ d₂ : ℕ},\n  2 ≤ d₁ →\n    2 ≤ d₂ →\n      ∀ (B₁ : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d₁)\n        (B₂ : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d₂) (ψ : Fin d₁ × Fin d₂ → ℂ)\n        (hψ : ∑ p, ‖ψ p‖ ^ 2 = 1),\n        have ρ := QatlibQuantumInformation.Papers.TwoQuditGD24.pureState ψ hψ;\n        (ρ.traceRight.m * ρ.traceRight.m).trace.re = (ρ.traceLeft.m * ρ.traceLeft.m).trace.re ∧\n          1 / ↑d₁ + (↑d₁ - 1) / ↑d₁ * ∑ i, QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec1 B₁ ρ i ^ 2 =\n            1 / ↑d₂ + (↑d₂ - 1) / ↑d₂ * ∑ j, QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec2 B₂ ρ j ^ 2",
+    "statement_sha256": "020343e82e95c2b8c3078faf514f9603ab64c30f036b1cade02a0e732e135b7b"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.pure_separable_gMat_and_zero_discord": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/PureBoundsAndCounterexamples.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.PureBoundsAndCounterexamples",
+    "note": "**Eqs. (86)–(87) (pp. 17–18)**: For every pure product state `ρ = σ₁ ⊗ σ₂` (`Tr(σ₁²) = Tr(σ₂²) = 1`)\non `H_d ⊗ H_d` (`d ≥ 2`), `G(ρ) = ((d - 1)/d) |r₂⟩⟨r₂|` and `geomDiscord ρ = 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c007"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem pure_separable_gMat_and_zero_discord : ∀ {d : ℕ} (hd : 2 ≤ d) (B₁ B₂ : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d)\n  (σ₁ σ₂ : MState (Fin d)),\n  (σ₁.m * σ₁.m).trace.re = 1 →\n    (σ₂.m * σ₂.m).trace.re = 1 →\n      have this := ⋯;\n      have ρ := QatlibQuantumInformation.Papers.TwoQuditGD24.prodState σ₁ σ₂;\n      QatlibQuantumInformation.Papers.TwoQuditGD24.gMat B₁ B₂ ρ =\n          ((↑d - 1) / ↑d) •\n            Matrix.vecMulVec (QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec2 B₂ ρ)\n              (QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec2 B₂ ρ) ∧\n        QatlibQuantumInformation.Papers.TwoQuditGD24.geomDiscord ρ = 0",
+    "statement_sha256": "50256c2ce74636fb4ab0ae21e8a309f758819dfcf35d31e273d741c34f6f3366"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.qutritBellState_spectra": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/PureBoundsAndCounterexamples.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.PureBoundsAndCounterexamples",
+    "note": "Exact Bloch vectors, correlation Gram matrix `Tᵀ T`, and `G` matrix of `qutritBellState`\nin the standard Gell-Mann basis `gellMannBasis`:\n- `‖r₁‖² = ‖r₂‖² = 1/4`,\n- `Tᵀ T = diag(1, 1, 1, 0, 0, 0, 0, 1/9)`,\n- `G(ρ_Bell) = diag(1/4, 1/4, 1/4, 0, 0, 0, 0, 1/12)`,\n- `geomDiscord qutritBellState = 1/2`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003",
+          "c006"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem qutritBellState_spectra : QatlibQuantumInformation.Papers.TwoQuditGD24.geomDiscord QatlibQuantumInformation.Papers.TwoQuditGD24.qutritBellState =\n    1 / 2 ∧\n  ∑ i,\n        QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec1\n            QatlibQuantumInformation.Papers.TwoQuditGD24.gellMannBasis\n            QatlibQuantumInformation.Papers.TwoQuditGD24.qutritBellState i ^\n          2 =\n      1 / 4 ∧\n    ∑ j,\n          QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec2\n              QatlibQuantumInformation.Papers.TwoQuditGD24.gellMannBasis\n              QatlibQuantumInformation.Papers.TwoQuditGD24.qutritBellState j ^\n            2 =\n        1 / 4 ∧\n      (QatlibQuantumInformation.Papers.TwoQuditGD24.corrMat QatlibQuantumInformation.Papers.TwoQuditGD24.gellMannBasis\n                QatlibQuantumInformation.Papers.TwoQuditGD24.gellMannBasis\n                QatlibQuantumInformation.Papers.TwoQuditGD24.qutritBellState).transpose *\n            QatlibQuantumInformation.Papers.TwoQuditGD24.corrMat\n              QatlibQuantumInformation.Papers.TwoQuditGD24.gellMannBasis\n              QatlibQuantumInformation.Papers.TwoQuditGD24.gellMannBasis\n              QatlibQuantumInformation.Papers.TwoQuditGD24.qutritBellState =\n          Matrix.diagonal ![1, 1, 1, 0, 0, 0, 0, 1 / 9] ∧\n        QatlibQuantumInformation.Papers.TwoQuditGD24.gMat QatlibQuantumInformation.Papers.TwoQuditGD24.gellMannBasis\n            QatlibQuantumInformation.Papers.TwoQuditGD24.gellMannBasis\n            QatlibQuantumInformation.Papers.TwoQuditGD24.qutritBellState =\n          Matrix.diagonal ![1 / 4, 1 / 4, 1 / 4, 0, 0, 0, 0, 1 / 12]",
+    "statement_sha256": "7534eba92f5b455a9ce327a0563686292f3adfe3d48aca09581d748adb1b236b"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.qutritBellVec_norm": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/PureBoundsAndCounterexamples.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.PureBoundsAndCounterexamples",
+    "note": "theorem qutritBellVec_norm : ∑ p, ‖QatlibQuantumInformation.Papers.TwoQuditGD24.qutritBellVec p‖ ^ 2 = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c003",
+          "c006"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem qutritBellVec_norm : ∑ p, ‖QatlibQuantumInformation.Papers.TwoQuditGD24.qutritBellVec p‖ ^ 2 = 1",
+    "statement_sha256": "42d5e8116322204eafee6c183d37660e0301841af4ad8827d9b0b1bda919ac17"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.qutritMixedMat_isHermitian": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/PureBoundsAndCounterexamples.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.PureBoundsAndCounterexamples",
+    "note": "theorem qutritMixedMat_isHermitian : QatlibQuantumInformation.Papers.TwoQuditGD24.qutritMixedMat.IsHermitian",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem qutritMixedMat_isHermitian : QatlibQuantumInformation.Papers.TwoQuditGD24.qutritMixedMat.IsHermitian",
+    "statement_sha256": "501dddd44441f91d646dd95e40656195de6acf55f561f51e9cb7f6418e93587d"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.qutritMixedMat_posSemidef": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/PureBoundsAndCounterexamples.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.PureBoundsAndCounterexamples",
+    "note": "theorem qutritMixedMat_posSemidef : QatlibQuantumInformation.Papers.TwoQuditGD24.qutritMixedMat.PosSemidef",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem qutritMixedMat_posSemidef : QatlibQuantumInformation.Papers.TwoQuditGD24.qutritMixedMat.PosSemidef",
+    "statement_sha256": "5072cf64b44443d99149292ba4d798c003eb395590771d25a3f5ca2ee03b86b0"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.repair_s001_theorem2_stronger_purity_bound": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/PureBoundsAndCounterexamples.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.PureBoundsAndCounterexamples",
+    "note": "**Supplemental `s001` (Strictly Stronger Universal Purity Bound for Theorem 2)**:\nFor EVERY two-qudit state `ρ` (pure or mixed) on `H_{d₁} ⊗ H_{d₂}` (`d₁, d₂ ≥ 2`),\nmeasuring `H_{d₂}` in an eigenbasis of `ρ₂` yields\n`geomDiscord ρ ≤ 1 - Tr(ρ₂²) = ((d₂ - 1)/d₂)(1 - ‖r₂‖²)`.\nThis directly strengthens Theorem 2 Eq. (70) (`1 - ‖r₂‖²/(d₂ + 1)`) for every mixed state with\n`r₂ ≠ 0`, and avoids both false Theorem 1 Eq. (46) and the invalid mixed-state Eq. (20)\nsubstitution in the paper's proof.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [],
+        "paper_id": "TwoQuditGD24",
+        "supplemental": "s001"
+      }
+    ],
+    "statement": "theorem repair_s001_theorem2_stronger_purity_bound : ∀ {d₁ d₂ : ℕ} (hd₁ : 2 ≤ d₁),\n  2 ≤ d₂ →\n    ∀ (B₂ : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d₂) (ρ : MState (Fin d₁ × Fin d₂)),\n      have this := ⋯;\n      QatlibQuantumInformation.Papers.TwoQuditGD24.geomDiscord ρ ≤ 1 - (ρ.traceLeft.m * ρ.traceLeft.m).trace.re ∧\n        QatlibQuantumInformation.Papers.TwoQuditGD24.geomDiscord ρ ≤\n          (↑d₂ - 1) / ↑d₂ * (1 - ∑ j, QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec2 B₂ ρ j ^ 2)",
+    "statement_sha256": "c76ba09e96057de776473725fc0c914f3f806769e5ed0a3f51c466e2292886ab"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.sorted_eigs_eq_of_eq_diagonal": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/PureBoundsAndCounterexamples.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.PureBoundsAndCounterexamples",
+    "note": "Wrapper for `sorted_eigs_of_diagonal` when `M = Matrix.diagonal d`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003",
+          "c006",
+          "c008"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem sorted_eigs_eq_of_eq_diagonal : ∀ {n : ℕ} {M : Matrix (Fin n) (Fin n) ℝ} {d : Fin n → ℝ} (hM : M.IsHermitian),\n  M = Matrix.diagonal d →\n    ∀ (σ τ : Fin n ≃ Fin n),\n      (Antitone fun i => hM.eigenvalues (σ i)) →\n        (Antitone fun i => d (τ i)) → ∀ (i : Fin n), hM.eigenvalues (σ i) = d (τ i)",
+    "statement_sha256": "34687b9c9bf3e658cb9c82cf96b92bce6f96a7d6f25d5bc8c87a4ca22b180add"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.sorted_eigs_of_diagonal": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/PureBoundsAndCounterexamples.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.PureBoundsAndCounterexamples",
+    "note": "Helper: eigenvalues of a real diagonal matrix `Matrix.diagonal d` are a permutation of `d`,\nso the sorted eigenvalues coincide pointwise with the sorted values of `d`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003",
+          "c006",
+          "c008"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem sorted_eigs_of_diagonal : ∀ {n : ℕ} (d : Fin n → ℝ) (hH : (Matrix.diagonal d).IsHermitian) (σ τ : Fin n ≃ Fin n),\n  (Antitone fun i => hH.eigenvalues (σ i)) → (Antitone fun i => d (τ i)) → ∀ (i : Fin n), hH.eigenvalues (σ i) = d (τ i)",
+    "statement_sha256": "93ecce49f599803118f3e9dc26e37e939fb8b05d43fec31cf54d8e3aed07512b"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.sum_diagBlock_trace": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem sum_diagBlock_trace : ∀ {d₁ d₂ : ℕ} (ρ : MState (Fin d₁ × Fin d₂)) (U : ↥𝐔[Fin d₂]),\n  ∑ k, (QatlibQuantumInformation.Papers.TwoQuditGD24.diagBlock ρ U k).trace.re = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem sum_diagBlock_trace : ∀ {d₁ d₂ : ℕ} (ρ : MState (Fin d₁ × Fin d₂)) (U : ↥𝐔[Fin d₂]),\n  ∑ k, (QatlibQuantumInformation.Papers.TwoQuditGD24.diagBlock ρ U k).trace.re = 1",
+    "statement_sha256": "ba9ca000d9bf187a4bee55d1a22f7e86489ae20071056cd9e325fb58acdeb5c0"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.theorem1_exact_qubit": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "**Theorem 1 exactness for qubit subsystem (`d₂ = 2`, Dakić–Vedral–Brukner 2010 /\nRana–Parashar 2012)**:\nWhen `d₂ = 2`, every rank-1 projection `|v⟩⟨v|` on `ℝ³` IS realized by `blochSimplexProj`\nof a qubit unitary `U ∈ U(2)` (eigenvectors of `v · σ`), so Theorem 1 Eq. (46) holds\nEXACTLY: `geomDiscord ρ = η₁ + η₂`!",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem theorem1_exact_qubit : ∀ {d₁ : ℕ},\n  2 ≤ d₁ →\n    ∀ (B₁ : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d₁) (ρ : MState (Fin d₁ × Fin 2))\n      (σ : Fin 3 ≃ Fin 3),\n      (Antitone fun i => ⋯.eigenvalues (σ i)) →\n        QatlibQuantumInformation.Papers.TwoQuditGD24.geomDiscord ρ = ⋯.eigenvalues (σ 1) + ⋯.eigenvalues (σ 2)",
+    "statement_sha256": "71c6ebcf767564ef1918bc755c081d6110448d821567ddb38a22b90ee09f524b"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.theorem1_lower_bound": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "**Theorem 1 valid lower bound (Sec. 3, Eq. (48), Rana–Parashar 2012)**:\nFor EVERY two-qudit state `ρ` on `H_{d₁} ⊗ H_{d₂}` (`d₁, d₂ ≥ 2`), with sorted eigenvalues\n`η_0 ≥ η_1 ≥ ... ≥ η_{d₂² - 2}` of `G(ρ)`,\n`∑_{i ≥ d₂ - 1} η_i ≤ geomDiscord ρ`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem theorem1_lower_bound : ∀ {d₁ d₂ : ℕ},\n  2 ≤ d₁ →\n    2 ≤ d₂ →\n      ∀ (B₁ : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d₁)\n        (B₂ : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d₂) (ρ : MState (Fin d₁ × Fin d₂))\n        (σ : Fin (d₂ ^ 2 - 1) ≃ Fin (d₂ ^ 2 - 1)),\n        (Antitone fun i => ⋯.eigenvalues (σ i)) →\n          (∑ i, if d₂ - 1 ≤ ↑i then ⋯.eigenvalues (σ i) else 0) ≤\n            QatlibQuantumInformation.Papers.TwoQuditGD24.geomDiscord ρ",
+    "statement_sha256": "71f62dc45eb9e75b4ee5ec7ffacac213eeede4999d0f9b4cf072782973946042"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.theorem2_upper_bounds": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/PureBoundsAndCounterexamples.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.PureBoundsAndCounterexamples",
+    "note": "**Theorem 2 (Sec. 4, Eqs. (70)–(71), p. 15 — Independent Rigorous Proof)**:\nFor EVERY two-qudit state `ρ` (pure or mixed) on `H_{d₁} ⊗ H_{d₂}` (`d₁, d₂ ≥ 2`),\n`geomDiscord ρ ≤ ((d₂ - 1)/d₂)(1 - ‖r₂‖²/(d₂ + 1)) ≤ (d₂ - 1)/d₂`,\ndirectly implied by the strictly stronger universal purity bound `s001`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem theorem2_upper_bounds : ∀ {d₁ d₂ : ℕ} (hd₁ : 2 ≤ d₁),\n  2 ≤ d₂ →\n    ∀ (B₂ : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d₂) (ρ : MState (Fin d₁ × Fin d₂)),\n      have this := ⋯;\n      QatlibQuantumInformation.Papers.TwoQuditGD24.geomDiscord ρ ≤\n          (↑d₂ - 1) / ↑d₂ * (1 - (∑ j, QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec2 B₂ ρ j ^ 2) / (↑d₂ + 1)) ∧\n        (↑d₂ - 1) / ↑d₂ * (1 - (∑ j, QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec2 B₂ ρ j ^ 2) / (↑d₂ + 1)) ≤\n          (↑d₂ - 1) / ↑d₂",
+    "statement_sha256": "b7ac865a72b3ad6d367ea483d47638490840436303bd2469f64f2cc0b40d2c9d"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.theorem3_valid_bounds": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/PureBoundsAndCounterexamples.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.PureBoundsAndCounterexamples",
+    "note": "**Theorem 3 valid parts (Sec. 4, Eqs. (76), (80)–(81), pp. 16–17)**:\nFor EVERY two-qudit state `ρ` on `H_{d₁} ⊗ H_{d₂}` (`d₁, d₂ ≥ 2`), with sorted eigenvalues\n`λ_0 ≥ λ_1 ≥ ...` of `T_ρᵀ T_ρ`:\n1. Valid lower bound Eq. (76): `(1/4) Tr(Tᵀ T) - (1/4) ∑_{i < d₂ - 1} λ_i ≤ geomDiscord ρ`;\n2. Valid first upper bound Eq. (76): `geomDiscord ρ ≤ (1/4) Tr(Tᵀ T)`;\n3. Valid Eq. (81) upper bound: `geomDiscord ρ ≤ J₁ = (d₁ d₂ - 1)/(d₁ d₂) - ((d₁ - 1)/(d₁ d₂)) ‖r₁‖² - ((d₂ - 1)/(d₁ d₂)) ‖r₂‖²`.\n(The second upper bound of Eq. (76) and `J₂` Eq. (82) are false and refuted in `erratum_e003`.)",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem theorem3_valid_bounds : ∀ {d₁ d₂ : ℕ} (hd₁ : 2 ≤ d₁),\n  2 ≤ d₂ →\n    ∀ (B₁ : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d₁)\n      (B₂ : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d₂) (ρ : MState (Fin d₁ × Fin d₂))\n      (σ : Fin (d₂ ^ 2 - 1) ≃ Fin (d₂ ^ 2 - 1))\n      (hTT_herm :\n        ((QatlibQuantumInformation.Papers.TwoQuditGD24.corrMat B₁ B₂ ρ).transpose *\n            QatlibQuantumInformation.Papers.TwoQuditGD24.corrMat B₁ B₂ ρ).IsHermitian),\n      (Antitone fun i => hTT_herm.eigenvalues (σ i)) →\n        have this := ⋯;\n        (1 / 4 *\n                ((QatlibQuantumInformation.Papers.TwoQuditGD24.corrMat B₁ B₂ ρ).transpose *\n                    QatlibQuantumInformation.Papers.TwoQuditGD24.corrMat B₁ B₂ ρ).trace -\n              1 / 4 * ∑ i, if ↑i < d₂ - 1 then hTT_herm.eigenvalues (σ i) else 0) ≤\n            QatlibQuantumInformation.Papers.TwoQuditGD24.geomDiscord ρ ∧\n          QatlibQuantumInformation.Papers.TwoQuditGD24.geomDiscord ρ ≤\n              1 / 4 *\n                ((QatlibQuantumInformation.Papers.TwoQuditGD24.corrMat B₁ B₂ ρ).transpose *\n                    QatlibQuantumInformation.Papers.TwoQuditGD24.corrMat B₁ B₂ ρ).trace ∧\n            QatlibQuantumInformation.Papers.TwoQuditGD24.geomDiscord ρ ≤\n              (↑d₁ * ↑d₂ - 1) / (↑d₁ * ↑d₂) -\n                  (↑d₁ - 1) / (↑d₁ * ↑d₂) * ∑ i, QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec1 B₁ ρ i ^ 2 -\n                (↑d₂ - 1) / (↑d₁ * ↑d₂) * ∑ j, QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec2 B₂ ρ j ^ 2",
+    "statement_sha256": "12afe58bf744e2f60734e7ed748bc2d5cadb807c2a6a261010ce11f55d135f7b"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.traceLeft_m_apply": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem traceLeft_m_apply : ∀ {d₁ d₂ : ℕ} (ρ : MState (Fin d₁ × Fin d₂)) (j₁ j₂ : Fin d₂), ρ.traceLeft.m j₁ j₂ = ∑ i, ρ.m (i, j₁) (i, j₂)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem traceLeft_m_apply : ∀ {d₁ d₂ : ℕ} (ρ : MState (Fin d₁ × Fin d₂)) (j₁ j₂ : Fin d₂), ρ.traceLeft.m j₁ j₂ = ∑ i, ρ.m (i, j₁) (i, j₂)",
+    "statement_sha256": "f069f801250526e0f4da0de83b89c84d9f545a1ee1b585e862adce7f1f734020"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.traceRight_m_apply": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem traceRight_m_apply : ∀ {d₁ d₂ : ℕ} (ρ : MState (Fin d₁ × Fin d₂)) (i₁ i₂ : Fin d₁), ρ.traceRight.m i₁ i₂ = ∑ j, ρ.m (i₁, j) (i₂, j)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem traceRight_m_apply : ∀ {d₁ d₂ : ℕ} (ρ : MState (Fin d₁ × Fin d₂)) (i₁ i₂ : Fin d₁), ρ.traceRight.m i₁ i₂ = ∑ j, ρ.m (i₁, j) (i₂, j)",
+    "statement_sha256": "d31b71048a86b9fe56ea1d7584210ec5c4d3eb8aadb0348167b73b222c45c5c8"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.trace_conjTranspose_mul_self_eq_ofReal": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem trace_conjTranspose_mul_self_eq_ofReal : ∀ {ι : Type u_1} [inst : Fintype ι] (A : Matrix ι ι ℂ),\n  (A.conjTranspose * A).trace = ↑(QatlibQuantumInformation.Papers.TwoQuditGD24.hsNormSq A)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem trace_conjTranspose_mul_self_eq_ofReal : ∀ {ι : Type u_1} [inst : Fintype ι] (A : Matrix ι ι ℂ),\n  (A.conjTranspose * A).trace = ↑(QatlibQuantumInformation.Papers.TwoQuditGD24.hsNormSq A)",
+    "statement_sha256": "7092e0985f528e9f661aa55a6b4e683be7bde2995d85e3176d4d985b55b926c1"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.trace_mul_eq_bloch_dot": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "Exact Hilbert–Schmidt inner product of two qudit states in terms of their Bloch vectors:\n`Re Tr(ρ ρ') = 1/d + ((d - 1)/d) (r · r')`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem trace_mul_eq_bloch_dot : ∀ {d : ℕ},\n  2 ≤ d →\n    ∀ (B : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d) (ρ ρ' : MState (Fin d)),\n      (ρ.m * ρ'.m).trace.re =\n        1 / ↑d +\n          (↑d - 1) / ↑d *\n            ∑ j,\n              QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec B ρ j *\n                QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec B ρ' j",
+    "statement_sha256": "0eedaf9892812b8626f83010aee1cd003df696d099c3d839b5cc3f61292471ec"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.trace_mul_hermitian_im_zero": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem trace_mul_hermitian_im_zero : ∀ {ι : Type u_1} [inst : Fintype ι] (A B : Matrix ι ι ℂ), A.IsHermitian → B.IsHermitian → (A * B).trace.im = 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem trace_mul_hermitian_im_zero : ∀ {ι : Type u_1} [inst : Fintype ι] (A B : Matrix ι ι ℂ), A.IsHermitian → B.IsHermitian → (A * B).trace.im = 0",
+    "statement_sha256": "2f92ddebad6afb2a189acba81a2a92cbbaf2d59c1e2289c80f7c8792b05924db"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.trace_mul_kron_one_right": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem trace_mul_kron_one_right : ∀ {d₁ d₂ : ℕ} (ρ : MState (Fin d₁ × Fin d₂)) (A : Matrix (Fin d₁) (Fin d₁) ℂ),\n  (ρ.m * Matrix.kroneckerMap (fun x1 x2 => x1 * x2) A 1).trace = (ρ.traceRight.m * A).trace",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem trace_mul_kron_one_right : ∀ {d₁ d₂ : ℕ} (ρ : MState (Fin d₁ × Fin d₂)) (A : Matrix (Fin d₁) (Fin d₁) ℂ),\n  (ρ.m * Matrix.kroneckerMap (fun x1 x2 => x1 * x2) A 1).trace = (ρ.traceRight.m * A).trace",
+    "statement_sha256": "c85db1f278910286825ef121a809c1dab98fddf9a1d7729b503fafa424d5718b"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.trace_mul_one_kron_left": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem trace_mul_one_kron_left : ∀ {d₁ d₂ : ℕ} (ρ : MState (Fin d₁ × Fin d₂)) (B : Matrix (Fin d₂) (Fin d₂) ℂ),\n  (ρ.m * Matrix.kroneckerMap (fun x1 x2 => x1 * x2) 1 B).trace = (ρ.traceLeft.m * B).trace",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem trace_mul_one_kron_left : ∀ {d₁ d₂ : ℕ} (ρ : MState (Fin d₁ × Fin d₂)) (B : Matrix (Fin d₂) (Fin d₂) ℂ),\n  (ρ.m * Matrix.kroneckerMap (fun x1 x2 => x1 * x2) 1 B).trace = (ρ.traceLeft.m * B).trace",
+    "statement_sha256": "e775731e064d00ab1d70bcc896ed3948542bf843721a7689b0eaf0172de82b9a"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.trace_mul_proj_le_sum_top_eigs": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "**Ky Fan trace-projection inequality**:\nFor any real symmetric matrix `A` on `Fin n` whose eigenvalues are sorted in nonincreasing\norder via an equivalence `σ : Fin n ≃ Fin n` (`i ≤ j → η (σ j) ≤ η (σ i)`), and any real\nsymmetric orthogonal projection `P` (`Pᵀ = P`, `P² = P`) of trace `r` (`r ≤ n`),\n`Tr(A * P) ≤ ∑_{k < r} η (σ k)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003",
+          "c006",
+          "c008"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem trace_mul_proj_le_sum_top_eigs : ∀ {n : ℕ} (A P : Matrix (Fin n) (Fin n) ℝ) (hA : A.IsHermitian),\n  P.IsHermitian →\n    P * P = P →\n      ∀ r ≤ n,\n        P.trace = ↑r →\n          ∀ (σ : Fin n ≃ Fin n),\n            (Antitone fun i => hA.eigenvalues (σ i)) → (A * P).trace ≤ ∑ i, if ↑i < r then hA.eigenvalues (σ i) else 0",
+    "statement_sha256": "d47fa9832ee723dfc701534646088444e28889c714192b0408f0eb65d8246a40"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.twoQudit_equalDim_purity_bound": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "Equal-dimension purity bound Eq. (23): for `d₁ = d₂ = d ≥ 2`,\n`‖r₁‖² + ‖r₂‖² + (d² / (4 (d - 1))) Tr(Tᵀ T) ≤ d + 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem twoQudit_equalDim_purity_bound : ∀ {d : ℕ},\n  2 ≤ d →\n    ∀ (B₁ B₂ : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d) (ρ : MState (Fin d × Fin d)),\n      ∑ i, QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec1 B₁ ρ i ^ 2 +\n            ∑ j, QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec2 B₂ ρ j ^ 2 +\n          ↑d ^ 2 / (4 * (↑d - 1)) *\n            ((QatlibQuantumInformation.Papers.TwoQuditGD24.corrMat B₁ B₂ ρ).transpose *\n                QatlibQuantumInformation.Papers.TwoQuditGD24.corrMat B₁ B₂ ρ).trace ≤\n        ↑d + 1",
+    "statement_sha256": "955a03f99a78f9f76531f95d42c3aaf5bbe5e8f8aa8439cb67500f8305de0fef"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.twoQudit_pauli_expansion": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "Generalized Pauli representation of a two-qudit state (Eq. (14)):\n`ρ = (I₁ ⊗ I₂)/(d₁ d₂) + √((d₁-1)/(2 d₁)) (r₁ · Υ₁) ⊗ (I₂/d₂)\n     + √((d₂-1)/(2 d₂)) (I₁/d₁) ⊗ (r₂ · Υ₂) + (1/4) ∑_{i,j} T_{ij} Υ₁^{(i)} ⊗ Υ₂^{(j)}`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem twoQudit_pauli_expansion : ∀ {d₁ d₂ : ℕ},\n  2 ≤ d₁ →\n    2 ≤ d₂ →\n      ∀ (B₁ : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d₁)\n        (B₂ : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d₂) (ρ : MState (Fin d₁ × Fin d₂)),\n        ρ.m =\n          ↑(1 / (↑d₁ * ↑d₂)) • Matrix.kroneckerMap (fun x1 x2 => x1 * x2) 1 1 +\n                ∑ i,\n                  ↑(√((↑d₁ - 1) / (2 * ↑d₁)) / ↑d₂ * QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec1 B₁ ρ i) •\n                    Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (B₁.op i) 1 +\n              ∑ j,\n                ↑(√((↑d₂ - 1) / (2 * ↑d₂)) / ↑d₁ * QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec2 B₂ ρ j) •\n                  Matrix.kroneckerMap (fun x1 x2 => x1 * x2) 1 (B₂.op j) +\n            ∑ i,\n              ∑ j,\n                ↑(QatlibQuantumInformation.Papers.TwoQuditGD24.corrMat B₁ B₂ ρ i j / 4) •\n                  Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (B₁.op i) (B₂.op j)",
+    "statement_sha256": "a73978d668895ca4874ee2ac2857e6c45d78fd0458b58890e896af65beab7d72"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.twoQudit_purity_identities": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "Reduced-state purity identity (Eq. (18)) and joint purity identity / bound (Eqs. (21)–(22)):\n1. `Tr(ρ₁²) = 1/d₁ + ((d₁ - 1)/d₁) ‖r₁‖²` and `Tr(ρ₂²) = 1/d₂ + ((d₂ - 1)/d₂) ‖r₂‖²`;\n2. `Tr(ρ²) = 1/(d₁ d₂) + ((d₁ - 1)/(d₁ d₂)) ‖r₁‖² + ((d₂ - 1)/(d₁ d₂)) ‖r₂‖² + (1/4) Tr(Tᵀ T)`;\n3. `((d₁ - 1)/(d₁ d₂)) ‖r₁‖² + ((d₂ - 1)/(d₁ d₂)) ‖r₂‖² + (1/4) Tr(Tᵀ T) ≤ (d₁ d₂ - 1)/(d₁ d₂)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem twoQudit_purity_identities : ∀ {d₁ d₂ : ℕ},\n  2 ≤ d₁ →\n    2 ≤ d₂ →\n      ∀ (B₁ : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d₁)\n        (B₂ : QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis d₂) (ρ : MState (Fin d₁ × Fin d₂)),\n        (ρ.traceRight.m * ρ.traceRight.m).trace.re =\n            1 / ↑d₁ + (↑d₁ - 1) / ↑d₁ * ∑ i, QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec1 B₁ ρ i ^ 2 ∧\n          (ρ.traceLeft.m * ρ.traceLeft.m).trace.re =\n              1 / ↑d₂ + (↑d₂ - 1) / ↑d₂ * ∑ j, QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec2 B₂ ρ j ^ 2 ∧\n            QatlibQuantumInformation.Papers.TwoQuditGD24.hsNormSq ρ.m =\n                1 / (↑d₁ * ↑d₂) +\n                      (↑d₁ - 1) / (↑d₁ * ↑d₂) * ∑ i, QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec1 B₁ ρ i ^ 2 +\n                    (↑d₂ - 1) / (↑d₁ * ↑d₂) * ∑ j, QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec2 B₂ ρ j ^ 2 +\n                  1 / 4 *\n                    ((QatlibQuantumInformation.Papers.TwoQuditGD24.corrMat B₁ B₂ ρ).transpose *\n                        QatlibQuantumInformation.Papers.TwoQuditGD24.corrMat B₁ B₂ ρ).trace ∧\n              (↑d₁ - 1) / (↑d₁ * ↑d₂) * ∑ i, QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec1 B₁ ρ i ^ 2 +\n                    (↑d₂ - 1) / (↑d₁ * ↑d₂) * ∑ j, QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec2 B₂ ρ j ^ 2 +\n                  1 / 4 *\n                    ((QatlibQuantumInformation.Papers.TwoQuditGD24.corrMat B₁ B₂ ρ).transpose *\n                        QatlibQuantumInformation.Papers.TwoQuditGD24.corrMat B₁ B₂ ρ).trace ≤\n                (↑d₁ * ↑d₂ - 1) / (↑d₁ * ↑d₂)",
+    "statement_sha256": "985104d7aa89a134417c566db0909acdb4377d1c1dcde084e9d4ae91d8a3bb4c"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.unitaryCol_inner": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem unitaryCol_inner : ∀ {d : ℕ} (U : ↥𝐔[Fin d]) (k₁ k₂ : Fin d),\n  ∑ i,\n      star (QatlibQuantumInformation.Papers.TwoQuditGD24.unitaryCol U k₁ i) *\n        QatlibQuantumInformation.Papers.TwoQuditGD24.unitaryCol U k₂ i =\n    if k₁ = k₂ then 1 else 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem unitaryCol_inner : ∀ {d : ℕ} (U : ↥𝐔[Fin d]) (k₁ k₂ : Fin d),\n  ∑ i,\n      star (QatlibQuantumInformation.Papers.TwoQuditGD24.unitaryCol U k₁ i) *\n        QatlibQuantumInformation.Papers.TwoQuditGD24.unitaryCol U k₂ i =\n    if k₁ = k₂ then 1 else 0",
+    "statement_sha256": "485c183542969d7aa7d066aba8b919d641e2539c48271bc808343f3a0f80d7c3"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.unitaryCol_proj_mul": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem unitaryCol_proj_mul : ∀ {d : ℕ} (U : ↥𝐔[Fin d]) (k₁ k₂ : Fin d),\n  QatlibQuantumInformation.Papers.TwoQuditGD24.vecProj (QatlibQuantumInformation.Papers.TwoQuditGD24.unitaryCol U k₁) *\n      QatlibQuantumInformation.Papers.TwoQuditGD24.vecProj\n        (QatlibQuantumInformation.Papers.TwoQuditGD24.unitaryCol U k₂) =\n    if k₁ = k₂ then\n      QatlibQuantumInformation.Papers.TwoQuditGD24.vecProj\n        (QatlibQuantumInformation.Papers.TwoQuditGD24.unitaryCol U k₁)\n    else 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem unitaryCol_proj_mul : ∀ {d : ℕ} (U : ↥𝐔[Fin d]) (k₁ k₂ : Fin d),\n  QatlibQuantumInformation.Papers.TwoQuditGD24.vecProj (QatlibQuantumInformation.Papers.TwoQuditGD24.unitaryCol U k₁) *\n      QatlibQuantumInformation.Papers.TwoQuditGD24.vecProj\n        (QatlibQuantumInformation.Papers.TwoQuditGD24.unitaryCol U k₂) =\n    if k₁ = k₂ then\n      QatlibQuantumInformation.Papers.TwoQuditGD24.vecProj\n        (QatlibQuantumInformation.Papers.TwoQuditGD24.unitaryCol U k₁)\n    else 0",
+    "statement_sha256": "bfa63554cd5542cc6a4a61254652d0901592ff7bb19962a7e9f45f973b2de8cc"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.unitaryCol_proj_sum": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem unitaryCol_proj_sum : ∀ {d : ℕ} (U : ↥𝐔[Fin d]),\n  ∑ k,\n      QatlibQuantumInformation.Papers.TwoQuditGD24.vecProj\n        (QatlibQuantumInformation.Papers.TwoQuditGD24.unitaryCol U k) =\n    1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem unitaryCol_proj_sum : ∀ {d : ℕ} (U : ↥𝐔[Fin d]),\n  ∑ k,\n      QatlibQuantumInformation.Papers.TwoQuditGD24.vecProj\n        (QatlibQuantumInformation.Papers.TwoQuditGD24.unitaryCol U k) =\n    1",
+    "statement_sha256": "ff1990df5a9dccfec5e5ac5dd33712e3c05a36cd0c1bdaf990f53e483a455368"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.unitaryCol_proj_trace": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem unitaryCol_proj_trace : ∀ {d : ℕ} (U : ↥𝐔[Fin d]) (k : Fin d),\n  (QatlibQuantumInformation.Papers.TwoQuditGD24.vecProj\n        (QatlibQuantumInformation.Papers.TwoQuditGD24.unitaryCol U k)).trace =\n    1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem unitaryCol_proj_trace : ∀ {d : ℕ} (U : ↥𝐔[Fin d]) (k : Fin d),\n  (QatlibQuantumInformation.Papers.TwoQuditGD24.vecProj\n        (QatlibQuantumInformation.Papers.TwoQuditGD24.unitaryCol U k)).trace =\n    1",
+    "statement_sha256": "06f4509a66e9542aee5a261e22c1fb8e293f644403b2529dd63d885a42f3cf4f"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.unitary_conj_kron_vecProj": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "Block unitary identity: `(1 ⊗ Uᴴ) (A ⊗ |u_k⟩⟨u_k|) (1 ⊗ U) = A ⊗ E_{kk}`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem unitary_conj_kron_vecProj : ∀ {d₁ d₂ : ℕ} (U : ↥𝐔[Fin d₂]) (A : Matrix (Fin d₁) (Fin d₁) ℂ) (k : Fin d₂) (i₁ i₂ : Fin d₁) (m₁ m₂ : Fin d₂),\n  (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) 1 (↑U).conjTranspose *\n          Matrix.kroneckerMap (fun x1 x2 => x1 * x2) A\n            (QatlibQuantumInformation.Papers.TwoQuditGD24.vecProj\n              (QatlibQuantumInformation.Papers.TwoQuditGD24.unitaryCol U k)) *\n        Matrix.kroneckerMap (fun x1 x2 => x1 * x2) 1 ↑U)\n      (i₁, m₁) (i₂, m₂) =\n    if m₁ = k ∧ m₂ = k then A i₁ i₂ else 0",
+    "statement_sha256": "8ba90af38c90601f1931f5bc3e5873dee0c46cf5ae7e3e32a1e0dcd060837029"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.vecProj_isHermitian": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem vecProj_isHermitian : ∀ {ι : Type u_1} (v : ι → ℂ), (QatlibQuantumInformation.Papers.TwoQuditGD24.vecProj v).IsHermitian",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem vecProj_isHermitian : ∀ {ι : Type u_1} (v : ι → ℂ), (QatlibQuantumInformation.Papers.TwoQuditGD24.vecProj v).IsHermitian",
+    "statement_sha256": "6d33c94d26acd710563600eb9fa918f033c35bc79fe063182bc31d6936345228"
+  },
+  "QatlibQuantumInformation.Papers.TwoQuditGD24.vecProj_posSemidef": {
+    "file": "QatlibQuantumInformation/Papers/TwoQuditGD24/BlochGeometricDiscord.lean",
+    "module": "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+    "note": "theorem vecProj_posSemidef : ∀ {ι : Type u_1} [Fintype ι] (v : ι → ℂ), (QatlibQuantumInformation.Papers.TwoQuditGD24.vecProj v).PosSemidef",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c001"
+        ],
+        "paper_id": "TwoQuditGD24"
+      }
+    ],
+    "statement": "theorem vecProj_posSemidef : ∀ {ι : Type u_1} [Fintype ι] (v : ι → ℂ), (QatlibQuantumInformation.Papers.TwoQuditGD24.vecProj v).PosSemidef",
+    "statement_sha256": "ee1c9d8d40cc77d99eb456043ebdfcc42319d7d90454b08d9714119fca881442"
+  },
   "QatlibQuantumInformation.Papers.UnifiedUR18.bessel_gramMat_sub_sum_posSemidef": {
     "file": "QatlibQuantumInformation/Papers/UnifiedUR18/UnifiedUncertainty.lean",
     "module": "QatlibQuantumInformation.Papers.UnifiedUR18.UnifiedUncertainty",

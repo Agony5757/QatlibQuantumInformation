@@ -1335,6 +1335,22 @@
           "rating_source": "paper_record"
         }
       ]
+    },
+    {
+      "id": "arxiv:2403.09342",
+      "aliases": [
+        "doi:10.1103/physreva.110.032410"
+      ],
+      "source_version": "2403.09342v4",
+      "source_sha256": "0976034206190fc306072613ce680982dae986c717ecc2783fde3e4f806a49e3",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/TwoQuditGD24.json",
+          "lean_commit": "0b8a4724c67d9ad08f4707467e8e6cdb9a943cd2",
+          "rating_source": "paper_record"
+        }
+      ]
     }
   ]
 }

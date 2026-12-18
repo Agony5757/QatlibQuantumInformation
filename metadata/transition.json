@@ -1,6 +1,6 @@
 {
-  "base_metadata_commit": "4c2566a1bb17183e080695c47fdd9aab1dc9808b",
-  "candidate_library_commit": "ed87cb344bb019d55b21735b2669e2b70a5800e7",
+  "base_metadata_commit": "92522a486c0277f4110f566f22f76afa6d33b911",
+  "candidate_library_commit": "0b8a4724c67d9ad08f4707467e8e6cdb9a943cd2",
   "retained_papers": {
     "AccelMultiEUR20": "25b7f3846f0a2423a4646997ac1c50814bb5d38025159eeb0cd8f0cb8e5dac4b",
     "AllButOneEUR11": "b6f9da3b32eeae8fb54b1d1b44531fcee7bda08f69b2d02980c7d5835aa59e81",
@@ -47,6 +47,7 @@
     "NWernerQD22": "7dd267cd4dffcd1f73b05797d717075fa63b5e34bc2f41a5f7ce10ae4725cdec",
     "NetIncompat25": "a40c82cb1ec368098721c9cdcc30b36b0581b2ca904e513bde39276479fb6963",
     "NonMarkQD10": "e13a1f3e24e621b4cd51033aa0b1eba36128cb84402b004eddaacb70c44e7e83",
+    "NonXStateQD20": "396426a4397b0897d778d65b15131f7d193bc9623367cb189933bb2a5ec60cab",
     "NonclassUR22": "7a440e638f0e40f5f793164464ada9197a460ebafc4904900f7752efaa4980cb",
     "NumPhaseSpin23": "eff2717c079a3f818796c7a122776c00dffbbbe91bc612bffe6c7bec4410b388",
     "NumRadiusUR16": "b5f65b1a7160eb01791a66b202cc8a58047b30367da60a4f04f61f39ae862d62",

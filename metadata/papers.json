@@ -1708,6 +1708,25 @@
     "title": "Trivializing Entropic Uncertainty Relations via Quantum Walks",
     "year": "2023"
   },
+  "TwoQuditGD24": {
+    "arxiv_id": "2403.09342",
+    "authors": [
+      "Elena R. Loubenets",
+      "Louis Hanotel"
+    ],
+    "cited_by": [],
+    "claims": 8,
+    "doi": "10.1103/physreva.110.032410",
+    "file": "metadata/papers/TwoQuditGD24.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord",
+      "QatlibQuantumInformation.Papers.TwoQuditGD24.PureBoundsAndCounterexamples"
+    ],
+    "supplemental_results": 1,
+    "theorems": 92,
+    "title": "Geometric quantum discord of an arbitrary two-qudit state: the exact value and general upper bounds",
+    "year": "2024"
+  },
   "UnifiedUR18": {
     "arxiv_id": "1803.08720",
     "authors": [

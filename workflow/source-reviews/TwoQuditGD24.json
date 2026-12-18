@@ -1,0 +1,269 @@
+{
+  "paper_id": "TwoQuditGD24",
+  "source_sha256": "0976034206190fc306072613ce680982dae986c717ecc2783fde3e4f806a49e3",
+  "library_commit": "0b8a4724c67d9ad08f4707467e8e6cdb9a943cd2",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "Generalized Pauli/Bloch formalism, single- and two-qudit purity identities Eqs. (2)-(23), and Proposition 1 simplex characterization": [
+        "c001"
+      ],
+      "Geometric quantum discord D_g(rho), Pythagorean projection reduction, Lemma 1 rank-(d_2-1) projection, and Proposition 2 exact variational formula": [
+        "c002"
+      ],
+      "Theorem 1 spectral claim Eqs. (46)-(48) (valid lower bound & d_2 = 2 exactness proved; d_2 >= 3 equality refuted by e001)": [
+        "c003"
+      ],
+      "Corollary 1 exact pure-state geometric discord, concurrence, Qatlib negativity bound, and maximally entangled value Eqs. (59)-(60) (independently proved; e004 proof gap witnessed)": [
+        "c004"
+      ],
+      "Theorem 2 general upper bounds Eqs. (70)-(71) (independently proved; e004 proof gap witnessed; strictly stronger universal purity bound in s001)": [
+        "c005"
+      ],
+      "Theorem 3 correlation-matrix bounds Eqs. (76)-(82) (valid LB, 1st UB, J_1 proved; 2nd UB & J_2 refuted by e003)": [
+        "c006"
+      ],
+      "Proposition 3 separable-state bound D_g(rho_sep) <= ((d-1)/d)^2 on Qatlib IsSeparable and pure separable G Eqs. (83)-(87)": [
+        "c007"
+      ],
+      "Appendix A Proposition 4 projection-maximization claim Eqs. (A3)-(A4) (valid Ky Fan UB proved; equality refuted by e002)": [
+        "c008"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "Constructed arbitrary orthonormal traceless Hermitian bases TracelessHermBasis d, proved completeness, single-qudit Bloch expansion Eq. (3), inner product Eq. (5), ball norm Eq. (6), lower bound Eq. (10), Proposition 1 simplex Eqs. (11)-(13)/(37)-(38), two-qudit Pauli expansion Eq. (14), and all purity identities Eqs. (18)-(23). No source defect found.",
+        "errata": []
+      },
+      "c002": {
+        "test": "Formalized IsQuantumClassical (Eq. (34)) and geomDiscord (Eq. (1)) on Qatlib MState (Fin d_1 x Fin d_2), proved the exact Hilbert-Schmidt Pythagorean theorem, equivalence with rank-one projective measurements Eq. (36), Lemma 1 orthogonal rank-(d_2-1) simplex projection Pi_{Omega(U)} Eqs. (44)/(A1)-(A2), and Proposition 2 exact variational formula D_g(rho) = Tr(G) - sup_U Tr(G Pi_U) Eq. (43). No source defect found.",
+        "errata": []
+      },
+      "c003": {
+        "test": "Proved the valid lower bound Eq. (48) (theorem1_lower_bound) for all d_1, d_2 >= 2 and exactness for d_2 = 2 (theorem1_exact_qubit) via explicit Pauli basis. Visually verified pp. 9-11 Eqs. (46)-(48) (page-09..11.png) and formally refuted Theorem 1 Eq. (46) for d_2 = 3 (e001) on BOTH pure qutritBellState (1/3 < 1/2) and mixed qutritMixedCounterexample (0 < 1/81).",
+        "errata": [
+          "e001"
+        ]
+      },
+      "c004": {
+        "test": "Bypassed false Theorem 1 Eq. (46) and proved Corollary 1 Eqs. (59)-(60) unconditionally in full by direct eigenbasis maximization of sum_k |(U^dagger rho_2 U)_{kk}|^2, proved exact pure-state negativity N(rho_psi) = ((sum_k sqrt(mu_k))^2 - 1)/2 directly on Qatlib negativity via (PartialTranspose rho_psi)^2 = rho_1 x rho_2^T and PSD square-root uniqueness, and proved D_g = (1/2) C^2 <= 2 N^2 (equality for d_2 = 2) and (d-1)/d for maximally entangled states. Visually verified p. 14 Eq. (66) (page-14.png) and witnessed the proof gap e004.",
+        "errata": [
+          "e004"
+        ]
+      },
+      "c005": {
+        "test": "Bypassed both false Theorem 1 Eq. (46) and the invalid mixed-state Eq. (20) substitution by proving the strictly stronger universal purity bound D_g(rho) <= 1 - Tr(rho_2^2) = ((d_2-1)/d_2)(1 - ||r_2||^2) (s001) via Cauchy-Schwarz on the spectral square root rho = R^dagger R, which immediately implies Theorem 2 Eqs. (70)-(71) unconditionally for all pure and mixed states. Visually verified p. 15 Eq. (75) (page-15.png) and witnessed the proof gap e004.",
+        "errata": [
+          "e004"
+        ]
+      },
+      "c006": {
+        "test": "Proved all valid parts of Theorem 3 unconditionally in theorem3_valid_bounds: lower bound Eq. (76), first upper bound (1/4) Tr(T^T T), and Eq. (81) J_1. Visually verified pp. 16-17 Eqs. (76)-(82) (page-16.png, page-17.png) and formally refuted BOTH Eq. (76)'s second upper bound and Eq. (82)'s J_2 (e003) on qutritBellState (both give 1/3 < 1/2 = D_g).",
+        "errata": [
+          "e003"
+        ]
+      },
+      "c007": {
+        "test": "Proved Proposition 3 Eqs. (27), (83)-(85) directly on Qatlib's canonical IsSeparable via Cauchy-Schwarz and Bloch ball norm bounds on arbitrary finite PSD separable decompositions, yielding (1/4) Tr(T^T T) <= ((d-1)/d)^2 and D_g(rho) <= ((d-1)/d)^2, plus exact pure separable G(rho) and zero discord Eqs. (86)-(87). No source defect found.",
+        "errata": []
+      },
+      "c008": {
+        "test": "Proved the valid Ky Fan projection upper bound Tr(A P) <= sum_{i < r} zeta_i (trace_mul_proj_le_sum_top_eigs). Visually verified p. 20 Proposition 4 Eqs. (A3)-(A4) (page-20.png) and formally refuted the claimed equality for d = 3 (e002) on A = diag(1, 1, 0, ..., 0) (sup_U Tr(A Pi_U) = 1 != 2 = zeta_1 + zeta_2).",
+        "errata": [
+          "e002"
+        ]
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "Formalization of Loubenets & Hanotel (Phys. Rev. A 110, 032410 (2024), arXiv:2403.09342v4) on Qatlib MState, IsSeparable, and negativity: generalized Bloch formalism & Proposition 1 (c001), geometric discord variational framework, Lemma 1 & Proposition 2 (c002), independent full proofs of Corollary 1 (c004), Theorem 2 (c005, plus stronger universal bound s001), and Proposition 3 (c007), all valid parts of Theorem 1 (c003), Theorem 3 (c006), and Appendix A Proposition 4 (c008), plus formal Lean refutations of all four confirmed published-PRA errata (e001-e004).",
+      "boundary": "All five true claims (c001, c002, c004, c005, c007) are proved unconditionally in full (with c004 and c005 proved independently of the paper's flawed proof steps documented in proof-gap erratum e004, and the strictly stronger universal purity bound delivered separately as s001). The remaining three claims (c003 Theorem 1, c006 Theorem 3, and auxiliary Appendix A c008 Proposition 4) contain confirmed counterexamples (e001, e003, e002) refuting their false d_2 >= 3 equalities/upper bounds, so their extents are capped below full (substantial for c003 and c006; restricted for auxiliary c008) while every valid inequality and the d_2 = 2 exact case are proved unconditionally.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.TwoQuditGD24.TracelessHermBasis.basis_complete": {
+              "coverage": "full",
+              "note": "Completeness of an orthonormal traceless Hermitian basis {I_d, Upsilon_i} for all d x d complex matrices."
+            },
+            "QatlibQuantumInformation.Papers.TwoQuditGD24.bloch_expansion": {
+              "coverage": "full",
+              "note": "Exact single-qudit generalized Bloch expansion rho = (1/d) I_d + sqrt((d-1)/(2d)) sum_i r_i Upsilon_i (Eq. (3))."
+            },
+            "QatlibQuantumInformation.Papers.TwoQuditGD24.trace_mul_eq_bloch_dot": {
+              "coverage": "full",
+              "note": "Exact Hilbert-Schmidt inner product Tr(rho sigma) = 1/d + ((d-1)/d) (r_rho . r_sigma) (Eq. (5))."
+            },
+            "QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec_normSq_eq": {
+              "coverage": "full",
+              "note": "Exact Bloch norm identity ||r||^2 = (d/(d-1))(Tr(rho^2) - 1/d) and ball bound ||r||^2 <= 1 (Eq. (6))."
+            },
+            "QatlibQuantumInformation.Papers.TwoQuditGD24.blochVec_dot_ge": {
+              "coverage": "full",
+              "note": "Exact Bloch inner-product lower bound r_rho . r_sigma >= -1/(d-1) from PSD positivity (Eq. (10))."
+            },
+            "QatlibQuantumInformation.Papers.TwoQuditGD24.proposition1_basis_simplex": {
+              "coverage": "full",
+              "note": "Proposition 1 (Eqs. (11)-(13), (37)-(38)): orthonormal pure-state basis Bloch vectors form a regular (d-1)-simplex."
+            },
+            "QatlibQuantumInformation.Papers.TwoQuditGD24.twoQudit_pauli_expansion": {
+              "coverage": "full",
+              "note": "Exact two-qudit generalized Pauli/Bloch decomposition Eq. (14) in terms of r_1, r_2, and T_rho."
+            },
+            "QatlibQuantumInformation.Papers.TwoQuditGD24.twoQudit_purity_identities": {
+              "coverage": "full",
+              "note": "Exact two-qudit reduced-state and global purity identities Eqs. (18), (21), and purity bound Eq. (22)."
+            },
+            "QatlibQuantumInformation.Papers.TwoQuditGD24.twoQudit_equalDim_purity_bound": {
+              "coverage": "full",
+              "note": "Equal-dimension two-qudit purity bound Eq. (23) for d_1 = d_2 = d."
+            },
+            "QatlibQuantumInformation.Papers.TwoQuditGD24.pureState_reduced_purity_eq": {
+              "coverage": "full",
+              "note": "Eq. (20): equal reduced-state purities Tr(rho_1^2) = Tr(rho_2^2) and Bloch norm identity for all pure bipartite states."
+            }
+          }
+        },
+        "c002": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.TwoQuditGD24.hsNormSq_sub_qc_pythagorean": {
+              "coverage": "full",
+              "note": "Exact Hilbert-Schmidt Pythagorean theorem ||rho - chi||_2^2 = ||rho - Phi_U(rho)||_2^2 + ||Phi_U(rho) - chi||_2^2."
+            },
+            "QatlibQuantumInformation.Papers.TwoQuditGD24.hsNormSq_projMeasure_eq_offDiag": {
+              "coverage": "full",
+              "note": "Exact off-diagonal block decomposition ||rho - Phi_U(rho)||_2^2 = ||rho||_2^2 - sum_k ||rho_k||_2^2."
+            },
+            "QatlibQuantumInformation.Papers.TwoQuditGD24.geomDiscord_nonneg": {
+              "coverage": "full",
+              "note": "Nonnegativity D_g(rho) >= 0 of geometric quantum discord (Eq. (1))."
+            },
+            "QatlibQuantumInformation.Papers.TwoQuditGD24.geomDiscord_eq_zero_of_isQC": {
+              "coverage": "full",
+              "note": "Zero geometric discord D_g(rho) = 0 for every quantum-classical state (Eq. (34))."
+            },
+            "QatlibQuantumInformation.Papers.TwoQuditGD24.geomDiscord_eq_inf_projMeasure": {
+              "coverage": "full",
+              "note": "Exact projective-measurement equivalence D_g(rho) = inf_{U in U(d_2)} ||rho - Phi_U(rho)||_2^2 (Eq. (36))."
+            },
+            "QatlibQuantumInformation.Papers.TwoQuditGD24.lemma1_blochSimplexProj_isProj": {
+              "coverage": "full",
+              "note": "Lemma 1 (Eqs. (44), (A1)-(A2)): Pi_{Omega(U)} is a symmetric PSD orthogonal projection of rank d - 1 fixing every simplex vertex."
+            },
+            "QatlibQuantumInformation.Papers.TwoQuditGD24.gMat_trace": {
+              "coverage": "full",
+              "note": "Exact trace formula Tr(G(rho)) = ((d_2-1)/(d_1 d_2)) ||r_2||^2 + (1/4) Tr(T^T T) (Eq. (47))."
+            },
+            "QatlibQuantumInformation.Papers.TwoQuditGD24.projMeasure_dist_eq_gMat": {
+              "coverage": "full",
+              "note": "Exact Bloch-space distance identity ||rho - Phi_U(rho)||_2^2 = Tr(G(rho)) - Tr(G(rho) Pi_{Omega(U)}) (Eq. (42))."
+            },
+            "QatlibQuantumInformation.Papers.TwoQuditGD24.proposition2_exact_variational": {
+              "coverage": "full",
+              "note": "Proposition 2 (Eq. (43)): exact variational formula D_g(rho) = Tr(G(rho)) - sup_{U in U(d_2)} Tr(G(rho) Pi_{Omega(U)})."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "substantial",
+          "gap": "Theorem 1 Eq. (46)'s exact spectral equality is FALSE for d_2 >= 3 (confirmed counterexample e001, formally refuted on both pure qutritBellState 1/3 < 1/2 and mixed qutritMixedCounterexample 0 < 1/81); the valid general lower bound Eq. (48) for all d_1, d_2 >= 2 (theorem1_lower_bound) and exactness for d_2 = 2 (theorem1_exact_qubit) are proved unconditionally.",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.TwoQuditGD24.theorem1_lower_bound": {
+              "coverage": "partial_support",
+              "note": "Valid lower bound Eq. (48) of Theorem 1: sum_{i >= d_2 - 1} eta_i <= D_g(rho) for all d_1, d_2 >= 2."
+            },
+            "QatlibQuantumInformation.Papers.TwoQuditGD24.theorem1_exact_qubit": {
+              "coverage": "partial_support",
+              "note": "Exactness of Theorem 1 Eq. (46) for d_2 = 2 (qudit-qubit / two-qubit states): D_g(rho) = eta_1 + eta_2 = Tr(G) - eta_max."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.TwoQuditGD24.pureState_reduced_purity_eq": {
+              "coverage": "full",
+              "note": "Eq. (20): equal reduced-state purities Tr(rho_1^2) = Tr(rho_2^2) and Bloch norm identity for all pure bipartite states."
+            },
+            "QatlibQuantumInformation.Papers.TwoQuditGD24.corollary1_pure_exact_discord": {
+              "coverage": "full",
+              "note": "Independent direct proof of Corollary 1 equality (Eq. (59)): D_g(rho_psi) = 1 - Tr(rho_2^2) = (1/2) C^2 for every pure state."
+            },
+            "QatlibQuantumInformation.Papers.TwoQuditGD24.pureState_negativity_eq": {
+              "coverage": "full",
+              "note": "Exact pure-state negativity N(rho_psi) = ((sum_k sqrt(mu_k))^2 - 1)/2 directly on Qatlib negativity."
+            },
+            "QatlibQuantumInformation.Papers.TwoQuditGD24.corollary1_negativity_bound_and_maxEntangled": {
+              "coverage": "full",
+              "note": "Corollary 1 full statement (Eqs. (59)-(60)): D_g(rho_psi) = (1/2) C^2 <= 2 N^2 (equality for d_2 = 2) and D_g(|psi_max><psi_max|) = (d-1)/d."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.TwoQuditGD24.theorem2_upper_bounds": {
+              "coverage": "full",
+              "note": "Independent direct proof of Theorem 2 (Eqs. (70)-(71)): D_g(rho) <= ((d_2-1)/d_2)(1 - ||r_2||^2/(d_2+1)) <= (d_2-1)/d_2 for every pure or mixed two-qudit state."
+            }
+          }
+        },
+        "c006": {
+          "core": true,
+          "extent": "substantial",
+          "gap": "Theorem 3 Eq. (76)'s second upper bound and Eq. (82)'s J_2 are FALSE for d_2 >= 3 (confirmed counterexample e003, both evaluating to 1/3 < 1/2 = D_g on qutritBellState); the valid lower bound Eq. (76), valid first upper bound (1/4) Tr(T^T T), and valid Eq. (81) J_1 are proved unconditionally in theorem3_valid_bounds.",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.TwoQuditGD24.theorem3_valid_bounds": {
+              "coverage": "partial_support",
+              "note": "All valid bounds of Theorem 3 (Eqs. (76), (80)-(81)): lower bound, first upper bound (1/4) Tr(T^T T), and Eq. (81) J_1."
+            }
+          }
+        },
+        "c007": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.TwoQuditGD24.proposition3_separable_bound": {
+              "coverage": "full",
+              "note": "Proposition 3 (Eqs. (27), (83)-(85)) directly on Qatlib IsSeparable: (1/4) Tr(T^T T) <= ((d-1)/d)^2 and D_g(rho) <= ((d-1)/d)^2."
+            },
+            "QatlibQuantumInformation.Papers.TwoQuditGD24.pure_separable_gMat_and_zero_discord": {
+              "coverage": "full",
+              "note": "Eqs. (86)-(87): exact G(rho) = ((d-1)/d) |r_2><r_2| and D_g(rho) = 0 for every pure product state sigma_1 x sigma_2."
+            }
+          }
+        },
+        "c008": {
+          "core": false,
+          "extent": "restricted",
+          "gap": "Appendix A Proposition 4 Eq. (A4)'s claimed equality max_{Omega_y} Tr(A Pi_{Omega_y}) = sum_{n=1}^{d-1} zeta_n is FALSE for d >= 3 (confirmed counterexample e002: sup_U Tr(diag(1,1,0,...,0) Pi_U) = 1 != 2); only the Ky Fan upper bound Tr(A P) <= sum_{i < r} zeta_i holds and is proved in trace_mul_proj_le_sum_top_eigs.",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.TwoQuditGD24.trace_mul_proj_le_sum_top_eigs": {
+              "coverage": "partial_support",
+              "note": "Valid Ky Fan upper bound Tr(A P) <= sum_{i < r} zeta_i for any symmetric matrix A and rank-r orthogonal projection P."
+            }
+          }
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The paper establishes finite-dimensional two-qudit geometric discord formulas and dimension-explicit bounds without asymptotic scaling limits.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The paper does not construct quantum circuits, gate decompositions, or compilation protocols.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "No sample, query, gate, or fault-tolerance resource complexity bound is stated.",
+      "claims": {}
+    }
+  }
+}

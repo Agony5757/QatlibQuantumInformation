@@ -1881,6 +1881,27 @@
       "year": "2020",
       "locators": "Sec. 2-3, Lemma 2.2, Theorems 2.1, 2.3, 2.4, Eqs. (2.1)-(2.24), (3.1)-(3.20)",
       "target": "在 Qatlib 真实 MState 与一般有限结果 POVM 量子失谐 DiscordUpper12.D_bit 上完整形式化两比特非 X 态精确量子失谐全 4 个有效解析族（c001-c003, c005, c007 评 A；含 Lemma 2.2、Theorem 2.1 Eqs. (2.13)-(2.15)、Eq. (2.22)、Theorem 2.3(a)、Theorem 2.4 Eq. (2.24) 及 Werner 态双边退相干 Eqs. (3.11)-(3.15) 与严格单调衰减），严格强化至全体有限结果 POVM；独立证实 5 条经 PDF 逐页视觉核验的原论文勘误（4 条反例 e001 证伪 Theorem 2.3(b) Eq. (2.23)、e002 证伪 Eq. (3.10) 漏项 -H_0(|s~|)、e003 证伪 Eq. (3.17) 根号外多印 1+、e004 证伪 Eqs. (3.19)-(3.20) 未定义 xi_3/xi_4 与 mu_pm/sigma_pm 两处代数错误，以及 1 条笔误 e005 Eq. (2.12) sup/inf），将对应 4 条 Claim 诚实评 B 并独立证明 3 条修复定理 s001-s003。"
+    },
+    {
+      "field": "D09",
+      "field_ordinal": 19,
+      "batch": 16,
+      "field_name": "量子失谐及超越纠缠的关联",
+      "paper_id": "TwoQuditGD24",
+      "arxiv_id": "2403.09342",
+      "source_version": "2403.09342v4",
+      "source_url": "https://arxiv.org/pdf/2403.09342v4",
+      "qatlas_id": "qa_01m0qvfwyw9s285ptga82x57ep",
+      "doi": "10.1103/physreva.110.032410",
+      "source_pdf_sha256": "0976034206190fc306072613ce680982dae986c717ecc2783fde3e4f806a49e3",
+      "title": "Geometric quantum discord of an arbitrary two-qudit state: the exact value and general upper bounds",
+      "authors": [
+        "Elena R. Loubenets",
+        "Louis Hanotel"
+      ],
+      "year": "2024",
+      "locators": "Secs. 2-4, Appendix A, Lemma 1, Propositions 1-4, Theorems 1-3, Corollary 1, Eqs. (1)-(87), (A1)-(A4)",
+      "target": "在 Qatlib 真实 MState、IsSeparable 与 negativity 上形式化任意两 qudit 态几何量子失谐全篇（c001, c002, c004, c005, c007 评 A；c003, c006 评 B；附录 c008 评 C；整篇评 B）：证明广义 Pauli/Bloch 表示、纯度恒等式与 Proposition 1 单纯形刻画（c001）；证明几何量子失谐勾股投影归约、Lemma 1 秩 (d_2-1) 单纯形投影与 Proposition 2 精确变分公式（c002）；绕开错误 Theorem 1 与错误证明步骤，独立完整证明 Corollary 1 纯态精确公式 D_g = 1 - Tr(rho_2^2) = (1/2) C^2 <= 2 N^2（含 Qatlib negativity 精确公式、d_2 = 2 取等与极大纠缠态 (d-1)/d，c004）、Theorem 2 一般上界（c005，并在 s001 独立交付更强普适纯度上界 D_g <= 1 - Tr(rho_2^2) = ((d_2-1)/d_2)(1 - ||r_2||^2)）以及 Qatlib IsSeparable 上的 Proposition 3 可分态界 D_g <= ((d-1)/d)^2 与纯积态 G(rho)（c007）；证明 Theorem 1 有效下界与 d_2 = 2 精确性（c003）、Theorem 3 有效下界/第一上界/J_1（c006）及 Appendix A Prop. 4 Ky Fan 上界（c008）；发现并形式化证伪已发表 PRA 正文 4 项理论勘误：e001（纯态 (|00>+|11>)/sqrt(2) 与混态 (1/9)I_9 + (1/18)(lambda_1 x lambda_1 + lambda_2 x lambda_2) 双反例证伪中心 Theorem 1 Eq. (46)）、e002（A = diag(1,1,0,...,0) 证伪 Appendix A Prop. 4 Eq. (A4)，精确极大值 1 != 2）、e003（证伪 Theorem 3 Eq. (76) 第二上界与 Eq. (82) J_2，两者均得 1/3 < 1/2）及 e004（见证 Corollary 1 Eq. (66) 与 Theorem 2 Eq. (75) 两处证明边界断层）。"
     }
   ]
 }
