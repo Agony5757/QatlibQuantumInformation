@@ -147,6 +147,7 @@ public import QatlibQuantumInformation.Papers.StrongSchrod16.StrongerSchrodinger
 public import QatlibQuantumInformation.Papers.StrongerUR25.WeakPoint
 public import QatlibQuantumInformation.Papers.SumURMUS26.MinimumUncertaintyStates
 public import QatlibQuantumInformation.Papers.SumUncertWeak26.SumAndReverseUR
+public import QatlibQuantumInformation.Papers.SuperDiscord23.AlgebraicCounterexamples
 public import QatlibQuantumInformation.Papers.ThermoFlowUR24.EnergyFlowUR
 public import QatlibQuantumInformation.Papers.ThermoQFI25.ThermalQFIBounds
 public import QatlibQuantumInformation.Papers.TightSkewUR20.TightSkewUR
