@@ -7,7 +7,7 @@
   "arxiv_id": "2307.09116",
   "doi": "10.1103/PhysRevA.108.042211",
   "venue": "Phys. Rev. A 108, 042211 (2023)",
-  "summary": "Checks the hidden-variable models and steering claims for the quantum-classical box in Eq. (23). Proves all sixteen Born-rule entries and the exact dimension-three LHV-LHS model for the canonical sigma_z/sigma_x mutually unbiased realization. Also confirms that the printed Eq. (14) gives zero at P(01|00), whereas the target assigns 1/4. Arbitrary-MUB extension, Lemma 1, a corrected reverse model, and Observation 1 remain open.",
+  "summary": "Checks the hidden-variable models and steering claims for the quantum-classical box in Eq. (23). Proves all sixteen Born-rule entries and the exact dimension-three LHV-LHS model for the canonical sigma_z/sigma_x mutually unbiased realization. Also confirms that the printed Eq. (14) gives zero at P(01|00), whereas the target assigns 1/4. A corrected dimension-two LHV-LHV model is also proved, so the box is not superlocal. Arbitrary-MUB extension, Lemma 1, a reverse LHS-LHV model, and Observation 1 remain open.",
   "source": {
     "kind": "paper",
     "url": "https://arxiv.org/abs/2307.09116v4",
@@ -123,6 +123,21 @@
       "note": "The Eq. (11) matrix has trace one."
     },
     {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.correctedAlice2_normalized",
+      "claims": ["c004"],
+      "note": "Alice's responses in the corrected dimension-two LHV-LHV model are normalized."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.correctedBob2_normalized",
+      "claims": ["c004"],
+      "note": "Bob's responses in the corrected dimension-two LHV-LHV model are normalized."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.correctedLHV2_reproduces",
+      "claims": ["c004"],
+      "note": "An exact equally weighted dimension-two LHV-LHV model reproduces box (23), proving no superlocality; it does not supply a reverse LHS-LHV model."
+    },
+    {
       "fqn": "QatlibQuantumInformation.Papers.SuperUnsteer23.alice14_normalized",
       "claims": [],
       "supplemental": "s001",
@@ -176,7 +191,7 @@
     "math": {
       "rank": "D",
       "target": "The quantum realization, all hidden-variable models, Lemma 1, Theorem 1, and Observation 1.",
-      "boundary": "c002 is proved for the canonical sigma_z/sigma_x MUB realization, including the full quantum box and dimension-three model; extension to arbitrary MUB pairs remains open. Independent erratum e001 proves the printed Eq. (14) model invalid. Lemma 1, any corrected reverse model, and Observation 1 remain open.",
+      "boundary": "c002 is proved for the canonical sigma_z/sigma_x MUB realization. c004 has partial positive coverage: a corrected dimension-two LHV-LHV model proves no superlocality, while the reverse LHS-LHV model and Alice-to-Bob superunsteerability remain open. Independent erratum e001 proves the printed Eq. (14) model invalid. Lemma 1 and Observation 1 remain open.",
       "covered_by": []
     },
     "asymptotic": {
@@ -190,13 +205,13 @@
     "resource": {
       "rank": "D",
       "target": "Exact upper and lower bounds on hidden-variable dimension in the LHV-LHV, LHV-LHS, and assemblage models.",
-      "boundary": "The dimension-three upper-bound construction in c002 is proved for the canonical MUB realization. The printed dimension-two certificate in Eq. (14) is proved invalid. Lemma 1, the arbitrary-MUB extension, and any corrected dimension-two model remain open.",
+      "boundary": "The dimension-three upper-bound construction in c002 and a corrected dimension-two LHV-LHV model in c004 are proved. Lemma 1, the arbitrary-MUB extension, and a reverse LHS-LHV model remain open.",
       "covered_by": []
     }
   },
   "coverage_review": {
     "status": "reviewed",
-    "library_commit": "5e8f96e54d7ae6fbc848e75a7019bddfd754612a",
-    "note": "Reviewed against arXiv:2307.09116v4 with all five Claims in scope. c002 has rank B for canonical-MUB coverage through the full Born realization and exact dimension-three model; arbitrary MUB extension remains open. Independent erratum e001 is also delivered. The parked draft remains excluded as evidence because it contains placeholders."
+    "library_commit": "572fab71c1e0b4aa896f2821f0061b475be52290",
+    "note": "Reviewed against arXiv:2307.09116v4 with all five Claims in scope. c002 has rank B for canonical-MUB coverage. c004 has rank C through the corrected dimension-two LHV-LHV model and no-superlocality proof; the reverse LHS-LHV model remains open. Independent erratum e001 is also delivered. The parked draft remains excluded as evidence because it contains placeholders."
   }
 }

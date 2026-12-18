@@ -1,7 +1,7 @@
 {
   "paper_id": "SuperUnsteer23",
   "source_sha256": "3ba22f3c5b869f98c2f9c21bccd2465d1263358690ee91c65303c513521fc149",
-  "library_commit": "5e8f96e54d7ae6fbc848e75a7019bddfd754612a",
+  "library_commit": "572fab71c1e0b4aa896f2821f0061b475be52290",
   "extraction": {
     "kind": "original_theory",
     "contributions": {
@@ -25,7 +25,7 @@
         "errata": []
       },
       "c004": {
-        "test": "For Eq. (14) at x=y=0, Alice's lambda=0 response is a=0 and lambda=1 is a=1, while Bob's lambda=0 response is deterministically b=0. Lean verifies all response normalizations and proves P(01|00)=0, whereas box (23) has P(01|00)=1/4. The printed model does not reproduce the box.",
+        "test": "Lean proves that the printed Eq. (14) gives P(01|00)=0 instead of 1/4. A corrected LHV-LHV model is also proved: changing Alice's second printed response from (0,1) to (1/2,1/2) yields all sixteen target entries with two equally weighted hidden variables. This proves no superlocality but does not supply a reverse LHS-LHV model.",
         "errata": ["e001"]
       },
       "c005": {
@@ -37,7 +37,7 @@
   "dimensions": {
     "math": {
       "target": "All exact quantum and hidden-variable statements.",
-      "boundary": "c002 has full canonical-MUB coverage; arbitrary MUB extension, Lemma 1, Observation 1, and any corrected reverse model remain open. Independent erratum e001 invalidates only the printed Eq. (14) certificate.",
+      "boundary": "c002 has full canonical-MUB coverage. c004 has partial no-superlocality coverage through a corrected LHV-LHV model; the reverse LHS-LHV model and Alice-to-Bob superunsteerability remain open. Independent erratum e001 invalidates only the printed Eq. (14) certificate.",
       "claims": {
         "c001": {"core": true, "extent": "open", "evidence": {}},
         "c002": {
@@ -55,7 +55,16 @@
           }
         },
         "c003": {"core": true, "extent": "open", "evidence": {}},
-        "c004": {"core": true, "extent": "open", "evidence": {}},
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SuperUnsteer23.correctedLHV2_reproduces": {
+              "coverage": "partial_support",
+              "note": "Proves the no-superlocality clause through a corrected dimension-two LHV-LHV model. Alice-to-Bob superunsteerability and the reverse LHS-LHV model remain open."
+            }
+          }
+        },
         "c005": {"core": true, "extent": "open", "evidence": {}}
       }
     },
@@ -69,7 +78,7 @@
     },
     "resource": {
       "target": "Hidden-variable dimension bounds.",
-      "boundary": "The canonical dimension-three upper-bound construction is compiled. The printed dimension-two certificate has a compiled reproduction failure e001; Lemma 1, arbitrary-MUB extension, and a corrected model remain open.",
+      "boundary": "The canonical dimension-three upper bound and corrected dimension-two LHV-LHV model are compiled. The printed certificate has a compiled failure e001; Lemma 1, arbitrary-MUB extension, and a reverse LHS-LHV model remain open.",
       "claims": {
         "c002": {
           "core": true,
@@ -82,7 +91,16 @@
           }
         },
         "c003": {"core": true, "extent": "open", "evidence": {}},
-        "c004": {"core": true, "extent": "open", "evidence": {}},
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.SuperUnsteer23.correctedLHV2_reproduces": {
+              "coverage": "partial_support",
+              "note": "Proves the no-superlocality clause through a corrected dimension-two LHV-LHV model. Alice-to-Bob superunsteerability and the reverse LHS-LHV model remain open."
+            }
+          }
+        },
         "c005": {"core": true, "extent": "open", "evidence": {}}
       }
     }

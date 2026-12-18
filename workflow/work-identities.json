@@ -1235,7 +1235,7 @@
         {
           "library": "QatlibQuantumInformation",
           "paper_path": "metadata/papers/SuperUnsteer23.json",
-          "lean_commit": "5e8f96e54d7ae6fbc848e75a7019bddfd754612a",
+          "lean_commit": "572fab71c1e0b4aa896f2821f0061b475be52290",
           "rating_source": "paper_record"
         }
       ]

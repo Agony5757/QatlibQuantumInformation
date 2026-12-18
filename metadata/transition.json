@@ -1,6 +1,6 @@
 {
-  "base_metadata_commit": "a13a189ce45f6db1a71c406d55df7478c1df96ac",
-  "candidate_library_commit": "5e8f96e54d7ae6fbc848e75a7019bddfd754612a",
+  "base_metadata_commit": "6f3e6e8aafa643f1511698a6231c9d306dee933f",
+  "candidate_library_commit": "572fab71c1e0b4aa896f2821f0061b475be52290",
   "retained_papers": {
     "AccelMultiEUR20": "25b7f3846f0a2423a4646997ac1c50814bb5d38025159eeb0cd8f0cb8e5dac4b",
     "AllButOneEUR11": "b6f9da3b32eeae8fb54b1d1b44531fcee7bda08f69b2d02980c7d5835aa59e81",

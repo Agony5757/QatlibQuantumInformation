@@ -37812,6 +37812,54 @@
     "statement": "theorem box23_quantum_realization : ∀ (x y a b : Fin 2),\n  (Matrix.kroneckerMap (fun x1 x2 => x1 * x2) (QatlibQuantumInformation.Papers.SuperUnsteer23.projA x a)\n          (QatlibQuantumInformation.Papers.SuperUnsteer23.projB y b) *\n        QatlibQuantumInformation.Papers.SuperUnsteer23.qcState11.m).trace =\n    ↑(QatlibQuantumInformation.Papers.SuperUnsteer23.box23 x y a b)",
     "statement_sha256": "0807fe98726ab21d9384d6c969a2866ed168b5e816bf6c2018e4e1ed50f2912a"
   },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.correctedAlice2_normalized": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/CorrectedLocalModel.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.CorrectedLocalModel",
+    "note": "Alice's corrected responses are normalized probability distributions.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem correctedAlice2_normalized : ∀ (ell x : Fin 2),\n  0 ≤ QatlibQuantumInformation.Papers.SuperUnsteer23.correctedAlice2 ell x 0 ∧\n    QatlibQuantumInformation.Papers.SuperUnsteer23.correctedAlice2 ell x 0 +\n        QatlibQuantumInformation.Papers.SuperUnsteer23.correctedAlice2 ell x 1 =\n      1",
+    "statement_sha256": "ad884b5b65a51c350fc44ceb257abe0e2795947291482c420ce27b2432075246"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.correctedBob2_normalized": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/CorrectedLocalModel.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.CorrectedLocalModel",
+    "note": "Bob's corrected responses are normalized probability distributions.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem correctedBob2_normalized : ∀ (ell y : Fin 2),\n  0 ≤ QatlibQuantumInformation.Papers.SuperUnsteer23.correctedBob2 ell y 0 ∧\n    QatlibQuantumInformation.Papers.SuperUnsteer23.correctedBob2 ell y 0 +\n        QatlibQuantumInformation.Papers.SuperUnsteer23.correctedBob2 ell y 1 =\n      1",
+    "statement_sha256": "74c75f242377046bb93efefcc19259edd78a78e23e4d495cdc6a815799a90ebc"
+  },
+  "QatlibQuantumInformation.Papers.SuperUnsteer23.correctedLHV2_reproduces": {
+    "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/CorrectedLocalModel.lean",
+    "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.CorrectedLocalModel",
+    "note": "The corrected dimension-two LHV-LHV model reproduces every entry of box\n(23), so the box is not superlocal under Definition 3.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "SuperUnsteer23"
+      }
+    ],
+    "statement": "theorem correctedLHV2_reproduces : QatlibQuantumInformation.Papers.SuperUnsteer23.correctedLHV2 = QatlibQuantumInformation.Papers.SuperUnsteer23.box23",
+    "statement_sha256": "a6136c23850fa8605ec74f6c05442bd2c7bf9a7d49cd8d5e71d7bcf9937625f3"
+  },
   "QatlibQuantumInformation.Papers.SuperUnsteer23.erratum_eq14_P01_mismatch": {
     "file": "QatlibQuantumInformation/Papers/SuperUnsteer23/Eq14Counterexample.lean",
     "module": "QatlibQuantumInformation.Papers.SuperUnsteer23.Eq14Counterexample",
