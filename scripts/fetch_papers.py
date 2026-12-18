@@ -17,6 +17,24 @@ def load(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def digest(path):
+    with path.open("rb") as stream:
+        return hashlib.file_digest(stream, "sha256").hexdigest()
+
+
+def historical_papers():
+    """Paper IDs of the historical transfer, which carries its own frozen source evidence."""
+    manifest = load(ROOT / "metadata/manifest.json")
+    receipt_path = ROOT / "metadata/transition.json"
+    if digest(receipt_path) != manifest["transition_sha256"]:
+        raise ValueError("Metadata transition receipt digest differs from the manifest")
+    archive = ROOT / "workflow/qatlib-transfer/manifest.json"
+    if digest(archive) != load(receipt_path)["transfer_sha256"]:
+        raise ValueError("Transfer archive digest differs from the transition receipt")
+    return {row["paper"] for row in load(archive)["papers"].values()
+            if row["transfer_kind"] == "historical"}
+
+
 def roster(paper_ids=None):
     batch = load(ROOT / "workflow/batch-roster.json")
     papers = batch["papers"]
@@ -58,7 +76,7 @@ def roster(paper_ids=None):
         if (detail["id"], detail["title"], detail["arxiv_id"], work + original["version"],
             original["sha256"]) != (pid, paper["title"], work, edition, expected_sha):
             raise ValueError(f"{pid}: batch roster and Metadata disagree on identity or fixed source")
-    if published - ids:
+    if published - ids - historical_papers():
         raise ValueError(f"published papers missing from batch roster: {sorted(published - ids)}")
     if paper_ids:
         unknown = [pid for pid in paper_ids if pid not in ids]
