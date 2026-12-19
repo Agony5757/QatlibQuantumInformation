@@ -16692,6 +16692,1112 @@
     "statement": "theorem twoByD_uncertaintyU_eq_scale_Q : ∀ {dB : Type u_3} [inst : Fintype dB] [inst_1 : DecidableEq dB] (ρ : MState (Fin 2 × dB))\n  (u : QatlibQuantumInformation.Papers.GQDLQUEquiv21.LocalONB (Fin 2)) (lam : Fin 2 → ℝ),\n  QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyQ ρ u =\n      2 * (QatlibQuantumInformation.Papers.GQDLQUEquiv21.opVjk ρ u 0 1).trace.re ∧\n    QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyU ρ u lam =\n        (lam 0 - lam 1) ^ 2 * (QatlibQuantumInformation.Papers.GQDLQUEquiv21.opVjk ρ u 0 1).trace.re ∧\n      QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyU ρ u lam =\n        (lam 0 - lam 1) ^ 2 / 2 * QatlibQuantumInformation.Papers.GQDLQUEquiv21.quantumUncertaintyQ ρ u",
     "statement_sha256": "cbe088b5a477bffaeb32a2919f8ece5caac653f71257686e86b4323358a60150"
   },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.GpovmParam.hlam": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/CovarianceForm.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.CovarianceForm",
+    "note": "theorem hlam : ∀ (self : QatlibQuantumInformation.Papers.GaussGeomQD11.GpovmParam), 0 < self.lam",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem hlam : ∀ (self : QatlibQuantumInformation.Papers.GaussGeomQD11.GpovmParam), 0 < self.lam",
+    "statement_sha256": "29209be5728f3f349a51cd33255e2e7e90e5657f230ec6f227ee4ca676070638"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.GpovmParam.hm": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/CovarianceForm.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.CovarianceForm",
+    "note": "theorem hm : ∀ (self : QatlibQuantumInformation.Papers.GaussGeomQD11.GpovmParam), 1 ≤ self.m",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem hm : ∀ (self : QatlibQuantumInformation.Papers.GaussGeomQD11.GpovmParam), 1 ≤ self.m",
+    "statement_sha256": "de62d1da34d4e2c61e86953bbc46590618f34bfa6d5c7de00b05c31fbe05114c"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.crossAB_det": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/CovarianceForm.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.CovarianceForm",
+    "note": "theorem crossAB_det : ∀ (c d : ℝ), (QatlibQuantumInformation.Papers.GaussGeomQD11.crossAB c d).det = c * d",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem crossAB_det : ∀ (c d : ℝ), (QatlibQuantumInformation.Papers.GaussGeomQD11.crossAB c d).det = c * d",
+    "statement_sha256": "f87813abe75c73c2fde7fb227250ace78379681f81dd53c04f25cc2caba2b2a9"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.directSum_posterior_seed": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/CovarianceForm.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.CovarianceForm",
+    "note": "The direct sum of the posterior covariance and the seed state, at `θ = 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem directSum_posterior_seed : ∀ (a b c d m lam : ℝ),\n  QatlibQuantumInformation.Papers.GaussGeomQD11.directSum\n      (QatlibQuantumInformation.Papers.GaussGeomQD11.posterior a b c d m lam)\n      (QatlibQuantumInformation.Papers.GaussGeomQD11.seed m lam 0) =\n    Matrix.diagonal ![a - c ^ 2 / (b + m * lam), a - d ^ 2 / (b + m / lam), m * lam, m / lam]",
+    "statement_sha256": "3a6c4e1ca73e12fc07b6a8c748cc90b70b8e98dd0beefc8f75d17f9eba4498f9"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdA_pos": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+    "note": "theorem ggdA_pos : ∀ {a b c m lam : ℝ},\n  0 < a → 0 < a * b - c ^ 2 → 0 < m → 0 < lam → 0 < QatlibQuantumInformation.Papers.GaussGeomQD11.ggdA a b c m lam",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggdA_pos : ∀ {a b c m lam : ℝ},\n  0 < a → 0 < a * b - c ^ 2 → 0 < m → 0 < lam → 0 < QatlibQuantumInformation.Papers.GaussGeomQD11.ggdA a b c m lam",
+    "statement_sha256": "a661b558f07bf6adef33862b5a65ba6da3aa70aa20c145b9db1372f316700d46"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdB_pos": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+    "note": "theorem ggdB_pos : ∀ {a b d m lam : ℝ},\n  0 < a → 0 < a * b - d ^ 2 → 0 < m → 0 < lam → 0 < QatlibQuantumInformation.Papers.GaussGeomQD11.ggdB a b d m lam",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggdB_pos : ∀ {a b d m lam : ℝ},\n  0 < a → 0 < a * b - d ^ 2 → 0 < m → 0 < lam → 0 < QatlibQuantumInformation.Papers.GaussGeomQD11.ggdB a b d m lam",
+    "statement_sha256": "8d5a8b1455be6e889694440dc430a455d1f43eeb010267e3b635023ab6600fbe"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdDist0_eq": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/CovarianceForm.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.CovarianceForm",
+    "note": "Eq. (8) at `θ = 0` reduces to the integrand of Eq. (11) (on the physical domain, where all\nradicands are positive).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggdDist0_eq : ∀ (a b c d m lam : ℝ),\n  0 < a →\n    0 < b →\n      0 < a * b - c ^ 2 →\n        0 < a * b - d ^ 2 →\n          0 < m →\n            0 < lam →\n              QatlibQuantumInformation.Papers.GaussGeomQD11.ggdDist0 a b c d m lam =\n                QatlibQuantumInformation.Papers.GaussGeomQD11.ggdF a b c d m lam",
+    "statement_sha256": "c943430c14ff92c4b46e13352c4f18cf8710589cef50ce0076c5eaa4e3a62c02"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdEq12_inf_pos": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+    "note": "Over the whole domain `m > 0`, `λ > 0` (ignoring the constraint `m ≥ 1` of Eq. (10)), the\ninfimum of Eq. (11) equals Eq. (12).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggdEq12_inf_pos : ∀ (a b c : ℝ),\n  0 < a →\n    0 < b →\n      0 < a * b - c ^ 2 →\n        ⨅ p, QatlibQuantumInformation.Papers.GaussGeomQD11.ggdF a b c c (↑p).1 (↑p).2 =\n          QatlibQuantumInformation.Papers.GaussGeomQD11.ggdEq12 a b c",
+    "statement_sha256": "c5a71b122d5b988ff9906c3f9243fe37ab1a4289b77ea3586e43cb8c7a78c372"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdEq12_neg_sub": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+    "note": "theorem ggdEq12_neg_sub : ∀ (a b c : ℝ), 0 < a * b - c ^ 2 → QatlibQuantumInformation.Papers.GaussGeomQD11.ggdEq12 a b c < 1 / (a * b - c ^ 2)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggdEq12_neg_sub : ∀ (a b c : ℝ), 0 < a * b - c ^ 2 → QatlibQuantumInformation.Papers.GaussGeomQD11.ggdEq12 a b c < 1 / (a * b - c ^ 2)",
+    "statement_sha256": "eabf563a4443e79937a06110e70cee961338b68ccfe6eb07abb0f2761653972d"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdF_eq": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+    "note": "Rewriting of the integrand of Eq. (11) on the physical domain.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggdF_eq : ∀ (a b c d m lam : ℝ),\n  0 < a →\n    0 < b →\n      0 < a * b - c ^ 2 →\n        0 < a * b - d ^ 2 →\n          0 < m →\n            0 < lam →\n              QatlibQuantumInformation.Papers.GaussGeomQD11.ggdF a b c d m lam =\n                QatlibQuantumInformation.Papers.GaussGeomQD11.ggdPhi b m lam /\n                      (m * QatlibQuantumInformation.Papers.GaussGeomQD11.ggdPsi a b c d m lam) +\n                    1 / √((a * b - c ^ 2) * (a * b - d ^ 2)) -\n                  4 / QatlibQuantumInformation.Papers.GaussGeomQD11.ggdPsi a b c d m lam",
+    "statement_sha256": "0888c15ddd6812aae04a5d345e78b19d1abddbdb3cda2933afd1906a508bd415"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdF_eq12": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+    "note": "The corrected `m*` reproduces Eq. (12): `F(m*, 1) = Eq. (12)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggdF_eq12 : ∀ (a b c : ℝ),\n  0 < a →\n    0 < b →\n      0 < a * b - c ^ 2 →\n        QatlibQuantumInformation.Papers.GaussGeomQD11.ggdF a b c c\n            (QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar a b c) 1 =\n          QatlibQuantumInformation.Papers.GaussGeomQD11.ggdEq12 a b c",
+    "statement_sha256": "1ed4f2e12ae35469d18eddb2ad563aeda35d6d9a231ddeeefbfd0f20ce743d43"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdF_lower": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+    "note": "Lower bound `F ≥ 1/√(PQ) + (b − 3m)/(mψ)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggdF_lower : ∀ (a b c d m lam : ℝ),\n  0 < a →\n    0 < b →\n      0 < a * b - c ^ 2 →\n        0 < a * b - d ^ 2 →\n          0 < m →\n            0 < lam →\n              1 / √((a * b - c ^ 2) * (a * b - d ^ 2)) +\n                  (b - 3 * m) / (m * QatlibQuantumInformation.Papers.GaussGeomQD11.ggdPsi a b c d m lam) ≤\n                QatlibQuantumInformation.Papers.GaussGeomQD11.ggdF a b c d m lam",
+    "statement_sha256": "50dbeb460d164ba1f44728f77730c4f86d34d9935a84b431581c6fdf781688de"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdF_nonneg": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+    "note": "Nonnegativity of the integrand of Eq. (11) on the physical domain.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggdF_nonneg : ∀ (a b c d m lam : ℝ),\n  0 < a →\n    0 < b →\n      0 < a * b - c ^ 2 →\n        0 < a * b - d ^ 2 → 0 < m → 0 < lam → 0 ≤ QatlibQuantumInformation.Papers.GaussGeomQD11.ggdF a b c d m lam",
+    "statement_sha256": "46ed9b27cebab2186cb34f5409c68fa36e91c8a300cf723963c9518bc9c8e2e5"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdF_sts_ge": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+    "note": "Eq. (12) is a lower bound of the integrand of Eq. (11) on the whole domain `m > 0`, `λ > 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggdF_sts_ge : ∀ (a b c m lam : ℝ),\n  0 < a →\n    0 < b →\n      0 < a * b - c ^ 2 →\n        0 < m →\n          0 < lam →\n            QatlibQuantumInformation.Papers.GaussGeomQD11.ggdEq12 a b c ≤\n              QatlibQuantumInformation.Papers.GaussGeomQD11.ggdF a b c c m lam",
+    "statement_sha256": "4b34c8eb1d8c04d0dfca9bb355a5e570b06bbea65182dbbf85cf802ea5f0c44a"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdF_sts_one": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+    "note": "Eq. (11) at `lam = 1` for a squeezed thermal state (`d = c`):\n`F(m, 1) = (b − 3m)/(m(ab − c² + am)) + 1/(ab − c²)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggdF_sts_one : ∀ (a b c m : ℝ),\n  0 ≤ a →\n    0 < b →\n      0 < a * b - c ^ 2 →\n        0 < m →\n          QatlibQuantumInformation.Papers.GaussGeomQD11.ggdF a b c c m 1 =\n            (b - 3 * m) / (m * (a * b - c ^ 2 + a * m)) + 1 / (a * b - c ^ 2)",
+    "statement_sha256": "d142a3eb919a44af8de498b295d6a623685c3a0e7d449cef2dfaabefe5679aba"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdFam13_lower": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+    "note": "theorem ggdFam13_lower : ∀ (x a : ℝ), 0 < x → x < 1 → 1 ≤ a → 0 ≤ QatlibQuantumInformation.Papers.GaussGeomQD11.ggdFam13 x a",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggdFam13_lower : ∀ (x a : ℝ), 0 < x → x < 1 → 1 ≤ a → 0 ≤ QatlibQuantumInformation.Papers.GaussGeomQD11.ggdFam13 x a",
+    "statement_sha256": "134edc59a831b079c0dbb70bb950b3bf0998a201bdcd5719ea76461ef2002e88"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdFam13_tendsto": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+    "note": "theorem ggdFam13_tendsto : ∀ (x : ℝ),\n  0 < x → x < 1 → Filter.Tendsto (QatlibQuantumInformation.Papers.GaussGeomQD11.ggdFam13 x) Filter.atTop (nhds 0)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggdFam13_tendsto : ∀ (x : ℝ),\n  0 < x → x < 1 → Filter.Tendsto (QatlibQuantumInformation.Papers.GaussGeomQD11.ggdFam13 x) Filter.atTop (nhds 0)",
+    "statement_sha256": "60e974b00185c47d4c38b73a0372ba417e597dfb3e8ffedc63d065ab1c53e9da"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdFam13_upper": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+    "note": "theorem ggdFam13_upper : ∀ (x a : ℝ),\n  0 < x → x < 1 → 1 + 2 / x ≤ a → QatlibQuantumInformation.Papers.GaussGeomQD11.ggdFam13 x a ≤ 1 / (a - x * (a - 1))",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggdFam13_upper : ∀ (x a : ℝ),\n  0 < x → x < 1 → 1 + 2 / x ≤ a → QatlibQuantumInformation.Papers.GaussGeomQD11.ggdFam13 x a ≤ 1 / (a - x * (a - 1))",
+    "statement_sha256": "8dda021e6f98e6ec7eacdef451d8f6ba4c3e87103e4dd5ab2883ba42de3ae55c"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdFam18_lower": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+    "note": "theorem ggdFam18_lower : ∀ (a : ℝ), 1 ≤ a → 0 ≤ QatlibQuantumInformation.Papers.GaussGeomQD11.ggdFam18 a",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c009"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggdFam18_lower : ∀ (a : ℝ), 1 ≤ a → 0 ≤ QatlibQuantumInformation.Papers.GaussGeomQD11.ggdFam18 a",
+    "statement_sha256": "096517e6c90ad7bc2717081b6f908869e7f1779f7d1625d0fae530b4ada5bff5"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdFam18_tendsto": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+    "note": "theorem ggdFam18_tendsto : Filter.Tendsto QatlibQuantumInformation.Papers.GaussGeomQD11.ggdFam18 Filter.atTop (nhds 0)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c009"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggdFam18_tendsto : Filter.Tendsto QatlibQuantumInformation.Papers.GaussGeomQD11.ggdFam18 Filter.atTop (nhds 0)",
+    "statement_sha256": "effecb841aeddeb046eb8658c758e3a510bf8fc47705279a4b6c8215a277523e"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdFam18_upper": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+    "note": "theorem ggdFam18_upper : ∀ (a : ℝ), 1 ≤ a → QatlibQuantumInformation.Papers.GaussGeomQD11.ggdFam18 a ≤ 1 / √a + 1 / a",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c009"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggdFam18_upper : ∀ (a : ℝ), 1 ≤ a → QatlibQuantumInformation.Papers.GaussGeomQD11.ggdFam18 a ≤ 1 / √a + 1 / a",
+    "statement_sha256": "f5798ad37f84affe5ba599a402cdb27cf2cf3cb48ed88ca8eb372599b7b53e51"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdG_mono_of_one_le": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+    "note": "`g` is nondecreasing on `[1, ∞)` when `m* < 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggdG_mono_of_one_le : ∀ (a b c m : ℝ),\n  0 < a →\n    0 < a * b - c ^ 2 →\n      1 ≤ m →\n        QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar a b c < 1 →\n          QatlibQuantumInformation.Papers.GaussGeomQD11.ggdG b (a * b - c ^ 2) 1 a ≤\n            QatlibQuantumInformation.Papers.GaussGeomQD11.ggdG b (a * b - c ^ 2) m a",
+    "statement_sha256": "c9164ac1fee7ba37cb3ce7482f1ca09eca23bef125c29c2dcd7142ae8561b752"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdG_sub": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+    "note": "`g` has a unique minimum at `m*`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggdG_sub : ∀ (a b c m : ℝ),\n  0 < a →\n    0 < a * b - c ^ 2 →\n      0 < m →\n        QatlibQuantumInformation.Papers.GaussGeomQD11.ggdG b (a * b - c ^ 2) m a -\n            QatlibQuantumInformation.Papers.GaussGeomQD11.ggdG b (a * b - c ^ 2)\n              (QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar a b c) a =\n          (m - QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar a b c) ^ 2 *\n              (3 * a * QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar a b c - a * b) /\n            (m * QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar a b c * (a * b - c ^ 2 + a * m) *\n              (a * b - c ^ 2 + a * QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar a b c))",
+    "statement_sha256": "d99ec7c1078b6446830bf2bcda3d1cdd9ab6f814f2cce4f2be25708f283b0a6e"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdG_sub_general": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+    "note": "Difference quotient of `g`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggdG_sub_general : ∀ (b P m m' a : ℝ),\n  0 < P →\n    0 < m →\n      0 < m' →\n        0 < a →\n          QatlibQuantumInformation.Papers.GaussGeomQD11.ggdG b P m a -\n              QatlibQuantumInformation.Papers.GaussGeomQD11.ggdG b P m' a =\n            (m' - m) * (b * P + a * b * (m' + m) - 3 * a * m * m') / (m * m' * (P + a * m) * (P + a * m'))",
+    "statement_sha256": "c5301144bf0e0ddf87447a1bfded5d4bec2afeb07ea4278b835f0470d2a2274e"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar_family13": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+    "note": "For the family (13), `b = 1 + ε`, `c² = (a + 1)ε` with `0 < ε ≤ a − 1`, the optimiser `m*` is\nadmissible, so Eq. (12) does give the GGD of these states.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005",
+          "c006"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggdMstar_family13 : ∀ (a ε : ℝ),\n  0 < a → 0 < ε → ε ≤ a - 1 → 1 ≤ QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar a (1 + ε) √((a + 1) * ε)",
+    "statement_sha256": "514c04242df98752330dd50c8c3aa5fa0b970f5054bfce95c4b3247a1b29c5bc"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar_family14": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+    "note": "For the family (14), `a = b − ε`, `c² = (b + 1)(b − ε − 1)` with `1 ≤ b`, `0 ≤ ε ≤ b − 1`, the\noptimiser `m*` is admissible as well, so Eq. (12) is unaffected by the erratum for this family.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggdMstar_family14 : ∀ (b ε : ℝ),\n  1 ≤ b →\n    0 ≤ ε → ε ≤ b - 1 → 1 ≤ QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar (b - ε) b √((b + 1) * (b - ε - 1))",
+    "statement_sha256": "02f1dc916d2dfb74d77dded5fdc586942e926fa3b4270d4b5ee1a8c7ea4982e7"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar_pos": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+    "note": "theorem ggdMstar_pos : ∀ (a b c : ℝ), 0 < a → 0 < a * b - c ^ 2 → 0 < QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar a b c",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggdMstar_pos : ∀ (a b c : ℝ), 0 < a → 0 < a * b - c ^ 2 → 0 < QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar a b c",
+    "statement_sha256": "ae28fd49247c47408af3fd33b280240c5df9eea93d99776fcdf4923d0413db44"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar_printed_counterexample": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+    "note": "The printed optimiser `m_p = (√(ab)√(4ab − 3c²) + √(ab))/(3a)` is a typo: for `(a, b, c) = (4, 1, 0)`\nit equals `5/6`, `F(5/6, 1) = 1/220`, while Eq. (12) gives `0`, attained at the corrected\n`m* = 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggdMstar_printed_counterexample : (√(4 * 1) * √(4 * 4 * 1 - 3 * 0) + √(4 * 1)) / (3 * 4) = 5 / 6 ∧\n  QatlibQuantumInformation.Papers.GaussGeomQD11.ggdF 4 1 0 0 (5 / 6) 1 = 1 / 220 ∧\n    QatlibQuantumInformation.Papers.GaussGeomQD11.ggdEq12 4 1 0 = 0 ∧\n      QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar 4 1 0 = 1",
+    "statement_sha256": "ac09527099cbc58b71426a217777890481527ee68b4b6d4137389e3a444b477b"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar_quad": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+    "note": "theorem ggdMstar_quad : ∀ (a b c : ℝ),\n  0 < a →\n    0 < a * b - c ^ 2 →\n      3 * a * QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar a b c ^ 2 =\n        2 * a * b * QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar a b c + b * (a * b - c ^ 2)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggdMstar_quad : ∀ (a b c : ℝ),\n  0 < a →\n    0 < a * b - c ^ 2 →\n      3 * a * QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar a b c ^ 2 =\n        2 * a * b * QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar a b c + b * (a * b - c ^ 2)",
+    "statement_sha256": "92114f3ce8ffa5789d6288ec56da696123472c9aafaa9d08b36481ddc84cbd1a"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar_sub": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+    "note": "theorem ggdMstar_sub : ∀ (a b c : ℝ),\n  0 < a →\n    3 * a * QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar a b c - a * b = √(a * b) * √(4 * a * b - 3 * c ^ 2)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggdMstar_sub : ∀ (a b c : ℝ),\n  0 < a →\n    3 * a * QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar a b c - a * b = √(a * b) * √(4 * a * b - 3 * c ^ 2)",
+    "statement_sha256": "45d6d1f9e3e3236d88e64f3431dabd182ef7d38f6fd313a53639cde851f7115a"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdPhi_ge": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+    "note": "`φ ≥ b + m`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggdPhi_ge : ∀ (b m lam : ℝ), 0 ≤ b → 0 ≤ m → 0 < lam → b + m ≤ QatlibQuantumInformation.Papers.GaussGeomQD11.ggdPhi b m lam",
+    "statement_sha256": "0aa3fb4c144eccbeda49b927bd5f0f3ec2cc0aae0e119504fdb874d3b6908278"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdPsi_ge": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+    "note": "`ψ ≥ √(PQ) + am`, where `P = ab − c²`, `Q = ab − d²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggdPsi_ge : ∀ (a b c d m lam : ℝ),\n  0 ≤ a →\n    0 ≤ m →\n      0 < lam →\n        0 ≤ a * b - c ^ 2 →\n          0 ≤ a * b - d ^ 2 →\n            √((a * b - c ^ 2) * (a * b - d ^ 2)) + a * m ≤\n              QatlibQuantumInformation.Papers.GaussGeomQD11.ggdPsi a b c d m lam",
+    "statement_sha256": "902900e5d71f50ac333080c0d78232748207576c8ee82f49b4fa0d24546555ef"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdPsi_pos": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+    "note": "theorem ggdPsi_pos : ∀ {a b c d m lam : ℝ},\n  0 < QatlibQuantumInformation.Papers.GaussGeomQD11.ggdA a b c m lam →\n    0 < QatlibQuantumInformation.Papers.GaussGeomQD11.ggdB a b d m lam →\n      0 < lam → 0 < QatlibQuantumInformation.Papers.GaussGeomQD11.ggdPsi a b c d m lam",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggdPsi_pos : ∀ {a b c d m lam : ℝ},\n  0 < QatlibQuantumInformation.Papers.GaussGeomQD11.ggdA a b c m lam →\n    0 < QatlibQuantumInformation.Papers.GaussGeomQD11.ggdB a b d m lam →\n      0 < lam → 0 < QatlibQuantumInformation.Papers.GaussGeomQD11.ggdPsi a b c d m lam",
+    "statement_sha256": "d52df65cd2d2fd3936fd1cbc1eaac300bc29e56ba7371ed922f36cc524d27ca3"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdSts_bdd": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+    "note": "theorem ggdSts_bdd : ∀ (a b c : ℝ),\n  0 < a →\n    0 < b →\n      0 < a * b - c ^ 2 →\n        BddBelow (Set.range fun p => QatlibQuantumInformation.Papers.GaussGeomQD11.ggdF a b c c p.m p.lam)",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggdSts_bdd : ∀ (a b c : ℝ),\n  0 < a →\n    0 < b →\n      0 < a * b - c ^ 2 →\n        BddBelow (Set.range fun p => QatlibQuantumInformation.Papers.GaussGeomQD11.ggdF a b c c p.m p.lam)",
+    "statement_sha256": "29078795107ea010c553817983fd76b4d8df9353045b3e8afeadacb17ddfd6f5"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdSts_eq": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+    "note": "GGD of a squeezed thermal state over admissible seed states (Eq. (10)).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005",
+          "c006"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggdSts_eq : ∀ (a b c : ℝ),\n  0 < a →\n    0 < b →\n      0 < a * b - c ^ 2 →\n        QatlibQuantumInformation.Papers.GaussGeomQD11.ggdSts a b c =\n          if 1 ≤ QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar a b c then\n            QatlibQuantumInformation.Papers.GaussGeomQD11.ggdEq12 a b c\n          else 1 / (a * b - c ^ 2) + (b - 3) / (a * b - c ^ 2 + a)",
+    "statement_sha256": "e249e6d22be4d084424c63a49159f2ecdf6e6e472d8cf77dfab01f223175e602"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdSts_eq_of_mstar_ge": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+    "note": "On the admissible domain `m ≥ 1` the infimum equals Eq. (12) when `1 ≤ m*`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggdSts_eq_of_mstar_ge : ∀ (a b c : ℝ),\n  0 < a →\n    0 < b →\n      0 < a * b - c ^ 2 →\n        1 ≤ QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar a b c →\n          QatlibQuantumInformation.Papers.GaussGeomQD11.ggdSts a b c =\n            QatlibQuantumInformation.Papers.GaussGeomQD11.ggdEq12 a b c",
+    "statement_sha256": "19b93b27a847eaa98e072407bdfbc8aadcea6386dea73dcbcb71ed9ff1aa6129"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdSts_eq_of_mstar_lt": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+    "note": "When `m* < 1` the admissible infimum is attained at the boundary `m = 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggdSts_eq_of_mstar_lt : ∀ (a b c : ℝ),\n  0 < a →\n    0 < b →\n      0 < a * b - c ^ 2 →\n        QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar a b c < 1 →\n          QatlibQuantumInformation.Papers.GaussGeomQD11.ggdSts a b c =\n            1 / (a * b - c ^ 2) + (b - 3) / (a * b - c ^ 2 + a)",
+    "statement_sha256": "3263ef78290e42a29bcdff3b035b0fdfaf8e0ad00ae24010879eb2002bcba02d"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdSts_swap_asymmetry": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+    "note": "Erratum for Eq. (12): the optimiser `m*` must satisfy the constraint `m ≥ 1` of Eq. (10). For\n`(a, b, c) = (3, 1, √2)` (a valid standard form, `ab − 1 = 2 ≥ c²`) the corrected `m* = (1 + √2)/3`\nis below `1`, so the admissible infimum is attained at the boundary `(m, λ) = (1, 1)` and equals\n`1/2`, whereas Eq. (12) gives `6√2 − 8 ≈ 0.485`. For the swapped state `(1, 3, √2)`, `m* = 1 + √2`\nis admissible and the GGD equals Eq. (12): the \"unexpected\" symmetry under party swap fails on the\nadmissible domain.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggdSts_swap_asymmetry : QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar 3 1 √2 = (1 + √2) / 3 ∧\n  QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar 3 1 √2 < 1 ∧\n    QatlibQuantumInformation.Papers.GaussGeomQD11.ggdEq12 3 1 √2 = 6 * √2 - 8 ∧\n      QatlibQuantumInformation.Papers.GaussGeomQD11.ggdEq12 1 3 √2 = 6 * √2 - 8 ∧\n        QatlibQuantumInformation.Papers.GaussGeomQD11.ggdSts 3 1 √2 = 1 / 2 ∧\n          QatlibQuantumInformation.Papers.GaussGeomQD11.ggdSts 1 3 √2 = 6 * √2 - 8 ∧ 6 * √2 - 8 ≠ 1 / 2",
+    "statement_sha256": "794bc54109c723df942445313a790ce30c6fe59dac53e906c9dc182f9be79809"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggd_ab_pos": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+    "note": "theorem ggd_ab_pos : ∀ {a b c : ℝ}, 0 < a * b - c ^ 2 → 0 < a * b",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggd_ab_pos : ∀ {a b c : ℝ}, 0 < a * b - c ^ 2 → 0 < a * b",
+    "statement_sha256": "4eb41aea0a67410f92a782bea62675b19e50457932f2572c38e3f3eeb43a1853"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggd_h4": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+    "note": "theorem ggd_h4 : ∀ {a b c : ℝ}, 0 < a * b - c ^ 2 → 0 < 4 * a * b - 3 * c ^ 2",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggd_h4 : ∀ {a b c : ℝ}, 0 < a * b - c ^ 2 → 0 < 4 * a * b - 3 * c ^ 2",
+    "statement_sha256": "d794d5213bd1faea13660909fb4d7a3d7c6a11b3491781217d0f2e21891f0949"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggd_sqrtPQ_le": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+    "note": "`√((ab − c²)(ab − d²)) ≤ ab`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggd_sqrtPQ_le : ∀ (a b c d : ℝ), 0 ≤ a → 0 ≤ b → 0 ≤ a * b - d ^ 2 → √((a * b - c ^ 2) * (a * b - d ^ 2)) ≤ a * b",
+    "statement_sha256": "cdd49618103c3359320e0a8627633c9e14b1b83c0f7ed5ad6446c4114c88a284"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggd_sqrt_add_sqrt_le": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+    "note": "Cauchy–Schwarz form: `√(PQ) + √(XY) ≤ √((P + X)(Q + Y))` for nonnegative arguments.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggd_sqrt_add_sqrt_le : ∀ (P Q X Y : ℝ), 0 ≤ P → 0 ≤ Q → 0 ≤ X → 0 ≤ Y → √(P * Q) + √(X * Y) ≤ √((P + X) * (Q + Y))",
+    "statement_sha256": "8c9bc75582bd416c0af98025da4cc273e7fc2348ae4184e0962f98b193580c35"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggd_two_mul_sqrt_le": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+    "note": "AM–GM: `2√(xy) ≤ x + y` for `x, y ≥ 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggd_two_mul_sqrt_le : ∀ (x y : ℝ), 0 ≤ x → 0 ≤ y → 2 * √(x * y) ≤ x + y",
+    "statement_sha256": "6bc2cbe6bb1990d820dcf6861126cdc32987850fc4350d50e79f9c9f35471673"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggqSplit_inl_one": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/CovarianceForm.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.CovarianceForm",
+    "note": "theorem ggqSplit_inl_one : QatlibQuantumInformation.Papers.GaussGeomQD11.ggqSplit (Sum.inl 1) = 2",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggqSplit_inl_one : QatlibQuantumInformation.Papers.GaussGeomQD11.ggqSplit (Sum.inl 1) = 2",
+    "statement_sha256": "b143427097636a0c9eb7fbe6ec04a29b3c39eb4ace817790b51e0014090be83f"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggqSplit_inl_zero": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/CovarianceForm.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.CovarianceForm",
+    "note": "theorem ggqSplit_inl_zero : QatlibQuantumInformation.Papers.GaussGeomQD11.ggqSplit (Sum.inl 0) = 0",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggqSplit_inl_zero : QatlibQuantumInformation.Papers.GaussGeomQD11.ggqSplit (Sum.inl 0) = 0",
+    "statement_sha256": "2fda0052294b8e173445a0d5712dfe7a7b645caedebc7bff1cef56d2a5aaac8b"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggqSplit_inr_one": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/CovarianceForm.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.CovarianceForm",
+    "note": "theorem ggqSplit_inr_one : QatlibQuantumInformation.Papers.GaussGeomQD11.ggqSplit (Sum.inr 1) = 3",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggqSplit_inr_one : QatlibQuantumInformation.Papers.GaussGeomQD11.ggqSplit (Sum.inr 1) = 3",
+    "statement_sha256": "d01a6f339501eb0daa0f4ca456d5b867b6655f8c9a0e878b9b2207db2453e7f4"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.ggqSplit_inr_zero": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/CovarianceForm.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.CovarianceForm",
+    "note": "theorem ggqSplit_inr_zero : QatlibQuantumInformation.Papers.GaussGeomQD11.ggqSplit (Sum.inr 0) = 1",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem ggqSplit_inr_zero : QatlibQuantumInformation.Papers.GaussGeomQD11.ggqSplit (Sum.inr 0) = 1",
+    "statement_sha256": "6bc504faea6b5ec6bb99823948195c526c7fbcbaded3aeb36a2ec6317e2a95ff"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.gqcPrinted_invariant_counterexample": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GQC.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GQC",
+    "note": "The second line of Eq. (17) as printed, `2(det α + (det γ)² − det Σ)/√(det α det β)`, is\nwrong. Counterexample: `a = b = 2`, `c = d = 1/2` (a valid standard form, `ab − 1 = 3 ≥ c²`)\ngives `−5`, while Eq. (17) gives `Q_G = 2(c² + d²) = 1`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c008"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem gqcPrinted_invariant_counterexample : 2 *\n        ((QatlibQuantumInformation.Papers.GaussGeomQD11.margA 2).det +\n            (QatlibQuantumInformation.Papers.GaussGeomQD11.crossAB (1 / 2) (1 / 2)).det ^ 2 -\n          (QatlibQuantumInformation.Papers.GaussGeomQD11.stdForm 2 2 (1 / 2) (1 / 2)).det) /\n      √((QatlibQuantumInformation.Papers.GaussGeomQD11.margA 2).det *\n          (QatlibQuantumInformation.Papers.GaussGeomQD11.margB 2).det) =\n    -5 ∧\n  2 * ((1 / 2) ^ 2 + (1 / 2) ^ 2) = 1",
+    "statement_sha256": "217ece1870edd6563167391fbedd64a58cfe640db00e18921929d522bb24ce17"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.gqcQ_decomp": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GQC.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GQC",
+    "note": "Entrywise expansion of `gqcQ`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c008"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem gqcQ_decomp : ∀ (a b c d m₁ lam₁ θ₁ m₂ lam₂ θ₂ : ℝ),\n  QatlibQuantumInformation.Papers.GaussGeomQD11.gqcQ a b c d m₁ lam₁ θ₁ m₂ lam₂ θ₂ =\n    (a - QatlibQuantumInformation.Papers.GaussGeomQD11.seed m₁ lam₁ θ₁ 0 0) ^ 2 +\n            (a - QatlibQuantumInformation.Papers.GaussGeomQD11.seed m₁ lam₁ θ₁ 1 1) ^ 2 +\n          2 * QatlibQuantumInformation.Papers.GaussGeomQD11.seed m₁ lam₁ θ₁ 0 1 ^ 2 +\n        ((b - QatlibQuantumInformation.Papers.GaussGeomQD11.seed m₂ lam₂ θ₂ 0 0) ^ 2 +\n            (b - QatlibQuantumInformation.Papers.GaussGeomQD11.seed m₂ lam₂ θ₂ 1 1) ^ 2 +\n          2 * QatlibQuantumInformation.Papers.GaussGeomQD11.seed m₂ lam₂ θ₂ 0 1 ^ 2) +\n      2 * (c ^ 2 + d ^ 2)",
+    "statement_sha256": "6cb7ceb2a2b20535bc984b0cd064dc6f6b6f036c04927a20a197037a0d5f6fe0"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.gqcQ_explicit": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GQC.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GQC",
+    "note": "Eq. (16) restated: `Q_G` is an explicit quadratic form of `(m_j, lam_j)` with no `θ_j`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c008"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem gqcQ_explicit : ∀ (a b c d m₁ lam₁ θ₁ m₂ lam₂ θ₂ : ℝ),\n  lam₁ ≠ 0 →\n    lam₂ ≠ 0 →\n      QatlibQuantumInformation.Papers.GaussGeomQD11.gqcQ a b c d m₁ lam₁ θ₁ m₂ lam₂ θ₂ =\n        2 * a ^ 2 - 2 * a * m₁ * (lam₁ + 1 / lam₁) + m₁ ^ 2 * (lam₁ ^ 2 + 1 / lam₁ ^ 2) +\n            (2 * b ^ 2 - 2 * b * m₂ * (lam₂ + 1 / lam₂) + m₂ ^ 2 * (lam₂ ^ 2 + 1 / lam₂ ^ 2)) +\n          2 * (c ^ 2 + d ^ 2)",
+    "statement_sha256": "7a70c103ffb03839f0f69dccc82188b77d5ea77f363ee344d29011dec82ea242"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.gqcQ_lower": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GQC.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GQC",
+    "note": "Eq. (17), lower bound: `2(c² + d²) ≤ Q_G` for every choice of seed states.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c008"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem gqcQ_lower : ∀ (a b c d m₁ lam₁ θ₁ m₂ lam₂ θ₂ : ℝ),\n  2 * (c ^ 2 + d ^ 2) ≤ QatlibQuantumInformation.Papers.GaussGeomQD11.gqcQ a b c d m₁ lam₁ θ₁ m₂ lam₂ θ₂",
+    "statement_sha256": "1045c5268d33e04e4762b0a51d5faafeed4ee676e55efac3dfdf0d1e08b4a00e"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.gqcQ_self": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GQC.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GQC",
+    "note": "Equality at `lam_j = 1`, `m₁ = a`, `m₂ = b`: the closest classical state is `α ⊕ β`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c008"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem gqcQ_self : ∀ (a b c d θ₁ θ₂ : ℝ), QatlibQuantumInformation.Papers.GaussGeomQD11.gqcQ a b c d a 1 θ₁ b 1 θ₂ = 2 * (c ^ 2 + d ^ 2)",
+    "statement_sha256": "469deb8c5e58bd6f4642c10e484fea2ed25de7752f94d1d80eb639e5023729a2"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.gqcQ_theta": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GQC.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GQC",
+    "note": "There is no dependence on the angles `θ_j`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c008"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem gqcQ_theta : ∀ (a b c d m₁ lam₁ θ₁ m₂ lam₂ θ₂ : ℝ),\n  lam₁ ≠ 0 →\n    lam₂ ≠ 0 →\n      QatlibQuantumInformation.Papers.GaussGeomQD11.gqcQ a b c d m₁ lam₁ θ₁ m₂ lam₂ θ₂ =\n        QatlibQuantumInformation.Papers.GaussGeomQD11.gqcQ a b c d m₁ lam₁ 0 m₂ lam₂ 0",
+    "statement_sha256": "cac08181ebfe79bb165244472b13a19e7e7e566fdf01539452525fb3919ad7ab"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.gqcQc_eq": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GQC.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GQC",
+    "note": "Eq. (17): `Q_G(Σ_AB) = 2(c² + d²)`, the infimum over admissible pairs of seed states.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c008"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem gqcQc_eq : ∀ (a b c d : ℝ),\n  1 ≤ a →\n    1 ≤ b →\n      ⨅ p, QatlibQuantumInformation.Papers.GaussGeomQD11.gqcQ a b c d p.1.m p.1.lam p.1.θ p.2.m p.2.lam p.2.θ =\n        2 * (c ^ 2 + d ^ 2)",
+    "statement_sha256": "e3ae0956d117fb55b4091b8dd5e3425735e242ed86d6c3dad28464e758898ab5"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.gqcQc_family18": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GQC.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GQC",
+    "note": "Example (18), `Q_G` part: for the family `b = a`, `c = a − 1`, `d = 0` one has `Q_G = 2(a − 1)²`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c009"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem gqcQc_family18 : ∀ (a : ℝ),\n  1 ≤ a →\n    ⨅ p, QatlibQuantumInformation.Papers.GaussGeomQD11.gqcQ a a (a - 1) 0 p.1.m p.1.lam p.1.θ p.2.m p.2.lam p.2.θ =\n      2 * (a - 1) ^ 2",
+    "statement_sha256": "988faf257e441ff7a77a179c06759c338916c85f48194133b9d467584d599c19"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.gqcQc_invariants": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GQC.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GQC",
+    "note": "Corrected invariant form of Eq. (17): `Q_G = 2(det α · det β + (det γ)² − det Σ)/(ab)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c008"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem gqcQc_invariants : ∀ (a b c d : ℝ),\n  a * b ≠ 0 →\n    2 *\n          ((QatlibQuantumInformation.Papers.GaussGeomQD11.margA a).det *\n                (QatlibQuantumInformation.Papers.GaussGeomQD11.margB b).det +\n              (QatlibQuantumInformation.Papers.GaussGeomQD11.crossAB c d).det ^ 2 -\n            (QatlibQuantumInformation.Papers.GaussGeomQD11.stdForm a b c d).det) /\n        (a * b) =\n      2 * (c ^ 2 + d ^ 2)",
+    "statement_sha256": "72ad3500d01382410f8857f55c8bc0bf22777a67c8a1c619725a9f457594b07f"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.halfStatePosterior_det": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/CovarianceForm.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.CovarianceForm",
+    "note": "`det[(Σ + σ_A ⊕ σ_B)/2]` at `θ = 0`, Eq. (8).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem halfStatePosterior_det : ∀ (a b c d m lam : ℝ),\n  lam ≠ 0 →\n    b + m * lam ≠ 0 →\n      b * lam + m ≠ 0 →\n        (2⁻¹ •\n              (QatlibQuantumInformation.Papers.GaussGeomQD11.stdForm a b c d +\n                QatlibQuantumInformation.Papers.GaussGeomQD11.directSum\n                  (QatlibQuantumInformation.Papers.GaussGeomQD11.posterior a b c d m lam)\n                  (QatlibQuantumInformation.Papers.GaussGeomQD11.seed m lam 0))).det =\n          QatlibQuantumInformation.Papers.GaussGeomQD11.ggdA a b c m lam *\n              QatlibQuantumInformation.Papers.GaussGeomQD11.ggdB a b d m lam /\n            (4 * lam)",
+    "statement_sha256": "0009298c5288821ab879a91fe5db5e3d0a84e18b8f3bfdaded19a78b5c320129"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.instNonemptyGpovmParam": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/CovarianceForm.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.CovarianceForm",
+    "note": "theorem instNonemptyGpovmParam : Nonempty QatlibQuantumInformation.Papers.GaussGeomQD11.GpovmParam",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem instNonemptyGpovmParam : Nonempty QatlibQuantumInformation.Papers.GaussGeomQD11.GpovmParam",
+    "statement_sha256": "d6ba34ad826ab596a7dbedf6a3a9b1ef1d5b713b501069af36331080af489509"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.margA_det": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/CovarianceForm.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.CovarianceForm",
+    "note": "theorem margA_det : ∀ (a : ℝ), (QatlibQuantumInformation.Papers.GaussGeomQD11.margA a).det = a ^ 2",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem margA_det : ∀ (a : ℝ), (QatlibQuantumInformation.Papers.GaussGeomQD11.margA a).det = a ^ 2",
+    "statement_sha256": "4dbc1d445609bab7c13830161f00bcfa09cc847da35bb3fdc5f15f85245d94e9"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.margB_det": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/CovarianceForm.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.CovarianceForm",
+    "note": "theorem margB_det : ∀ (b : ℝ), (QatlibQuantumInformation.Papers.GaussGeomQD11.margB b).det = b ^ 2",
+    "note_source": "formal_statement",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem margB_det : ∀ (b : ℝ), (QatlibQuantumInformation.Papers.GaussGeomQD11.margB b).det = b ^ 2",
+    "statement_sha256": "fdc5312cf5ecfdefe4cd8d3049540dfa28f32b94b3d704fefe30c7f8f69a8e6a"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.margDet_sqrt": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GQC.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GQC",
+    "note": "`√(det α det β) = ab` on the standard form with `a, b ≥ 0`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c008"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem margDet_sqrt : ∀ (a b : ℝ),\n  0 ≤ a →\n    0 ≤ b →\n      √((QatlibQuantumInformation.Papers.GaussGeomQD11.margA a).det *\n            (QatlibQuantumInformation.Papers.GaussGeomQD11.margB b).det) =\n        a * b",
+    "statement_sha256": "f99ebdb9b36b1859eaef158931b13ae4dac452587c75805dabf3d0d31927100c"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.posteriorSum_det": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/CovarianceForm.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.CovarianceForm",
+    "note": "`det(σ_A ⊕ σ_B)` at `θ = 0`, Eq. (8).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem posteriorSum_det : ∀ (a b c d m lam : ℝ),\n  lam ≠ 0 →\n    b + m * lam ≠ 0 →\n      b * lam + m ≠ 0 →\n        (QatlibQuantumInformation.Papers.GaussGeomQD11.directSum\n              (QatlibQuantumInformation.Papers.GaussGeomQD11.posterior a b c d m lam)\n              (QatlibQuantumInformation.Papers.GaussGeomQD11.seed m lam 0)).det =\n          m ^ 2 * QatlibQuantumInformation.Papers.GaussGeomQD11.ggdA a b c m lam *\n              QatlibQuantumInformation.Papers.GaussGeomQD11.ggdB a b d m lam /\n            ((b * lam + m) * (b + lam * m))",
+    "statement_sha256": "2c17ec1688610fe89cd561623b43312b82a3b6baea4fc376c49834c4b538cb2e"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.schurComplement_eq_posterior": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/CovarianceForm.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.CovarianceForm",
+    "note": "Eq. (6) at `θ = 0`: `σ_A = α − γ(β + σ_B)⁻¹γᵀ` is the Schur complement.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem schurComplement_eq_posterior : ∀ (a b c d m lam : ℝ),\n  b + m * lam ≠ 0 →\n    b + m / lam ≠ 0 →\n      QatlibQuantumInformation.Papers.GaussGeomQD11.margA a -\n          QatlibQuantumInformation.Papers.GaussGeomQD11.crossAB c d *\n              (QatlibQuantumInformation.Papers.GaussGeomQD11.margB b +\n                  QatlibQuantumInformation.Papers.GaussGeomQD11.seed m lam 0)⁻¹ *\n            (QatlibQuantumInformation.Papers.GaussGeomQD11.crossAB c d).transpose =\n        QatlibQuantumInformation.Papers.GaussGeomQD11.posterior a b c d m lam",
+    "statement_sha256": "757536fa3495d1fc86dfa60fc60b030da998849f364370bbfc4ce962b7b5f21d"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.seed_quadric": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GQC.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.GQC",
+    "note": "One seed block contributes a quadratic form that does not depend on `θ`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c008"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem seed_quadric : ∀ (a m lam θ : ℝ),\n  lam ≠ 0 →\n    (a - QatlibQuantumInformation.Papers.GaussGeomQD11.seed m lam θ 0 0) ^ 2 +\n          (a - QatlibQuantumInformation.Papers.GaussGeomQD11.seed m lam θ 1 1) ^ 2 +\n        2 * QatlibQuantumInformation.Papers.GaussGeomQD11.seed m lam θ 0 1 ^ 2 =\n      2 * a ^ 2 - 2 * a * m * (lam + 1 / lam) + m ^ 2 * (lam ^ 2 + 1 / lam ^ 2)",
+    "statement_sha256": "aa5fe00c4e8030452b3c8a957f4588213eab707e4cda3a43cbd97ed623736e5b"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.seed_zero": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/CovarianceForm.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.CovarianceForm",
+    "note": "At `θ = 0` the seed state is diagonal: `diag(mλ, m/λ)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem seed_zero : ∀ (m lam : ℝ), QatlibQuantumInformation.Papers.GaussGeomQD11.seed m lam 0 = Matrix.diagonal ![m * lam, m / lam]",
+    "statement_sha256": "e30715472f9b004ebf8dda34d8774ca1c6bfa0dfdaebfe39a0830f501d3cac9e"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.statePosterior_det": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/CovarianceForm.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.CovarianceForm",
+    "note": "`det(Σ + σ_A ⊕ σ_B)` at `θ = 0`, Eq. (8).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem statePosterior_det : ∀ (a b c d m lam : ℝ),\n  lam ≠ 0 →\n    b + m * lam ≠ 0 →\n      b * lam + m ≠ 0 →\n        (QatlibQuantumInformation.Papers.GaussGeomQD11.stdForm a b c d +\n              QatlibQuantumInformation.Papers.GaussGeomQD11.directSum\n                (QatlibQuantumInformation.Papers.GaussGeomQD11.posterior a b c d m lam)\n                (QatlibQuantumInformation.Papers.GaussGeomQD11.seed m lam 0)).det =\n          4 * QatlibQuantumInformation.Papers.GaussGeomQD11.ggdA a b c m lam *\n              QatlibQuantumInformation.Papers.GaussGeomQD11.ggdB a b d m lam /\n            lam",
+    "statement_sha256": "afc8adc9f5fecbc225eb0151fda61ea746ee50d6e657ffeac9e50e867af5ae23"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.statePosterior_submatrix": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/CovarianceForm.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.CovarianceForm",
+    "note": "In the reordered basis `Σ + σ_A ⊕ σ_B` (at `θ = 0`) is block diagonal.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem statePosterior_submatrix : ∀ (a b c d m lam : ℝ),\n  (QatlibQuantumInformation.Papers.GaussGeomQD11.stdForm a b c d +\n          QatlibQuantumInformation.Papers.GaussGeomQD11.directSum\n            (QatlibQuantumInformation.Papers.GaussGeomQD11.posterior a b c d m lam)\n            (QatlibQuantumInformation.Papers.GaussGeomQD11.seed m lam 0)).submatrix\n      ⇑QatlibQuantumInformation.Papers.GaussGeomQD11.ggqSplit ⇑QatlibQuantumInformation.Papers.GaussGeomQD11.ggqSplit =\n    Matrix.fromBlocks !![2 * a - c ^ 2 / (b + m * lam), c; c, b + m * lam] 0 0\n      !![2 * a - d ^ 2 / (b + m / lam), d; d, b + m / lam]",
+    "statement_sha256": "42c8a6e4786c1e31a4efcbb2c6d66e1503641c8a16fc4d45eb4ee76c5d73a6eb"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.stdForm_det": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/CovarianceForm.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.CovarianceForm",
+    "note": "Eq. (9): `det Σ_AB = (ab − c²)(ab − d²)`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem stdForm_det : ∀ (a b c d : ℝ), (QatlibQuantumInformation.Papers.GaussGeomQD11.stdForm a b c d).det = (a * b - c ^ 2) * (a * b - d ^ 2)",
+    "statement_sha256": "f3539f98f1cf716219f7c0935213b95955ce0b88cda2e7fe09cceb7c1894c1cb"
+  },
+  "QatlibQuantumInformation.Papers.GaussGeomQD11.stdForm_submatrix": {
+    "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/CovarianceForm.lean",
+    "module": "QatlibQuantumInformation.Papers.GaussGeomQD11.CovarianceForm",
+    "note": "In the reordered basis the standard form splits into the two blocks\n`[[a, c], [c, b]]` and `[[a, d], [d, b]]`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "GaussGeomQD11"
+      }
+    ],
+    "statement": "theorem stdForm_submatrix : ∀ (a b c d : ℝ),\n  (QatlibQuantumInformation.Papers.GaussGeomQD11.stdForm a b c d).submatrix\n      ⇑QatlibQuantumInformation.Papers.GaussGeomQD11.ggqSplit ⇑QatlibQuantumInformation.Papers.GaussGeomQD11.ggqSplit =\n    Matrix.fromBlocks !![a, c; c, b] 0 0 !![a, d; d, b]",
+    "statement_sha256": "ab2f00d01ac6add16a1a1136afc854472613a18c34e8daa0907a69dd0c1fb8f7"
+  },
   "QatlibQuantumInformation.Papers.GenMandelTamm96.classicalFisherInfo_iid": {
     "file": "QatlibQuantumInformation/Papers/GenMandelTamm96/GeneralizedMandelstamTamm.lean",
     "module": "QatlibQuantumInformation.Papers.GenMandelTamm96.GeneralizedMandelstamTamm",

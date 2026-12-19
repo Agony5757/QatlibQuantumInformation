@@ -1,0 +1,88 @@
+{
+  "paper_id": "GaussGeomQD11",
+  "source_sha256": "dcf120921ebf82e754f674adbec02ee3b774c64fd1b710fd98304fafde8bf908",
+  "library_commit": "f548cffe677ce3bc20b5c91dbe3372b09d1e11af",
+  "scope": "c003",
+  "paper_rank": "D",
+  "claims": {
+    "c001": {
+      "rank": "D",
+      "aspects": {
+        "math": "D"
+      },
+      "errata": []
+    },
+    "c002": {
+      "rank": "C",
+      "aspects": {
+        "math": "C"
+      },
+      "errata": []
+    },
+    "c003": {
+      "rank": "C",
+      "aspects": {
+        "math": "C"
+      },
+      "errata": []
+    },
+    "c004": {
+      "rank": "C",
+      "aspects": {
+        "math": "C"
+      },
+      "errata": []
+    },
+    "c005": {
+      "rank": "B",
+      "aspects": {
+        "math": "B"
+      },
+      "errata": [
+        "e002",
+        "e003"
+      ]
+    },
+    "c006": {
+      "rank": "C",
+      "aspects": {
+        "math": "C",
+        "asymptotic": "C"
+      },
+      "errata": []
+    },
+    "c007": {
+      "rank": "D",
+      "aspects": {
+        "math": "D",
+        "asymptotic": "D"
+      },
+      "errata": []
+    },
+    "c008": {
+      "rank": "A",
+      "aspects": {
+        "math": "A"
+      },
+      "errata": [
+        "e001"
+      ]
+    },
+    "c009": {
+      "rank": "C",
+      "aspects": {
+        "math": "C",
+        "asymptotic": "C"
+      },
+      "errata": []
+    }
+  },
+  "open_claims": [
+    "c001",
+    "c007"
+  ],
+  "verified_scope": [
+    "c003"
+  ],
+  "passed": true
+}

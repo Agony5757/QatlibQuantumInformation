@@ -1,0 +1,979 @@
+{
+  "id": "GaussGeomQD11",
+  "cite_key": "GaussGeomQD11",
+  "title": "Gaussian geometric discord",
+  "authors": [
+    "Gerardo Adesso",
+    "Davide Girolami"
+  ],
+  "year": "2011",
+  "arxiv_id": "1110.2532",
+  "summary": "First delivery of Adesso-Girolami (arXiv:1110.2532v1, Int. J. Quantum Inf. 9, 1773) on the Gaussian geometric discord: the squared Hilbert-Schmidt distance between a two-mode Gaussian state and the closest classical-quantum Gaussian state obtained by a local Gaussian measurement, D_G(Sigma_AB) = inf_{sigma_B} [1/sqrt(det Sigma_AB) + 1/sqrt(det(sigma_A oplus sigma_B)) - 2/sqrt(det[(Sigma_AB + sigma_A oplus sigma_B)/2])] with the posterior covariance sigma_A of Eq. (6) (c002), evaluated in the standard form (9) through the seed state (10) and the integrand (11) (c003-c004). For two-mode squeezed thermal states the paper's closed form (12) is proved with the corrected optimiser m* = (ab + sqrt(ab) sqrt(4ab - 3c^2))/(3a) as the infimum over all m > 0, lam > 0, and the exact admissible value under the seed constraint m >= 1 is proved as a piecewise formula: Eq. (12) when 1 <= m*, otherwise the boundary value 1/(ab - c^2) + (b - 3)/(ab - c^2 + a) attained at (m, lam) = (1, 1) (c005). The Gaussian quantum correlations Q_G = 2(c^2 + d^2) of Eq. (17), with the closest classical state alpha oplus beta and the corrected invariant form 2(det alpha det beta + (det gamma)^2 - det Sigma_AB)/sqrt(det alpha det beta), are proved in full (c008), together with D_G -> 0 along the asymptotic families (13) and (18) (c006, c009). Records the confirmed errata e001 (typo: the second line of Eq. (17) omits the factor det beta), e002 (counterexample: Eq. (12) ignores the constraint m >= 1 of Eq. (10); for (3, 1, sqrt 2) the admissible GGD is 1/2 against 6 sqrt 2 - 8 and the claimed party-swap symmetry fails) and e003 (typo: misplaced radical in the optimiser). Open obligations: the finite-dimensional definition (c001), the symplectic reduction and the optimality of theta = 0 (c003-c004), the Gaussian discord limits and the energy-constrained bounds of Fig. 2 (c006-c007) and the uniform bound 1/40 of Eq. (18) (c009).",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/abs/1110.2532v1",
+    "version": "v1",
+    "sha256": "dcf120921ebf82e754f674adbec02ee3b774c64fd1b710fd98304fafde8bf908"
+  },
+  "claims": [
+    {
+      "id": "c001",
+      "kind": "proposition",
+      "locator": "Eqs. (1)-(3), pp. 3-4",
+      "aspects": [
+        "math"
+      ],
+      "statement": "For a bipartite state rho_AB the classical-quantum states are those of the form chi_AB = sum_i p_i rho_i^A (x) |i><i| (Eq. (1)); with Lambda the set of these states, the geometric discord is the squared Hilbert-Schmidt distance to the closest classical-quantum state D_G(rho_AB) = inf_{chi_AB in Lambda} ||rho_AB - chi_AB||_2^2 (Eq. (2)), with ||M||_2 = sqrt(tr(M M^dagger)). It vanishes on classical-quantum states, is upper bounded by the purity tr(rho_AB^2) and can be exactly reformulated as the minimal disturbance induced by a projective measurement Pi_B on subsystem B, D_G(rho_AB) = inf_{Pi_B} ||rho_AB - Pi_B(rho_AB)||_2^2 (Eq. (3)); it is in general not symmetric under the swap A <-> B."
+    },
+    {
+      "id": "c002",
+      "kind": "proposition",
+      "locator": "Eqs. (4)-(8), pp. 4-6",
+      "aspects": [
+        "math"
+      ],
+      "statement": "For a two-mode Gaussian state rho_AB with covariance matrix Sigma_AB = [[alpha, gamma],[gamma^T, beta]] (Eq. (5)) the Gaussian geometric discord is D_G(rho_AB) = inf_{Pi_B in GPOVM} ||rho_AB - Pi_B(rho_AB)||_2^2 (Eq. (4)), which equals inf_{rho_B} ||rho_AB - rho_A|B (x) rho_B||_2^2 (Eq. (7)), where rho_B is a single-mode zero-mean Gaussian 'seed' state with covariance sigma_B and the posterior state rho_A|B has covariance sigma_A = alpha - gamma (beta + sigma_B)^{-1} gamma^T, a Schur complement independent of the outcome (Eq. (6)); the only zero-mean classical-quantum two-mode Gaussian states are the tensor product states. Evaluating Eq. (7) with the overlap formula tr(rho_1 rho_2) = 1/sqrt(det[(sigma_1 + sigma_2)/2]) of Ref. [29] gives D_G(Sigma_AB) = inf_{sigma_B} [1/sqrt(det Sigma_AB) + 1/sqrt(det(sigma_A oplus sigma_B)) - 2/sqrt(det[(Sigma_AB + sigma_A oplus sigma_B)/2])] (Eq. (8))."
+    },
+    {
+      "id": "c003",
+      "kind": "lemma",
+      "locator": "Eq. (9), p. 6",
+      "aspects": [
+        "math"
+      ],
+      "statement": "By local unitaries (symplectic transformations) the covariance matrix of every two-mode Gaussian state can be brought into a unique standard form Sigma_AB = [[a, 0, c, 0],[0, a, 0, d],[c, 0, b, 0],[0, d, 0, b]] with a, b >= 1 and sqrt(ab - 1) >= c >= |d|; the formulas derived from it hold for arbitrary two-mode states once the entries are expressed through the symplectic invariants det alpha = a^2, det beta = b^2, det gamma = cd and det Sigma_AB = (ab - c^2)(ab - d^2)."
+    },
+    {
+      "id": "c004",
+      "kind": "proposition",
+      "locator": "Eqs. (10)-(11), pp. 6-7",
+      "aspects": [
+        "math"
+      ],
+      "statement": "The seed state is in general a single-mode rotated, squeezed, thermal state with covariance matrix sigma_B = [[m lambda cos^2(theta) + (m/lambda) sin^2(theta), -(m(lambda^2 - 1)/lambda) cos(theta) sin(theta)],[-(m(lambda^2 - 1)/lambda) cos(theta) sin(theta), (m/lambda) cos^2(theta) + m lambda sin^2(theta)]] with m >= 1 and lambda >= 0 (Eq. (10)). The optimisation over theta in Eq. (8) yields theta = 0, and Eq. (8) becomes D_G(Sigma_AB) = inf_{m, lambda} [1/sqrt(m^2 (a(b + lambda m) - c^2)(a(b lambda + m) - d^2 lambda)/((b lambda + m)(b + lambda m))) - 4/sqrt((a(b + lambda m) - c^2)(a(b lambda + m) - d^2 lambda)/lambda) + 1/sqrt((ab - c^2)(ab - d^2))] (Eq. (11)); the remaining optimisation can be solved analytically but the formulas are not handy in general."
+    },
+    {
+      "id": "c005",
+      "kind": "theorem",
+      "locator": "Eq. (12) and the preceding display, p. 7",
+      "aspects": [
+        "math"
+      ],
+      "statement": "For two-mode squeezed thermal states (d = +/- c in the standard form) the problem admits a simple solution and the GGD is minimised at lambda = 1 and m = (sqrt(ab) sqrt(4ab - 3c^2) + sqrt(ab))/(3a) (printed), the least disturbing GPOVM being a (noisy) heterodyne detection; the GGD of these states acquires the compact expression D_G(Sigma^sts_AB) = 1/(ab - c^2) - 9/(sqrt(4ab - 3c^2) + sqrt(ab))^2 (Eq. (12)). Pure two-mode squeezed states are recovered for b = a, c = sqrt(a^2 - 1). Quite unexpectedly D_G of squeezed thermal states is symmetric under party swap (a <-> b), despite the generally nonsymmetric definition of the GGD."
+    },
+    {
+      "id": "c006",
+      "kind": "proposition",
+      "locator": "Eq. (13) and Fig. 2(a), pp. 7-8",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ],
+      "statement": "For the family of squeezed thermal states with standard form b = 1 + epsilon, c = sqrt((a + 1) epsilon), 0 <= epsilon <= a - 1 (Eq. (13)), the Gaussian discord D(a, epsilon) has the closed form printed on p. 8 and D_G(a, epsilon) follows from Eq. (12). Setting epsilon = x(a - 1) with a finite ratio 0 < x < 1, rigorously D_G -> 0 as a -> infinity for this class of states while D -> -x^{-1} ln(1 - x), which increases arbitrarily as x approaches 1: there is no a priori finite lower bound on D_G for a fixed amount of quantum discord, and in any neighbourhood of every product state lies an arbitrarily strongly entangled state with arbitrarily small geometric discord. The feature is due to the geometry of CV state spaces and persists for non-Gaussian measurements."
+    },
+    {
+      "id": "c007",
+      "kind": "bound",
+      "locator": "Eq. (14) and Fig. 2, pp. 8-9",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ],
+      "statement": "Imposing a cap N on the mean energy per mode (a, b <= N for squeezed thermal states in standard form) removes the pathological behaviour: for N = 25 an extensive numerical exploration (10^6 random squeezed thermal states, Fig. 2(b)) shows a well defined region of the (D, D_G) plane, with an exact lower bound on D_G at fixed D saturated by the states of Eq. (13) with a = N, and a general upper bound on D_G versus D that is independent of N and saturated within the two-parameter class a = b - epsilon, c = sqrt((b + 1)(b - epsilon - 1)), 0 <= epsilon <= b - 1 (Eq. (14)), for which D(b, epsilon) = 1/2 [(1 - b) ln(b - 1) + (b + 1) ln(b + 1) + epsilon ln(epsilon) - (epsilon + 2) ln(epsilon + 2)]; along the upper boundary D_G maximised at fixed D saturates rapidly to 1 for D >> 0, the optimal states converging to pure two-mode squeezed states (epsilon = 0 in Eq. (14))."
+    },
+    {
+      "id": "c008",
+      "kind": "theorem",
+      "locator": "Eqs. (15)-(17), pp. 9-10",
+      "aspects": [
+        "math"
+      ],
+      "statement": "The Gaussian quantum correlations Q_G(Sigma_AB) = inf tr[(Sigma_AB - sigma_1 oplus sigma_2)^2], minimised over arbitrary single-mode states sigma_{1,2} of the form Eq. (10) (Eqs. (15)-(16)), are a symmetric measure of total correlations of two-mode Gaussian states. The expression is more tractable than D_G and has no dependence on the angles theta_j; imposing vanishing partial derivatives, Q_G attains its global minimum for lambda_1 = lambda_2 = 1, m_1 = a, m_2 = b, i.e. the closest classical state is the tensor product alpha oplus beta of the two marginals, and Q_G(Sigma_AB) = 2(c^2 + d^2) (Eq. (17), first line) = 2(det alpha + det^2 gamma - det Sigma_AB)/sqrt(det alpha det beta) (Eq. (17), second line, printed), the second line rewriting the solution in terms of the invariants of Eq. (5) as a formula not relying on the standard form."
+    },
+    {
+      "id": "c009",
+      "kind": "proposition",
+      "locator": "Eq. (18), p. 10",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ],
+      "statement": "For the family of standard-form covariances b = a, c = a - 1, d = 0 (Eq. (18)), both the quantum discord D and the GGD D_G are very small for any a >= 1, never exceeding 1/40 and vanishing exactly in the limit a -> infinity, whereas Q_G scales as 2(a - 1)^2 and diverges for large a, so Q_G quantifies total (classical and quantum) correlations."
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.GpovmParam.hlam",
+      "claims": [
+        "c004"
+      ],
+      "note": "Projection of `GpovmParam`: every admissible seed state has lam > 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.GpovmParam.hm",
+      "claims": [
+        "c004"
+      ],
+      "note": "Projection of `GpovmParam`: every admissible seed state obeys m >= 1 (Eq. (10)); this constraint, dropped in the derivation of Eq. (12), is the subject of e002."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.instNonemptyGpovmParam",
+      "claims": [
+        "c004"
+      ],
+      "note": "The admissible parameter set of Eq. (10) is nonempty (m = 1, lam = 1, theta = 0)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.stdForm_submatrix",
+      "claims": [
+        "c003"
+      ],
+      "note": "In the reordered basis (x_A, p_A, x_B, p_B) the standard form (9) splits into the 2 x 2 blocks [[a, c], [c, b]] and [[a, d], [d, b]]."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.stdForm_det",
+      "claims": [
+        "c003"
+      ],
+      "note": "Eq. (9): det Sigma_AB = (ab - c^2)(ab - d^2)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.margA_det",
+      "claims": [
+        "c003"
+      ],
+      "note": "Invariant of Eq. (9): det alpha = a^2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.margB_det",
+      "claims": [
+        "c003"
+      ],
+      "note": "Invariant of Eq. (9): det beta = b^2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.crossAB_det",
+      "claims": [
+        "c003"
+      ],
+      "note": "Invariant of Eq. (9): det gamma = cd."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.seed_zero",
+      "claims": [
+        "c004"
+      ],
+      "note": "Eq. (10) at theta = 0: the seed state is diag(m lam, m / lam)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.schurComplement_eq_posterior",
+      "claims": [
+        "c002"
+      ],
+      "note": "Eq. (6) for the seed (m, lam, theta = 0): the posterior covariance sigma_A = alpha - gamma (beta + sigma_B)^{-1} gamma^T is the Schur complement of beta + sigma_B."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.directSum_posterior_seed",
+      "claims": [
+        "c002"
+      ],
+      "note": "Eq. (7) at theta = 0: the classical-quantum Gaussian competitor rho_A (x) rho_B has covariance sigma_A oplus sigma_B = diag(a - c^2/(b + m lam), a - d^2/(b + m / lam), m lam, m / lam)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.posteriorSum_det",
+      "claims": [
+        "c002"
+      ],
+      "note": "det(sigma_A oplus sigma_B), the second radicand of Eq. (8), at theta = 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.statePosterior_submatrix",
+      "claims": [
+        "c002"
+      ],
+      "note": "Sigma_AB + sigma_A oplus sigma_B is block diagonal in the reordered basis (theta = 0)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.statePosterior_det",
+      "claims": [
+        "c002"
+      ],
+      "note": "det(Sigma_AB + sigma_A oplus sigma_B), the third radicand of Eq. (8), at theta = 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.halfStatePosterior_det",
+      "claims": [
+        "c002"
+      ],
+      "note": "det[(Sigma_AB + sigma_A oplus sigma_B)/2] of Eq. (8) at theta = 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdDist0_eq",
+      "claims": [
+        "c004"
+      ],
+      "note": "Eq. (8) evaluated on the seed (m, lam, theta = 0) equals the integrand of Eq. (11) (on the physical domain, where all radicands are positive)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggqSplit_inl_zero",
+      "claims": [
+        "c003"
+      ],
+      "note": "Reordering (x_A, x_B, p_A, p_B) to (x_A, p_A, x_B, p_B): x_A maps to position 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggqSplit_inl_one",
+      "claims": [
+        "c003"
+      ],
+      "note": "Reordering: x_B maps to position 2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggqSplit_inr_zero",
+      "claims": [
+        "c003"
+      ],
+      "note": "Reordering: p_A maps to position 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggqSplit_inr_one",
+      "claims": [
+        "c003"
+      ],
+      "note": "Reordering: p_B maps to position 3."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.gqcQ_decomp",
+      "claims": [
+        "c008"
+      ],
+      "note": "Entrywise expansion of tr[(Sigma_AB - sigma_1 oplus sigma_2)^2]: the two seed quadratics plus 2(c^2 + d^2)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.seed_quadric",
+      "claims": [
+        "c008"
+      ],
+      "note": "One seed block contributes 2a^2 - 2 a m (lam + 1/lam) + m^2 (lam^2 + 1/lam^2), independently of theta."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.gqcQ_explicit",
+      "claims": [
+        "c008"
+      ],
+      "note": "Eq. (16) for the standard form: tr[(Sigma_AB - sigma_1 oplus sigma_2)^2] = sum_j [2 c_j^2 - 2 c_j m_j (lam_j + 1/lam_j) + m_j^2 (lam_j^2 + 1/lam_j^2)] + 2(c^2 + d^2) with (c_1, c_2) = (a, b). The subscripts of the printed Eq. (16) are garbled in the text layer of the PDF, so this is the derived expression, consistent with the paper's statement that Q_G does not depend on theta_j."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.gqcQ_theta",
+      "claims": [
+        "c008"
+      ],
+      "note": "Q_G does not depend on the angles theta_j."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.gqcQ_lower",
+      "claims": [
+        "c008"
+      ],
+      "note": "2(c^2 + d^2) <= tr[(Sigma_AB - sigma_1 oplus sigma_2)^2] for every pair of seed states."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.gqcQ_self",
+      "claims": [
+        "c008"
+      ],
+      "note": "Equality at lam_j = 1, m_1 = a, m_2 = b: the closest classical state is the product alpha oplus beta of the marginals."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.gqcQc_eq",
+      "claims": [
+        "c008"
+      ],
+      "note": "Eq. (17): Q_G(Sigma_AB) = 2(c^2 + d^2), the infimum over admissible pairs of seed states (m_j >= 1, lam_j > 0, any theta_j), for standard-form covariances with a, b >= 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.gqcQc_family18",
+      "claims": [
+        "c009"
+      ],
+      "note": "Q_G = 2(a - 1)^2 for the family (18) (b = a, c = a - 1, d = 0)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.margDet_sqrt",
+      "claims": [
+        "c008"
+      ],
+      "note": "sqrt(det alpha det beta) = ab on the standard form with a, b >= 0: the denominator of the second line of Eq. (17)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.gqcQc_invariants",
+      "claims": [
+        "c008"
+      ],
+      "note": "Corrected second line of Eq. (17): 2(det alpha det beta + (det gamma)^2 - det Sigma_AB)/(ab) = 2(c^2 + d^2); as printed the numerator lacks the factor det beta (e001)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggd_ab_pos",
+      "claims": [
+        "c005"
+      ],
+      "note": "ab > 0 on the physical domain ab - c^2 > 0 (supporting lemma)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggd_h4",
+      "claims": [
+        "c005"
+      ],
+      "note": "4ab - 3c^2 > 0 on the physical domain ab - c^2 > 0 (supporting lemma)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdA_pos",
+      "claims": [
+        "c004"
+      ],
+      "note": "Positivity of A = a(b + lam m) - c^2 of Eq. (11) on the physical domain."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdB_pos",
+      "claims": [
+        "c004"
+      ],
+      "note": "Positivity of B = a(b lam + m) - d^2 lam of Eq. (11) on the physical domain."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdPsi_pos",
+      "claims": [
+        "c005"
+      ],
+      "note": "Positivity of psi = sqrt(A B / lam) (supporting lemma)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdF_eq",
+      "claims": [
+        "c004"
+      ],
+      "note": "Eq. (11) on the physical domain as F = phi/(m psi) + 1/sqrt(PQ) - 4/psi with phi = sqrt((b lam + m)(b + lam m)/lam), psi = sqrt(A B / lam), P = ab - c^2, Q = ab - d^2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdPhi_ge",
+      "claims": [
+        "c005"
+      ],
+      "note": "phi >= b + m for b, m >= 0 and lam > 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggd_two_mul_sqrt_le",
+      "claims": [
+        "c005"
+      ],
+      "note": "AM-GM 2 sqrt(xy) <= x + y for x, y >= 0 (supporting lemma)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggd_sqrt_add_sqrt_le",
+      "claims": [
+        "c005"
+      ],
+      "note": "Cauchy-Schwarz sqrt(PQ) + sqrt(XY) <= sqrt((P + X)(Q + Y)) for nonnegative arguments (supporting lemma)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdPsi_ge",
+      "claims": [
+        "c005"
+      ],
+      "note": "psi >= sqrt(PQ) + am on the physical domain."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdF_lower",
+      "claims": [
+        "c005"
+      ],
+      "note": "Lower bound F >= 1/sqrt(PQ) + (b - 3m)/(m psi) for the integrand of Eq. (11)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggd_sqrtPQ_le",
+      "claims": [
+        "c005"
+      ],
+      "note": "sqrt((ab - c^2)(ab - d^2)) <= ab (supporting lemma)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdF_nonneg",
+      "claims": [
+        "c004"
+      ],
+      "note": "The integrand of Eq. (11) is nonnegative on the physical domain."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdF_sts_one",
+      "claims": [
+        "c005"
+      ],
+      "note": "Eq. (11) at lam = 1 for a squeezed thermal state (d = c): F(m, 1) = (b - 3m)/(m(ab - c^2 + am)) + 1/(ab - c^2)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdG_sub_general",
+      "claims": [
+        "c005"
+      ],
+      "note": "Difference quotient of g(m) = (b - 3m)/(m(P + am))."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar_quad",
+      "claims": [
+        "c005"
+      ],
+      "note": "The stationary point of g solves 3 a m^2 - 2 a b m - b(ab - c^2) = 0, which determines the corrected optimiser m* = (ab + sqrt(ab) sqrt(4ab - 3c^2))/(3a) (e003)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar_sub",
+      "claims": [
+        "c005"
+      ],
+      "note": "3 a m* - ab = sqrt(ab) sqrt(4ab - 3c^2) (supporting identity)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar_pos",
+      "claims": [
+        "c005"
+      ],
+      "note": "m* > 0 on the physical domain (supporting lemma)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdG_sub",
+      "claims": [
+        "c005"
+      ],
+      "note": "g(m) - g(m*) = (m - m*)^2 (3 a m* - ab)/(m m* (P + am)(P + a m*)) >= 0: the unique minimum of the lam = 1 restriction is at m*."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdEq12_neg_sub",
+      "claims": [
+        "c005"
+      ],
+      "note": "Eq. (12) is strictly smaller than 1/(ab - c^2)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdF_eq12",
+      "claims": [
+        "c005"
+      ],
+      "note": "The corrected optimiser reproduces Eq. (12): F(m*, 1) = 1/(ab - c^2) - 9/(sqrt(4ab - 3c^2) + sqrt(ab))^2."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdF_sts_ge",
+      "claims": [
+        "c005"
+      ],
+      "note": "Eq. (12) <= F(m, lam) for every m > 0, lam > 0 (with the corrected m*)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdSts_bdd",
+      "claims": [
+        "c005"
+      ],
+      "note": "The range of the integrand over admissible seed states is bounded below by Eq. (12) (supporting lemma)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdEq12_inf_pos",
+      "claims": [
+        "c005"
+      ],
+      "note": "Eq. (12) is exactly the infimum of Eq. (11) over the unconstrained domain m > 0, lam > 0: the paper's derivation, with the corrected optimiser."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdSts_eq_of_mstar_ge",
+      "claims": [
+        "c005"
+      ],
+      "note": "On the admissible domain m >= 1, lam > 0 the GGD of the squeezed thermal state (a, b, c) equals Eq. (12) whenever 1 <= m*."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdG_mono_of_one_le",
+      "claims": [
+        "c005"
+      ],
+      "note": "g is nondecreasing on [1, infinity) when m* < 1 (supporting step for the boundary case)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdSts_eq_of_mstar_lt",
+      "claims": [
+        "c005"
+      ],
+      "note": "When m* < 1 the admissible infimum is attained at the boundary (m, lam) = (1, 1) and equals 1/(ab - c^2) + (b - 3)/(ab - c^2 + a), which is larger than Eq. (12) (e002)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdSts_eq",
+      "claims": [
+        "c005",
+        "c006"
+      ],
+      "note": "Corrected theorem: over the admissible seed states (m >= 1, lam > 0) the GGD of the squeezed thermal state (a, b, c) equals Eq. (12) if 1 <= m* and 1/(ab - c^2) + (b - 3)/(ab - c^2 + a) otherwise."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar_family13",
+      "claims": [
+        "c005",
+        "c006"
+      ],
+      "note": "For the family (13) (b = 1 + eps, c^2 = (a + 1) eps, 0 < eps <= a - 1) the optimiser satisfies m* >= 1, so Eq. (12) is the admissible GGD of these states (e002 does not affect them)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar_family14",
+      "claims": [
+        "c005"
+      ],
+      "note": "For the family (14) (a = b - eps, c^2 = (b + 1)(b - eps - 1), 1 <= b, 0 <= eps <= b - 1) the optimiser satisfies m* >= 1, so Eq. (12) is the admissible GGD of these states (e002 does not affect them)."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdFam13_lower",
+      "claims": [
+        "c006"
+      ],
+      "note": "Family (13) with eps = x(a - 1), 0 < x < 1, a >= 1: D_G >= 0."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdFam13_upper",
+      "claims": [
+        "c006"
+      ],
+      "note": "Family (13): D_G <= 1/(a - x(a - 1)) = 1/(ab - c^2) for a >= 1 + 2/x, through the seed m = b/3, lam = 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdFam13_tendsto",
+      "claims": [
+        "c006"
+      ],
+      "note": "Family (13) with eps = x(a - 1), 0 < x < 1: D_G -> 0 as a -> infinity."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdFam18_lower",
+      "claims": [
+        "c009"
+      ],
+      "note": "Family (18): D_G >= 0 for a >= 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdFam18_upper",
+      "claims": [
+        "c009"
+      ],
+      "note": "Family (18): D_G <= 1/sqrt(a) + 1/a for a >= 1, through the seed m = lam = 1; weaker than the paper's bound 1/40."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdFam18_tendsto",
+      "claims": [
+        "c009"
+      ],
+      "note": "Family (18): D_G -> 0 as a -> infinity."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.gqcPrinted_invariant_counterexample",
+      "claims": [
+        "c008"
+      ],
+      "note": "Counterexample for e001: at a = b = 2, c = d = 1/2 the printed second line of Eq. (17) equals -5, while Q_G = 2(c^2 + d^2) = 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar_printed_counterexample",
+      "claims": [
+        "c005"
+      ],
+      "note": "Counterexample for e003: at (a, b, c) = (4, 1, 0) the printed optimiser equals 5/6 with F(5/6, 1) = 1/220, while Eq. (12) gives 0, attained at the corrected m* = 1."
+    },
+    {
+      "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdSts_swap_asymmetry",
+      "claims": [
+        "c005"
+      ],
+      "note": "Counterexample for e002: for (a, b, c, d) = (3, 1, sqrt 2, sqrt 2) the corrected m* = (1 + sqrt 2)/3 is inadmissible, the admissible GGD is 1/2 while Eq. (12) gives 6 sqrt 2 - 8, and for the swapped state (1, 3, sqrt 2, sqrt 2) the GGD equals Eq. (12): the party-swap symmetry fails on the admissible domain."
+    }
+  ],
+  "supplemental_results": [],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c008"
+      ],
+      "classification": "typo",
+      "summary": "The second line of Eq. (17), Q_G = 2(det alpha + det^2 gamma - det Sigma_AB)/sqrt(det alpha det beta), is a misprint for 2(det alpha det beta + det^2 gamma - det Sigma_AB)/sqrt(det alpha det beta): for the standard form the printed expression reads 2(a^2 + c^2 d^2 - (ab - c^2)(ab - d^2))/(ab), which differs from the correct value 2(c^2 + d^2) by the missing factor det beta in the numerator. Counterexample: a = b = 2, c = d = 1/2 (a valid standard form, ab - 1 = 3 >= c^2) gives the printed value -5, while Q_G = 2(c^2 + d^2) = 1; further instances a = 1.5, b = 2.5, c = 0.7, d = 0.2 give -5.24 against 1.06, and a = 3, b = 1.2, c = 0.4, d = 0.1 give -1.86 against 0.34. For c = 0 (a product of two squeezed states) the printed expression reads -2 d^2 (ab - 1)/b < 0 for a, b > 1, d != 0, although Q_G is a squared distance. The first line of Eq. (17) is correct, and the corrected second line is an identity on the standard form.",
+      "source": {
+        "locator": "p. 10, Eq. (17), second line",
+        "evidence_urls": [
+          "https://arxiv.org/abs/1110.2532v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Verified in the fixed edition arXiv:1110.2532v1 by text extraction of the PDF (pdftotext -layout and -raw) and by glyph-level bounding boxes (PyMuPDF char positions) for the formulas of Eq. (12) and Eq. (17), whose radicals are misplaced in the plain text layer. The identity 2(c^2 + d^2) = 2(a^2 b^2 + c^2 d^2 - (ab - c^2)(ab - d^2))/(ab) was checked symbolically (sympy) and numerically, and the printed expression was evaluated at a = b = 2, c = d = 1/2, where it gives -5 against the value 1 obtained from the explicit infimum of Eq. (16) (Nelder-Mead over (m_1, lambda_1, m_2, lambda_2, theta_1, theta_2)). The counterexample and the corrected identity are proved in Lean (gqcPrinted_invariant_counterexample, gqcQc_invariants)."
+      },
+      "repair": {
+        "status": "unrepaired"
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.gqcPrinted_invariant_counterexample",
+          "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GQC.lean"
+        }
+      ]
+    },
+    {
+      "id": "e002",
+      "claims": [
+        "c005"
+      ],
+      "classification": "counterexample",
+      "summary": "Eq. (12) is derived by minimising Eq. (11) over all m > 0, but the seed state of Eq. (10) is constrained to m >= 1 (a physical covariance matrix, det sigma_B = m^2 >= 1). The stationary point m* = (ab + sqrt(ab) sqrt(4ab - 3c^2))/(3a) (corrected form, see e003) satisfies m* < 1 precisely when a(3 - 2b - b^2) + b c^2 > 0, e.g. for every state with b = 1 and c != 0; there the admissible infimum is attained at the boundary (m, lambda) = (1, 1) and equals 1/(ab - c^2) + (b - 3)/(ab - c^2 + a), which is larger than Eq. (12). Counterexample: (a, b, c, d) = (3, 1, sqrt 2, sqrt 2) (valid: ab - 1 = 2 >= c^2) has m* = (1 + sqrt 2)/3 < 1 and admissible GGD 1/2, whereas Eq. (12) gives 6 sqrt 2 - 8 = 0.4853; numerically (Nelder-Mead over m >= 1, lambda > 0) the infimum is 0.5000 at (m, lambda) = (1, 1) for this state, 0.6000 against 0.5830 for (4, 1, sqrt 3, sqrt 3) and 0.03810 against 0.03780 for (2, 1, 1/2, 1/2). Consequently the 'unexpected' symmetry of D_G under party swap fails on the admissible domain: the swapped state (1, 3, sqrt 2, sqrt 2) has m* = 1 + sqrt 2 and GGD 6 sqrt 2 - 8. The families (13) and (14) are not affected: for (13), m* < 1 would require epsilon > 3a - 1, which contradicts epsilon <= a - 1, and for (14) the condition for m* < 1 reads -2b(b - 1) + epsilon(b - 3) <= 0.",
+      "source": {
+        "locator": "p. 7, sentence 'For these states, the problem admits a simple solution, and the GGD turns out to be minimised at' and Eq. (12)",
+        "evidence_urls": [
+          "https://arxiv.org/abs/1110.2532v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Verified in the fixed edition arXiv:1110.2532v1 by text extraction of the PDF (pdftotext -layout and -raw) and by glyph-level bounding boxes (PyMuPDF char positions) for the formulas of Eq. (12) and Eq. (17), whose radicals are misplaced in the plain text layer. The condition m* < 1 was obtained by squaring ab + sqrt(ab(4ab - 3c^2)) < 3a and checked on the states listed; the admissible infimum was computed by Nelder-Mead over (log(m - 1), log lambda) with a multi-start grid, and the exact value 1/(ab - c^2) + (b - 3)/(ab - c^2 + a) together with the party-swap asymmetry is proved in Lean (ggdSts_eq_of_mstar_lt, ggdSts_swap_asymmetry); the admissibility of m* for the families (13) and (14) is proved in ggdMstar_family13 and ggdMstar_family14."
+      },
+      "repair": {
+        "status": "unrepaired"
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdSts_swap_asymmetry",
+          "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean"
+        }
+      ],
+      "propagation": [
+        {
+          "target": "c006",
+          "kind": "unaffected",
+          "locator": "Eq. (13), states with b = 1 + epsilon, c = sqrt((a + 1) epsilon)",
+          "evidence_url": "https://arxiv.org/abs/1110.2532v1"
+        },
+        {
+          "target": "c007",
+          "kind": "unaffected",
+          "locator": "Eq. (14), states with a = b - epsilon, c = sqrt((b + 1)(b - epsilon - 1))",
+          "evidence_url": "https://arxiv.org/abs/1110.2532v1"
+        }
+      ]
+    },
+    {
+      "id": "e003",
+      "claims": [
+        "c005"
+      ],
+      "classification": "typo",
+      "summary": "The optimiser printed before Eq. (12), m = (sqrt(ab) sqrt(4ab - 3c^2) + sqrt(ab))/(3a), is a typo for m* = (ab + sqrt(ab) sqrt(4ab - 3c^2))/(3a): the stationary point of the lambda = 1 restriction g(m) = (b - 3m)/(m(ab - c^2 + am)) of Eq. (11) solves 3 a m^2 - 2 a b m - b(ab - c^2) = 0. At (a, b, c) = (4, 1, 0) the printed value is 5/6, for which F(5/6, 1) = 1/220, while Eq. (12) gives 0, attained at m* = 1; for (a, b, c) = (5, 1.1, 1) the printed value 0.838 gives 0.0280 against Eq. (12) = 0.0220, attained at m* = 1.048. The glyph positions in the PDF (two radicals over the two factors ab and 4ab - 3c^2 and a third radical over the final ab) confirm that the last term is printed with a radical.",
+      "source": {
+        "locator": "p. 7, display 'lambda = 1, m = ...' preceding Eq. (12)",
+        "evidence_urls": [
+          "https://arxiv.org/abs/1110.2532v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Verified in the fixed edition arXiv:1110.2532v1 by text extraction of the PDF (pdftotext -layout and -raw) and by glyph-level bounding boxes (PyMuPDF char positions) for the formulas of Eq. (12) and Eq. (17), whose radicals are misplaced in the plain text layer. The quadratic for the stationary point and the two numerical evaluations; the rational counterexample (4, 1, 0) is proved in Lean (ggdMstar_printed_counterexample) and the corrected optimiser reproduces Eq. (12) (ggdF_eq12)."
+      },
+      "repair": {
+        "status": "unrepaired"
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar_printed_counterexample",
+          "file": "QatlibQuantumInformation/Papers/GaussGeomQD11/GGD.lean"
+        }
+      ]
+    }
+  ],
+  "relations": [],
+  "coverage_claims": {
+    "math": {
+      "rank": "B",
+      "target": "Exact evaluation of the Gaussian geometric discord of two-mode Gaussian states in standard form (a, b, c, d): the covariance-matrix formula (8) through the Schur complement (6) (c002), the standard form and its invariants (c003), the seed state (10) and the reduction of Eq. (8) to the integrand (11) at theta = 0 (c004), the closed form (12) for squeezed thermal states with its optimiser (c005), the Gaussian discord and the GGD of the family (13) (c006), and the Gaussian quantum correlations Q_G = 2(c^2 + d^2) with its invariant form (c008); Eqs. (1)-(3) (c001) and the family (14) (c007) contribute only background and asymptotic statements.",
+      "boundary": "Proved in full (A): Eq. (17), Q_G = 2(c^2 + d^2) for standard-form covariances with a, b >= 1, with the minimiser alpha oplus beta, the theta-independence and the corrected invariant form (c008). Substantial (B): the GGD of squeezed thermal states (c005): the corrected optimiser m* = (ab + sqrt(ab) sqrt(4ab - 3c^2))/(3a) (e003), Eq. (12) as the infimum over the unconstrained domain m > 0, lam > 0, and the exact admissible value on m >= 1 (Eq. (12) when 1 <= m*, otherwise the boundary value 1/(ab - c^2) + (b - 3)/(ab - c^2 + a)); the paper's statement and its party-swap symmetry are refuted where m* < 1 (e002). Restricted (C): the determinant identities of Eqs. (6), (8), (9) are proved at theta = 0 only; the symplectic reduction to the standard form (c003) and the optimality of theta = 0 (c004) are unproved; for the family (13) only the admissibility of m* and the bounds 0 <= D_G <= 1/(ab - c^2) are proved, the Gaussian discord D(a, eps) is not formalized (c006); for the family (18) Q_G = 2(a - 1)^2 and 0 <= D_G <= 1/sqrt(a) + 1/a are proved, the bound 1/40 is not (c009). Open (D): the finite-dimensional Eqs. (1)-(3) (c001) and the family (14) with the bounds of Fig. 2 (c007).",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.crossAB_det",
+          "coverage": "full",
+          "note": "Invariant of Eq. (9): det gamma = cd."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.directSum_posterior_seed",
+          "coverage": "partial_support",
+          "note": "Eq. (7) at theta = 0: the classical-quantum Gaussian competitor rho_A (x) rho_B has covariance sigma_A oplus sigma_B = diag(a - c^2/(b + m lam), a - d^2/(b + m / lam), m lam, m / lam)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdDist0_eq",
+          "coverage": "full",
+          "note": "Eq. (8) evaluated on the seed (m, lam, theta = 0) equals the integrand of Eq. (11) (on the physical domain, where all radicands are positive)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdEq12_inf_pos",
+          "coverage": "equivalent",
+          "note": "Eq. (12) is exactly the infimum of Eq. (11) over the unconstrained domain m > 0, lam > 0: the paper's derivation, with the corrected optimiser."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdEq12_neg_sub",
+          "coverage": "partial_support",
+          "note": "Eq. (12) is strictly smaller than 1/(ab - c^2)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdF_eq",
+          "coverage": "partial_support",
+          "note": "Eq. (11) on the physical domain as F = phi/(m psi) + 1/sqrt(PQ) - 4/psi with phi = sqrt((b lam + m)(b + lam m)/lam), psi = sqrt(A B / lam), P = ab - c^2, Q = ab - d^2."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdF_eq12",
+          "coverage": "full",
+          "note": "The corrected optimiser reproduces Eq. (12): F(m*, 1) = 1/(ab - c^2) - 9/(sqrt(4ab - 3c^2) + sqrt(ab))^2."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdF_lower",
+          "coverage": "partial_support",
+          "note": "Lower bound F >= 1/sqrt(PQ) + (b - 3m)/(m psi) for the integrand of Eq. (11)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdF_nonneg",
+          "coverage": "partial_support",
+          "note": "The integrand of Eq. (11) is nonnegative on the physical domain."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdF_sts_ge",
+          "coverage": "partial_support",
+          "note": "Eq. (12) <= F(m, lam) for every m > 0, lam > 0 (with the corrected m*)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdF_sts_one",
+          "coverage": "full",
+          "note": "Eq. (11) at lam = 1 for a squeezed thermal state (d = c): F(m, 1) = (b - 3m)/(m(ab - c^2 + am)) + 1/(ab - c^2)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdFam13_lower",
+          "coverage": "partial_support",
+          "note": "Family (13) with eps = x(a - 1), 0 < x < 1, a >= 1: D_G >= 0."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdFam13_upper",
+          "coverage": "partial_support",
+          "note": "Family (13): D_G <= 1/(a - x(a - 1)) = 1/(ab - c^2) for a >= 1 + 2/x, through the seed m = b/3, lam = 1."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdFam18_lower",
+          "coverage": "partial_support",
+          "note": "Family (18): D_G >= 0 for a >= 1."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdFam18_upper",
+          "coverage": "partial_support",
+          "note": "Family (18): D_G <= 1/sqrt(a) + 1/a for a >= 1, through the seed m = lam = 1; weaker than the paper's bound 1/40."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdG_mono_of_one_le",
+          "coverage": "partial_support",
+          "note": "g is nondecreasing on [1, infinity) when m* < 1 (supporting step for the boundary case)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdG_sub",
+          "coverage": "full",
+          "note": "g(m) - g(m*) = (m - m*)^2 (3 a m* - ab)/(m m* (P + am)(P + a m*)) >= 0: the unique minimum of the lam = 1 restriction is at m*."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdG_sub_general",
+          "coverage": "partial_support",
+          "note": "Difference quotient of g(m) = (b - 3m)/(m(P + am))."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar_family13",
+          "coverage": "generalization",
+          "note": "For the family (13) (b = 1 + eps, c^2 = (a + 1) eps, 0 < eps <= a - 1) the optimiser satisfies m* >= 1, so Eq. (12) is the admissible GGD of these states (e002 does not affect them)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar_family14",
+          "coverage": "generalization",
+          "note": "For the family (14) (a = b - eps, c^2 = (b + 1)(b - eps - 1), 1 <= b, 0 <= eps <= b - 1) the optimiser satisfies m* >= 1, so Eq. (12) is the admissible GGD of these states (e002 does not affect them)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdMstar_quad",
+          "coverage": "full",
+          "note": "The stationary point of g solves 3 a m^2 - 2 a b m - b(ab - c^2) = 0, which determines the corrected optimiser m* = (ab + sqrt(ab) sqrt(4ab - 3c^2))/(3a) (e003)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdPhi_ge",
+          "coverage": "partial_support",
+          "note": "phi >= b + m for b, m >= 0 and lam > 0."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdPsi_ge",
+          "coverage": "partial_support",
+          "note": "psi >= sqrt(PQ) + am on the physical domain."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdSts_eq",
+          "coverage": "generalization",
+          "note": "Corrected theorem: over the admissible seed states (m >= 1, lam > 0) the GGD of the squeezed thermal state (a, b, c) equals Eq. (12) if 1 <= m* and 1/(ab - c^2) + (b - 3)/(ab - c^2 + a) otherwise."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdSts_eq_of_mstar_ge",
+          "coverage": "full",
+          "note": "On the admissible domain m >= 1, lam > 0 the GGD of the squeezed thermal state (a, b, c) equals Eq. (12) whenever 1 <= m*."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdSts_eq_of_mstar_lt",
+          "coverage": "generalization",
+          "note": "When m* < 1 the admissible infimum is attained at the boundary (m, lam) = (1, 1) and equals 1/(ab - c^2) + (b - 3)/(ab - c^2 + a), which is larger than Eq. (12) (e002)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.gqcQ_decomp",
+          "coverage": "partial_support",
+          "note": "Entrywise expansion of tr[(Sigma_AB - sigma_1 oplus sigma_2)^2]: the two seed quadratics plus 2(c^2 + d^2)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.gqcQ_explicit",
+          "coverage": "restricted",
+          "note": "Eq. (16) for the standard form: tr[(Sigma_AB - sigma_1 oplus sigma_2)^2] = sum_j [2 c_j^2 - 2 c_j m_j (lam_j + 1/lam_j) + m_j^2 (lam_j^2 + 1/lam_j^2)] + 2(c^2 + d^2) with (c_1, c_2) = (a, b). The subscripts of the printed Eq. (16) are garbled in the text layer of the PDF, so this is the derived expression, consistent with the paper's statement that Q_G does not depend on theta_j."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.gqcQ_lower",
+          "coverage": "full",
+          "note": "2(c^2 + d^2) <= tr[(Sigma_AB - sigma_1 oplus sigma_2)^2] for every pair of seed states."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.gqcQ_self",
+          "coverage": "full",
+          "note": "Equality at lam_j = 1, m_1 = a, m_2 = b: the closest classical state is the product alpha oplus beta of the marginals."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.gqcQ_theta",
+          "coverage": "full",
+          "note": "Q_G does not depend on the angles theta_j."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.gqcQc_eq",
+          "coverage": "full",
+          "note": "Eq. (17): Q_G(Sigma_AB) = 2(c^2 + d^2), the infimum over admissible pairs of seed states (m_j >= 1, lam_j > 0, any theta_j), for standard-form covariances with a, b >= 1."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.gqcQc_family18",
+          "coverage": "full",
+          "note": "Q_G = 2(a - 1)^2 for the family (18) (b = a, c = a - 1, d = 0)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.gqcQc_invariants",
+          "coverage": "full",
+          "note": "Corrected second line of Eq. (17): 2(det alpha det beta + (det gamma)^2 - det Sigma_AB)/(ab) = 2(c^2 + d^2); as printed the numerator lacks the factor det beta (e001)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.halfStatePosterior_det",
+          "coverage": "restricted",
+          "note": "det[(Sigma_AB + sigma_A oplus sigma_B)/2] of Eq. (8) at theta = 0."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.margA_det",
+          "coverage": "full",
+          "note": "Invariant of Eq. (9): det alpha = a^2."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.margB_det",
+          "coverage": "full",
+          "note": "Invariant of Eq. (9): det beta = b^2."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.margDet_sqrt",
+          "coverage": "full",
+          "note": "sqrt(det alpha det beta) = ab on the standard form with a, b >= 0: the denominator of the second line of Eq. (17)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.posteriorSum_det",
+          "coverage": "restricted",
+          "note": "det(sigma_A oplus sigma_B), the second radicand of Eq. (8), at theta = 0."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.schurComplement_eq_posterior",
+          "coverage": "restricted",
+          "note": "Eq. (6) for the seed (m, lam, theta = 0): the posterior covariance sigma_A = alpha - gamma (beta + sigma_B)^{-1} gamma^T is the Schur complement of beta + sigma_B."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.seed_quadric",
+          "coverage": "partial_support",
+          "note": "One seed block contributes 2a^2 - 2 a m (lam + 1/lam) + m^2 (lam^2 + 1/lam^2), independently of theta."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.seed_zero",
+          "coverage": "restricted",
+          "note": "Eq. (10) at theta = 0: the seed state is diag(m lam, m / lam)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.statePosterior_det",
+          "coverage": "restricted",
+          "note": "det(Sigma_AB + sigma_A oplus sigma_B), the third radicand of Eq. (8), at theta = 0."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.statePosterior_submatrix",
+          "coverage": "partial_support",
+          "note": "Sigma_AB + sigma_A oplus sigma_B is block diagonal in the reordered basis (theta = 0)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.stdForm_det",
+          "coverage": "full",
+          "note": "Eq. (9): det Sigma_AB = (ab - c^2)(ab - d^2)."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.stdForm_submatrix",
+          "coverage": "partial_support",
+          "note": "In the reordered basis (x_A, p_A, x_B, p_B) the standard form (9) splits into the 2 x 2 blocks [[a, c], [c, b]] and [[a, d], [d, b]]."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "Behaviour of the GGD along the families (13) and (18) for large squeezing and energy: D_G -> 0 as a -> infinity at a finite discord limit (c006), the energy-constrained bounds between D and D_G for N = 25 (c007), and D_G <= 1/40 with D_G -> 0 while Q_G = 2(a - 1)^2 diverges (c009).",
+      "boundary": "Proved: D_G -> 0 along the family (13) with eps = x(a - 1), 0 < x < 1, through the bounds 0 <= D_G <= 1/(a - x(a - 1)) (c006), and along the family (18) through 0 <= D_G <= 1/sqrt(a) + 1/a (c009), with Q_G = 2(a - 1)^2 on the family (18). Unproved: the discord limit D -> -x^{-1} ln(1 - x) and the qualitative conclusion that no lower bound on D_G exists at fixed discord (c006); the uniform bound D_G <= 1/40 of Eq. (18), which holds numerically (maximum about 0.0225 at a = 2.66) but is not implied by the proved bound (c009); all energy-constrained bounds of Eq. (14) and Fig. 2 (c007).",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdFam13_lower",
+          "coverage": "partial_support",
+          "note": "Family (13) with eps = x(a - 1), 0 < x < 1, a >= 1: D_G >= 0."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdFam13_tendsto",
+          "coverage": "full",
+          "note": "Family (13) with eps = x(a - 1), 0 < x < 1: D_G -> 0 as a -> infinity."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdFam13_upper",
+          "coverage": "partial_support",
+          "note": "Family (13): D_G <= 1/(a - x(a - 1)) = 1/(ab - c^2) for a >= 1 + 2/x, through the seed m = b/3, lam = 1."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdFam18_lower",
+          "coverage": "partial_support",
+          "note": "Family (18): D_G >= 0 for a >= 1."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdFam18_tendsto",
+          "coverage": "full",
+          "note": "Family (18): D_G -> 0 as a -> infinity."
+        },
+        {
+          "fqn": "QatlibQuantumInformation.Papers.GaussGeomQD11.ggdFam18_upper",
+          "coverage": "partial_support",
+          "note": "Family (18): D_G <= 1/sqrt(a) + 1/a for a >= 1, through the seed m = lam = 1; weaker than the paper's bound 1/40."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper studies continuous-variable Gaussian states through covariance matrices and Gaussian measurements; no circuit, gate cost or compilation statement is made."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The energy cap of Sec. 3 bounds a physical parameter of the states (mean photon number per mode); no copy, measurement, communication or query complexity is bounded."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "f548cffe677ce3bc20b5c91dbe3372b09d1e11af",
+    "note": "Full-paper scope: nine Claims (c001-c009) against arXiv:1110.2532v1. c008 (Eq. (17): Q_G = 2(c^2 + d^2), minimiser alpha oplus beta, corrected invariant form) is proved in full (A); c005 (squeezed thermal states) has substantial coverage (B): the corrected optimiser, Eq. (12) over the unconstrained domain and the exact admissible value are proved, while the paper's statement is refuted where m* < 1 (e002) and its optimiser is misprinted (e003); c002-c004, c006 and c009 have restricted coverage (C) (determinant identities at theta = 0, Eq. (8) to Eq. (11) at theta = 0, m* >= 1 for the families (13) and (14), D_G -> 0 along (13) and (18), Q_G = 2(a - 1)^2) and c001 and c007 are open (D), with c006-c007 and c009 restricted or open in the asymptotic dimension. Confirmed findings: e001 (typo: second line of Eq. (17)), e002 (counterexample: Eq. (12) on the admissible domain m >= 1) and e003 (typo: optimiser before Eq. (12))."
+  }
+}

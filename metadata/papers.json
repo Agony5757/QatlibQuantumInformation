@@ -478,6 +478,25 @@
     "title": "Equivalence regimes for geometric quantum discord and local quantum uncertainty",
     "year": "2021"
   },
+  "GaussGeomQD11": {
+    "arxiv_id": "1110.2532",
+    "authors": [
+      "Gerardo Adesso",
+      "Davide Girolami"
+    ],
+    "cited_by": [],
+    "claims": 9,
+    "file": "metadata/papers/GaussGeomQD11.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.GaussGeomQD11.CovarianceForm",
+      "QatlibQuantumInformation.Papers.GaussGeomQD11.GGD",
+      "QatlibQuantumInformation.Papers.GaussGeomQD11.GQC"
+    ],
+    "supplemental_results": 0,
+    "theorems": 69,
+    "title": "Gaussian geometric discord",
+    "year": "2011"
+  },
   "GenMandelTamm96": {
     "arxiv_id": "quant-ph/9507004",
     "authors": [
