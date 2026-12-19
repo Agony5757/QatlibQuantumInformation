@@ -35,6 +35,7 @@ public import QatlibQuantumInformation.Papers.ControlRevUR25.ControlReverseUR
 public import QatlibQuantumInformation.Papers.CuriositiesUR20.UncertaintyCuriosities
 public import QatlibQuantumInformation.Papers.DFTUncert08.DFTUncertainty
 public import QatlibQuantumInformation.Papers.DIIncomp21.DIIncompatibility
+public import QatlibQuantumInformation.Papers.DQC1Discord08.DQC1State
 public import QatlibQuantumInformation.Papers.DesignEUR23.CoincidenceEUR
 public import QatlibQuantumInformation.Papers.DirectTestMUR15.DirectMeasurementUR
 public import QatlibQuantumInformation.Papers.DiscordRobust09.ChannelDynamics
