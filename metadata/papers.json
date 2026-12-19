@@ -1637,6 +1637,26 @@
     "title": "Bounds on quantum Fisher information and uncertainty relations for thermodynamically conjugate variables",
     "year": "2025"
   },
+  "TightQDBound11": {
+    "arxiv_id": "1102.1301",
+    "authors": [
+      "Sixia Yu",
+      "Chengjie Zhang",
+      "Qing Chen",
+      "C. H. Oh"
+    ],
+    "cited_by": [],
+    "claims": 14,
+    "file": "metadata/papers/TightQDBound11.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.TightQDBound11.BellDiagonalBounds",
+      "QatlibQuantumInformation.Papers.TightQDBound11.QMat"
+    ],
+    "supplemental_results": 0,
+    "theorems": 19,
+    "title": "Tight bounds for the quantum discord",
+    "year": "2011"
+  },
   "TightSkewUR20": {
     "arxiv_id": "2002.11884",
     "authors": [

@@ -1,0 +1,318 @@
+{
+  "paper_id": "TightQDBound11",
+  "source_sha256": "b6ed635b8cfe55571f3cdc65d631771e0a40894073236b07ad075ea43f78e6ee",
+  "library_commit": "354f410d0858f057f4b5daca27d17b2e4eebcf19",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "Theorem, Eq. (5), p. 2 right column (lower and upper bounds)": [
+        "c001"
+      ],
+      "p. 2, left column, Eqs. (2)-(3) (solutions of det(Q - q eta) = 0, concurrence formula)": [
+        "c002"
+      ],
+      "Eq. (4) and the paragraph below it, p. 2 right column (function co)": [
+        "c003"
+      ],
+      "Example 1 (Bell-diagonal states), p. 3": [
+        "c004"
+      ],
+      "Example 2 (rank-2 states), p. 3": [
+        "c005"
+      ],
+      "Example 3 (X-states), Eqs. (6)-(7), p. 3": [
+        "c006"
+      ],
+      "Example 3 (X-states), Eqs. (7)-(8), p. 3": [
+        "c007"
+      ],
+      "Example 4 (filtered X-states), pp. 3-4": [
+        "c008"
+      ],
+      "Example 5 (accessible information), Eqs. (9)-(10), p. 3": [
+        "c009"
+      ],
+      "Example 6 (DQC1 states), Eqs. (11)-(12), p. 4": [
+        "c010"
+      ],
+      "Supplementary material, Lemma i and Eq. (19)": [
+        "c011"
+      ],
+      "Supplementary material, Lemma ii": [
+        "c012"
+      ],
+      "Supplementary material, Lemma iii and Eq. (20)": [
+        "c013"
+      ],
+      "Supplementary material, Lemma iv and Eqs. (21)-(22)": [
+        "c014"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "Read against Eq. (4)-(5) and the supplementary proof. The function co is h(z) = H2((1+sqrt z)/2) on [0, 1] (not the binary entropy of (1 + z)/2): the value h(1/2) ~ 0.6 quoted in Example 6 and the Bell-diagonal and rank-2 coincidences confirm this reading. Numerical re-check with the paper's own co (h(z) = H2((1+sqrt z)/2), co = 0 for z < 0): 690 random two-qubit states of ranks 2, 3 and 4 give no violation of co(L) + S(A) - S(AB) <= D_A(rho) (projective discord minimised over the Bloch sphere), with equality on the rank-2 samples. Formalized in full only for Bell-diagonal states, where the lower bound equals the discord (bellDiag_bounds_coincide). The proof as written relies on Lemma ii, which is established only for rank-2 states (e002).",
+        "errata": []
+      },
+      "c002": {
+        "test": "Recomputed det(Q - q eta) for real X-states and Bell-diagonal states (Example 3 and Example 1) and confirmed the two-qubit form Q = R eta R^T. The concurrence formula as printed is wrong (e001): the X-state rho_00 = rho_33 = 2/5, rho_11 = rho_22 = 1/20, rho_03 = 4/25, rho_12 = 0 has concurrence 11/50 while the printed expression gives 0; the square-root version matches the Wootters concurrence on 300 random states. The reality and ordering of the q_i, the Lorentz invariance and the filter relation (1 - x^2) q_2(rho_tilde) = q_2(rho) are not formalized.",
+        "errata": [
+          "e001"
+        ]
+      },
+      "c003": {
+        "test": "Checked numerically: S(rho) >= co(2 Tr rho^2 - 1) with equality for qubits (10000 random spectra in dimensions 2-8, minimum gap -2e-15), and h(z) is concave in z while co(1 - z^2) is increasing and convex in z. Not formalized.",
+        "errata": []
+      },
+      "c004": {
+        "test": "Recomputed Q_rho = diag(1, -c_1^2, -c_2^2, -c_3^2), det(Q - q eta) = (1 - q)(q - c_1^2)(q - c_2^2)(q - c_3^2), q_2 = max c_i^2 and co(L) + S(rho_A) - S(rho) = D_A(rho) = log 2 + H2((1 + max |c_i|)/2) - S(rho) (Luo's formula). Proved in Lean for every Bell-diagonal state; the identification q_2 = t_1(rho_tilde) is the trivial statement that the correlation matrix of a Bell-diagonal state is diag(c_1, c_2, c_3), so t_1 = max c_i^2; the coincidence of the bounds is proved directly as the equality of the lower bound with the discord. Verified in the fixed edition arXiv:1102.1301v2 by two independent text extractions of the PDF (pdftotext -layout and -raw), including the appended supplementary material.",
+        "errata": []
+      },
+      "c005": {
+        "test": "Numerically the lower bound is tight on random rank-2 states (3/3 samples) and the Wootters concurrence of rho_BC equals sqrt(1 - L) (max deviation 1.7e-8 over 40 random rank-2 states). Not formalized.",
+        "errata": []
+      },
+      "c006": {
+        "test": "Recomputed det(Q_rhoX - q eta) = (q - s_1^2)(q - s_2^2)[(1 - y^2 - q)(x^2 - s_3^2 + q) - (y - x s_3)^2] with x = a + b - c - d, y = a - b + c - d, s_3 = a - b - c + d and verified 200 random real X-states against the stated solutions (max deviation 2.8e-15). Proved in Lean for every real X-state; complex X-states are reduced to this case by the paper's local phase convention. Verified in the fixed edition arXiv:1102.1301v2 by two independent text extractions of the PDF (pdftotext -layout and -raw), including the appended supplementary material.",
+        "errata": []
+      },
+      "c007": {
+        "test": "The filtered-state quantities T_rho_tildeX, t_1(rho_tildeX), condition (7) and the closed discord (8) are not formalized; numerically the X-state bounds coincide under condition (7) on random samples. Not formalized.",
+        "errata": []
+      },
+      "c008": {
+        "test": "The filtered-family statement is a structural remark on the filter F_A and the 3 real parameters of a 2 x 2 Hermitian operator up to scale; it presupposes the filtered-state analysis of Example 3. Not formalized.",
+        "errata": []
+      },
+      "c009": {
+        "test": "The correlation matrix (9), the rank-2 statement for Q_rho and the solutions {0, 0, (1 - delta^2) lambda_+/-} are recomputed by hand from R_rho; t_1(rho_tilde) and the coincidence condition are not checked. Not formalized.",
+        "errata": []
+      },
+      "c010": {
+        "test": "For u_1 = 0 the eigenvalues of Q^3x3_rho_u = (2 alpha^2/d^2) sum_a n_a n_a^T are (2 alpha^2/d){0, beta, 1 - beta} with beta = (d + |Tr U^2|)/(2d), and h(1/2) ~ 0.6 is consistent with h(z) = H2((1 + sqrt z)/2). Eq. (12) is not formalized.",
+        "errata": []
+      },
+      "c011": {
+        "test": "The chain of Eq. (19) is valid: S >= co(2 Tr sigma^2 - 1) with equality for qubits (c003), and co(1 - z^2) is increasing and convex in z. Not formalized.",
+        "errata": []
+      },
+      "c012": {
+        "test": "For rank-2 rho_AB the identity C_BC^2 = 1 - L holds numerically (Wootters concurrence of rho_BC, max deviation 1.7e-8 over 40 random rank-2 states). For rank-3 and rank-4 rho_AB the premise 'rho_BC is of rank 2' fails and the identity fails for the convex-roof concurrence (Eq. (17)) of the qubit-qudit state rho_BC, whose closed form sqrt(2(1 - Tr rho_C^2)) exceeds sqrt(1 - L) on every sample (max gap 0.64). The lower bound of Eq. (5) is therefore proved only for rank <= 2 (e002); the inequality itself is numerically intact. Not formalized.",
+        "errata": [
+          "e002"
+        ]
+      },
+      "c013": {
+        "test": "The matrix M and the tangle formula rely on Theorem 1 of Ref. [27] and the matrix Q_rho_tilde of Eq. (3); not independently checked. Not formalized.",
+        "errata": []
+      },
+      "c014": {
+        "test": "The inequality sum p_+/- h(z_+/-) <= h(sum p_+/- z_+/-) is Jensen's inequality for the concave function h(z) = H2((1 + sqrt z)/2) (h''(z) < 0); the stated reason, concavity of h(1 - z), names the wrong function (e003, h(1 - z) is convex). Not formalized.",
+        "errata": [
+          "e003"
+        ]
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "Exact two-qubit analysis behind the computable discord bounds of Eq. (5): the correlation matrix R and Q_rho = R eta R^T (p. 2), the solution sets of det(Q_rho - q eta) = 0 for real X-states (Example 3, c006) and Bell-diagonal states (Example 1, c004), and the Bell-diagonal coincidence of the lower bound co(L) + S(rho_A) - S(rho) with the quantum discord, L = q_2 = max c_i^2 (c004; the Bell-diagonal instance of c001).",
+      "boundary": "Proved in full only for Bell-diagonal states (c004, and c001 restricted to them) and for the determinant equation of real X-states (c006). Open (no positive proof): the theorem of Eq. (5) for general qubit-qudit states (c001), the reality, ordering, Lorentz invariance and filter relation of the q_i and the concurrence formula (c002, whose printed form is refuted by e001), the properties of co and the entropy bound S(rho) >= co(2 Tr rho^2 - 1) (c003), the rank-2 coincidence (c005), the filtered X-state analysis with condition (7) and the closed discord (8) (c007), the filtered family (c008), the accessible-information bounds (c009), the DQC1 bounds (c010), and Lemmas i-iv of the supplementary material (c011-c014; Lemma ii is established only for rank-2 states, e002).",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.TightQDBound11.bellDiag_lowerParam": {
+              "coverage": "full",
+              "note": "L = 2 Tr rho_B^2 - 1 + q_2 = q_2 for a Bell-diagonal state."
+            },
+            "QatlibQuantumInformation.Papers.TightQDBound11.bellDiag_bounds_coincide": {
+              "coverage": "full",
+              "note": "Example 1: co(L) + S(rho_A) - S(rho) = D_A(rho_BS) with L = (max |c_i|)^2, co as in Eq. (4) and D_A the quantum discord of DiscordUpper12; the lower bound of Eq. (5) equals the discord, so the lower and upper bounds coincide."
+            },
+            "QatlibQuantumInformation.Papers.TightQDBound11.uniform_fin2_S": {
+              "coverage": "partial_support",
+              "note": "Entropy of the maximally mixed qubit."
+            },
+            "QatlibQuantumInformation.Papers.TightQDBound11.uniform_fin2_sq_trace": {
+              "coverage": "full",
+              "note": "Tr rho_B^2 = 1/2 for the maximally mixed qubit, giving 2 Tr rho_B^2 - 1 = 0 and L = q_2 for Bell-diagonal states."
+            }
+          }
+        },
+        "c002": {
+          "core": false,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.TightQDBound11.corr4_xState": {
+              "coverage": "restricted",
+              "note": "Correlation matrix R of a real X-state ([R]_{mu nu} = <sigma_mu (x) sigma_nu>), the two-qubit case of the definition of Q_rho = R eta R^T; complex phases are removed by the paper's LUT convention."
+            },
+            "QatlibQuantumInformation.Papers.TightQDBound11.qMat_xState": {
+              "coverage": "restricted",
+              "note": "Q_rho = R_rho eta R_rho^T for a real two-qubit X-state."
+            },
+            "QatlibQuantumInformation.Papers.TightQDBound11.det_qMat_xState_eq_zero_iff": {
+              "coverage": "full",
+              "note": "Example 3: the solutions of det(Q_rhoX - q eta) = 0 are exactly s_1^2, s_2^2, q_+ = 4(sqrt(rho_00 rho_33) + sqrt(rho_11 rho_22))^2 and q_- = 4(sqrt(rho_00 rho_33) - sqrt(rho_11 rho_22))^2 for every real X-state (the 'iff' characterizes the full solution set)."
+            },
+            "QatlibQuantumInformation.Papers.TightQDBound11.det_qMat_bellDiag_eq_zero_iff": {
+              "coverage": "full",
+              "note": "Example 1: the solution set of det(Q_rho - q eta) = 0 is exactly {1, c_1^2, c_2^2, c_3^2}, which with bellCoeff_sq_le_one identifies the second largest solution q_2 = max c_i^2."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c004": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.TightQDBound11.qMat_bellDiag": {
+              "coverage": "full",
+              "note": "Example 1: Q_rho = diag(1, -c_1^2, -c_2^2, -c_3^2) for every Bell-diagonal state rho_BS = (1/4) sum_mu c_mu sigma_mu (x) sigma_mu."
+            },
+            "QatlibQuantumInformation.Papers.TightQDBound11.det_qMat_bellDiag": {
+              "coverage": "full",
+              "note": "Example 1: det(Q_rho - q eta) = (1 - q)(q - c_1^2)(q - c_2^2)(q - c_3^2)."
+            },
+            "QatlibQuantumInformation.Papers.TightQDBound11.det_qMat_bellDiag_eq_zero_iff": {
+              "coverage": "full",
+              "note": "Example 1: the solution set of det(Q_rho - q eta) = 0 is exactly {1, c_1^2, c_2^2, c_3^2}, which with bellCoeff_sq_le_one identifies the second largest solution q_2 = max c_i^2."
+            },
+            "QatlibQuantumInformation.Papers.TightQDBound11.bellCoeff_sq_le_one": {
+              "coverage": "full",
+              "note": "Example 1: c_i^2 <= 1 for every Bell coefficient, so 1 is the largest solution."
+            },
+            "QatlibQuantumInformation.Papers.TightQDBound11.sq_max_two": {
+              "coverage": "partial_support",
+              "note": "Square of the maximum of two nonnegative reals."
+            },
+            "QatlibQuantumInformation.Papers.TightQDBound11.sq_max_three": {
+              "coverage": "full",
+              "note": "q_2(rho_BS) = max c_i^2 = (max |c_i|)^2."
+            },
+            "QatlibQuantumInformation.Papers.TightQDBound11.uniform_fin2_S": {
+              "coverage": "partial_support",
+              "note": "Entropy of the maximally mixed qubit."
+            },
+            "QatlibQuantumInformation.Papers.TightQDBound11.uniform_fin2_sq_trace": {
+              "coverage": "full",
+              "note": "Tr rho_B^2 = 1/2 for the maximally mixed qubit, giving 2 Tr rho_B^2 - 1 = 0 and L = q_2 for Bell-diagonal states."
+            },
+            "QatlibQuantumInformation.Papers.TightQDBound11.ofClassical_m_apply'": {
+              "coverage": "partial_support",
+              "note": "Entries of a classical MState."
+            },
+            "QatlibQuantumInformation.Papers.TightQDBound11.bellDiag_lowerParam": {
+              "coverage": "full",
+              "note": "L = 2 Tr rho_B^2 - 1 + q_2 = q_2 for a Bell-diagonal state."
+            },
+            "QatlibQuantumInformation.Papers.TightQDBound11.bellDiag_bounds_coincide": {
+              "coverage": "full",
+              "note": "Example 1: co(L) + S(rho_A) - S(rho) = D_A(rho_BS) with L = (max |c_i|)^2, co as in Eq. (4) and D_A the quantum discord of DiscordUpper12; the lower bound of Eq. (5) equals the discord, so the lower and upper bounds coincide."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c006": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.TightQDBound11.corr4_xState": {
+              "coverage": "restricted",
+              "note": "Correlation matrix R of a real X-state ([R]_{mu nu} = <sigma_mu (x) sigma_nu>), the two-qubit case of the definition of Q_rho = R eta R^T; complex phases are removed by the paper's LUT convention."
+            },
+            "QatlibQuantumInformation.Papers.TightQDBound11.qMat_xState": {
+              "coverage": "restricted",
+              "note": "Q_rho = R_rho eta R_rho^T for a real two-qubit X-state."
+            },
+            "QatlibQuantumInformation.Papers.TightQDBound11.det_fin_four_sparse": {
+              "coverage": "partial_support",
+              "note": "Laplace expansion of a 4 x 4 determinant with off-diagonal entries only in the (0, 3) and (3, 0) positions."
+            },
+            "QatlibQuantumInformation.Papers.TightQDBound11.qPlus_add_qMinus": {
+              "coverage": "partial_support",
+              "note": "Sum of the two nontrivial solutions: 8(rho_00 rho_33 + rho_11 rho_22)."
+            },
+            "QatlibQuantumInformation.Papers.TightQDBound11.qPlus_mul_qMinus": {
+              "coverage": "partial_support",
+              "note": "Product of the two nontrivial solutions: 16(rho_00 rho_33 - rho_11 rho_22)^2."
+            },
+            "QatlibQuantumInformation.Papers.TightQDBound11.xState_block_factor": {
+              "coverage": "partial_support",
+              "note": "The (0, 3) block of Q_rhoX - q eta equals -(q - q_+)(q - q_-)."
+            },
+            "QatlibQuantumInformation.Papers.TightQDBound11.det_qMat_xState": {
+              "coverage": "full",
+              "note": "det(Q_rhoX - q eta) = -(q - s_1^2)(q - s_2^2)(q - q_+)(q - q_-): the characteristic equation of Example 3."
+            },
+            "QatlibQuantumInformation.Papers.TightQDBound11.det_qMat_xState_eq_zero_iff": {
+              "coverage": "full",
+              "note": "Example 3: the solutions of det(Q_rhoX - q eta) = 0 are exactly s_1^2, s_2^2, q_+ = 4(sqrt(rho_00 rho_33) + sqrt(rho_11 rho_22))^2 and q_- = 4(sqrt(rho_00 rho_33) - sqrt(rho_11 rho_22))^2 for every real X-state (the 'iff' characterizes the full solution set)."
+            }
+          }
+        },
+        "c007": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c008": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c009": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c010": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c011": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c012": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c013": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c014": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The paper derives finite-dimensional exact bounds on the quantum discord of qubit-qudit states and closed forms for particular families; no asymptotic scaling limit or large-N statement is made.",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The paper constructs no quantum circuit or gate compilation; the DQC1 output state of Example 6 is a fixed density matrix (Eq. (11)) whose discord is bounded, and the measurement directions m_tilde are single-qubit observables.",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The bounds are entropic quantities of a state and its marginals; the paper makes no statement about measurement cost, copy complexity or communication that would define a resource objective.",
+      "claims": {}
+    }
+  }
+}
