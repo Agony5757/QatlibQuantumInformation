@@ -182,6 +182,8 @@ public import QatlibQuantumInformation.Papers.TripleCanonUR14.TripleCanonicalUR
 public import QatlibQuantumInformation.Papers.TrivialEUR23.TrivialOverlapEUR
 public import QatlibQuantumInformation.Papers.TwoQuditGD24.BlochGeometricDiscord
 public import QatlibQuantumInformation.Papers.TwoQuditGD24.PureBoundsAndCounterexamples
+public import QatlibQuantumInformation.Papers.UncharQDWit25.BobClassical
+public import QatlibQuantumInformation.Papers.UncharQDWit25.DiscordWitness
 public import QatlibQuantumInformation.Papers.UnifiedUR18.UnifiedUncertainty
 public import QatlibQuantumInformation.Papers.UnitaryUR18.UnitaryOverlapUR
 public import QatlibQuantumInformation.Papers.UnivMemEUR13.UniversalMemoryEUR
