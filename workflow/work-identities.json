@@ -1397,6 +1397,20 @@
           "rating_source": "paper_record"
         }
       ]
+    },
+    {
+      "id": "arxiv:0709.0548",
+      "aliases": [],
+      "source_version": "0709.0548v1",
+      "source_sha256": "e4f01db3e610c6b38d4817c16018bbb97acb07160bc8b61d11ad03d6c6357618",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/DQC1Discord08.json",
+          "lean_commit": "36d58fe80dcbb04c667c828e5b6a51f5f1f15754",
+          "rating_source": "paper_record"
+        }
+      ]
     }
   ]
 }

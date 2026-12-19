@@ -1,0 +1,222 @@
+{
+  "paper_id": "DQC1Discord08",
+  "source_sha256": "e4f01db3e610c6b38d4817c16018bbb97acb07160bc8b61d11ad03d6c6357618",
+  "library_commit": "36d58fe80dcbb04c667c828e5b6a51f5f1f15754",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "Eq. (1), p. 1 right column (separable state with nonclassical correlations)": [
+        "c001"
+      ],
+      "Eqs. (2)-(8), pp. 1-2 (discord from projective measurements) and footnote [15], p. 4": [
+        "c002"
+      ],
+      "Eq. (9), p. 2 right column (DQC1 final state)": [
+        "c003"
+      ],
+      "Eq. (10), p. 2 right column (spectrum)": [
+        "c004"
+      ],
+      "Eq. (11), p. 3 left column (joint entropy)": [
+        "c005"
+      ],
+      "Eqs. (12)-(13), p. 3 left column (control-qubit marginal and its entropy)": [
+        "c006"
+      ],
+      "Eqs. (14)-(16), p. 3 left column (post-measurement states and probabilities)": [
+        "c007"
+      ],
+      "Eqs. (17)-(19), p. 3 left column (eigenvalues of the post-measurement states)": [
+        "c008"
+      ],
+      "Eq. (20), p. 3 left column (conditional information of the X-Y measurements)": [
+        "c009"
+      ],
+      "Eqs. (21)-(22), p. 3 right column (large-n simplification)": [
+        "c010"
+      ],
+      "Eq. (23) and Fig. 1, pp. 3-4 (closed discord formula)": [
+        "c011"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "The state is separable (a convex mixture of four product states) and has spectrum (0, 1/4, 1/4, 1/2), so H(S,M) = 3/2 bits, while H(S) = H(M) = 1 bit and I(S:M) = 1/2 bit. Numerically, the projective conditional entropy is minimised by the z basis and the x basis (grid over the sphere, H~ = 0.811278 = H_2(1/4) for either qubit measured), so D = H~ - H(S|M) = 0.3113 bits > 0. The paper's qualitative statement (correlations impossible for two classical bits) agrees; not formalized.",
+        "errata": []
+      },
+      "c002": {
+        "test": "The identities of Eqs. (2), (5) and (8) are algebra given the definitions; the concavity step H(S) >= H~_{Pi}(S|M) and the nonnegativity of D are the standard facts of Ollivier-Zurek and Henderson-Vedral. The library's quantumDiscord (DiscordUpper12) is defined with all finite POVMs on the measured factor and satisfies qMutualInfo (qcState rho Lambda) = S(A) - sum_x p_x S(rho_{A|x}), 0 <= quantumDiscord rho and quantumDiscord rho <= S(rho.traceLeft) (footnote [15]); for the DQC1 state the last bound is instantiated as quantumDiscord (rho.SWAP) <= h_2((1 - alpha|tau|)/2). The paper's projective-only definitions and the concavity argument are not separately formalized, so the coverage is restricted.",
+        "errata": []
+      },
+      "c003": {
+        "test": "Recomputed the circuit output by hand: after the Hadamard the control qubit is (1/2)[[1, alpha],[alpha, 1]] and the controlled-U acts as |0><0| (x) I + |1><1| (x) U, which gives the block matrix of Eq. (9). Numerical re-checks (numpy): the DQC1 state for d = 8, alpha = 0.7 and four Haar-random unitaries reproduces Eqs. (10), (11), (13), (14), (18), (20) to 1e-10; Eq. (1) is evaluated by a grid minimisation of the projective conditional entropy over both qubits. Formalized as a state with the matrix of Eq. (9) (constructed through the eigenvector basis, so positivity is automatic); the circuit derivation is not formalized.",
+        "errata": []
+      },
+      "c004": {
+        "test": "The eigenvectors are (e_k, +/- U e_k)/sqrt 2 with eigenvalues (1 +/- alpha)/(2d), so the spectrum of Eq. (10) follows. Numerical re-checks (numpy): the DQC1 state for d = 8, alpha = 0.7 and four Haar-random unitaries reproduces Eqs. (10), (11), (13), (14), (18), (20) to 1e-10; Eq. (1) is evaluated by a grid minimisation of the projective conditional entropy over both qubits. Proved in Lean for every unitary U and 0 <= alpha <= 1 (the spectrum is that of the diagonal state with the two eigenvalues, each with multiplicity d). Verified in the fixed edition arXiv:0709.0548v1 by two independent text extractions of the PDF (pdftotext -layout and -raw).",
+        "errata": []
+      },
+      "c005": {
+        "test": "From the spectrum of Eq. (10), S = -d (1 - alpha)/(2d) log_2((1 - alpha)/(2d)) - d (1 + alpha)/(2d) log_2((1 + alpha)/(2d)) = n + H_2((1 - alpha)/2). Numerical re-checks (numpy): the DQC1 state for d = 8, alpha = 0.7 and four Haar-random unitaries reproduces Eqs. (10), (11), (13), (14), (18), (20) to 1e-10; Eq. (1) is evaluated by a grid minimisation of the projective conditional entropy over both qubits. Proved in Lean in nats as S = log d + h_2((1 - alpha)/2), including the endpoints alpha = 0 and alpha = 1. Verified in the fixed edition arXiv:0709.0548v1 by two independent text extractions of the PDF (pdftotext -layout and -raw).",
+        "errata": []
+      },
+      "c006": {
+        "test": "Tracing out the n qudits of Eq. (9) gives (1/2)[[1, alpha Tr(U^dagger)/d],[alpha Tr(U)/d, 1]] = (1/2)[[1, alpha tau*],[alpha tau, 1]] with eigenvalues (1 +/- alpha|tau|)/2, since the off-diagonal entries have modulus alpha|tau|/2. Numerical re-checks (numpy): the DQC1 state for d = 8, alpha = 0.7 and four Haar-random unitaries reproduces Eqs. (10), (11), (13), (14), (18), (20) to 1e-10; Eq. (1) is evaluated by a grid minimisation of the projective conditional entropy over both qubits. Proved in Lean: the marginal matrix and its entropy h_2((1 - alpha|tau|)/2) via det rho_M = (1 - alpha^2 |tau|^2)/4. Verified in the fixed edition arXiv:0709.0548v1 by two independent text extractions of the PDF (pdftotext -layout and -raw).",
+        "errata": []
+      },
+      "c007": {
+        "test": "The post-measurement states and probabilities of Eqs. (14)-(15) follow from Pi_+/- rho_{n+1} Pi_+/- and were verified numerically (Eq. (14) to 1e-10, including for a direction with a_3 != 0). The restriction to a_3 = 0 is asserted without proof (e002). Not formalized.",
+        "errata": [
+          "e002"
+        ]
+      },
+      "c008": {
+        "test": "In the eigenbasis of U_n the operator (e^{-i phi} U_n + e^{i phi} U_n^dagger)/2 is diagonal with entries cos(theta_k - phi), which gives the eigenvalues (18) after normalizing the post-measurement states; verified numerically (Eq. (18) to 1e-10). Not formalized.",
+        "errata": []
+      },
+      "c009": {
+        "test": "Eq. (20) is p_+ H(q^+) + p_- H(q^-) with p_+/- = (1/2)[1 +/- alpha (tau_R cos phi + tau_I sin phi)]; verified numerically (Eq. (20) to 1e-12). Not formalized.",
+        "errata": []
+      },
+      "c010": {
+        "test": "With the minus sign in the second term (e001) the sum (21) is the odd/even decomposition of H(q^+) + H(q^-) for phi = 0 up to the normalizations of Eq. (18), which are dropped (e003); the integral of Eq. (22) was evaluated numerically with both signs and matches the printed closed form only with the minus sign (1 - log_2(1 + s) - (1 - s) log_2 e = -0.032837, -0.189892, -0.384256 for alpha = 0.3, 0.7, 0.95). With the printed plus sign the result would give D = 1.025 (alpha = 0.7) > H(M) = 1. The Haar-typicality statement (phases nearly equidistributed with large probability [17]) and the replacement of the sum by an integral are heuristic and not formalized.",
+        "errata": [
+          "e001",
+          "e003"
+        ]
+      },
+      "c011": {
+        "test": "D = H~ - [n + H_2((1 - alpha)/2) - H(M)] with H~ from Eq. (22) and H(M) = 1 gives Eq. (23). Numerically D(0) = 0, D(1) = 0.557305 = 2 - log_2 e and D is increasing on a grid alpha in {0.001, 0.1, 0.5, 0.9, 1}; the average discord over 60 Haar-random unitaries with n = 5 (projective minimization over phi on the control qubit) is 0.0220, 0.0916, 0.2261, 0.5340 for alpha = 0.25, 0.5, 0.75, 1 against Eq. (23) with 0.0228, 0.0955, 0.2356, 0.5573, in line with Fig. 1 (the paper uses 500 instances). The formula is an approximation whose error is first order in |tau| (e001, e003). Not formalized.",
+        "errata": []
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "Exact finite-n analysis of the DQC1 state of Eq. (9) on Qatlib MState: the state itself with the block matrix of Eq. (9) (c003), its spectrum (1 +/- alpha)/(2d) each d times and entropy log d + h_2((1 - alpha)/2) (Eqs. (10)-(11), c004-c005), the control-qubit marginal (1/2)[[1, alpha tau*],[alpha tau, 1]] and its entropy h_2((1 - alpha|tau|)/2) (Eqs. (12)-(13), c006), and the discord framework of Eqs. (2)-(8) with the bound D <= H(M) of footnote [15], including its DQC1 instance (c002, through the library's POVM-based discord).",
+      "boundary": "Proved in full for Eqs. (10)-(13) (c004-c006); the state of Eq. (9) is formalized as a matrix without the circuit derivation (c003) and the general discord framework is covered only through the library's POVM-based definitions (c002). Open (no positive proof): the separable example of Eq. (1) (c001), the post-measurement states and probabilities (Eqs. (14)-(16), c007), the eigenvalues q_k^+/- (Eqs. (17)-(19), c008), the conditional information H~_{Pi+/-} (Eq. (20), c009), the Haar-typicality argument and the large-n limit (Eqs. (21)-(22), c010, with the sign typo e001 and the boundary e003) and the closed discord formula of Eq. (23) with Fig. 1 (c011); the restriction of the measurement minimization to the equatorial plane is unproved (e002).",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.DiscordUpper12.qMutualInfo_qcState_eq_povmHolevo": {
+              "coverage": "generalization",
+              "note": "Eq. (5) for every finite POVM on the measured factor (the paper's projective measurements are a special case): qMutualInfo (qcState rho Lambda) = S(A) - sum_x p_x S(rho_{A|x})."
+            },
+            "QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord_nonneg": {
+              "coverage": "generalization",
+              "note": "D >= 0 for the library's POVM-based quantum discord (Eq. (8), nonnegativity)."
+            },
+            "QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord_le_entropy_measured": {
+              "coverage": "generalization",
+              "note": "Footnote [15]: quantumDiscord rho <= S(rho.traceLeft) for the measured subsystem, for all POVMs."
+            },
+            "QatlibQuantumInformation.Papers.DQC1Discord08.dqc1State_discord_le_control_entropy": {
+              "coverage": "restricted",
+              "note": "Footnote [15] for the DQC1 state with the control qubit measured (rho.SWAP puts the control qubit in the measured slot): quantumDiscord (dqc1State U alpha halpha).SWAP <= h_2((1 - alpha|tau|)/2)."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.DQC1Discord08.dqc1State_m": {
+              "coverage": "restricted",
+              "note": "The DQC1 state of Eq. (9) as a genuine MState: its matrix equals the block matrix of Eq. (9) with coherence beta = alpha, for every unitary U and 0 <= alpha <= 1. The derivation from the circuit (Hadamard and controlled-U on the initial state) is not formalized."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.DQC1Discord08.dqc1State_spectrum": {
+              "coverage": "equivalent",
+              "note": "Eq. (10): the spectrum of the DQC1 state equals the spectrum of the diagonal state of eigenvalues (1 + alpha)/(2d) and (1 - alpha)/(2d), each with multiplicity d, through the unitary conjugation by the eigenvector basis."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.DQC1Discord08.dqc1State_entropy": {
+              "coverage": "full",
+              "note": "Eq. (11): S(rho) = log d + h_2((1 - alpha)/2) in nats (n + h_2((1 - alpha)/2) bits for d = 2^n), for every unitary U and 0 <= alpha <= 1 including the endpoints."
+            }
+          }
+        },
+        "c006": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.DQC1Discord08.dqc1State_control_m": {
+              "coverage": "full",
+              "note": "Eq. (12): the control-qubit marginal equals (1/2)[[1, beta tau*],[beta tau, 1]] with tau = Tr U/d and beta = alpha."
+            },
+            "QatlibQuantumInformation.Papers.DQC1Discord08.dqc1State_control_entropy": {
+              "coverage": "full",
+              "note": "Eq. (13): S(rho_M) = h_2((1 - alpha|tau|)/2), from det rho_M = (1 - alpha^2 |tau|^2)/4."
+            }
+          }
+        },
+        "c007": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c008": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c009": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c010": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c011": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "target": "Large-n limit of the DQC1 discord: replacement of the phase sum by an integral (Eq. (22)) and the closed formula Eq. (23).",
+      "boundary": "Open: the Haar-typicality argument (phases equidistributed with large probability), the integral replacement and the closed form are not formalized (c010, c011); Eq. (21) is an approximation exact only when Tr U_n = 0 (e003) and Eqs. (21)-(22) carry a sign typo (e001).",
+      "claims": {
+        "c010": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c011": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The DQC1 circuit (Hadamard, controlled U_n, X/Y measurements on the control qubit) is due to Knill and Laflamme [11] and is only invoked; the paper proves no circuit identity, gate cost or compilation statement, and the output state is treated as the fixed density matrix of Eq. (9).",
+      "claims": {}
+    },
+    "resource": {
+      "reason": "The paper proposes discord as a figure of merit for DQC1 and estimates it; no copy, measurement, communication or query complexity is bounded (the 1/alpha^2 sampling overhead is quoted from [11]).",
+      "claims": {}
+    }
+  }
+}

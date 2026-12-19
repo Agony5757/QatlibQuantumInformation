@@ -272,6 +272,24 @@
     "title": "Device-independent quantification of measurement incompatibility",
     "year": "2021"
   },
+  "DQC1Discord08": {
+    "arxiv_id": "0709.0548",
+    "authors": [
+      "Animesh Datta",
+      "Anil Shaji",
+      "Carlton M. Caves"
+    ],
+    "cited_by": [],
+    "claims": 11,
+    "file": "metadata/papers/DQC1Discord08.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.DQC1Discord08.DQC1State"
+    ],
+    "supplemental_results": 0,
+    "theorems": 9,
+    "title": "Quantum discord and the power of one qubit",
+    "year": "2008"
+  },
   "DesignEUR23": {
     "arxiv_id": "2312.09765",
     "authors": [

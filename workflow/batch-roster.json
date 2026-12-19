@@ -1993,6 +1993,28 @@
       "year": "2011",
       "locators": "p. 2 Eqs. (2)-(5), Examples 1-6, Eqs. (6)-(12), supplementary material Lemmas i-iv, Eqs. (15)-(22)",
       "target": "在 Qatlib 真实 MState 上形式化 Yu–Zhang–Chen–Oh（arXiv:1102.1301v2）全篇 14 条 Claim（c004、c006 评 A；c001、c002 评 C；c003、c005、c007–c014 未证保留 D；公开 coverage math 评 C）：定义 Pauli 关联矩阵 [R]μν = ⟨σμ⊗σν⟩ 与 Q = RηRᵀ，对实 X 态证明 det(Q − qη) = 0 的四个解恰为 s₁,₂² 与 4(√(ρ₀₀ρ₃₃) ± √(ρ₁₁ρ₂₂))²（Example 3，c006）；对 Bell 对角态证明 Q = diag(1, −c₁², −c₂², −c₃²)、解集为 {1, c₁², c₂², c₃²}、q₂ = max cᵢ² = (max|cᵢ|)²，且以原文 co(z) = h(z) = H₂((1+√z)/2) 计算的下界 co(L) + S(ρ_A) − S(ρ) 等于量子失谐，即式 (5) 上下界重合（Example 1，c004；亦是主定理 c001 的 Bell 对角实例）。记入已确认勘误 e001（counterexample：第 2 页 concurrence 公式 max{0, q₂+q₃±q₄−q₁}/2 漏印根号，X 态 ρ₀₀=ρ₃₃=2/5、ρ₁₁=ρ₂₂=1/20、ρ₀₃=4/25 处印刷式给 0 而 Wootters concurrence 为 11/50）、e002（boundary：补充材料 Lemma ii 的 C²_BC = 1 − L 仅对秩 2 的 ρ_AB 成立，秩 3/4 态前提“ρ_BC 秩 2”不成立且该式失效，故式 (5) 下界的证明只覆盖秩 ≤ 2；不等式本身在 690 个随机态上无违例）与 e003（typo：Lemma iv 的 Jensen 步应归因于 h(z) 的凹性，h(1−z) 实为凸）。未完义务：一般 qubit-qudit 的主定理（c001）、qᵢ 的实性/排序/Lorentz 不变/滤波关系与修正后的 concurrence 公式（c002）、co 的性质与熵不等式 S(ρ) ≥ co(2Trρ²−1)（c003）、秩 2 态重合（c005）、滤波 X 态分析（c007, c008）、可访问信息界（c009）、DQC1 界（c010）及补充材料 Lemmas i–iv（c011–c014）。"
+    },
+    {
+      "field": "D09",
+      "field_ordinal": 28,
+      "batch": 17,
+      "field_name": "量子失谐及超越纠缠的关联",
+      "paper_id": "DQC1Discord08",
+      "arxiv_id": "0709.0548",
+      "source_version": "0709.0548v1",
+      "source_url": "https://arxiv.org/pdf/0709.0548v1",
+      "qatlas_id": "qa_01m0qtyvx6bax3erwqwphh4mjb",
+      "doi": "10.1103/physrevlett.100.050502",
+      "source_pdf_sha256": "e4f01db3e610c6b38d4817c16018bbb97acb07160bc8b61d11ad03d6c6357618",
+      "title": "Quantum discord and the power of one qubit",
+      "authors": [
+        "Animesh Datta",
+        "Anil Shaji",
+        "Carlton M. Caves"
+      ],
+      "year": "2008",
+      "locators": "p. 1 Eq. (1), Eqs. (2)-(8), footnote [15], p. 2 Eq. (9), Eq. (10), p. 3 Eqs. (11)-(22), pp. 3-4 Eq. (23) and Fig. 1",
+      "target": "在 Qatlib 真实 MState 上形式化 Datta–Shaji–Caves（arXiv:0709.0548v1，PRL 100, 050502）全篇 11 条 Claim（c004–c006 评 A；c002、c003 评 C；c001、c007–c011 未证保留 D；公开 coverage math 评 C、asymptotic 评 D）：通过特征向量基 (e_k, ±Ue_k)/√2 把 DQC1 末态构造为合法 MState，证明其矩阵恰为式 (9) 的块矩阵（c003，未从线路推导）、谱为 (1±α)/(2d) 各 d 重（c004）、联合熵 S = log d + h₂((1−α)/2)（c005）、控制比特边际 ½[[1, ατ*],[ατ, 1]]（τ = Tr U/d）与熵 h₂((1−α|τ|)/2)（c006）；以库内 POVM 失谐覆盖式 (2)–(8) 框架与脚注 [15] 的 D ≤ H(M)（c002），并给出 DQC1 实例 quantumDiscord ρ.SWAP ≤ h₂((1−α|τ|)/2)。记入已确认勘误 e001（typo：式 (21)–(22) 第二项符号印为 +，应为 −；按印刷符号 α=0.7 时 D=1.025 > H(M)=1，违反脚注 [15]，且与式 (23) 不一致）、e002（boundary：第 3 页把测量方向的最小化无证明地限制到赤道面 a₃=0，“与 a₃ 无关”只能固定 a₃ 的符号；数值上 Haar 样本的球面最小与赤道最小一致）与 e003（boundary：式 (21) 略去式 (18) 的归一化因子 1±α(τ_R cos φ + τ_I sin φ)，仅在 Tr U = 0 时为等式，否则为一阶 |τ| 近似）。未完义务：式 (1) 可分态的正失谐（c001）、后测量态与概率（c007）、本征值 q_k^±（c008）、条件信息 H̃（c009）、Haar 典型性论证与大 n 积分极限（c010，含 e001、e003）及闭式失谐公式 (23)（c011）。"
     }
   ]
 }

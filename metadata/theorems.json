@@ -10878,6 +10878,102 @@
     "statement": "theorem mmm_sum : ∀ {dA dB ι : Type} [inst : Fintype dA] [inst_1 : DecidableEq dA] [inst_2 : Fintype dB] [inst_3 : DecidableEq dB]\n  [inst_4 : DecidableEq ι] {κ : Type u_1} (s : Finset κ) (ρAB : MState (dA × dB)) (S : ι → Matrix (dA × dB) (dA × dB) ℂ)\n  (M : κ → HermitianMat dA ℂ),\n  QatlibQuantumInformation.Papers.DIIncomp21.mmm ρAB S (∑ k ∈ s, M k) =\n    ∑ k ∈ s, QatlibQuantumInformation.Papers.DIIncomp21.mmm ρAB S (M k)",
     "statement_sha256": "646ef026ca8a5045830e5df772f18758acf48c3b5b9916c04102ad09d885e5f8"
   },
+  "QatlibQuantumInformation.Papers.DQC1Discord08.dqc1State_control_entropy": {
+    "file": "QatlibQuantumInformation/Papers/DQC1Discord08/DQC1State.lean",
+    "module": "QatlibQuantumInformation.Papers.DQC1Discord08.DQC1State",
+    "note": "**Eq. (13)**. The entropy of the control-qubit marginal is `h₂((1 - α|τ|)/2)`, `τ = Tr U / d`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "DQC1Discord08"
+      }
+    ],
+    "statement": "theorem dqc1State_control_entropy : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] [inst_2 : Nonempty d] (U : ↥𝐔[d]) (α : ℝ)\n  (hα : α ∈ Set.Icc 0 1),\n  Sᵥₙ (QatlibQuantumInformation.Papers.DQC1Discord08.dqc1State U α hα).traceRight =\n    QatlibQuantumInformation.Papers.DiscordRobust09.binEntNat ((1 - α * ‖(↑U).trace / ↑(Fintype.card d)‖) / 2)",
+    "statement_sha256": "3acddd16e665960f0fb2db944992f21963c72ef26b4295b0466f72238540ce35"
+  },
+  "QatlibQuantumInformation.Papers.DQC1Discord08.dqc1State_control_m": {
+    "file": "QatlibQuantumInformation/Papers/DQC1Discord08/DQC1State.lean",
+    "module": "QatlibQuantumInformation.Papers.DQC1Discord08.DQC1State",
+    "note": "**Eq. (12)**. The control-qubit marginal of the DQC1 state.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c006"
+        ],
+        "paper_id": "DQC1Discord08"
+      }
+    ],
+    "statement": "theorem dqc1State_control_m : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] [inst_2 : Nonempty d] (U : ↥𝐔[d]) (α : ℝ)\n  (hα : α ∈ Set.Icc 0 1),\n  (QatlibQuantumInformation.Papers.DQC1Discord08.dqc1State U α hα).traceRight.m =\n    QatlibQuantumInformation.Papers.DQC1Discord08.dqc1ControlMat U ↑α",
+    "statement_sha256": "d81b7508e0c8b783a80f4c4623b57758548831d7505b79adf480e56633fbdb76"
+  },
+  "QatlibQuantumInformation.Papers.DQC1Discord08.dqc1State_discord_le_control_entropy": {
+    "file": "QatlibQuantumInformation/Papers/DQC1Discord08/DQC1State.lean",
+    "module": "QatlibQuantumInformation.Papers.DQC1Discord08.DQC1State",
+    "note": "**Footnote [15]**. The discord of the DQC1 state with the control qubit `M` measured is at most\nthe entropy of the control-qubit marginal, `D(ρ_M) ≤ H(M)`. The measured system is the second\ntensor factor, so the state with the control qubit in the measured slot is `ρ.SWAP`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "DQC1Discord08"
+      }
+    ],
+    "statement": "theorem dqc1State_discord_le_control_entropy : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] [inst_2 : Nonempty d] (U : ↥𝐔[d]) (α : ℝ)\n  (hα : α ∈ Set.Icc 0 1),\n  QatlibQuantumInformation.Papers.DiscordUpper12.quantumDiscord\n      (QatlibQuantumInformation.Papers.DQC1Discord08.dqc1State U α hα).SWAP ≤\n    QatlibQuantumInformation.Papers.DiscordRobust09.binEntNat ((1 - α * ‖(↑U).trace / ↑(Fintype.card d)‖) / 2)",
+    "statement_sha256": "8816eed433ceaa4debcc59f4dfb9fe38424e3aa5d4129dbf07188657594ba049"
+  },
+  "QatlibQuantumInformation.Papers.DQC1Discord08.dqc1State_entropy": {
+    "file": "QatlibQuantumInformation/Papers/DQC1Discord08/DQC1State.lean",
+    "module": "QatlibQuantumInformation.Papers.DQC1Discord08.DQC1State",
+    "note": "**Eq. (11)**. `S(ρ_{n+1}) = log d + h₂((1 - α)/2)` in nats, i.e. `n + h₂((1-α)/2)` bits\nfor `d = 2^n`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c005"
+        ],
+        "paper_id": "DQC1Discord08"
+      }
+    ],
+    "statement": "theorem dqc1State_entropy : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] [inst_2 : Nonempty d] (U : ↥𝐔[d]) (α : ℝ)\n  (hα : α ∈ Set.Icc 0 1),\n  Sᵥₙ (QatlibQuantumInformation.Papers.DQC1Discord08.dqc1State U α hα) =\n    Real.log ↑(Fintype.card d) + QatlibQuantumInformation.Papers.DiscordRobust09.binEntNat ((1 - α) / 2)",
+    "statement_sha256": "f461050ac84aebf8c6798ca81081a9ba4ab454e5c0e073a7254c113da533ba94"
+  },
+  "QatlibQuantumInformation.Papers.DQC1Discord08.dqc1State_m": {
+    "file": "QatlibQuantumInformation/Papers/DQC1Discord08/DQC1State.lean",
+    "module": "QatlibQuantumInformation.Papers.DQC1Discord08.DQC1State",
+    "note": "The matrix of `dqc1State` is the matrix of Eq. (9).",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c003"
+        ],
+        "paper_id": "DQC1Discord08"
+      }
+    ],
+    "statement": "theorem dqc1State_m : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] [inst_2 : Nonempty d] (U : ↥𝐔[d]) (α : ℝ)\n  (hα : α ∈ Set.Icc 0 1),\n  (QatlibQuantumInformation.Papers.DQC1Discord08.dqc1State U α hα).m =\n    QatlibQuantumInformation.Papers.DQC1Discord08.dqc1Mat U ↑α",
+    "statement_sha256": "cfc33c2409aae06c1b54b51a977f0785a92dc6b80a431b76e4dee7ecf9d908c8"
+  },
+  "QatlibQuantumInformation.Papers.DQC1Discord08.dqc1State_spectrum": {
+    "file": "QatlibQuantumInformation/Papers/DQC1Discord08/DQC1State.lean",
+    "module": "QatlibQuantumInformation.Papers.DQC1Discord08.DQC1State",
+    "note": "**Eq. (10)**. The spectrum of the DQC1 state is that of the diagonal state\n`diag((1 + α)/(2d), (1 - α)/(2d))`, i.e. the eigenvalues `(1 ± α)/(2d)` each with multiplicity `d`.",
+    "note_source": "docstring",
+    "paper_links": [
+      {
+        "claims": [
+          "c004"
+        ],
+        "paper_id": "DQC1Discord08"
+      }
+    ],
+    "statement": "theorem dqc1State_spectrum : ∀ {d : Type} [inst : Fintype d] [inst_1 : DecidableEq d] [inst_2 : Nonempty d] (U : ↥𝐔[d]) (α : ℝ)\n  (hα : α ∈ Set.Icc 0 1),\n  (QatlibQuantumInformation.Papers.DQC1Discord08.dqc1State U α hα).spectrum =\n    (MState.ofClassical (QatlibQuantumInformation.Papers.DQC1Discord08.dqc1Dist α hα)).spectrum",
+    "statement_sha256": "270b1e11bb5f1b2e7b1d28207c4c943ca54412a1a4d676bda82bcc5c2d86c6ce"
+  },
   "QatlibQuantumInformation.Papers.DesignEUR23.PxL_isProb": {
     "file": "QatlibQuantumInformation/Papers/DesignEUR23/CoincidenceEUR.lean",
     "module": "QatlibQuantumInformation.Papers.DesignEUR23.CoincidenceEUR",
@@ -12244,6 +12340,12 @@
     "paper_links": [
       {
         "claims": [
+          "c002"
+        ],
+        "paper_id": "DQC1Discord08"
+      },
+      {
+        "claims": [
           "c001"
         ],
         "paper_id": "DiscordUpper12"
@@ -12308,6 +12410,12 @@
     "paper_links": [
       {
         "claims": [
+          "c002"
+        ],
+        "paper_id": "DQC1Discord08"
+      },
+      {
+        "claims": [
           "c002",
           "c003"
         ],
@@ -12339,6 +12447,12 @@
     "note": "Sec. II fundamental inequalities: classical correlation is bounded between `0` and\n`min(I(A:B), S(A))`, and quantum discord `D(A|B) = I(A:B) - J(A|B)` is always nonnegative.",
     "note_source": "docstring",
     "paper_links": [
+      {
+        "claims": [
+          "c002"
+        ],
+        "paper_id": "DQC1Discord08"
+      },
       {
         "claims": [
           "c001"
