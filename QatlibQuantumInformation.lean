@@ -175,6 +175,8 @@ public import QatlibQuantumInformation.Papers.TeleportQD15.BellDiagonalTeleporta
 public import QatlibQuantumInformation.Papers.TeleportQD15.DephasingTransitionDynamics
 public import QatlibQuantumInformation.Papers.ThermoFlowUR24.EnergyFlowUR
 public import QatlibQuantumInformation.Papers.ThermoQFI25.ThermalQFIBounds
+public import QatlibQuantumInformation.Papers.TightQDBound11.BellDiagonalBounds
+public import QatlibQuantumInformation.Papers.TightQDBound11.QMat
 public import QatlibQuantumInformation.Papers.TightSkewUR20.TightSkewUR
 public import QatlibQuantumInformation.Papers.TimeEnergyEUR19.EntropicEnergyTimeUR
 public import QatlibQuantumInformation.Papers.TripartEUR20.TripartiteQMAEUR
