@@ -49,6 +49,9 @@ public import QatlibQuantumInformation.Papers.FourObsUR25.FourObservableUR
 public import QatlibQuantumInformation.Papers.GPTEUR20.GPTEntropicUR
 public import QatlibQuantumInformation.Papers.GQDLQUEquiv21.EquivalenceAndPureNonEquiv
 public import QatlibQuantumInformation.Papers.GQDLQUEquiv21.LossyNoonQFI
+public import QatlibQuantumInformation.Papers.GaussGeomQD11.CovarianceForm
+public import QatlibQuantumInformation.Papers.GaussGeomQD11.GGD
+public import QatlibQuantumInformation.Papers.GaussGeomQD11.GQC
 public import QatlibQuantumInformation.Papers.GenMandelTamm96.GeneralizedMandelstamTamm
 public import QatlibQuantumInformation.Papers.GenSchwarzUR26.GeneralizedSchwarzUR
 public import QatlibQuantumInformation.Papers.GeoOptUR26.GeometricOptUR
