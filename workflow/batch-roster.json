@@ -2036,6 +2036,94 @@
       "year": "2011",
       "locators": "p. 3 Eq. (1), p. 4 Eqs. (2)-(5), p. 5 Eqs. (6)-(8), p. 6 Eqs. (9)-(10), p. 7 Eqs. (11)-(12), p. 8 Eqs. (13)-(14), p. 9 Fig. 2, p. 10 Eqs. (15)-(16), p. 11 Eqs. (17)-(18)",
       "target": "在 Qatlib 真实 Matrix (ℝ) 上形式化 Adesso–Girolami（arXiv:1110.2532v1，Int. J. Quantum Inf. 9, 1773）全篇 9 条 Claim（c008 评 A；c005 评 B；c002–c004、c006、c009 评 C；c001、c007 未证保留 D；公开 coverage math 评 B、asymptotic 评 C）：以标准形 Σ_AB = [[a,0,c,0],[0,a,0,d],[c,0,b,0],[0,d,0,b]] 及不变量 det α = a²、det β = b²、det γ = cd、det Σ = (ab−c²)(ab−d²)（式 (9)，c003）为框架，在 θ = 0 的种子态上证明后验协方差 σ_A = α − γ(β+σ_B)⁻¹γᵀ 为 Schur 补（式 (6)）与式 (8) 的三个被开方式（c002），并证明式 (8) 在 θ = 0 处等于式 (11) 的被积函数（c004）；对双模压缩热态（d = c）把式 (11) 写成 F = φ/(mψ) + 1/√(PQ) − 4/ψ，证 φ ≥ b+m、ψ ≥ √(PQ)+am，λ = 1 限制 g(m) = (b−3m)/(m(ab−c²+am)) 在修正最优点 m* = (ab+√(ab)√(4ab−3c²))/(3a) 处取唯一极小且 F(m*,1) = 式 (12)，式 (12) 是 m > 0、λ > 0 全域的下确界（c005）；在可容许域 m ≥ 1 上证明修正定理：1 ≤ m* 时 GGD 等于式 (12)，m* < 1 时在边界 (m,λ) = (1,1) 取到 1/(ab−c²) + (b−3)/(ab−c²+a)，且族 (13)、(14) 的 m* ≥ 1（c005、c006）；对高斯量子关联 Q_G = inf tr[(Σ−σ₁⊕σ₂)²] 证明与 θ 无关、2(c²+d²) ≤ Q_G、在 λ_j = 1、m₁ = a、m₂ = b（即 α⊕β）处取等，故 Q_G = 2(c²+d²)，并证明修正后的不变量式 2(det α·det β + (det γ)² − det Σ)/√(det α det β)（式 (17)，c008）；沿族 (13)（ε = x(a−1)）与族 (18) 证明 0 ≤ D_G ≤ 1/(a−x(a−1))、0 ≤ D_G ≤ 1/√a + 1/a 及 D_G → 0，族 (18) 的 Q_G = 2(a−1)²（c006、c009）。记入已确认勘误 e001（typo：式 (17) 第二行分子印为 det α + (det γ)² − det Σ，漏因子 det β；a=b=2、c=d=½ 处印刷式给 −5 而 Q_G = 1）、e002（counterexample：式 (12) 在 m > 0 上最小化但式 (10) 的种子态要求 m ≥ 1；(3,1,√2) 的 m* = (1+√2)/3 < 1，可容许 GGD = 1/2 而式 (12) 给 6√2−8 ≈ 0.485，且“意外”的交换对称性在可容许域失效，交换态 (1,3,√2) 的 GGD 为 6√2−8；族 (13)、(14) 不受影响）与 e003（typo：式 (12) 前的最优点印为 (√(ab)√(4ab−3c²)+√(ab))/(3a)，末项根号多余；(4,1,0) 处印刷值 5/6 给 F = 1/220 而式 (12) = 0 在 m* = 1 取到）。未完义务：有限维定义式 (1)–(3)（c001）、辛变换化为标准形与 θ = 0 的最优性（c003、c004）、高斯失谐闭式与极限 D → −x⁻¹ln(1−x)（c006）、能量约束下 D–D_G 界与 Fig. 2（c007）、族 (18) 的一致界 1/40（c009，数值最大 ≈ 0.0225）。"
+    },
+    {
+      "field": "D09",
+      "field_ordinal": 34,
+      "batch": 18,
+      "field_name": "量子失谐及超越纠缠的关联",
+      "paper_id": "DiscordSudden09",
+      "arxiv_id": "0905.3396",
+      "source_version": "0905.3396v3",
+      "source_url": "https://arxiv.org/pdf/0905.3396v3",
+      "qatlas_id": "qa_01m0qtzs8wt5qcn4b9d61wqk4y",
+      "doi": "10.1103/physreva.80.044102",
+      "source_pdf_sha256": "e6badc143d634021677e345ac51f04ad99a25fa84a9ffb4a4d8cc26d456add77",
+      "title": "Classical and quantum correlations under decoherence",
+      "authors": [
+        "J. Maziero",
+        "L. C. Celeri",
+        "R. M. Serra",
+        "V. Vedral"
+      ],
+      "year": "2009",
+      "locators": "pp. 2-4, Eqs. (1)-(7), Figs. 1-2",
+      "target": "在 Qatlib 真实 MState 上形式化 Maziero–Céleri–Serra–Vedral（arXiv:0905.3396v3，PRA 80, 044102）：最大混合边际 Bell 对角态在相位翻转、比特翻转、比特-相位翻转局域信道下的谱 (3)、经典关联闭式 (6a) 与量子失谐 (6b)（χ = max(|α|,|β|,|γ|)），三类动力学 (i)–(iii) 与突变点 p_SC = 1 − √(|c₃|/max(|c₁|,|c₂|))，经典关联不变的必要条件 (7) 与度量 Q = I − I|_{p=1}；核查“Q 可大于 C”的断言与突变点。"
+    },
+    {
+      "field": "D09",
+      "field_ordinal": 36,
+      "batch": 18,
+      "field_name": "量子失谐及超越纠缠的关联",
+      "paper_id": "TriShareQD21",
+      "arxiv_id": "2107.12667",
+      "source_version": "2107.12667v2",
+      "source_url": "https://arxiv.org/pdf/2107.12667v2",
+      "qatlas_id": "qa_01m0qvb8z2ndgp599qa2z89bde",
+      "doi": null,
+      "source_pdf_sha256": "fd0903187673dc1be7a11e729c3269c15ecdbd7eba70a8b81362b7da9c15d9c1",
+      "title": "The tripartite quantum-memory-assisted entropic uncertainty relation and upper bound on shareability of quantum discord",
+      "authors": [
+        "Hazhir Dolatkhah",
+        "Abolhassan Mohammadi",
+        "Soroush Haseli"
+      ],
+      "year": "2021",
+      "locators": "Sec. III, Theorem 1 Eqs. (16)-(20), Corollary 1.1 Eq. (21), Theorem 2 Eqs. (22)-(27), Corollary 2.1, Sec. III.A Eqs. (28)-(31), Theorem 3 Eq. (32)",
+      "target": "在 Qatlib 真实 MState 上形式化 Dolatkhah–Mohammadi–Haseli（arXiv:2107.12667v2）：三体 QMA-EUR 新形式 Theorem 1 Eqs. (16)–(19)、多体推广 (21)、失谐可共享性上界 Theorem 2 (22)（含 SSA 项）、Corollary 2.1 (26)–(27) 与纯态 monogamy 充分条件、Theorem 3 (32)；优先核查对 TripartEUR20 式 (12)（本仓已有确认反例 e001）的继承缺陷。"
+    },
+    {
+      "field": "D09",
+      "field_ordinal": 37,
+      "batch": 18,
+      "field_name": "量子失谐及超越纠缠的关联",
+      "paper_id": "GlobalCohQD24",
+      "arxiv_id": "2410.04430",
+      "source_version": "2410.04430v5",
+      "source_url": "https://arxiv.org/pdf/2410.04430v5",
+      "qatlas_id": "qa_01m0qvh0tz0x9f16mgbn1gc2p2",
+      "doi": null,
+      "source_pdf_sha256": "9426f5c96f6d7b77f8693377d8428d2e85d30346ef2264ff4660b142daf7556a",
+      "title": "Global Coherence in Quantum Discord as a Resource",
+      "authors": [
+        "Chellasamy Jebarathinam",
+        "Huan-Yu Ku",
+        "Hao-Chung Cheng",
+        "Hsi-Sheng Goan"
+      ],
+      "year": "2024",
+      "locators": "Secs. II-V, Eqs. (1)-(43), Lemmas 1-5, Theorems 1-2, Proposition 1",
+      "target": "在 Qatlib 真实 MState 上形式化 Jebarathinam–Ku–Cheng–Goan（arXiv:2410.04430v5）：两体全局相干的定义及其与关联矩阵秩失谐见证的等价，Lemma 1–2 与 Theorem 1（SDI 可导向性需要全局相干），Lemma 3–4 与 Theorem 2（两比特态非零 Mermin 强度 Γ 是 genuine RSP 的充要资源），附录 Lemma 5 与 Proposition 1；复用 SuperUnsteer23、TwoQuditGD24 工具。"
+    },
+    {
+      "field": "D09",
+      "field_ordinal": 38,
+      "batch": 18,
+      "field_name": "量子失谐及超越纠缠的关联",
+      "paper_id": "DiscordNPC14",
+      "arxiv_id": "1305.5941",
+      "source_version": "1305.5941v3",
+      "source_url": "https://arxiv.org/pdf/1305.5941v3",
+      "qatlas_id": "qa_01m0qv2h891s045sp86wmk59yp",
+      "doi": "10.1088/1367-2630/16/3/033027",
+      "source_pdf_sha256": "5a370e0ec9dc878e7eceaaf81a5ec6ce565f7b4f8949481c75aef29b73a070a7",
+      "title": "Computing quantum discord is NP-complete",
+      "authors": [
+        "Yichen Huang"
+      ],
+      "year": "2014",
+      "locators": "Secs. 2-7, Lemma 1-5, Theorems 1-2, Corollary 1, Propositions 1-2",
+      "target": "在 Qatlib 上登记 Huang（arXiv:1305.5941v3，NJP 16, 033027）：Theorem 1（E_F、E_R 等 NP-完全，E_C、E_sq 等 NP-难）、Theorem 2（计算量子失谐 NP-完全，Koashi–Winter 归约）、Corollary 1（约束 Holevo 容量）与 Propositions 1–2；Qatlib 无复杂度理论基础，复杂度断言保留 open，优先形式化有限维引理（Lemma 1 系综大小不变性与度量序关系、正则化 (15)）。"
     }
   ]
 }

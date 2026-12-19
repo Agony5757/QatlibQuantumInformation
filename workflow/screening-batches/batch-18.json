@@ -1,0 +1,102 @@
+{
+  "batch": 18,
+  "field": "D09",
+  "field_name": "量子失谐及超越纠缠的关联",
+  "ordinal_range": [
+    33,
+    40
+  ],
+  "short_term_plan_issue": 39,
+  "screened_at_main": "a08bfb40f55a7533bd08a689bc1986dcc7b8533b",
+  "entries": [
+    {
+      "field_ordinal": 33,
+      "arxiv_id": "2602.20819",
+      "source_version": "2602.20819v1",
+      "qatlas_id": "qa_01m0qvm1zwda3f5ata1pyn1weg",
+      "doi": "10.1140/epjc/s10052-026-15563-w",
+      "title": "Quantum discord of mixed states under noisy channels in the curved spacetime",
+      "source_pdf_sha256": "80ee5a32ef66fa089bb66b1e774bb8d8e3d27aba788cc9294edeff4d45be11ed",
+      "decision": "screened_out",
+      "reason": "弯曲时空噪声信道的失谐代入计算论文（Xiong–Pi–Zhang–Huang，Eur. Phys. J. C 86, 317 (2026)）：把 Werner 态经 Bogoliubov 变换与相位阻尼、相位翻转、比特翻转信道后的 X 型态代入已有 Dakić–Vedral–Brukner 几何失谐公式（Eqs. 10–13 及附录），所谓“互补关系”(14) 即 cos²r + sin²r = 1 的直接推论，其余为参数图（Figs. 1–4），无精确独立的原创数学定理。"
+    },
+    {
+      "field_ordinal": 34,
+      "arxiv_id": "0905.3396",
+      "source_version": "0905.3396v3",
+      "qatlas_id": "qa_01m0qtzs8wt5qcn4b9d61wqk4y",
+      "doi": "10.1103/physreva.80.044102",
+      "title": "Classical and quantum correlations under decoherence",
+      "source_pdf_sha256": "e6badc143d634021677e345ac51f04ad99a25fa84a9ffb4a4d8cc26d456add77",
+      "decision": "admitted",
+      "paper_id": "DiscordSudden09",
+      "reason": "原创理论短文（Maziero–Céleri–Serra–Vedral，Phys. Rev. A 80, 044102 (2009)，量子失谐突变现象的原始文献）：对最大混合边际的 Bell 对角态 (2) 在相位翻转、比特翻转、比特-相位翻转局域信道下给出谱 (3)、经典关联闭式 (6a) 与失谐 (6b)（χ = max(|α|,|β|,|γ|)），三类动力学 (i)–(iii) 与突变点 p_SC = 1 − √(|c₃|/max(|c₁|,|c₂|))，经典关联保持不变的必要条件 (7) 与无极值运算的关联度量 Q = I − I|_{p=1}。"
+    },
+    {
+      "field_ordinal": 35,
+      "arxiv_id": "1508.00972",
+      "source_version": "1508.00972v1",
+      "qatlas_id": "qa_01m0qv4be0edmbbcqcqfatz5dz",
+      "doi": "10.1364/oe.23.026012",
+      "title": "Quantum discord protection from amplitude damping decoherence",
+      "source_pdf_sha256": "63d16dc30c9a96dc6e5388e20870a1505e95350664780e28fb84b7f35a52e95a",
+      "decision": "screened_out",
+      "reason": "失谐数值估计与实验演示论文（Yune 等，Opt. Express 23, 26012 (2015)）：给出熵失谐与几何失谐的 Monte Carlo 数值估计流程并与已知 X 态解析解对比（Sec. III），研究振幅阻尼下弱测量 reversal 保护方案并实验演示（Eqs. 26–29, Figs. 1–3），作者自述无法严格证明哪种数值方法最好，无精确可形式化的原创定理。"
+    },
+    {
+      "field_ordinal": 36,
+      "arxiv_id": "2107.12667",
+      "source_version": "2107.12667v2",
+      "qatlas_id": "qa_01m0qvb8z2ndgp599qa2z89bde",
+      "title": "The tripartite quantum-memory-assisted entropic uncertainty relation and upper bound on shareability of quantum discord",
+      "source_pdf_sha256": "fd0903187673dc1be7a11e729c3269c15ecdbd7eba70a8b81362b7da9c15d9c1",
+      "decision": "admitted",
+      "paper_id": "TriShareQD21",
+      "reason": "原创理论论文（Dolatkhah–Mohammadi–Haseli, 2021）：证明三体量子存储辅助熵不确定关系的新形式 Theorem 1 Eqs. (16)–(19) 与多体推广 Corollary 1.1 (21)，并由其导出量子失谐可共享性上界 Theorem 2 (22)（含强次可加性项）、Corollary 2.1 (26)–(27)、纯态 monogamy 充分条件与 Theorem 3 (32)。证明以 TripartEUR20 的式 (12) 为出发点，该式印刷的 max{0, δ} 形式在本仓已有确认反例（TripartEUR20 e001），Theorem 1 疑似继承同一缺陷，入库时优先核查。"
+    },
+    {
+      "field_ordinal": 37,
+      "arxiv_id": "2410.04430",
+      "source_version": "2410.04430v5",
+      "qatlas_id": "qa_01m0qvh0tz0x9f16mgbn1gc2p2",
+      "title": "Global Coherence in Quantum Discord as a Resource",
+      "source_pdf_sha256": "9426f5c96f6d7b77f8693377d8428d2e85d30346ef2264ff4660b142daf7556a",
+      "decision": "admitted",
+      "paper_id": "GlobalCohQD24",
+      "reason": "原创理论论文（Jebarathinam–Ku–Cheng–Goan, 2024）：定义两体全局相干并证明其与关联矩阵秩的失谐见证等价，Lemma 1–2 与 Theorem 1 证明半设备无关可导向性需要全局相干，Lemma 3–4 与 Theorem 2 证明两比特态非零 Mermin 强度 Γ 是 genuine 远程态制备的充要量子资源，附录给出 Lemma 5 与 Proposition 1。"
+    },
+    {
+      "field_ordinal": 38,
+      "arxiv_id": "1305.5941",
+      "source_version": "1305.5941v3",
+      "qatlas_id": "qa_01m0qv2h891s045sp86wmk59yp",
+      "doi": "10.1088/1367-2630/16/3/033027",
+      "title": "Computing quantum discord is NP-complete",
+      "source_pdf_sha256": "5a370e0ec9dc878e7eceaaf81a5ec6ce565f7b4f8949481c75aef29b73a070a7",
+      "decision": "admitted",
+      "paper_id": "DiscordNPC14",
+      "reason": "原创理论论文（Huang，New J. Phys. 16, 033027 (2014)）：Theorem 1（E_F、E_R 等的 NP-完全性，E_C、E_sq 等 NP-难）、Theorem 2（计算量子失谐 NP-完全，经 Koashi–Winter 关系归约）、Corollary 1（约束 Holevo 容量）与 Propositions 1–2（经典态上的线性优化与凸集中检测经典态）；Qatlib 暂无复杂度理论基础，复杂度断言保留 open，有限维引理（Lemma 1、正则化 (15)）可独立形式化。"
+    },
+    {
+      "field_ordinal": 39,
+      "arxiv_id": "2511.09507",
+      "source_version": "2511.09507v1",
+      "qatlas_id": "qa_01m0qvkf27myc26mzw44h1md6e",
+      "title": "Entanglement and Its Verification: A Tutorial on Classical and Quantum Correlations",
+      "source_pdf_sha256": "660f196262251e91c21e89a8c065b7072c70363ef0a61304863771cc79d18082",
+      "decision": "screened_out",
+      "reason": "教程综述（Giese, 2025）：自述为 tutorial，综述纠缠与经典/量子关联的定义、连续变量 Heisenberg 型不确定关系判据、离散系统 CHSH 不等律与操作型纠缠见证，无可形式化的原创理论命题，只追溯出处。"
+    },
+    {
+      "field_ordinal": 40,
+      "arxiv_id": "0911.3903",
+      "source_version": "0911.3903v2",
+      "qatlas_id": "qa_01m0qv02qdaqfkt4jj4fapdtm2",
+      "doi": "10.1103/physreva.81.044101",
+      "title": "Thermal and Magnetic Quantum Discord in Heisenberg models",
+      "source_pdf_sha256": "51b83e804b593af031799ab511540b93869304c8a7a74dd174d4c28908cd72c6",
+      "decision": "screened_out",
+      "reason": "自旋模型热态代入与数值绘图论文（Werlang–Rigolin，Phys. Rev. A 81, 044101 (2010)）：给出 XYZ 海森堡模型热态的 X 型矩阵 (2)，B = 0 时代入已有解析失谐公式 [19]、B ≠ 0 时数值计算，并以 Wootters concurrence 对比；“QD 随温度增大”“regrowth”等结论均为图上定性观察（Figs. 1–5），未给出精确参数范围或定理陈述。"
+    }
+  ]
+}
