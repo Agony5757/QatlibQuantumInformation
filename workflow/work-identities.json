@@ -1367,6 +1367,22 @@
           "rating_source": "paper_record"
         }
       ]
+    },
+    {
+      "id": "arxiv:2303.11167",
+      "aliases": [
+        "doi:10.1103/hht6-mvyz"
+      ],
+      "source_version": "2303.11167v3",
+      "source_sha256": "3e719a1c1c1ecd1790a0d2757e44d3a7cb884b49ec809d7045df9d72657cd97d",
+      "implementations": [
+        {
+          "library": "QatlibQuantumInformation",
+          "paper_path": "metadata/papers/UncharQDWit25.json",
+          "lean_commit": "d4f7c8708d541409a6ed1139967ae8f40e5121fa",
+          "rating_source": "paper_record"
+        }
+      ]
     }
   ]
 }

@@ -1948,6 +1948,28 @@
       "year": "2021",
       "locators": "Secs. I-IV, Eqs. (1)-(23), Figs. 1-4",
       "target": "在 Qatlib 真实 MState 与 negativity 上形式化 Cordero–Villegas–Alvarez–León-Montiel–Passos–Torres (PRA 104, 042401, 2021) 全篇（c001, c003–c008 评 A；c010, c011 评 B；辅助 c002, c009 评 C；整篇 math 评 B）：证明 Wigner–Yanase 偏信息、量子不确定性 Q/U 与算符 V_j、V_{jk} 在任意维数的配对和恒等式 Eqs. (1)–(7)（c001）；证明 2×D 精确比例关系 U = ((λ₁−λ₂)²/2) Q 与 LQU = ((λ₁−λ₂)²/2) D_G（Eq. 9，c003）；证明纯态 Schmidt 公式、D_G = 2Σ_{j<k} s_j s_k = 1 − Σ s_i² 与 max Q = 1 − 1/d（Eqs. (10)–(12)，Fig. 1，c004, c005）；在全部 d×D 维数严格证明 Eq. (13) 的置换最小值（c006）与 3×D 非比例性（任意两两不同谱，c007）；构造有损 N00N 态 Eq. (16) 并证明谱分解与精确 QFI F_Q = N²·2|t|^{2N}/(1+|t|^{2N})（Eqs. (17)–(20)，c008）；证明 W_AB 矩阵与 Pauli 偏信息二次型（对角 W 情形的 LQU = 1 − λ_max，c009）、全部 N ≥ 1 的 W_AB 闭式与 N ≥ 2 的修复关系 F_Q^{loss} = LQU·F_Q^{lossless}（c010）及精确 negativity（c011）；发现并形式化证伪 4 项原文勘误：e001（满秩 2×2 态上证伪式 (6) 下方 V_{jk} = V_{kj} 与式 (8) V₁ = V₂ = V₁₂ 的算符等式，仅迹相等）、e002（式 (22)–(23) 把 LQU = 2D_G 误作 D_G，|t| = 1 处得 1 ≠ 1/2）、e003（N = 1 时 λ_max 公式失效，|t|² = 3/5 处 1/2 ≠ 1/4）与 e004（t = 0 时为可分积态，证伪 \"always entangled\"）；另在 s001 交付 N = 1 修正区制。"
+    },
+    {
+      "field": "D09",
+      "field_ordinal": 30,
+      "batch": 17,
+      "field_name": "量子失谐及超越纠缠的关联",
+      "paper_id": "UncharQDWit25",
+      "arxiv_id": "2303.11167",
+      "source_version": "2303.11167v3",
+      "source_url": "https://arxiv.org/pdf/2303.11167v3",
+      "qatlas_id": "qa_01m0qve324rz15403xj1y6zpvr",
+      "doi": "10.1103/hht6-mvyz",
+      "source_pdf_sha256": "3e719a1c1c1ecd1790a0d2757e44d3a7cb884b49ec809d7045df9d72657cd97d",
+      "title": "Quantum Discord Witness With Uncharacterized Devices",
+      "authors": [
+        "Rong Wang",
+        "Yao Yao",
+        "Zhen-Qiang Yin"
+      ],
+      "year": "2025",
+      "locators": "Secs. II-VII, Eqs. (1)-(28), Figs. 1-2",
+      "target": "在 Qatlib 真实 MState 与 TwoQuditGD24 无迹厄米基上形式化 Wang–Yao–Yin（arXiv:2303.11167v3，DOI 10.1103/hht6-mvyz）全篇 12 条 Claim（c001–c006 评 A；c007–c012 未证保留 D；整篇 math 评 C，resource 评 D）：证明未标定设备失谐见证量 W = det Q 的协方差分解 Q_xy = A⃗ₓᵀ(T̂ − S̄aS̄bᵀ)B⃗ᵧ（两比特 Eqs. (3)–(6) 与任意 d_A×d_B 的 Eqs. (12)–(13)，c001, c005）与两比特叉积式 W = (A⃗₀×A⃗₁)·(ŜB⃗₀×ŜB⃗₁)（Eq. (7)，c002）；证明两比特零失谐态在任一侧（含该侧局域酉下）见证恒零（Eqs. (8)–(9)，c003, c004）；对任意维 Alice 经典态证明 rank Ŝ_χ < d_A 与至少 d_A 个二值测量下全部协方差行列式恒零（Eqs. (15)–(17)，c006）；发现并形式化确认勘误 e001（boundary：第 3 页“任一侧零失谐即零”的对称性仅在两比特成立，d_A=2、d_B=3 的 Bob 经典态在 X, Z 与 diag(1,−1,0)、diag(1,1,−2)/√3 下 W = −4/(9√3) ≠ 0）、e002（typo：第 5 页“d_A − 1 个线性无关向量”应为 d_A 个）、e003（typo：式 (18) 的 j 范围应为 {0,…,d−2}）、e004（typo：式 (25) 撇号错位）与 e005（typo：Sec. V 双比特对态迹为 2−p）；另在 s001 交付 Bob 侧高维修正陈述（至少 d_B 个测量下恒零）。未完义务：式 (10)–(11) 两比特极大值与 MUB 取等（c007）、式 (14) 叉积表示（c008）、Sec. V 多输出后处理与双比特对例 W = p⁴（c009）、Sec. VI 鲁棒性界（c010）、Sec. VII 探测效率与 Werner 态 W_max = p²（c011）及 Sec. II 相关设备反例（c012）。"
     }
   ]
 }

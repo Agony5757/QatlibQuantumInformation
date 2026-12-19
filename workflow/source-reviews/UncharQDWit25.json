@@ -1,0 +1,526 @@
+{
+  "paper_id": "UncharQDWit25",
+  "source_sha256": "3e719a1c1c1ecd1790a0d2757e44d3a7cb884b49ec809d7045df9d72657cd97d",
+  "library_commit": "d4f7c8708d541409a6ed1139967ae8f40e5121fa",
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "Sec. III: Bloch expansion of two-qubit states and observables, covariance Q_xy = A_x^t S_hat B_y, Eqs. (3)-(6)": [
+        "c001"
+      ],
+      "Sec. III: cross-product form of the two-qubit witness, Eq. (7)": [
+        "c002"
+      ],
+      "Sec. III: zero-discord two-qubit states, Eqs. (8)-(9), and vanishing of the witness (sufficient condition for non-zero discord)": [
+        "c003"
+      ],
+      "Sec. III: symmetry of the construction, vanishing when the discord on either side is zero (boundary e001)": [
+        "c004"
+      ],
+      "Sec. IV: generalized Gell-Mann expansion and covariance identity for arbitrary d_A x d_B, Eqs. (12)-(13)": [
+        "c005"
+      ],
+      "Sec. IV: rank bound rank S_hat_chi <= d_A - 1 and vanishing witness for zero-discord states of arbitrary dimension, Eqs. (15)-(17) (index slip e002)": [
+        "c006"
+      ],
+      "Sec. II: correlated-devices example, witness value 1 on a zero-discord mixture without the independence assumption": [
+        "c012"
+      ],
+      "Sec. III: two-qubit maximum W <= k_1 k_2 and attainment by mutually unbiased bases, Eqs. (10)-(11)": [
+        "c007"
+      ],
+      "Sec. IV: cross-product representation of the arbitrary-dimension witness, Eq. (14)": [
+        "c008"
+      ],
+      "Sec. V: multi-outcome post-processing, two measurement settings per side, the two-pair example W = p^4 and the n-pair count (typos e003, e005)": [
+        "c009"
+      ],
+      "Sec. VI: robustness bounds in trace distance and diamond norm, Eqs. (21)-(27) (typo e004)": [
+        "c010"
+      ],
+      "Sec. VII: detection-efficiency rescaling and the Werner-state maximum W_max = p^2, Eq. (28), Fig. 2": [
+        "c011"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "Recomputed Eqs. (4)-(6) by expanding A_x = a_x I + A_x . sigma in the Pauli basis and using Tr[sigma_i sigma_j] = 2 delta_ij: the identity terms a_x b_y cancel between <A_x (x) B_y> and <A_x><B_y>, leaving Q_xy = A_x^t T B_y - (S_a . A_x)(S_b . B_y). Proved in Lean for every dimension in trace normalization. Verified in the fixed edition arXiv:2303.11167v3 p. 3 by two independent text extractions of the PDF (pdftotext -layout and -raw). No source defect found in the two-qubit identities.",
+        "errata": []
+      },
+      "c002": {
+        "test": "Used the identity (u x v) . w = det[u v w] for the 2 x 2 determinant and det[M N] = (M x N) . (S_hat B_0 x S_hat B_1) ... verified: Q_00 Q_11 - Q_01 Q_10 = (A_0 x A_1) . (S_hat B_0 x S_hat B_1) with Mathlib's cross_dot_cross. The remark that W vanishes when rank S_hat <= 1 follows since then S_hat B_0 and S_hat B_1 are collinear. Verified in the fixed edition arXiv:2303.11167v3 p. 3 by two independent text extractions of the PDF (pdftotext -layout and -raw). No source defect found.",
+        "errata": []
+      },
+      "c003": {
+        "test": "Specialized the general covariance identity to chi = p_0 |0><0| (x) rho_0 + p_1 |1><1| (x) rho_1: S_hat_chi(k, l) = sum_i p_i Re(sigma_k)_ii (s_i,l - S_b,l) with Re(sigma_z)_00 = 1, Re(sigma_z)_11 = -1 and the x, y diagonals zero, which gives the third row p_0 (s_0 - S_b) - p_1 (s_1 - S_b) = 2 p_0 p_1 (s_0 - s_1), i.e. Eq. (9), and zero first and second rows. The vanishing det Q = 0 for 2 measurements is proved in Lean without any Bloch-vector computation (Q = C R^t with rank R < 2), also up to a local unitary on Alice's side. Checked the degenerate cases p_0 = 0 or p_1 = 0 (product states) and rho_0 = rho_1 (product state): S_hat_chi = 0. Verified in the fixed edition arXiv:2303.11167v3 p. 3 by two independent text extractions of the PDF (pdftotext -layout and -raw). No source defect found.",
+        "errata": []
+      },
+      "c004": {
+        "test": "For two qubits the symmetry was checked directly: a state classical on Bob's side becomes, after swapping the factors, a state classical on Alice's side with the observables exchanged, and the covariance matrix is transposed, so W = 0; the same holds up to a local unitary on Bob's side. Beyond two qubits the 'either side' statement fails under the paper's protocol of d_A binary measurements per side: for d_A = 2, d_B = 3 the Bob-classical state chi = (1/3)(|+><+| (x) |0><0| + |-><-| (x) |1><1| + |0><0| (x) |2><2|) with A_0 = X, A_1 = Z, B_0 = diag(1,-1,0), B_1 = diag(1,1,-2)/sqrt(3) has <X> = <B_0> = <B_1> = 0, <Z> = 1/3, Tr chi (X (x) B_0) = 2/3, Tr chi (Z (x) B_1) = -2/(3 sqrt(3)), Tr chi (X (x) B_1) = Tr chi (Z (x) B_0) = 0, hence Q = [[2/3, 0],[0, -2/(3 sqrt(3))]] and W = -4/(9 sqrt(3)); the hand computation was cross-checked numerically and is proved exactly in Lean. Verified p. 3 of arXiv:2303.11167v3 ('Besides, the construction of this witness is symmetric, thus, it can't be non-zero as long as the discord on either Alice or Bob is zero') by two independent text extractions of the PDF. The finding is a boundary of validity: the printed sentence stands in the two-qubit section and holds there; its higher-dimensional reading requires at least d_B measurements per side (s001).",
+        "errata": [
+          "e001"
+        ]
+      },
+      "c005": {
+        "test": "Recomputed the normalization constants: with Tr[tau_i tau_j] = 2 delta_ij and the state expansion rho = (1/(d_A d_B))(1 + c_A S_a . tau (x) 1 + c_B 1 (x) S_b . upsilon + c_A c_B tau^t T upsilon), c_A = sqrt(d_A (d_A-1)/2), one has Tr[rho (tau_k (x) upsilon_l)] = (4 c_A c_B/(d_A d_B)) T_kl, Tr[rho_A tau_k] = (2 c_A/d_A) S_a,k, and for A_x = (2/d_A)(a_x + c_A A_x . tau), B_y = (2/d_B)(b_y + c_B B_y . upsilon) the covariance is (4 (d_A-1)(d_B-1)/(d_A d_B)) A_x^t (T - S_a S_b^t) B_y, i.e. Eq. (13), numerically confirmed at d_A = d_B = 3 on a random state with random observables. Text extraction does not recover the extent of the radicals in Eqs. (12)-(13); the reading with one constant c_A in both equations is the only one consistent with Eq. (6) at d_A = d_B = 2 (c_A = 1) and with Eq. (13). The Lean statement proves the identity in trace normalization for every dimension and every such basis; Eq. (13) is its diagonal rescaling. No source defect found under this reading.",
+        "errata": []
+      },
+      "c012": {
+        "test": "Recomputed both rounds by hand: on |phi+> with Z, X on both sides and on |phi-> with Z, X on Alice and Z, -X on Bob, each round gives Q = diag(1, 1) and W = 1, while the averaged state (|00><00| + |11><11|)/2 has zero discord. Verified p. 2 of arXiv:2303.11167v3 by two independent text extractions of the PDF. The example is correct as stated; it is an illustration of the independence assumption and is not formalized in this delivery.",
+        "errata": []
+      },
+      "c007": {
+        "test": "Checked the chain of inequalities by hand: |A_0 x A_1| <= 1, the Cauchy-Schwarz step |(A_0 x A_1) . u| <= |A_0 x A_1| |u|, the maximization of |S_hat i x S_hat j| over unit vectors i, j perpendicular to... (the paper's reduction to |S_hat(i + j) x S_hat(i - j)|/2 with 2 cos(theta) sin(theta) <= 1), and the claim that the maximum of |S_hat i x S_hat j| equals sqrt(k_1 k_2) for the two largest eigenvalues of S_hat S_hat^t. Verified pp. 3-4 of arXiv:2303.11167v3 by two independent text extractions of the PDF. The statement is a genuine target (k_1, k_2 are the squared singular values of S_hat); it is not formalized in this delivery and remains open.",
+        "errata": []
+      },
+      "c008": {
+        "test": "Checked numerically in R^4 for d_A = 3 that det(V S_hat V'^t) = (a_0 x a_1 x a_2) . (S_hat b_0 x S_hat b_1 x S_hat b_2) holds for symmetric S_hat and vectors in R^4, so the cross-product identity itself is plausible; however the printed formula mixes R^{d_A^2-1} (where A_x and S_hat B_y live) with R^{d_A+1} (where the cross product of d_A vectors is defined), which coincide only for d_A = 2, so the statement needs a precise formulation for d_A >= 3. Verified p. 4 of arXiv:2303.11167v3 by two independent text extractions of the PDF. Not formalized in this delivery; the vanishing result of Sec. IV is proved independently (c006).",
+        "errata": []
+      },
+      "c009": {
+        "test": "Checked the two-pair example by hand: on |phi+> (x) 2 each of A_1 = Z (x) I, A_2 = I (x) Z, A_3 = Z (x) Z, A_0 = X (x) I (Eq. (19)-(20)) correlates (+1) only with the same observable on Bob's side, all local expectations vanish and the white noise contributes nothing, so Q = p I_4 and W = p^4 (numeric cross-check). Verified that the printed state has trace 2 - p (e005) and that the index range of Eq. (18) must be {0, ..., d-2} because sum_i M_i = I makes N_{d-1} = 0 (e003). Verified pp. 5-6 of arXiv:2303.11167v3 by two independent text extractions of the PDF. The post-processing construction, the measurement count and the n-pair statement are not formalized in this delivery and remain open.",
+        "errata": [
+          "e003",
+          "e005"
+        ]
+      },
+      "c010": {
+        "test": "Checked the probability identity Q = 4[p(-1,-1) p(1,1) - p(1,-1) p(-1,1)] by expanding p(a,b) = (1/4)(1 + a<A> + b<B> + ab<A (x) B>), which gives p(-1,-1) p(1,1) - p(1,-1) p(-1,1) = Q/4, and checked the product estimate: |Q' - Q| <= 4(|p'(-1,-1) - p(-1,-1)| + ... ) <= 8 D(p', p) and the final bound sum_{x,y} |Q'_xy - Q_xy| <= 4 . 8 D_max = 16(eps_A0 + eps_B0 + eps_A1 + eps_B1 + 2 eps_rho) under Eq. (22). Verified that the primes in Eq. (25) are misplaced (e004) and that Eq. (27) uses |Q'_00 Q'_11 - Q_00 Q_11| <= |Q'_00 - Q_00| |Q'_11| + |Q_00| |Q'_11 - Q_11| with |Q| <= 1. Verified pp. 6-7 of arXiv:2303.11167v3 by two independent text extractions of the PDF. The diamond-norm to trace-distance step (Eq. (22)) and the robustness bounds are not formalized in this delivery and remain open.",
+        "errata": [
+          "e004"
+        ]
+      },
+      "c011": {
+        "test": "Checked the Werner-state computation by hand: for p |phi+><phi+| + (1-p)/4 I_4 the correlation matrix is T = p diag(1, -1, 1) and the local Bloch vectors vanish, so S_hat = p diag(1, -1, 1) with eigenvalues {p, p, p} and W = (p)^2 for any two orthogonal measurement directions on each side, e.g. X and Z (Q = p diag(1, 1), det = p^2); with the efficiencies alpha_0 alpha_1 beta_0 beta_1 = 0.75 . 0.8 . 0.8 . 0.625 = 0.3 this gives 0.3 p^2 (numeric cross-check). Verified pp. 7-8 of arXiv:2303.11167v3 by two independent text extractions of the PDF. The efficiency model and the Werner-state maximum are not formalized in this delivery and remain open.",
+        "errata": []
+      },
+      "c006": {
+        "test": "Recomputed Eq. (16) from Eq. (15): T_kl = sum_i p_i Re(tau_k)_ii Re Tr(rho_i upsilon_l), S_a,k = sum_i p_i Re(tau_k)_ii, S_b,l = sum_i p_i Re Tr(rho_i upsilon_l), so S_hat_chi = sum_i p_i r_i s_i^t - (sum_i p_i r_i) S_b^t = sum_i p_i r_i (s_i - S_b)^t. Since sum_i p_i (s_i - S_b) = 0 the rows of S_hat_chi lie in a space of dimension at most d_A - 1; the determinant with d_A measurements per side then vanishes because the columns of Q are C R^t with R * p = 0. Proved in Lean in arbitrary dimension (rank_shat_cqState_lt, det_Qmat_eq_zero_of_cqState), also up to a local unitary on Alice's side. Checked d_A = 2 against Eq. (9). The paper's phrase 'for any d_A - 1 linearly independent vectors ... are always linearly dependent' is an index slip (the set {B_0, ..., B_{d_A-1}} and the determinant use d_A vectors); with d_A - 1 vectors it fails, e.g. for the classical state (1/2)(|00><00| + |11><11|) and B_0 = e_z, whose image e_z is nonzero (e002). The cross-product representation Eq. (14) is not needed for the vanishing; the identity itself was checked numerically in R^4 for d_A = 3 with a symmetric S_hat (it holds there), while its printed formulation for vectors in R^{d_A^2-1} is left for a precise statement (reserved c008). Verified pp. 4-5 of arXiv:2303.11167v3 by two independent text extractions of the PDF.",
+        "errata": [
+          "e002"
+        ]
+      }
+    }
+  },
+  "dimensions": {
+    "math": {
+      "target": "Full-paper target of Wang-Yao-Yin (arXiv:2303.11167v3, DOI 10.1103/hht6-mvyz) on Qatlib MState and the TwoQuditGD24 traceless Hermitian bases: the determinant witness W = det Q_xy of quantum discord for uncharacterized binary measurements; the covariance factorization Q_xy = A_x^t (T - S_a S_b^t) B_y for two qubits (c001) and for every d_A x d_B system (c005); the two-qubit cross-product form (c002) and the maximum W <= k_1 k_2 with MUB attainment (c007); the vanishing of the witness on every zero-discord two-qubit state on either side, up to local unitaries (c003, c004); for arbitrary d_A x d_B states classical on Alice's side, rank S_hat_chi < d_A and the vanishing of every covariance determinant with at least d_A measurements per side (c006) with its cross-product form (c008); the multi-outcome post-processing and the two-pair example W = p^4 (c009); the robustness bounds (c010); the detection-efficiency rescaling and the Werner-state maximum (c011); and the correlated-devices example (c012).",
+      "boundary": "Delivered in full: c001, c002, c003, c004, c005 and c006, in arbitrary dimension where the paper is dimension-specific (the covariance identity holds for every d_1 x d_2 >= 2 and every traceless Hermitian basis, Eqs. (12)-(13) being the Bloch-normalized rescaling; the vanishing on Alice-classical states holds for every number m >= d_A of binary measurements per side and up to a local unitary on Alice's side; the two-qubit statements of p. 3 are proved on either side, up to local unitaries). Findings: e001 records that the 'either side' symmetry does not extend to d_B > d_A under the protocol of d_A binary measurements per side and s001 delivers the corrected Bob-side statement with at least d_B measurements per side; e002 records the index slip in the concluding remark of Sec. IV; e003, e004 and e005 record the misprinted index range of Eq. (18), the misplaced primes of Eq. (25) and the unnormalized two-pair state of Sec. V. Open (no positive proof): the two-qubit maximum with MUB attainment, Eqs. (10)-(11) (c007); the arbitrary-dimension cross-product representation, Eq. (14) (c008); the multi-outcome measurement reduction, the two-pair witness W = p^4 and the n-pair count, Sec. V (c009); the robustness bounds, Eqs. (21)-(27) (c010); the detection-efficiency rescaling and the Werner-state maximum, Eq. (28) and Fig. 2 (c011); and the correlated-devices example of Sec. II (c012).",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.UncharQDWit25.covQ_eq_shat": {
+              "coverage": "full",
+              "note": "Eqs. (6) and (13) in one statement: Q_xy = sum_ij alpha_i S_hat_ij beta_j with S_hat = T - S_a S_b^t in trace normalization, for every d_1 x d_2 >= 2, every state and arbitrary Hermitian binary observables; Eq. (13) is its Bloch-normalized diagonal rescaling."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.trace_kron_hermitian": {
+              "coverage": "full",
+              "note": "Eq. (4): the four-term expansion of <A_x (x) B_y> with the identity part, the two local parts and the correlation part, in every dimension."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.traceRight_mul_hermitian": {
+              "coverage": "full",
+              "note": "Alice expectation <A_x> = Tr A_x / d_1 + sum_i alpha_i Re Tr(rho_A U_i), i.e. a_x + S_a . A_x in Eq. (5), in every dimension."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.traceLeft_mul_hermitian": {
+              "coverage": "full",
+              "note": "Bob expectation <B_y> = b_y + S_b . B_y of Eq. (5), in every dimension."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.shat_apply": {
+              "coverage": "full",
+              "note": "Entrywise S_hat_ij = <U_i (x) U_j> - <U_i><U_j>, i.e. S_hat = T - S_a S_b^t (Eqs. (6), (13))."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.hermitian_expansion": {
+              "coverage": "generalization",
+              "note": "Eqs. (3) and (12): every Hermitian operator is (Tr A / d) 1 + sum_i alpha_i U_i in any traceless Hermitian basis and any dimension."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.covQ_eq_trace": {
+              "coverage": "partial_support",
+              "note": "Covariance written with partial traces over the identities."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.margA_eq": {
+              "coverage": "partial_support",
+              "note": "Alice marginal pairing <U_i>_A = Tr[rho (U_i (x) 1)]."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.margB_eq": {
+              "coverage": "partial_support",
+              "note": "Bob marginal pairing <U_j>_B = Tr[rho (1 (x) U_j)]."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.kronecker_sum_left": {
+              "coverage": "partial_support",
+              "note": "Kronecker product over an operator sum."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.trace_eq_sum_diag": {
+              "coverage": "partial_support",
+              "note": "Trace as a diagonal sum."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.trace_im_eq_zero_of_hermitian": {
+              "coverage": "partial_support",
+              "note": "Traces of products of Hermitian matrices are real."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.trace_m_eq_one": {
+              "coverage": "partial_support",
+              "note": "Normalization Tr rho = 1."
+            }
+          }
+        },
+        "c002": {
+          "core": false,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.UncharQDWit25.witness_eq_cross_dot_cross": {
+              "coverage": "full",
+              "note": "Eq. (7): W = (alpha_0 x_3 alpha_1) . ((S_hat beta_0) x_3 (S_hat beta_1)) for every two-qubit state and Hermitian binary observables."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.Qmat_apply": {
+              "coverage": "full",
+              "note": "The entries of the covariance matrix vecMat_1 * S_hat * vecMat_2^t are the covariances Q_xy (Eqs. (2), (14)); the witness is their determinant."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.Qmat_apply'": {
+              "coverage": "full",
+              "note": "Entrywise covariance matrix Q_xy = sum_k alpha_k(x) sum_l S_hat_kl beta_l(y) (Eqs. (6), (13), (14))."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.UncharQDWit25.det_Qmat_eq_zero_of_cqState": {
+              "coverage": "full",
+              "note": "Sec. III Eq. (9) and Sec. IV Eqs. (15)-(17): every covariance determinant with at least d_1 binary measurements per side vanishes on chi = sum_i p_i (|i><i| (x) rho_i), for arbitrary Hermitian observables; d_1 = 2 is the two-qubit statement."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.det_Qmat_eq_zero_of_cqState_conj_unitary": {
+              "coverage": "full",
+              "note": "The same vanishing for (V (x) 1) chi (V^dagger (x) 1): zero-discord states up to a local unitary on Alice's side always have a vanishing witness."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.shat_cqState": {
+              "coverage": "full",
+              "note": "Eqs. (9) and (16): S_hat_chi = sum_i p_i u_i (v_i - S_b)^t; for two qubits in the Pauli basis u_i = (0, 0, +/-1), which gives the printed (0, 0, 2 p_0 p_1 (s_0 - s_1))^t."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.shat_cqState_apply": {
+              "coverage": "full",
+              "note": "Entrywise form of Eqs. (9) and (16): S_hat_chi(k, l) = sum_i p_i Re(U_k)_ii (Re Tr(rho_i U_l) - S_b_l)."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.Qmat_conj_unitary": {
+              "coverage": "full",
+              "note": "The covariance matrix is unchanged when the state is conjugated by a local unitary on A and the A-observables by its adjoint: the paper's rank-invariance remark under local unitaries on Alice's side."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.Qmat_apply": {
+              "coverage": "full",
+              "note": "The entries of the covariance matrix vecMat_1 * S_hat * vecMat_2^t are the covariances Q_xy (Eqs. (2), (14)); the witness is their determinant."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.Qmat_apply'": {
+              "coverage": "full",
+              "note": "Entrywise covariance matrix Q_xy = sum_k alpha_k(x) sum_l S_hat_kl beta_l(y) (Eqs. (6), (13), (14))."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.mul_transpose_eq_sum_colVec_rowVec": {
+              "coverage": "partial_support",
+              "note": "M * N^t = sum_i colVec(M_i) * rowVec(N_i): the rank-one decomposition used to factor the covariance matrix."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.mul_colVec": {
+              "coverage": "partial_support",
+              "note": "A * colVec u = colVec (A *v u)."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.rowVec_mul_transpose": {
+              "coverage": "partial_support",
+              "note": "rowVec v * B^t = rowVec (B *v v)."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.colVec_mul_rowVec_apply": {
+              "coverage": "partial_support",
+              "note": "Entries of a rank-one outer product colVec a * rowVec b."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.mulVec_smul": {
+              "coverage": "partial_support",
+              "note": "Scalars commute with the matrix-vector product."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.smul_colVec": {
+              "coverage": "partial_support",
+              "note": "Scalar multiple of a column vector."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.sum_cq_block": {
+              "coverage": "partial_support",
+              "note": "Diagonal-block pairing lemma for classical-quantum matrices."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.sum_kron_mul_diag": {
+              "coverage": "partial_support",
+              "note": "Block pairing lemma Tr over P (x) Q."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.sum_kron_one_diag": {
+              "coverage": "partial_support",
+              "note": "Block pairing lemma over P (x) 1."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.cqMat_mul_trace": {
+              "coverage": "partial_support",
+              "note": "Trace pairing with the classical-quantum matrix."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.cqMat_isHermitian": {
+              "coverage": "partial_support",
+              "note": "chi is Hermitian."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.cqMat_posSemidef": {
+              "coverage": "partial_support",
+              "note": "chi is positive semidefinite."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.cqState_mul_trace": {
+              "coverage": "partial_support",
+              "note": "Trace pairing with the classical-quantum state chi."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.corrMat_cqState": {
+              "coverage": "partial_support",
+              "note": "Correlation matrix of chi: T_ij = sum_k p_k Re(U_i)_kk Re Tr(rho_k U_j) (Eqs. (8), (15))."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.margA_cqState": {
+              "coverage": "partial_support",
+              "note": "Alice marginal of chi: S_a_i = sum_k p_k Re(U_i)_kk (Eq. (15))."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.margB_cqState": {
+              "coverage": "partial_support",
+              "note": "Bob marginal of chi: S_b_j = sum_k p_k Re Tr(rho_k U_j)."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.im_diag_eq_zero_of_hermitian": {
+              "coverage": "partial_support",
+              "note": "Diagonal entries of a Hermitian operator are real (diagonal projectors |i><i| of Eq. (15))."
+            }
+          }
+        },
+        "c004": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.UncharQDWit25.det_Qmat_eq_zero_of_qcState_two_qubit": {
+              "coverage": "full",
+              "note": "The two-qubit witness W = det Q vanishes on every state chi = sum_j q_j rho_j (x) |j><j| classical on Bob's side, for arbitrary Hermitian binary observables."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.det_Qmat_eq_zero_of_qcState_two_qubit_conj_unitary": {
+              "coverage": "full",
+              "note": "The same up to a local unitary on Bob's side."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.Qmat_apply": {
+              "coverage": "full",
+              "note": "The entries of the covariance matrix vecMat_1 * S_hat * vecMat_2^t are the covariances Q_xy (Eqs. (2), (14)); the witness is their determinant."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.Qmat_reindex_prodComm": {
+              "coverage": "partial_support",
+              "note": "The covariance matrix of the swapped state is the transpose of the one with the observables exchanged."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.Qmat_conj_unitary_right": {
+              "coverage": "partial_support",
+              "note": "Conjugation by a local unitary on B is absorbed by the B-observables."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.covQ_reindex_prodComm": {
+              "coverage": "partial_support",
+              "note": "Covariance of the swapped state with exchanged observables."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.trace_reindex_prodComm": {
+              "coverage": "partial_support",
+              "note": "Trace pairing of the swapped state."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.reindexState_prodComm_m_apply": {
+              "coverage": "partial_support",
+              "note": "Entries of the swapped state."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.reindexState_m_apply": {
+              "coverage": "partial_support",
+              "note": "Entries of a reindexed state."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.posSemidef_reindex_of_bijective": {
+              "coverage": "partial_support",
+              "note": "Reindexing preserves positive semidefiniteness."
+            }
+          }
+        },
+        "c005": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.UncharQDWit25.covQ_eq_shat": {
+              "coverage": "full",
+              "note": "Eqs. (6) and (13) in one statement: Q_xy = sum_ij alpha_i S_hat_ij beta_j with S_hat = T - S_a S_b^t in trace normalization, for every d_1 x d_2 >= 2, every state and arbitrary Hermitian binary observables; Eq. (13) is its Bloch-normalized diagonal rescaling."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.hermitian_expansion": {
+              "coverage": "generalization",
+              "note": "Eqs. (3) and (12): every Hermitian operator is (Tr A / d) 1 + sum_i alpha_i U_i in any traceless Hermitian basis and any dimension."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.shat_apply": {
+              "coverage": "full",
+              "note": "Entrywise S_hat_ij = <U_i (x) U_j> - <U_i><U_j>, i.e. S_hat = T - S_a S_b^t (Eqs. (6), (13))."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.trace_kron_hermitian": {
+              "coverage": "full",
+              "note": "Eq. (4): the four-term expansion of <A_x (x) B_y> with the identity part, the two local parts and the correlation part, in every dimension."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.traceRight_mul_hermitian": {
+              "coverage": "full",
+              "note": "Alice expectation <A_x> = Tr A_x / d_1 + sum_i alpha_i Re Tr(rho_A U_i), i.e. a_x + S_a . A_x in Eq. (5), in every dimension."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.traceLeft_mul_hermitian": {
+              "coverage": "full",
+              "note": "Bob expectation <B_y> = b_y + S_b . B_y of Eq. (5), in every dimension."
+            }
+          }
+        },
+        "c006": {
+          "core": true,
+          "extent": "full",
+          "evidence": {
+            "QatlibQuantumInformation.Papers.UncharQDWit25.rank_shat_cqState_lt": {
+              "coverage": "full",
+              "note": "Eqs. (16)-(17): rank S_hat_chi < d_A for every chi = sum_i p_i (|i><i| (x) rho_i) in arbitrary dimension, via the linear dependence sum_i p_i (v_i - S_b) = 0."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.det_Qmat_eq_zero_of_cqState": {
+              "coverage": "full",
+              "note": "Sec. III Eq. (9) and Sec. IV Eqs. (15)-(17): every covariance determinant with at least d_1 binary measurements per side vanishes on chi = sum_i p_i (|i><i| (x) rho_i), for arbitrary Hermitian observables; d_1 = 2 is the two-qubit statement."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.det_Qmat_eq_zero_of_cqState_conj_unitary": {
+              "coverage": "full",
+              "note": "The same vanishing for (V (x) 1) chi (V^dagger (x) 1): zero-discord states up to a local unitary on Alice's side always have a vanishing witness."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.shat_cqState": {
+              "coverage": "full",
+              "note": "Eqs. (9) and (16): S_hat_chi = sum_i p_i u_i (v_i - S_b)^t; for two qubits in the Pauli basis u_i = (0, 0, +/-1), which gives the printed (0, 0, 2 p_0 p_1 (s_0 - s_1))^t."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.shat_cqState_apply": {
+              "coverage": "full",
+              "note": "Entrywise form of Eqs. (9) and (16): S_hat_chi(k, l) = sum_i p_i Re(U_k)_ii (Re Tr(rho_i U_l) - S_b_l)."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.Qmat_conj_unitary": {
+              "coverage": "full",
+              "note": "The covariance matrix is unchanged when the state is conjugated by a local unitary on A and the A-observables by its adjoint: the paper's rank-invariance remark under local unitaries on Alice's side."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.Qmat_apply": {
+              "coverage": "full",
+              "note": "The entries of the covariance matrix vecMat_1 * S_hat * vecMat_2^t are the covariances Q_xy (Eqs. (2), (14)); the witness is their determinant."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.Qmat_apply'": {
+              "coverage": "full",
+              "note": "Entrywise covariance matrix Q_xy = sum_k alpha_k(x) sum_l S_hat_kl beta_l(y) (Eqs. (6), (13), (14))."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.rank_lt_card_of_mulVec_eq_zero": {
+              "coverage": "partial_support",
+              "note": "A real matrix with a nonzero vector in the kernel of its right action has rank less than its width."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.mul_transpose_eq_sum_colVec_rowVec": {
+              "coverage": "partial_support",
+              "note": "M * N^t = sum_i colVec(M_i) * rowVec(N_i): the rank-one decomposition used to factor the covariance matrix."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.mul_colVec": {
+              "coverage": "partial_support",
+              "note": "A * colVec u = colVec (A *v u)."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.rowVec_mul_transpose": {
+              "coverage": "partial_support",
+              "note": "rowVec v * B^t = rowVec (B *v v)."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.colVec_mul_rowVec_apply": {
+              "coverage": "partial_support",
+              "note": "Entries of a rank-one outer product colVec a * rowVec b."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.mulVec_smul": {
+              "coverage": "partial_support",
+              "note": "Scalars commute with the matrix-vector product."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.smul_colVec": {
+              "coverage": "partial_support",
+              "note": "Scalar multiple of a column vector."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.sum_cq_block": {
+              "coverage": "partial_support",
+              "note": "Diagonal-block pairing lemma for classical-quantum matrices."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.sum_kron_mul_diag": {
+              "coverage": "partial_support",
+              "note": "Block pairing lemma Tr over P (x) Q."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.sum_kron_one_diag": {
+              "coverage": "partial_support",
+              "note": "Block pairing lemma over P (x) 1."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.cqMat_mul_trace": {
+              "coverage": "partial_support",
+              "note": "Trace pairing with the classical-quantum matrix."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.cqMat_isHermitian": {
+              "coverage": "partial_support",
+              "note": "chi is Hermitian."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.cqMat_posSemidef": {
+              "coverage": "partial_support",
+              "note": "chi is positive semidefinite."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.cqState_mul_trace": {
+              "coverage": "partial_support",
+              "note": "Trace pairing with the classical-quantum state chi."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.corrMat_cqState": {
+              "coverage": "partial_support",
+              "note": "Correlation matrix of chi: T_ij = sum_k p_k Re(U_i)_kk Re Tr(rho_k U_j) (Eqs. (8), (15))."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.margA_cqState": {
+              "coverage": "partial_support",
+              "note": "Alice marginal of chi: S_a_i = sum_k p_k Re(U_i)_kk (Eq. (15))."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.margB_cqState": {
+              "coverage": "partial_support",
+              "note": "Bob marginal of chi: S_b_j = sum_k p_k Re Tr(rho_k U_j)."
+            },
+            "QatlibQuantumInformation.Papers.UncharQDWit25.im_diag_eq_zero_of_hermitian": {
+              "coverage": "partial_support",
+              "note": "Diagonal entries of a Hermitian operator are real (diagonal projectors |i><i| of Eq. (15))."
+            }
+          }
+        },
+        "c007": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c008": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c009": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c010": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c011": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c012": {
+          "core": false,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    },
+    "asymptotic": {
+      "reason": "The paper establishes finite-dimensional exact identities and vanishing statements for the determinant witness; no asymptotic scaling limit or large-N asymptotic statement is made (the remark that the dimension d = 2^n x 2^n grows exponentially with the number of qubit pairs n is a counting observation, not an asymptotic bound).",
+      "claims": {}
+    },
+    "circuit": {
+      "reason": "The paper constructs no quantum circuit, gate decomposition or compilation protocol; the measurement operators are free Hermitian observables and the post-processing of Sec. V is classical retagging of outcomes.",
+      "claims": {}
+    },
+    "resource": {
+      "target": "Measurement cost of the witness protocol: two measurement settings per side for any bipartite dimension through multi-outcome post-processing (Sec. V: d - 1 binary observables from one d-outcome POVM plus one further binary observable), and n + 1 local qubit measurements per side for n qubit pairs, independent of the exponential dimension growth.",
+      "boundary": "No resource bound is formalized. The dimension-independent two-settings construction, the two-pair example and the n-pair counting statement of Sec. V (c009) remain open. For two qubits the witness is defined with two binary settings per side (c003, c004) and for d_A x d_B states classical on Alice's side it uses d_A settings per side (c006); these soundness results are assessed under the math dimension and do not bound the measurement cost of detecting discord.",
+      "claims": {
+        "c009": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        }
+      }
+    }
+  }
+}

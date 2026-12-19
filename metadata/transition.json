@@ -1,6 +1,6 @@
 {
-  "base_metadata_commit": "a8d64e8ed5a7a3dff004e6a304e6f3de55d70fcc",
-  "candidate_library_commit": "a4a991531ab6765927a1548ca33a090dbb7d746e",
+  "base_metadata_commit": "a005b57cd53df1cd95533f78b64cf48df09df520",
+  "candidate_library_commit": "d4f7c8708d541409a6ed1139967ae8f40e5121fa",
   "retained_papers": {
     "AccelMultiEUR20": "25b7f3846f0a2423a4646997ac1c50814bb5d38025159eeb0cd8f0cb8e5dac4b",
     "AllButOneEUR11": "b6f9da3b32eeae8fb54b1d1b44531fcee7bda08f69b2d02980c7d5835aa59e81",
@@ -23,6 +23,7 @@
     "FineGrainEUR12": "a4b7254c484beb5a778ddc602fe06350cf140b2b2d210ba2016feabe0ccc2ae3",
     "FourObsUR25": "cd4747bc98a8b44b9e3b37b0cc7a259d1c8e7c1bc1c483b55cd72d8c2daf7a97",
     "GPTEUR20": "047cdea98f8b42ef7c2325e1c7f1519f982af982b6f90c4c7c8c5de746715c33",
+    "GQDLQUEquiv21": "82643341bd48c3ba691f3fd9faf69036e652eae5b3199183ad4137b78e77d25f",
     "GenMandelTamm96": "04af90009171b093d2883407e4864afe6d809ca5eef15b0f3aec72141a83ce00",
     "GenSchwarzUR26": "4e4631534cbf08133feeeb942da2adfed4fe46cdce2bca291b892e174a00ccbf",
     "GeoOptUR26": "9eb0124fccebf06528b862fcbe448797f48e36d62d55c1b9206f0ee849e14b86",

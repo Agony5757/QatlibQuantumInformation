@@ -1750,6 +1750,26 @@
     "title": "Geometric quantum discord of an arbitrary two-qudit state: the exact value and general upper bounds",
     "year": "2024"
   },
+  "UncharQDWit25": {
+    "arxiv_id": "2303.11167",
+    "authors": [
+      "Rong Wang",
+      "Yao Yao",
+      "Zhen-Qiang Yin"
+    ],
+    "cited_by": [],
+    "claims": 12,
+    "doi": "10.1103/hht6-mvyz",
+    "file": "metadata/papers/UncharQDWit25.json",
+    "modules": [
+      "QatlibQuantumInformation.Papers.UncharQDWit25.BobClassical",
+      "QatlibQuantumInformation.Papers.UncharQDWit25.DiscordWitness"
+    ],
+    "supplemental_results": 1,
+    "theorems": 85,
+    "title": "Quantum Discord Witness With Uncharacterized Devices",
+    "year": "2025"
+  },
   "UnifiedUR18": {
     "arxiv_id": "1803.08720",
     "authors": [
