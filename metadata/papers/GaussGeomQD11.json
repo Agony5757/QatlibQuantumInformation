@@ -28,7 +28,7 @@
     {
       "id": "c002",
       "kind": "proposition",
-      "locator": "Eqs. (4)-(8), pp. 4-6",
+      "locator": "Eqs. (4)-(8), pp. 4-5",
       "aspects": [
         "math"
       ],
@@ -64,7 +64,7 @@
     {
       "id": "c006",
       "kind": "proposition",
-      "locator": "Eq. (13) and Fig. 2(a), pp. 7-8",
+      "locator": "Eq. (13), p. 8, and Fig. 2(a), p. 9",
       "aspects": [
         "math",
         "asymptotic"
@@ -84,7 +84,7 @@
     {
       "id": "c008",
       "kind": "theorem",
-      "locator": "Eqs. (15)-(17), pp. 9-10",
+      "locator": "Eqs. (15)-(17), pp. 10-11",
       "aspects": [
         "math"
       ],
@@ -93,7 +93,7 @@
     {
       "id": "c009",
       "kind": "proposition",
-      "locator": "Eq. (18), p. 10",
+      "locator": "Eq. (18), p. 11",
       "aspects": [
         "math",
         "asymptotic"
@@ -598,7 +598,7 @@
       "classification": "typo",
       "summary": "The second line of Eq. (17), Q_G = 2(det alpha + det^2 gamma - det Sigma_AB)/sqrt(det alpha det beta), is a misprint for 2(det alpha det beta + det^2 gamma - det Sigma_AB)/sqrt(det alpha det beta): for the standard form the printed expression reads 2(a^2 + c^2 d^2 - (ab - c^2)(ab - d^2))/(ab), which differs from the correct value 2(c^2 + d^2) by the missing factor det beta in the numerator. Counterexample: a = b = 2, c = d = 1/2 (a valid standard form, ab - 1 = 3 >= c^2) gives the printed value -5, while Q_G = 2(c^2 + d^2) = 1; further instances a = 1.5, b = 2.5, c = 0.7, d = 0.2 give -5.24 against 1.06, and a = 3, b = 1.2, c = 0.4, d = 0.1 give -1.86 against 0.34. For c = 0 (a product of two squeezed states) the printed expression reads -2 d^2 (ab - 1)/b < 0 for a, b > 1, d != 0, although Q_G is a squared distance. The first line of Eq. (17) is correct, and the corrected second line is an identity on the standard form.",
       "source": {
-        "locator": "p. 10, Eq. (17), second line",
+        "locator": "p. 11, Eq. (17), second line",
         "evidence_urls": [
           "https://arxiv.org/abs/1110.2532v1"
         ]

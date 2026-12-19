@@ -8,7 +8,7 @@
       "Eqs. (1)-(3), pp. 3-4 (geometric discord in finite dimension)": [
         "c001"
       ],
-      "Eqs. (4)-(8), pp. 4-6 (Gaussian geometric discord and overlap formula)": [
+      "Eqs. (4)-(8), pp. 4-5 (Gaussian geometric discord and overlap formula)": [
         "c002"
       ],
       "Eq. (9), p. 6 (standard form and invariants)": [
@@ -20,16 +20,16 @@
       "Eq. (12) and preceding display, p. 7 (squeezed thermal states)": [
         "c005"
       ],
-      "Eq. (13) and Fig. 2(a), pp. 7-8 (asymptotic family with vanishing GGD)": [
+      "Eq. (13) and Fig. 2(a), pp. 8-9 (asymptotic family with vanishing GGD)": [
         "c006"
       ],
       "Eq. (14) and Fig. 2, pp. 8-9 (energy-constrained bounds)": [
         "c007"
       ],
-      "Eqs. (15)-(17), pp. 9-10 (Gaussian quantum correlations)": [
+      "Eqs. (15)-(17), pp. 10-11 (Gaussian quantum correlations)": [
         "c008"
       ],
-      "Eq. (18), p. 10 (example: small discord, large Q_G)": [
+      "Eq. (18), p. 11 (example: small discord, large Q_G)": [
         "c009"
       ]
     },
@@ -47,7 +47,7 @@
         "errata": []
       },
       "c004": {
-        "test": "Eq. (11) checked against Eq. (8) at theta = 0 on random standard-form states (numpy): agreement to 10 digits; proved in Lean (ggdDist0_eq). The claim that the optimisation over theta yields theta = 0 was checked numerically only (theta = 0.3 gives a larger value than theta = 0 on the tested states) and is not formalized. The printed range 'lam >= 0' must read lam > 0 (lam = 0 is not a covariance matrix); noted, no separate erratum.",
+        "test": "Eq. (11) checked against Eq. (8) at theta = 0 on random standard-form states (numpy): agreement to 10 digits; proved in Lean (ggdDist0_eq). The claim that the optimisation over theta yields theta = 0 was checked numerically only: the joint infimum over (m >= 1, lam > 0, theta free) coincides with the theta = 0 infimum to 8 digits on six standard-form states (including (3, 1, sqrt 2, sqrt 2) with 0.5 and (2, 1.5, 0.5, 0.5) with Eq. (12)), although at fixed non-optimal (m, lam) the value at theta != 0 can be smaller than at theta = 0; it is not formalized. The printed range 'lam >= 0' must read lam > 0 (lam = 0 is not a covariance matrix); noted, no separate erratum.",
         "errata": []
       },
       "c005": {
